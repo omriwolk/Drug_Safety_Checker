@@ -1,0 +1,17 @@
+{
+    "id": "437392",
+    "product_description": "ABEMACICLIB - ABEMACICLIB: 100 MG - TABLET",
+    "active_ingredients": "ABEMACICLIB",
+    "dosage_form": "TABLET",
+    "strength": "abemaciclib: 100 mg",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "Refer to the Prescribing Information of the agents administered in combination with VERZENIO for pregnancy information.",
+    "lactation": "Refer to the Prescribing Information of the agents administered in combination with VERZENIO for lactation information. When used in combination, advise patients to not breastfeed during treatment and for the longest post-treatment duration recommended in the prescribing information of any of the individual products.",
+    "pediatric_use": "The safety and effectiveness of VERZENIO have not been established in pediatric patients. The safety and effectiveness of VERZENIO in combination with chemotherapy was assessed but not established in an open label, dose-finding trial (NCT04238819) in 43 pediatric patients aged 1 to < 17 years with relapsed/refractory solid tumors. No new safety signals were observed in pediatric patients in this study. Abemaciclib exposure in pediatric patients was within the range of the values previously observed in adults given a similar dose per body surface area.",
+    "geriatric_use": "Of the 2791 VERZENIO-treated patients in monarchE, 15% were 65 years of age or older and 2.7% were 75 years of age or older. Of the 900 patients who received VERZENIO in MONARCH 1, MONARCH 2, and MONARCH 3, 38% were 65 years of age or older and 10% were 75 years of age or older. No overall differences in safety or effectiveness of VERZENIO as monotherapy or in combination with fulvestrant, tamoxifen, or an aromatase inhibitor have been observed between these patients and younger patients. Of the 208 patients who received VERZENIO in combination with imlunestrant in EMBER-3, 90 patients were ≥65 years of age and 27 patients were ≥75 years of age. There was a higher rate of nausea in patients aged 65 years or older (59%) compared with younger patients (44%). The EMBER-3 study did not include sufficient numbers of patients 65 years of age and older with ESR1 mutations treated with VERZENIO in combination with imlunestrant to determine whether they respond differently than younger patients.",
+    "renal_impairment": "No dosage adjustment is required for patients with mild or moderate renal impairment (CLcr ≥30-89 mL/min, estimated by Cockcroft-Gault [C-G]). The pharmacokinetics of abemaciclib in patients with severe renal impairment (CLcr <30 mL/min, C-G), end stage renal disease, or in patients on dialysis is unknown [see Clinical Pharmacology ( 12.3 )] .",
+    "hepatic_impairment": "For patients with severe hepatic impairment (Child Pugh-C), reduce the VERZENIO dosage frequency to once daily [see Use in Specific Populations ( 8.7 ) and Clinical Pharmacology ( 12.3 )]. Refer to the Full Prescribing Information for the coadministered fulvestrant, tamoxifen, imlunestrant or aromatase inhibitor for dose modification requirements for severe hepatic impairment. | No dosage adjustments are necessary in patients with mild or moderate hepatic impairment (Child-Pugh A or B). Reduce the dosing frequency when administering VERZENIO to patients with severe hepatic impairment (Child-Pugh C) [see Dosage and Administration ( 2.2 ) and Clinical Pharmacology ( 12.3 )] ."
+}

@@ -1,0 +1,17 @@
+{
+    "id": "363999",
+    "product_description": "RUBIDIUM RB 82 - RUBIDIUM CHLORIDE RB-82: 100 MCI - INJECTION, SOLUTION",
+    "active_ingredients": "RUBIDIUM CHLORIDE RB-82",
+    "dosage_form": "INJECTION, SOLUTION",
+    "strength": "RUBIDIUM CHLORIDE RB-82: 100 mCi",
+    "boxed_warning": "",
+    "contraindications": "RUBY-FILL is contraindicated for use if a solution other than additive-free 0.9% Sodium Chloride Injection USP has been used to elute the generator at any time. Immediately stop the patient infusion and permanently discontinue the use of the affected RUBY-FILL generator whenever the incorrect eluent is used [ see Boxed Warning, Contraindications ( 4 ), Warnings and Precautions ( 5.1 ) ].",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "Risk Summary There are no data available on the use of rubidium Rb 82 in pregnant women. Animal reproduction studies with rubidium Rb 82 chloride have not been conducted. However, all radiopharmaceuticals have the potential to cause fetal harm depending on the fetal stage of development and the magnitude of the radiation dose. If considering rubidium Rb 82 chloride injection administration to a pregnant woman, inform the patient about the potential for adverse pregnancy outcomes based on the radiation dose from Rb 82 and the gestational timing of exposure. The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.",
+    "lactation": "Risk Summary There is no information regarding the presence of Rb 82 chloride in human milk, the effects on the breastfed infant or the effects on milk production. Due to the short half-life of Rb 82 chloride (75 seconds), exposure of a breast fed infant through breast milk can be minimized by temporary discontinuation of breastfeeding [See Clinical Considerations] . The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for Rb 82, any potential adverse effects on the breastfed child from Rb 82 or from the underlying maternal condition. Clinical Considerations Minimizing Exposure Exposure to Rb 82 chloride through breast milk can be minimized if breastfeeding is discontinued when Rb 82 chloride injection is administered. Do not resume breastfeeding until at least one hour after completion of RUBY-FILL infusion.",
+    "pediatric_use": "The safety and effectiveness of rubidium Rb 82 chloride injection in pediatric patients have not been established.",
+    "geriatric_use": "In elderly patients with a clinically important decrease in cardiac function, lengthen the delay between infusion and image acquisition [see Dosage and Administration ( 2.3 )] . Observe for the possibility of fluid overload from the infusion.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

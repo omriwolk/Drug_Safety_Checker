@@ -1,0 +1,17 @@
+{
+    "id": "383765",
+    "product_description": "APREPITANT - APREPITANT: 32 MG / 44 ML - EMULSION",
+    "active_ingredients": "APREPITANT",
+    "dosage_form": "EMULSION",
+    "strength": "APREPITANT: 32 mg / 4.4 mL",
+    "boxed_warning": "",
+    "contraindications": "APONVIE is contraindicated in patients: with a history of hypersensitivity to aprepitant or any component of the product [see Description (11) ] . Hypersensitivity reactions have included anaphylaxis [see Warnings and Precautions (5.1) ] . taking pimozide. Inhibition of CYP3A4 by aprepitant could result in elevated plasma concentrations of pimozide, which is a CYP3A4 substrate, potentially causing serious or life-threatening reactions, such as QT prolongation, a known adverse reaction of pimozide [see Drug Interactions (7.1) ] .",
+    "warnings_precautions": "",
+    "drug_interactions": "Aprepitant is a substrate, a weak-to-moderate (dose-dependent) inhibitor, and an inducer of CYP3A4. Use of pimozide, a CYP3A4 substrate, with APONVIE is contraindicated [see Contraindications (4) ] . Use of APONVIE with strong CYP3A4 inhibitors (e.g., ketoconazole) may increase plasma concentrations of aprepitant and result in an increased risk of adverse reactions related to APONVIE [see Drug Interactions (7.2) ] . Use of APONVIE with strong CYP3A4 inducers (e.g., rifampin) may result in a reduction in aprepitant plasma concentrations and decreased efficacy of APONVIE [see Drug Interactions (7.2) ].",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "The safety and effectiveness of APONVIE have not been established in pediatric patients.",
+    "geriatric_use": "Of the 1120 adult patients treated with oral aprepitant in PONV clinical studies, 7% were aged 65 and over, while 2% were aged 75 and over. Clinical studies of aprepitant did not include sufficient numbers of subjects aged 65 and over to determine whether they responded differently from younger subjects. Other reported clinical experience has not identified differences in responses between the elderly and younger patients. No clinically meaningful differences in the pharmacokinetics of oral aprepitant were observed in healthy geriatric subjects compared to younger adult subjects [see Clinical Pharmacology (12.3) ] .",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

@@ -1,0 +1,17 @@
+{
+    "id": "829080",
+    "product_description": "PACRITINIB - PACRITINIB: 100 MG - CAPSULE",
+    "active_ingredients": "PACRITINIB",
+    "dosage_form": "CAPSULE",
+    "strength": "PACRITINIB: 100 mg",
+    "boxed_warning": "",
+    "contraindications": "VONJO is contraindicated in patients concomitantly using strong CYP3A4 inhibitors or inducers as these medications can significantly alter exposure to pacritinib, which may increase the risk of adverse reactions or impair efficacy [see Warnings and Precautions ( 5.1 , 5.2 , 5.3 , 5.4 ), Drug Interactions ( 7.1 ), and Clinical Pharmacology ( 12.3 )] .",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness in pediatric patients have not been established.",
+    "geriatric_use": "Clinical studies of VONJO did not include sufficient numbers of subjects aged 65 years and over to determine whether they respond differently from younger subjects.",
+    "renal_impairment": "Administration of a single dose of VONJO 400 mg to subjects with renal impairment resulted in approximately 30% increase in C max and AUC of pacritinib in subjects with eGFR 15 to 29 mL/min and eGFR <15 mL/min on hemodialysis compared to subjects with normal renal function (eGFR ≥90 mL/min). Avoid use of VONJO in patients with eGFR <30 mL/min [see Clinical Pharmacology ( 12.3 )] .",
+    "hepatic_impairment": "Administration of a single dose of VONJO 400 mg to subjects with hepatic impairment resulted in a decrease in the geometric mean AUC of pacritinib by 8.5%, 36%, and 45% in subjects with mild [Child-Pugh A], moderate [Child-Pugh B], or severe hepatic impairment [Child-Pugh C], respectively, compared to subjects with normal hepatic function. Avoid use of VONJO in patients with moderate [Child-Pugh B] or severe hepatic impairment [Child-Pugh C] [see Clinical Pharmacology ( 12.3 )] ."
+}

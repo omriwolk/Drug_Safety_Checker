@@ -1,0 +1,17 @@
+{
+    "id": "801328",
+    "product_description": "MOSUNETUZUMAB - MOSUNETUZUMAB: 45 MG / 1 ML - INJECTION",
+    "active_ingredients": "MOSUNETUZUMAB",
+    "dosage_form": "INJECTION",
+    "strength": "MOSUNETUZUMAB: 45 mg / 1 mL",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "Effect of LUNSUMIO VELO on CYP450 Substrates LUNSUMIO VELO causes release of cytokines [see Clinical Pharmacology (12.2) ] that may suppress activity of CYP450 enzymes, resulting in increased exposure of CYP450 substrates. Increased exposure of CYP450 substrates is more likely to occur after the first dose of LUNSUMIO VELO on Cycle 1 Day 1 and up to 14 days after the 45 mg dose on Cycle 1 Day 8 and during and after CRS [see Warnings and Precautions (5.1) ] . Monitor for toxicity or concentrations of drugs that are CYP450 substrates where minimal concentration changes may lead to serious adverse reactions. Consult the concomitant CYP450 substrate drug prescribing information for recommended dosage modification.",
+    "pregnancy": "Risk Summary Based on the mechanism of action, LUNSUMIO VELO may cause fetal harm when administered to a pregnant woman [see Clinical Pharmacology (12.1) ] . There are no available data on the use of LUNSUMIO VELO in pregnant women to evaluate for a drug-associated risk. No animal reproductive or developmental toxicity studies have been conducted with mosunetuzumab-axgb. Mosunetuzumab-axgb causes T-cell activation and cytokine release; immune activation may compromise pregnancy maintenance. In addition, based on expression of CD20 on B-cells and the finding of B-cell depletion in non-pregnant animals, mosunetuzumab-axgb can cause B-cell lymphocytopenia in infants exposed to mosunetuzumab-axgb in-utero. Human immunoglobulin G (IgG) is known to cross the placenta; therefore, LUNSUMIO VELO has the potential to be transmitted from the mother to the developing fetus. Advise women of the potential risk to the fetus. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% – 4% and 15% – 20%, respectively.",
+    "lactation": "Risk Summary There is no information regarding the presence of mosunetuzumab-axgb in human milk, the effect on the breastfed child, or milk production. Because human IgG is present in human milk, and there is potential for mosunetuzumab-axgb absorption leading to B-cell depletion, advise women not to breastfeed during treatment with LUNSUMIO VELO and for 3 months after the last dose.",
+    "pediatric_use": "The safety and efficacy of LUNSUMIO VELO have not been established in pediatric patients.",
+    "geriatric_use": "Among the 94 patients treated with LUNSUMIO VELO, 51% were 65 years of age or older. There is an insufficient number of patients 65 years of age or older to assess whether there are differences in safety or effectiveness by age group.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

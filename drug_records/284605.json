@@ -1,0 +1,17 @@
+{
+    "id": "284605",
+    "product_description": "TECHNETIUM TC 99M OXIDRONATE - OXIDRONATE DISODIUM: 315 MG - INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "active_ingredients": "OXIDRONATE DISODIUM",
+    "dosage_form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "strength": "OXIDRONATE DISODIUM: 3.15 mg",
+    "boxed_warning": "",
+    "contraindications": "None known.",
+    "warnings_precautions": "",
+    "drug_interactions": "The biodistribution of technetium Tc 99m oxidronate may be altered in the presence of high levels of certain cations (iron, calcium, and aluminum). This may result in reduced uptake of radionuclide in the skeleton and increased extraosseal uptake, which may potentially degrade imaging quality. In patients with high levels of these cations caused by concomitant medications, particularly patients receiving iron infusions, consider performing an imaging study with technetium Tc 99m oxidronate injection once the cation levels have normalized (e.g., after 3 to 5 half-lives of the cation). (See WARNINGS .)",
+    "pregnancy": "Animal reproduction studies have not been conducted with technetium Tc 99m oxidronate. It is also not known whether technetium Tc 99m oxidronate can cause fetal harm when administered to a pregnant woman or can affect reproduction capacity. All radiopharmaceuticals, including Tehnescan HDP, have the potential to cause fetal harm depending on the fetal stage of development and the magnitude of the radiation dose. If considering Technescan HDP administration to a pregnant woman, inform the patient about the potential for adverse pregnancy outcomes based on the radiation dose from technetium Tc 99m oxidronate and the gestational timing of exposure.",
+    "lactation": "",
+    "pediatric_use": "Technescan HDP, after radiolabeling with sodium pertechnetate Tc 99m, is indicated for skeletal imaging to demonstrate areas of altered osteogenesis in pediatric patients. The relatively higher effective dose and radiation exposure of the epiphyses in growing bone should be considered in pediatric patients. (See DOSAGE AND ADMINISTRATION , Radiation Dosimetry ).",
+    "geriatric_use": "This drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

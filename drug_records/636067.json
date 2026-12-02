@@ -1,0 +1,17 @@
+{
+    "id": "636067",
+    "product_description": "HEMIN - HEMIN: 7 MG / 1 ML - POWDER, FOR SOLUTION",
+    "active_ingredients": "HEMIN",
+    "dosage_form": "POWDER, FOR SOLUTION",
+    "strength": "HEMIN: 7 mg / 1 mL",
+    "boxed_warning": "",
+    "contraindications": "PANHEMATIN is contraindicated in patients with known hypersensitivity to this drug.",
+    "warnings_precautions": "",
+    "drug_interactions": "PANHEMATIN therapy is intended to limit the rate of porphyria/heme biosynthesis possibly by inhibiting the enzyme δ-aminolevulinic acid synthetase 1 (ALAS1) [See Clinical Pharmacology ( 12.1 )] . Most of the heme synthesized in liver is used for the production of cytochrome P450 (CYP) enzymes. Therefore, avoid CYP inducing drugs (such as estrogens, barbituric acid derivatives and steroid metabolites) while on PANHEMATIN therapy, because these drugs increase the activity of ALAS leading to induction of ALAS1 through a feedback mechanism.",
+    "pregnancy": "Risk Summary About 50% of the women with acute intermittent porphyria experience an acute attack of porphyria in pregnancy and/or the puerperium. It is most severe in early pregnancy and the puerperium, and can result in fatal outcome. Although anecdotal evidence suggests safe use of hematin during pregnancy, the available human data is not sufficient to establish the presence or absence of drug-associated risk. Animal reproduction studies have not been conducted with hematin. It is also not known whether hematin can cause fetal harm when administered to a pregnant woman or can affect reproduction capacity. PANHEMATIN should be given to a pregnant woman only if clearly needed. Avoid administering hematin in severe pre-eclampsia because of a theoretical risk of potentiation of the coagulation disorder [see Warnings and Precautions ( 5.3 )] . In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.",
+    "lactation": "Risk Summary It is not known whether this drug is excreted in human milk. Because many drugs are excreted in human milk, the developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for PANHEMATIN and any potential adverse effects on the breastfed child from PANHEMATIN or from the underlying maternal condition.",
+    "pediatric_use": "Safety and effectiveness in pediatric patients under 16 years of age have not been established.",
+    "geriatric_use": "Clinical data for subjects aged 65 and over was not sufficient to determine whether they respond differently from younger subjects. Other reported clinical experience has not identified differences in response between the elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

@@ -1,0 +1,17 @@
+{
+    "id": "588001",
+    "product_description": "NELARABINE - NELARABINE: 5 MG / 1 ML - INJECTION, SOLUTION",
+    "active_ingredients": "NELARABINE",
+    "dosage_form": "INJECTION, SOLUTION",
+    "strength": "Nelarabine: 5 mg / 1 mL",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "Administration of nelarabine in combination with adenosine deaminase inhibitors, such as pentostatin, is not recommended [see Clinical Pharmacology ( 12.3 )].",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "The safety and effectiveness of nelarabine for relapsed or refractory T-ALL and T-LBL has been established in pediatric patients age 1 year and older. The effectiveness of nelarabine in pediatric patients is supported by one single-arm clinical trial, and safety has been assessed in 165 pediatric patients age 1 year and older across multiple Phase I and Phase II trials. The trial establishing efficacy included 84 patients age 21 years and younger, who had relapsed or refractory T-ALL or T-LBL. The most frequent adverse reactions of any grade occurring on treatment in this study were hematologic laboratory abnormalities. Hematologic toxicity observed in the pediatric population was higher than that seen in the adult population [see Dosage and Administration ( 2.1 ), Adverse Reactions ( 6.1 ), Clinical Studies ( 14.2 )] . Nervous system adverse reactions have been reported for 42% of pediatric patients across the Phase I and Phase II trials. The incidence of nervous system adverse reactions was less in the pediatric population than that seen in adult patients with relapsed/refractory T-ALL/T-LBL [see Adverse Reactions ( 6.1 )] . In a phase III study of nelarabine in combination with multi-agent chemotherapy as first-line therapy, there were 411 patients with T-ALL or T-LBL treated with nelarabine. The safety profile in the 357 patients age 1 to 16 years was consistent with that seen in older patients in the study [see Adverse Reactions ( 6.1 )]. Due to lack of long-term follow up data, a determination of the impact of nelarabine on the growth and pubertal development of pediatric patients cannot be made.",
+    "geriatric_use": "Clinical studies of nelarabine did not include sufficient numbers of patients age 65 and over to determine whether they respond differently from younger patients. In an exploratory analysis, increasing age, especially age 65 years and older, appeared to be associated with increased rates of neurologic adverse reactions. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection [see Use in Specific Populations ( 8.6 )] .",
+    "renal_impairment": "Ara-G clearance decreased as renal function decreased [see Clinical Pharmacology ( 12.3 )] . Because the risk of adverse reactions to this drug may be greater in patients with moderate (CLCr 30 to 50 mL/min) or severe (CLCr less than 30 mL/min) renal impairment, these patients should be closely monitored for toxicities when treated with nelarabine [see Dosage and Administration ( 2.3 )] .",
+    "hepatic_impairment": "The influence of hepatic impairment on the pharmacokinetics of nelarabine has not been evaluated. Because the risk of adverse reactions to this drug may be greater in patients with severe hepatic impairment (total bilirubin greater than 3 times upper limit of normal), these patients should be closely monitored for toxicities when treated with nelarabine."
+}

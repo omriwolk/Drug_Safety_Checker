@@ -1,0 +1,17 @@
+{
+    "id": "749569",
+    "product_description": "ACYCLOVIR - ACYCLOVIR SODIUM: 1 G - INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "active_ingredients": "ACYCLOVIR SODIUM",
+    "dosage_form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "strength": "ACYCLOVIR SODIUM: 1 g",
+    "boxed_warning": "",
+    "contraindications": "Acyclovir for Injection is contraindicated for patients who develop hypersensitivity to acyclovir or valacyclovir.",
+    "warnings_precautions": "",
+    "drug_interactions": "Coadministration of probenecid with acyclovir has been shown to increase the mean acyclovir half-life and the area under the concentration-time curve. Urinary excretion and renal clearance were correspondingly reduced. | See CLINICAL PHARMACOLOGY: Pharmacokinetics .",
+    "pregnancy": "Acyclovir administered during organogenesis was not teratogenic in the mouse (450 mg/kg/day, PO), rabbit (50 mg/kg/day, SC and IV), or rat (50 mg/kg/day, SC). These exposures resulted in plasma levels the same as, 4 and 9, and 1and 2 times, respectively, human levels. There are no adequate and well-controlled studies in pregnant women. A prospective epidemiologic registry of acyclovir use during pregnancy was established in 1984 and completed in April 1999. There were 749 pregnancies followed in women exposed to systemic acyclovir during the first trimester of pregnancy resulting in 756 outcomes. The occurrence rate of birth defects approximates that found in the general population. However, the small size of the registry is insufficient to evaluate the risk for less common defects or to permit reliable or definitive conclusions regarding the safety of acyclovir in pregnant women and their developing fetuses. Acyclovir should be used during pregnancy only if the potential benefit justifies the potential risk to the fetus.",
+    "lactation": "",
+    "pediatric_use": "See DOSAGE AND ADMINISTRATION .",
+    "geriatric_use": "Clinical studies of Acyclovir for Injection did not include sufficient numbers of patients aged 65 and over to determine whether they respond differently from younger patients. Other reported clinical experience has identified differences in the severity of CNS adverse events between elderly and younger patients (see ADVERSE REACTIONS: Observed During Clinical Practice ). In general, dose selection for an elderly patient should be cautious, reflecting the greater frequency of decreased renal function, and of concomitant disease or other drug therapy. This drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.",
+    "renal_impairment": "Refer to DOSAGE AND ADMINISTRATION for recommended doses, and adjust the dosing interval as indicated in Table 5. Table 5. Dosage Adjustments for Patients with Renal Impairment Creatinine Clearance (mL/min/1.73 m 2 ) Percent of Recommended Dose Dosing Interval (hours) >50 100% 8 25 - 50 100% 12 10 - 25 100% 24 0 - 10 50% 24",
+    "hepatic_impairment": ""
+}

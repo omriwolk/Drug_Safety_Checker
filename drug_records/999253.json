@@ -1,0 +1,17 @@
+{
+    "id": "999253",
+    "product_description": "CAPMATINIB - CAPMATINIB HYDROCHLORIDE: 150 MG - TABLET, FILM COATED",
+    "active_ingredients": "CAPMATINIB HYDROCHLORIDE",
+    "dosage_form": "TABLET, FILM COATED",
+    "strength": "CAPMATINIB HYDROCHLORIDE: 150 mg",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "Risk Summary Based on findings from animal studies and its mechanism of action [see Clinical Pharmacology (12.1)] , TABRECTA can cause fetal harm when administered to a pregnant woman. There are no available data on TABRECTA use in pregnant women. Oral administration of capmatinib to pregnant rats and rabbits during the period of organogenesis resulted in malformations at maternal exposures less than the human exposure based on AUC at the 400 mg twice daily clinical dose ( see Data ). Advise pregnant women of the potential risk to a fetus. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively. Data Animal Data In rats, maternal toxicity (reduced body weight gain and food consumption) occurred at 30 mg/kg/day (approximately 1.4 times the human exposure based on AUC at the 400 mg twice daily clinical dose). Fetal effects included reduced fetal weights, irregular/incomplete ossification, and increased incidences of fetal malformations (e.g., abnormal flexure/inward malrotation of hindpaws/forepaws, thinness of forelimbs, lack of/reduced flexion at the humerus/ulna joints, and narrowed or small tongue) at doses of ≥ 10 mg/kg/day (approximately 0.6 times the human exposure based on AUC at the 400 mg twice daily clinical dose). In rabbits, no maternal effects were detected at doses up to 60 mg/kg/day (approximately 1.5 times the human exposure based on AUC at the 400 mg twice daily clinical dose). Fetal effects included small lung lobe at ≥ 5 mg/kg/day (approximately 0.016 times the human exposure based on AUC at the 400 mg twice daily clinical dose), and reduced fetal weights, irregular/incomplete ossification and increased incidences of fetal malformations (e.g., abnormal flexure/malrotation of hindpaws/forepaws, thinness of forelimbs/hindlimbs, lack of/reduced flexion at the humerus/ulna joints, small lung lobes, narrowed or small tongue) at the dose of 60 mg/kg/day.",
+    "lactation": "Risk Summary There are no data on the presence of capmatinib or its metabolites in either human or animal milk or its effects on the breastfed child or on milk production. Because of the potential for serious adverse reactions in breastfed children, advise women not to breastfeed during treatment with TABRECTA and for 1 week after the last dose.",
+    "pediatric_use": "Safety and effectiveness of TABRECTA in pediatric patients have not been established.",
+    "geriatric_use": "In GEOMETRY mono-1, 61% of the 373 patients were 65 years or older and 18% were 75 years or older. No overall differences in the safety or effectiveness were observed between these patients and younger patients.",
+    "renal_impairment": "No dosage adjustment is recommended in patients with mild (baseline creatinine clearance [CLcr] 60 to 89 mL/min by Cockcroft-Gault) or moderate renal impairment (CLcr 30 to 59 mL/min) [see Clinical Pharmacology (12.3)] . TABRECTA has not been studied in patients with severe renal impairment (CLcr 15 to 29 mL/min).",
+    "hepatic_impairment": ""
+}

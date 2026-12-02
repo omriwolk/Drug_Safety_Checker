@@ -1,0 +1,17 @@
+{
+    "id": "584653",
+    "product_description": "ULSPIRA - NITRIC OXIDE: 08 ML / 100 L - GAS",
+    "active_ingredients": "NITRIC OXIDE",
+    "dosage_form": "GAS",
+    "strength": "NITRIC OXIDE: 0.8 mL / 100 L",
+    "boxed_warning": "",
+    "contraindications": "ULSPIRA is contraindicated in neonates dependent on right-to-left shunting of blood.",
+    "warnings_precautions": "5.1 Rebound Pulmonary Hypertension Syndrome following Abrupt Discontinuation Wean from ULSPIRA [see Dosage and Administration (2.2)]. Abrupt discontinuation of ULSPIRA may lead to worsening oxygenation and increasing pulmonary artery pressure, i.e., Rebound Pulmonary Hypertension Syndrome. Signs and symptoms of Rebound Pulmonary Hypertension Syndrome include hypoxemia, systemic hypotension, bradycardia, and decreased cardiac output. If Rebound Pulmonary Hypertension occurs, reinstate ULSPIRA therapy immediately. 5.2 Hypoxemia from Methemoglobinemia Nitric oxide combines with hemoglobin to form methemoglobin, which does not transport oxygen. Methemoglobin levels increase with the dose of ULSPIRA; it can take 8 hours or more before steady-state methemoglobin levels are attained. Monitor methemoglobin and adjust the dose of ULSPIRA to optimize oxygenation. If methemoglobin levels do not resolve with decrease in dose or discontinuation of ULSPIRA, additional therapy may be warranted to treat methemoglobinemia [see Overdosage (10)]. 5.3 Airway Injury from Nitrogen Dioxide Nitrogen dioxide (NO2) forms in gas mixtures containing NO and O2. Nitrogen dioxide may cause airway inflammation and damage to lung tissues. If there is an unexpected change in NO2 concentration, or if the NO2 concentration reaches 3 ppm when measured in the breathing circuit, then the delivery system should be assessed in accordance with the Nitric Oxide Delivery System O&M Manual troubleshooting section, and the NO2 analyzer should be recalibrated. The dose of ULSPIRA and/or FiO2 should be adjusted as appropriate. 5.4 Worsening Heart Failure Patients with left ventricular dysfunction treated with ULSPIRA may experience pulmonary edema, increased pulmonary capillary wedge pressure, worsening of left ventricular dysfunction, systemic hypotension, bradycardia and cardiac arrest. Discontinue ULSPIRA gas while providing symptomatic care.",
+    "drug_interactions": "7.1 Nitric Oxide Donor Agents Nitric oxide donor agents such as prilocaine, sodium nitroprusside and nitroglycerine may increase the risk of developing methemoglobinemia.",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "",
+    "geriatric_use": "",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

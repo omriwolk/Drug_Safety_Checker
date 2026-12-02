@@ -1,0 +1,17 @@
+{
+    "id": "285792",
+    "product_description": "PAFOLACIANINE INJECTION - PAFOLACIANINE SODIUM: 32 MG / 16 ML - INJECTION",
+    "active_ingredients": "PAFOLACIANINE SODIUM",
+    "dosage_form": "INJECTION",
+    "strength": "PAFOLACIANINE SODIUM: 3.2 mg / 1.6 mL",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "Use of folate, folic acid, or folate-containing supplements may reduce binding of pafolacianine to folate receptors and could reduce the detection of lesions with CYTALUX. Avoid administration of folate, folic acid, or folate-containing supplements within 48 hours before administration of CYTALUX [see Dosage and Administration (2.1) and Clinical Pharmacology (12.1) ].",
+    "pregnancy": "Risk Summary Based on its mechanism of action, pafolacianine may cause fetal harm when administered to a pregnant woman [see Clinical Pharmacology ( 12.1 )] . There are no available human data to evaluate for a drug-associated risk of major birth defects, miscarriage, or other adverse maternal or fetal outcomes. No adverse developmental effects were observed in rats and rabbits with intravenous administration of pafolacianine during organogenesis (embryofetal development) at doses up to 158-fold (rat) and 570-fold (rabbit) the recommended human dose of 0.025 mg/kg based on AUC, otherwise 9.6 and 38.4-fold based on human equivalent dose (HED) ( see Data ). The estimated background risk of major birth defects and miscarriage for the indicated populations are unknown. All pregnancies have a background risk of birth defects, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively. Data Animal Data In the definitive embryo-fetal development (EFD) studies, pafolacianine was intravenously administered during the period of organogenesis as follows: 0.015, 0.15, and 1.5 mg/kg/day from gestational day (GD) 6 to GD17 in rats (HEDs of 0.002, 0.024 and 0.242 mg/kg/day), and 0.3, 1, and 3 mg/kg/day from GD7 to GD20 in rabbits (HEDs of 0.097, 0.323 and 0.968 mg/kg/day). No significant drug-related maternal toxicity and embryo-fetal development toxicity were observed. NOAELs were 1.5 mg/kg/day in rats and 3 mg/kg/day in rabbits. Estimated systemic exposures were 158 times (rat) and 570 times (rabbit) the human exposure at a human dose of 0.025 mg/kg based on plasma AUC comparison.",
+    "lactation": "Risk Summary There are no data on the presence of pafolacianine in either human or animal milk, the effects on the breastfed infant, or the effects on milk production. The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for CYTALUX and any potential adverse effects on the breastfed infant from CYTALUX or from the underlying maternal condition.",
+    "pediatric_use": "Safety and effectiveness of CYTALUX in pediatric patients have not been established.",
+    "geriatric_use": "Of the total number of patients in clinical studies of CYTALUX, 221 patients (54%) were 65 years of age and older: 153 (38%) were 65 to 74 years of age, 66 (16%) were 75 to 84 years of age, and 2 (0.5%) were 85 years of age and older. No overall differences in safety, effectiveness, or pharmacokinetics were observed between patients 65 years of age and older and younger adult patients.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

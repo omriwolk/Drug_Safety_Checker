@@ -1,0 +1,17 @@
+{
+    "id": "408797",
+    "product_description": "ILOPROST - ILOPROST: 100 UG / 1 ML - INJECTION, SOLUTION",
+    "active_ingredients": "ILOPROST",
+    "dosage_form": "INJECTION, SOLUTION",
+    "strength": "ILOPROST: 100 ug / 1 mL",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "Safety and efficacy in pediatric patients have not been established.",
+    "geriatric_use": "Clinical studies of iloprost did not include sufficient numbers of subjects aged 65 years and older to determine whether they respond differently than younger subjects. Other reported clinical experience with iloprost has not identified differences in responses between elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.",
+    "renal_impairment": "Patients with renal impairment with eGFR less than 30 mL/min: Initiate and titrate dosing per recommended dosage. If patient cannot tolerate the starting dose of 0.5 ng/kg/minute the dose can be lowered to 0.25 ng/kg/minute. The effect of dialysis on iloprost exposure has not been evaluated. For patients requiring intermittent hemodialysis, consider iloprost administration after the end of hemodialysis. Alternatively, hemodialysis can be started at least one hour after the end of iloprost infusion. | In a study of intravenous infusion of iloprost on a dialysis-free day in adults with kidney failure receiving intermittent hemodialysis treatment (n = 7), the mean AUC 0-4h was 230 pg*h/mL compared to 54 pg*h/mL in patients with kidney failure (n = 8) not requiring intermittent dialysis. The half-life was similar in both groups. The mean AUC 0-4h was 48 pg*h/mL in normal subjects in a different study. In patients with renal impairment with eGFR less than 30 mL/min, the dose can be lowered to 0.25 ng/kg/minute if the patient cannot tolerate the starting dose of 0.5 ng/kg/minute [see Dosage and Administration ( 2.4 )]. The effect of dialysis on the clearance of iloprost has not been evaluated. For patients requiring intermittent hemodialysis, consider iloprost administration after the end of hemodialysis. Alternatively, hemodialysis can be started at least one hour after the end of iloprost infusion.",
+    "hepatic_impairment": "Patients with moderate or severe hepatic impairment (Child-Pugh Class B or C): Initiate dosage at 0.25 ng/kg/minute for 30 minutes then continue titration in 0.5 ng/kg/minutes increments every 30 minutes according to tolerability to a maximum dose of 2 ng/kg/minute [see Use in Specific Populations ( 8.6 )] . | In an intravenous iloprost study in patients with liver cirrhosis, the mean clearance in Child-Pugh Class B subjects (n = 5) was approximately 10 mL/min/kg (half that of healthy subjects based on a cross study comparison). In patients with moderate or severe hepatic impairment (Child-Pugh Class B or C), use a lower starting dose of 0.25 ng/kg/minute [see Dosage and Administration ( 2.3 )]."
+}

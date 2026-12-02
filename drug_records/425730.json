@@ -1,0 +1,17 @@
+{
+    "id": "425730",
+    "product_description": "ACYCLOVIR - ACYCLOVIR: 200 MG - CAPSULE",
+    "active_ingredients": "ACYCLOVIR",
+    "dosage_form": "CAPSULE",
+    "strength": "ACYCLOVIR: 200 mg",
+    "boxed_warning": "",
+    "contraindications": "Acyclovir is contraindicated for patients who develop hypersensitivity to acyclovir or valacyclovir.",
+    "warnings_precautions": "",
+    "drug_interactions": "Coadministration of probenecid with intravenous acyclovir has been shown to increase the mean acyclovir half-life and the area under the concentration-time curve. Urinary excretion and renal clearance were correspondingly reduced. | See CLINICAL PHARMACOLOGY , Pharmacokinetics .",
+    "pregnancy": "Acyclovir administered during organogenesis was not teratogenic in the mouse (450 mg/kg/day, p.o.), rabbit (50 mg/kg/day, s.c. and IV), or rat (50 mg/kg/day, s.c.). These exposures resulted in plasma levels 9 and 18, 16 and 106, and 11 and 22 times, respectively, human levels. There are no adequate and well-controlled studies in pregnant women. A prospective epidemiologic registry of acyclovir use during pregnancy was established in 1984 and completed in April 1999. There were 749 pregnancies followed in women exposed to systemic acyclovir during the first trimester of pregnancy resulting in 756 outcomes. The occurrence rate of birth defects approximates that found in the general population. However, the small size of the registry is insufficient to evaluate the risk for less common defects or to permit reliable or definitive conclusions regarding the safety of acyclovir in pregnant women and their developing fetuses. Acyclovir should be used during pregnancy only if the potential benefit justifies the potential risk to the fetus.",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness of oral formulations of acyclovir in pediatric patients younger than 2 years of age have not been established.",
+    "geriatric_use": "Of 376 subjects who received acyclovir in a clinical study of herpes zoster treatment in immunocompetent subjects ≥ 50 years of age, 244 were 65 and over while 111 were 75 and over. No overall differences in effectiveness for time to cessation of new lesion formation or time to healing were reported between geriatric subjects and younger adult subjects. The duration of pain after healing was longer in patients 65 and over. Nausea, vomiting, and dizziness were reported more frequently in elderly subjects. Elderly patients are more likely to have reduced renal function and require dose reduction. Elderly patients are also more likely to have renal or CNS adverse events. With respect to CNS adverse events observed during clinical practice, somnolence, hallucinations, confusion, and coma were reported more frequently in elderly patients (see CLINICAL PHARMACOLOGY ; ADVERSE REACTIONS , Observed During Clinical Practice ; and DOSAGE AND ADMINISTRATION ).",
+    "renal_impairment": "In patients with renal impairment, the dose of acyclovir capsules and tablets should be modified as shown in Table 3 : Table 3: Dosage Modification for Renal Impairment Normal Dosage Regimen Creatinine Clearance (mL/min/1.73 m 2 ) Adjusted Dosage Regimen Dose (mg) Dosing Interval 200 mg every 4 hours > 10 200 every 4 hours, 5x daily 0 to 10 200 every 12 hours 400 mg every 12 hours > 10 400 every 12 hours 0 to 10 200 every 12 hours 800 mg every 4 hours > 25 800 every 4 hours, 5x daily 10 to 25 800 every 8 hours 0 to 10 800 every 12 hours",
+    "hepatic_impairment": ""
+}

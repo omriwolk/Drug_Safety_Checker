@@ -1,0 +1,17 @@
+{
+    "id": "349542",
+    "product_description": "CLOPIDOGREL - CLOPIDOGREL BISULFATE: 300 MG - TABLET, FILM COATED",
+    "active_ingredients": "CLOPIDOGREL BISULFATE",
+    "dosage_form": "TABLET, FILM COATED",
+    "strength": "CLOPIDOGREL BISULFATE: 300 mg",
+    "boxed_warning": "WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE The effectiveness of clopidogrel results from its antiplatelet activity, which is dependent on its conversion to an active metabolite by the cytochrome P450 (CYP) system, principally CYP2C19 [see Warnings and Precautions ( 5.1 ) , Clinical Pharmacology ( 12.3)]. Clopdigorel at recommended doses forms less of the active metabolite and so has a reduced effect on platelet activity in patients who are homozygous for nonfunctional alleles of the CYP2C19 gene, (termed “CYP2C19 poor metabolizers”). Tests are available to identify patients who are CYP2C19 poor metabolizers [see Clinical Pharmacology ( 12.5 )]. Consider use of another platelet P2Y12 inhibitor in patients identified as CYP2C19 poor metabolizers.",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "Teratogenic effects Pregnancy Category B Reproduction studies performed in rats and rabbits at doses up to 500 and 300 mg/kg/day, respectively (65 and 78 times the recommended daily human dose, respectively, on a mg/m 2 basis), revealed no evidence of impaired fertility or fetotoxicity due to clopidogrel. There are, however, no adequate and well-controlled studies in pregnant women. Because animal reproduction studies are not always predictive of a human response, clopidogrel should be used during pregnancy only if clearly needed.",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness in pediatric populations have not been established. A randomized, placebo-controlled trial (CLARINET) did not demonstrate a clinical benefit of clopidogrel in neonates and infants with cyanotic congenital heart disease palliated with a systemic-to-pulmonary arterial shunt. Possible factors contributing to this outcome were the dose of clopidogrel, the concomitant administration of aspirin and the late initiation of therapy following shunt palliation. It cannot be ruled out that a trial with a different design would demonstrate a clinical benefit in this patient population.",
+    "geriatric_use": "Of the total number of subjects in the CAPRIE and CURE controlled clinical studies, approximately 50% of patients treated with clopidogrel were 65 years of age and older, and 15% were 75 years and older. In COMMIT, approximately 58% of the patients treated with clopidogrel were 60 years and older, 26% of whom were 70 years and older. The observed risk of bleeding events with clopidogrel plus aspirin versus placebo plus aspirin by age category is provided in Table 1 and Table 2 for the CURE and COMMIT trials, respectively [see Adverse Reactions ( 6.1 )]. No dosage adjustment is necessary in elderly patients.",
+    "renal_impairment": "Experience is limited in patients with severe and moderate renal impairment [see Clinical Pharmacology ( 12.2) ].",
+    "hepatic_impairment": "No dosage adjustment is necessary in patients with hepatic impairment [see Clinical Pharmacology ( 12.2 )]."
+}

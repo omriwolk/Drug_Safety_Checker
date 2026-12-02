@@ -1,0 +1,17 @@
+{
+    "id": "147070",
+    "product_description": "APREPITANT - APREPITANT: 130 MG / 18 ML - INJECTION, EMULSION",
+    "active_ingredients": "APREPITANT",
+    "dosage_form": "INJECTION, EMULSION",
+    "strength": "APREPITANT: 130 mg / 18 mL",
+    "boxed_warning": "",
+    "contraindications": "CINVANTI is contraindicated in patients: who are hypersensitive to any component of the product [see Description (11) ] . Hypersensitivity reactions including anaphylaxis have been reported [see Warnings and Precautions (5.2) , Adverse Reactions (6.2) ] . taking pimozide. Inhibition of CYP3A4 by aprepitant could result in elevated plasma concentrations of pimozide, which is a CYP3A4 substrate, potentially causing serious or life-threatening reactions, such as QT prolongation, a known adverse reaction of pimozide [see Warnings and Precautions (5.1) ] .",
+    "warnings_precautions": "",
+    "drug_interactions": "Aprepitant is a substrate, weak-to-moderate (dose-dependent) inhibitor, and an inducer of CYP3A4. Use of CINVANTI with other drugs that are CYP3A4 substrates may result in increased plasma concentration of the concomitant drug. Use of pimozide with CINVANTI is contraindicated due to the risk of significantly increased plasma concentrations of pimozide, potentially resulting in prolongation of the QT interval, a known adverse reaction of pimozide [see Contraindications (4) ] . Use of CINVANTI with strong or moderate CYP3A4 inhibitors (e.g., ketoconazole, diltiazem) may increase plasma concentrations of aprepitant and result in an increased risk of adverse reactions related to CINVANTI. Use of CINVANTI with strong CYP3A4 inducers (e.g., rifampin) may result in a reduction in aprepitant plasma concentrations and decreased efficacy of CINVANTI. See Table 8 and Table 9 for a listing of potentially significant drug interactions [see Drug Interactions (7.1 , 7.2) ].",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "The safety and effectiveness of CINVANTI have not been established in pediatric patients.",
+    "geriatric_use": "Of the 1649 adult cancer patients treated with intravenous fosaprepitant in HEC and MEC clinical studies, 27% were aged 65 and over, while 5% were aged 75 and over. Other reported clinical experience with fosaprepitant and/or oral aprepitant has not identified differences in responses between elderly and younger patients. In general, use caution when dosing elderly patients as they have a greater frequency of decreased hepatic, renal or cardiac function and concomitant disease or other drug therapy [see Clinical Pharmacology (12.3) ] .",
+    "renal_impairment": "",
+    "hepatic_impairment": "The pharmacokinetics of aprepitant in patients with mild and moderate hepatic impairment were similar to those of healthy subjects with normal hepatic function. No dosage adjustment is necessary for patients with mild to moderate hepatic impairment (Child-Pugh score 5 to 9). There are no clinical or pharmacokinetic data in patients with severe hepatic impairment (Child-Pugh score greater than 9). Therefore, additional monitoring for adverse reactions in these patients may be warranted when CINVANTI is administered [see Clinical Pharmacology (12.3) ] ."
+}

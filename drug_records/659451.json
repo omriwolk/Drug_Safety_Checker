@@ -1,0 +1,17 @@
+{
+    "id": "659451",
+    "product_description": "SOTALOL HYDROCHLORIDE - SOTALOL HYDROCHLORIDE: 80 MG - TABLET",
+    "active_ingredients": "SOTALOL HYDROCHLORIDE",
+    "dosage_form": "TABLET",
+    "strength": "SOTALOL HYDROCHLORIDE: 80 mg",
+    "boxed_warning": "",
+    "contraindications": "Sotalol AF is contraindicated in patients with sinus bradycardia (<50 bpm during waking hours), sick sinus syndrome or second and third degree AV block (unless a functioning pacemaker is present), congenital or acquired long QT syndromes, baseline QT interval >450 msec, cardiogenic shock, uncontrolled heart failure, hypokalemia (<4 meq/L), creatinine clearance <40 mL/min, bronchial asthma and previous evidence of hypersensitivity to sotalol.",
+    "warnings_precautions": "",
+    "drug_interactions": "Drugs undergoing CYP450 metabolism Sotalol is primarily eliminated by renal excretion; therefore, drugs that are metabolized by CYP450 are not expected to alter the pharmacokinetics of sotalol.",
+    "pregnancy": "Reproduction studies in rats and rabbits during organogenesis at 100 and 22 times the MRHD as mg/kg (9 and 7 times the MRHD as mg/m 2 ), respectively, did not reveal any teratogenic potential associated with sotalol HCl. In rabbits, a high dose of sotalol HCl (160 mg/kg/day) at 16 times the MRHD as mg/kg (6 times the MRHD as mg/m 2 ) produced a slight increase in fetal death likely due to maternal toxicity. Eight times the maximum dose (80 mg/kg/day or 3 times the MRHD as mg/m 2 ) did not result in an increased incidence of fetal deaths. In rats, 1000 mg/kg/day sotalol HCl, 100 times the MRHD (18 times the MRHD as mg/m 2 ), increased the number of early resorptions, while at 14 times the maximum dose (2.5 times the MRHD as mg/m 2 ), no increase in early resorptions was noted. However, animal reproduction studies are not always predictive of human response. Although there are no adequate and well-controlled studies in pregnant women, sotalol HCl has been shown to cross the placenta, and is found in amniotic fluid. There has been a report of subnormal birth weight with sotalol. Therefore, Sotalol AF should be used during pregnancy only if the potential benefit outweighs the potential risk.",
+    "lactation": "",
+    "pediatric_use": "The safety and effectiveness of Sotalol AF in children have not been established. However, the Class III electrophysiologic and beta-blocking effects, the pharmacokinetics, and the relationship between the effects (QT c interval and resting heart rate) and drug concentrations have been evaluated in children aged between 3 days and 12 years old. (See CLINICAL PHARMACOLOGY .)",
+    "geriatric_use": "",
+    "renal_impairment": "Sotalol AF is eliminated principally via the kidneys through glomerular filtration and to a small degree by tubular secretion. There is a direct relationship between renal function, as measured by serum creatinine or creatinine clearance, and the elimination rate of Sotalol AF. Guidance for dosing in conditions of renal impairment can be found under DOSAGE AND ADMINISTRATION.",
+    "hepatic_impairment": ""
+}

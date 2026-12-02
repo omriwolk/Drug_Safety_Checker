@@ -1,0 +1,17 @@
+{
+    "id": "819432",
+    "product_description": "BENDAMUSTINE HCL - BENDAMUSTINE HYDROCHLORIDE: 100 MG / 20 ML - INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "active_ingredients": "BENDAMUSTINE HYDROCHLORIDE",
+    "dosage_form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "strength": "bendamustine hydrochloride: 100 mg / 20 mL",
+    "boxed_warning": "",
+    "contraindications": "Bendamustine hydrochloride is contraindicated in patients with a known hypersensitivity (e.g., anaphylactic and anaphylactoid reactions) to bendamustine [see Warnings and Precautions ( 5.4 )].",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness in pediatric patients have not been established. Safety, pharmacokinetics and efficacy were assessed in a single open-label trial (NCT01088984) in patients aged 1 to 19 years with relapsed or refractory acute leukemia, including 27 patients with acute lymphocytic leukemia (ALL) and 16 patients with acute myeloid leukemia (AML). Bendamustine hydrochloride was administered as an intravenous infusion over 60 minutes on Days 1 and 2 of each 21-day cycle. There was no treatment response (CR+ CRp) in any patient in the Phase 2 portion of the trial at a dose of 120 mg/m 2 . However, 2 patients with ALL achieved CR at a dose of 90 mg/m 2 in the Phase 1 portion of the study. The safety profile in these patients was consistent with that seen in adults, and no new safety signals were identified. The pharmacokinetics of bendamustine in 43 patients, aged 1 to 19 years (median age of 10 years) were within range of values previously observed in adults given the same dose based on body surface area.",
+    "geriatric_use": "No overall differences in safety were observed between patients ≥65 years of age and younger patients. Efficacy was lower in patients 65 and over with CLL receiving bendamustine hydrochloride based upon an overall response rate of 47% for patients 65 and over and 70% for younger patients. Progression free survival was also longer in younger patients with CLL receiving bendamustine hydrochloride (19 months vs. 12 months). No overall differences in efficacy in patients with non-Hodgkin Lymphoma were observed between geriatric patients and younger patients.",
+    "renal_impairment": "Do not use bendamustine hydrochloride in patients with creatinine clearance (CLcr) < 30 mL/min [see Clinical Pharmacology ( 12.3 )].",
+    "hepatic_impairment": "Do not use bendamustine hydrochloride in patients with AST or ALT 2.5-10 x upper limit of normal (ULN) and total bilirubin 1.5-3 x ULN, or total bilirubin > 3 x ULN [see Clinical Pharmacology ( 12.3 )]."
+}

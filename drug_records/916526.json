@@ -1,0 +1,17 @@
+{
+    "id": "916526",
+    "product_description": "ALPRAZOLAM - ALPRAZOLAM: 05 MG - TABLET, ORALLY DISINTEGRATING",
+    "active_ingredients": "ALPRAZOLAM",
+    "dosage_form": "TABLET, ORALLY DISINTEGRATING",
+    "strength": "ALPRAZOLAM: 0.5 mg",
+    "boxed_warning": "",
+    "contraindications": "NIRAVAM ® is contraindicated in patients with known sensitivity to this drug or other benzodiazepines. NIRAVAM ® may be used in patients with open angle glaucoma who are receiving appropriate therapy, but is contraindicated in patients with acute narrow angle glaucoma. NIRAVAM ® is contraindicated with ketoconazole and itraconazole, since these medications significantly impair the oxidative metabolism mediated by cytochrome P450 3A (CYP3A) (see CLINICAL PHARMACOLOGY , WARNINGS and PRECAUTIONS–Drug Interactions ).",
+    "warnings_precautions": "",
+    "drug_interactions": "Alprazolam is primarily eliminated by metabolism via cytochrome P450 3A (CYP3A). Most of the interactions that have been documented with alprazolam are with drugs that inhibit or induce CYP3A4. Compounds that are potent inhibitors of CYP3A would be expected to increase plasma alprazolam concentrations. Drug products that have been studied in vivo , along with their effect on increasing alprazolam AUC, are as follows: ketoconazole, 3.98 fold; itraconazole, 2.70 fold; nefazodone, 1.98 fold; fluvoxamine, 1.96 fold; and erythromycin, 1.61 fold (see CONTRAINDICATIONS , WARNINGS , and PRECAUTIONS–Drug Interactions ). CYP3A inducers would be expected to decrease alprazolam concentrations and this has been observed in vivo . The oral clearance of alprazolam (given in a 0.8 mg single dose) was increased from 0.90 ± 0.21 mL/min/kg to 2.13 ± 0.54 mL/min/kg and the elimination t 1/2 was shortened (from 17.1 ± 4.9 to 7.7 ± 1.7 h) following administration of 300 mg/day carbamazepine for 10 days (see PRECAUTIONS–Drug Interactions ). However, the carbamazepine dose used in this study was fairly low compared to the recommended doses (1000 - 1200 mg/day); the effect at usual carbamazepine doses is unknown. The ability of alprazolam to induce or inhibit human hepatic enzyme systems has not been determined. However, this is not a property of benzodiazepines in general. Further, alprazolam did not affect the prothrombin or plasma warfarin levels in male volunteers administered sodium warfarin orally.",
+    "pregnancy": "(See WARNINGS section).",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness of NIRAVAM ® in individuals below 18 years of age have not been established.",
+    "geriatric_use": "The elderly may be more sensitive to the effects of benzodiazepines. They exhibit higher plasma alprazolam concentrations due to reduced clearance of the drug as compared with a younger population receiving the same doses. The smallest effective dose of NIRAVAM ® should be used in the elderly to preclude the development of ataxia and oversedation (see CLINICAL PHARMACOLOGY and DOSAGE AND ADMINISTRATION ).",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

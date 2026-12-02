@@ -1,0 +1,17 @@
+{
+    "id": "603101",
+    "product_description": "LACTULOSE SOLUTION USP, 10 G/15 ML - LACTULOSE: 10 G / 15 ML - SOLUTION",
+    "active_ingredients": "LACTULOSE",
+    "dosage_form": "SOLUTION",
+    "strength": "LACTULOSE: 10 g / 15 mL",
+    "boxed_warning": "",
+    "contraindications": "Since lactulose solution contains galactose (less than 1.6 g/15 mL), it is contraindicated in patients who require a low galactose diet.",
+    "warnings_precautions": "",
+    "drug_interactions": "There have been conflicting reports about the concomitant use of neomycin and lactulose solution. Theoretically, the elimination of certain colonic bacteria by neomycin and possibly other anti-infective agents may interfere with the desired degradation of lactulose and thus prevent the acidification of colonic contents. Thus the status of the lactulose-treated patient should be closely monitored in the event of concomitant oral anti-infective therapy. Results of preliminary studies in humans and rats suggest that nonabsorbable antacids given concurrently with lactulose may inhibit the desired lactulose-induced drop in colonic pH. Therefore, a possible lack of desired effect of treatment should be taken into consideration before such drugs are given concomitantly with lactulose. Other laxatives should not be used, especially during the initial phase of therapy for portal-systemic encephalopathy, because the loose stools resulting from their use may falsely suggest that adequate lactulose dosage has been achieved.",
+    "pregnancy": "Reproduction studies have been performed in mice, rats, and rabbits at doses up to 2 or 4 times the usual human oral dose and have revealed no evidence of impaired fertility or harm to the fetus due to lactulose. There are, however, no adequate and well-controlled studies in pregnant women. Because animal reproduction studies are not always predictive of human response, this drug should be used during pregnancy only if clearly needed.",
+    "lactation": "",
+    "pediatric_use": "Very little information on the use of lactulose in pediatric patients has been recorded (see DOSAGE AND ADMINISTRATION).",
+    "geriatric_use": "",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

@@ -1,0 +1,17 @@
+{
+    "id": "196846",
+    "product_description": "AFATINIB - AFATINIB: 40 MG - TABLET, FILM COATED",
+    "active_ingredients": "AFATINIB",
+    "dosage_form": "TABLET, FILM COATED",
+    "strength": "AFATINIB: 40 mg",
+    "boxed_warning": "",
+    "contraindications": "",
+    "warnings_precautions": "",
+    "drug_interactions": "",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness of GILOTRIF in pediatric patients have not been established. The safety and efficacy of afatinib were assessed, but not established, in a single-arm, open-label, multicenter trial [NCT02372006] which included 37 pediatric patients 2 to <17 years of age with recurrent/refractory solid tumors with known ErbB pathway deregulation who received 80% of the adult dose per body surface area. No new safety signals were observed in pediatric patients in this trial. In these 37 patients, the pharmacokinetic parameters were within range of values in adults.",
+    "geriatric_use": "LUX-Lung 3 did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects. In LUX-Lung 8, 53% of the 398 patients randomized to receive afatinib were 65 years of age or older and 11% were 75 years or older. In an exploratory subgroup analysis of LUX-Lung 8, the hazard ratio for overall survival (OS) in patients less than 65 years old was 0.68 (95% CI: 0.55, 0.85) and in patients 65 years or older was 0.95 (95% CI: 0.76, 1.19). No overall differences in safety were observed between patients 65 years and older and younger patients.",
+    "renal_impairment": "The recommended dosage of GILOTRIF in patients with pre-existing severe renal impairment (estimated glomerular filtration rate [eGFR*] 15 to 29 mL/min /1.73 m 2 ) is 30 mg orally once daily [see Use in Specific Populations (8.6) , Clinical Pharmacology (12.3) ] . * Use the Modification of Diet in Renal Disease [MDRD] formula to estimate eGFR. | Patients with severe renal impairment have a higher exposure to afatinib than patients with normal renal function. Administer GILOTRIF at a starting dose of 30 mg once daily in patients with severe renal impairment (eGFR 15 to 29 mL/min /1.73 m 2 as determined by Modification of Diet in Renal Disease formula) [see Dosage and Administration (2.4) , Clinical Pharmacology (12.3) ] . Adjustments to the starting dose of GILOTRIF are not necessary in patients with mild or moderate renal impairment (eGFR 30 to 89 mL/min /1.73 m 2 ). GILOTRIF has not been studied in patients with eGFR <15 mL/min/1.73 m 2 or on dialysis.",
+    "hepatic_impairment": "GILOTRIF has not been studied in patients with severe (Child Pugh C) hepatic impairment. Adjustments to the starting dose of GILOTRIF are not necessary in patients with mild (Child Pugh A) or moderate (Child Pugh B) hepatic impairment [see Clinical Pharmacology (12.3) ] . Closely monitor patients with severe hepatic impairment and adjust GILOTRIF dose if not tolerated."
+}

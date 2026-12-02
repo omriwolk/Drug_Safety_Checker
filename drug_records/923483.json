@@ -1,0 +1,17 @@
+{
+    "id": "923483",
+    "product_description": "THIOGUANINE - THIOGUANINE: 40 MG - TABLET",
+    "active_ingredients": "THIOGUANINE",
+    "dosage_form": "TABLET",
+    "strength": "THIOGUANINE: 40 mg",
+    "boxed_warning": "",
+    "contraindications": "Thioguanine should not be used in patients whose disease has demonstrated prior resistance to this drug. In animals and humans, there is usually complete cross-resistance between PURINETHOL (mercaptopurine) and TABLOID brand Thioguanine.",
+    "warnings_precautions": "",
+    "drug_interactions": "There is usually complete cross-resistance between PURINETHOL (mercaptopurine) and TABLOID brand Thioguanine. As there is in vitro evidence that aminosalicylate derivatives (e.g., olsalazine, mesalazine, or sulphasalazine) inhibit the TPMT enzyme, they should be administered with caution to patients receiving concurrent thioguanine therapy (see WARNINGS).",
+    "pregnancy": "Drugs such as thioguanine are potential mutagens and teratogens. Thioguanine may cause fetal harm when administered to a pregnant woman. Thioguanine has been shown to be teratogenic in rats when given in doses 5 times the human dose. When given to the rat on the 4th and 5th days of gestation, 13% of surviving placentas did not contain fetuses, and 19% of offspring were malformed or stunted. The malformations noted included generalized edema, cranial defects, and general skeletal hypoplasia, hydrocephalus, ventral hernia, situs inversus, and incomplete development of the limbs. There are no adequate and well-controlled studies in pregnant women. If this drug is used during pregnancy, or if the patient becomes pregnant while taking the drug, the patient should be apprised of the potential hazard to the fetus. Women of childbearing potential should be advised to avoid becoming pregnant.",
+    "lactation": "It is not known whether this drug is excreted in human milk. Because of the potential for tumorigenicity shown for thioguanine, a decision should be made whether to discontinue nursing or to discontinue the drug, taking into account the importance of the drug to the mother.",
+    "pediatric_use": "See DOSAGE AND ADMINISTRATION section.",
+    "geriatric_use": "Clinical studies of thioguanine did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects. Other reported clinical experience has not identified differences in responses between the elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

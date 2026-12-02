@@ -1,0 +1,17 @@
+{
+    "id": "306144",
+    "product_description": "TECHNETIUM TC 99M PYROPHOSPHATE - SODIUM PYROPHOSPHATE: 119 MG / 10 ML; STANNOUS CHLORIDE: 32 MG / 10 ML - INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "active_ingredients": "SODIUM PYROPHOSPHATE; STANNOUS CHLORIDE",
+    "dosage_form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+    "strength": "SODIUM PYROPHOSPHATE: 11.9 mg / 10 mL; STANNOUS CHLORIDE: 3.2 mg / 10 mL",
+    "boxed_warning": "",
+    "contraindications": "None known.",
+    "warnings_precautions": "",
+    "drug_interactions": "The biodistribution of technetium Tc 99m pyrophosphate may be altered in the presence of high levels of certain cations (iron, calcium, and aluminum). This may result in reduced uptake of radionuclide in the skeleton and increased extraosseal uptake, which may potentially degrade imaging quality. In patients with high levels of these cations caused by concomitant medications, particularly patients receiving iron infusions, consider performing an imaging study with technetium Tc 99m pyrophosphate injection once the cation levels have normalized (e.g., after 3 to 5 half-lives of the cation). (See WARNINGS .)",
+    "pregnancy": "Animal reproduction studies have not been conducted with Technetium Tc 99m Pyrophosphate Injection. It is also not known whether this drug can cause fetal harm when administered to a pregnant woman or can affect reproduction capacity. All radiopharmaceuticals, including Technescan PYP, have the potential to cause fetal harm depending on the fetal stage of development and the magnitude of the radiation dose. If considering Technescan PYP administration to a pregnant woman, inform the patient about the potential for adverse pregnancy outcomes based on the radiation dose from technetium Tc 99m pyrophosphate and the gestational timing of exposure.",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness in pediatric patients have not been established.",
+    "geriatric_use": "Of the 137 subjects included in clinical studies of Technescan PYP labeled with technetium-99m for skeletal imaging, 28 subjects (20%) were 65 to 74 years of age, and 21 (15%) were 75 years of age and older. No overall differences in safety or effectiveness were observed between these subjects and younger subjects, and other reported clinical experience has not identified differences between elderly and younger patients. This drug is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.",
+    "renal_impairment": "",
+    "hepatic_impairment": ""
+}

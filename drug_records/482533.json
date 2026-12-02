@@ -1,0 +1,17 @@
+{
+    "id": "482533",
+    "product_description": "QUIZARTINIB - QUIZARTINIB DIHYDROCHLORIDE: 265 MG - TABLET, FILM COATED",
+    "active_ingredients": "QUIZARTINIB DIHYDROCHLORIDE",
+    "dosage_form": "TABLET, FILM COATED",
+    "strength": "QUIZARTINIB DIHYDROCHLORIDE: 26.5 mg",
+    "boxed_warning": "",
+    "contraindications": "VANFLYTA is contraindicated in patients with severe hypokalemia, severe hypomagnesemia, long QT syndrome, or in patients with a history of ventricular arrhythmias or torsades de pointes [see Warnings and Precautions (5.1) ].",
+    "warnings_precautions": "",
+    "drug_interactions": "Table 7: Effect of Other Drugs on VANFLYTA Strong CYP3A Inhibitors Clinical Impact VANFLYTA is a CYP3A substrate. Concomitant use of VANFLYTA with a strong CYP3A inhibitor increases quizartinib systemic exposure [see Clinical Pharmacology (12.3) ] , which may increase the risk of VANFLYTA adverse reactions. Prevention or Management Reduce the dosage of VANFLYTA [see Dosage and Administration (2.4) ]. Strong or Moderate CYP3A Inducers Clinical Impact Concomitant use of VANFLYTA with strong or moderate CYP3A inducers decreases quizartinib systemic exposure [see Clinical Pharmacology (12.3) ] , which may reduce VANFLYTA efficacy. Prevention or Management Avoid concomitant use of VANFLYTA with strong or moderate CYP3A inducers [see Clinical Pharmacology (12.3) ] . QT Interval Prolonging Drugs Clinical Impact VANFLYTA prolongs the QT/QTc interval. Coadministration of VANFLYTA with other drugs that prolong the QT interval may further increase the incidence of QT prolongation [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.2) ] . Prevention or Management Monitor patients more frequently with ECG if coadministration of VANFLYTA with drugs known to prolong the QT interval is required. Examples of QT prolonging drugs include but are not limited to antifungal azoles, ondansetron, granisetron, azithromycin, pentamidine, doxycycline, moxifloxacin, atovaquone, prochlorperazine, and tacrolimus.",
+    "pregnancy": "",
+    "lactation": "",
+    "pediatric_use": "Safety and effectiveness of VANFLYTA have not been established in pediatric patients.",
+    "geriatric_use": "There were 533 patients with newly diagnosed AML in the clinical study; of the total number of VANFLYTA-treated patients, 69 (26%) were 65 years of age and older, while 1 (0.4%) was 75 years of age [see Clinical Studies (14) ] . No overall differences in safety or efficacy were observed between patients 65 years of age and older and younger adult patients.",
+    "renal_impairment": "No dosage adjustment is recommended in patients with mild to moderate renal impairment (i.e., estimated creatinine clearance [CLcr] by Cockcroft-Gault equation: CLcr 30 to 89 mL/min). VANFLYTA has not been studied in patients with severe renal impairment (CLcr <30 mL/min) [see Clinical Pharmacology (12.3) ] .",
+    "hepatic_impairment": "No dosage adjustment is recommended in patients with mild hepatic impairment (Child-Pugh Class A or total bilirubin ≤ upper limit of normal [ULN] and aspartate aminotransferase [AST] >ULN, or total bilirubin >1 to 1.5 times ULN and any value for AST) or moderate hepatic impairment (Child-Pugh Class B or total bilirubin >1.5 to 3 times ULN and any value for AST). VANFLYTA has not been studied in patients with severe (Child-Pugh Class C or total bilirubin >3 times ULN and any value for AST) hepatic impairment [see Clinical Pharmacology (12.3) ] ."
+}
