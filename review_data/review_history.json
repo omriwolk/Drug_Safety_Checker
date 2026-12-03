@@ -49,5 +49,22 @@
         "section": "pregnancy",
         "decision": "ignored_patient",
         "reason": "drug needed"
+    },
+    {
+        "timestamp": "2026-12-03T05:00:45.607844+00:00",
+        "patient_id": "00000000",
+        "patient": {
+            "patient_id": "00000000",
+            "sex": "male",
+            "age": 55,
+            "renal_impairment": true,
+            "hepatic_impairment": true,
+            "pregnancy": false,
+            "lactation": false
+        },
+        "drug_id": "101930",
+        "section": "contraindications",
+        "decision": "returned_to_search",
+        "reason": ""
     }
 ]

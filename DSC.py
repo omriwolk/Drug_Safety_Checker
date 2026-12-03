@@ -4,27 +4,9 @@
 DRUG SAFETY CHECKER
 ============================================================
 
-Object-oriented application for reviewing drug safety
+Application for reviewing drug safety
 information using an existing JSON drug database.
 
-PROJECT STRUCTURE
------------------
-
-Drug_Safety_Checker/
-│
-├── drug_index.json
-├── id_registry.json
-│
-├── drug_records/
-│   ├── 100101.json
-│   ├── 218001.json
-│   └── ...
-│
-├── drug_safety_checker.py
-│
-└── review_data/
-    ├── ignored_warnings.json
-    └── review_history.json
 
 
 WORKFLOW
@@ -54,12 +36,7 @@ WORKFLOW
        - Ignore for all patients
 9. Record ignore reasons and review history.
 
-IMPORTANT
----------
 
-This is a review workflow, not a validated clinical
-decision-support system. An ignored warning is not
-evidence that a drug or warning is clinically safe.
 """
 
 
@@ -102,8 +79,7 @@ IGNORED_FILE = DATA_DIR / "ignored_warnings.json"
 HISTORY_FILE = DATA_DIR / "review_history.json"
 
 # Age thresholds.
-# These are configurable application defaults, not universal
-# clinical definitions.
+
 PEDIATRIC_AGE_LIMIT = 18
 
 GERIATRIC_AGE_LIMIT = 65
@@ -253,16 +229,11 @@ class Patient:
                 "hepatic_impairment": False
             }
 
-        IMPORTANT:
-            This determines which sections are presented.
-            It does not determine drug safety or clinical relevance
-            beyond the configured patient characteristics.
         """
 
         return {
 
-            # Pregnancy information is presented only when
-            # pregnancy is explicitly confirmed or possible.
+            # Pregnancy information is presented only when pregnancy is explicitly confirmed or possible.
             "pregnancy": self.pregnancy is True,
 
             # Lactation information is presented only when
@@ -420,25 +391,39 @@ class PatientManager:
             "Does the patient have hepatic impairment?"
         )
 
-        # ----------------------------------------------------
-        # PREGNANCY
-        # ----------------------------------------------------
-
-        pregnancy = PatientManager.ask_yes_no(
-            "Is the patient pregnant or possibly pregnant?",
-            allow_unknown=True
-        )
-
-        # ----------------------------------------------------
-        # LACTATION
+        # PREGNANCY AND LACTATION
         # ----------------------------------------------------
 
-        lactation = PatientManager.ask_yes_no(
-            "Is the patient breastfeeding?",
-            allow_unknown=True
-        )
+        if sex.strip().lower() == "male":
 
-        # Create the patient object.
+            # Automatically set to False for male patients.
+            pregnancy = False
+            lactation = False
+
+        else:
+
+            # ------------------------------------------------
+            # PREGNANCY
+            # ------------------------------------------------
+
+            pregnancy = PatientManager.ask_yes_no(
+                "Is the patient pregnant or possibly pregnant?",
+                allow_unknown=True
+            )
+
+            # ------------------------------------------------
+            # LACTATION
+            # ------------------------------------------------
+
+            lactation = PatientManager.ask_yes_no(
+                "Is the patient breastfeeding?",
+                allow_unknown=True
+            )
+
+        # ----------------------------------------------------
+        # CREATE AND RETURN PATIENT
+        # ----------------------------------------------------
+
         return Patient(
             patient_id=patient_id,
             sex=sex,
@@ -448,7 +433,6 @@ class PatientManager:
             pregnancy=pregnancy,
             lactation=lactation
         )
-
 
 # ============================================================
 # 6. DRUG REPOSITORY
@@ -1224,39 +1208,23 @@ class DrugSafetyReviewer:
 
             print("\nChoose an action:")
 
-            print("1. Continue to the next section")
+            print("1. Return to drug search")
 
-            print("2. Return to drug search")
+            print("2. Ignore for this patient")
 
-            print("3. Ignore for this patient")
-
-            print("4. Ignore for all patients")
+            print("3. Ignore for all patients")
 
             choice = input(
                 "Your choice: "
             ).strip()
 
+
             # ------------------------------------------------
-            # OPTION 1: CONTINUE
+            # OPTION 1: RETURN TO DRUG SEARCH
             # ------------------------------------------------
 
             if choice == "1":
-
-                self.history.record(
-                    self.patient,
-                    drug_id,
-                    section,
-                    "reviewed"
-                )
-
-                return "continue"
-
-            # ------------------------------------------------
-            # OPTION 2: RETURN TO DRUG SEARCH
-            # ------------------------------------------------
-
-            elif choice == "2":
-
+            
                 self.history.record(
                     self.patient,
                     drug_id,
@@ -1267,11 +1235,11 @@ class DrugSafetyReviewer:
                 return "search"
 
             # ------------------------------------------------
-            # OPTION 3: IGNORE FOR THIS PATIENT
-            # OPTION 4: IGNORE FOR ALL PATIENTS
+            # OPTION 2: IGNORE FOR THIS PATIENT
+            # OPTION 3: IGNORE FOR ALL PATIENTS
             # ------------------------------------------------
 
-            elif choice in ("3", "4"):
+            elif choice in ("2", "3"):
 
                 # Collect mandatory reason.
                 reason = input(
@@ -1289,7 +1257,7 @@ class DrugSafetyReviewer:
                 # Determine ignore scope.
                 scope = (
                     "patient"
-                    if choice == "3"
+                    if choice == "2"
                     else "all"
                 )
 
@@ -1324,7 +1292,7 @@ class DrugSafetyReviewer:
             else:
 
                 print(
-                    "Invalid choice. Please select 1, 2, 3, or 4."
+                    "Invalid choice. Please select 1, 2, or 3."
                 )
 
     def review_drug(
