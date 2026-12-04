@@ -49,3 +49,4 @@ dist/
 # Python tooling
 .mypy_cache/
 .ruff_cache/
+review_data/
