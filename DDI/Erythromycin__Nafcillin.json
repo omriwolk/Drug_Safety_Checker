@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Nafcillin",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Nafcillin",
+  "Level": "Minor",
+  "Interaction_ID": "95664",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Although some in vitro data indicate synergism between macrolide antibiotics and penicillins, other in vitro data indicate antagonism. When these drugs are given together, neither has predictable therapeutic efficacy. Data are available for erythromycin, although theoretically this interaction could occur with any macrolide. Except for monitoring of the effectiveness of antibiotic therapy, no special precautions appear to be necessary.",
+  "Management": "-",
+  "References": "[1] Strom J \"Penicillin and erythromycin singly and in combination in scarlatina therapy and the interference between them.\" Antibiot Chemother 11 (1961): 694-7 | [2] Cohn JR, Jungkind DL, Baker JS \"In vitro antagonism by erythromycin of the bactericidal action of antimicrobial agents against common respiratory pathogens.\" Antimicrob Agents Chemother 18 (1980): 872-6 | [3] Penn RL, Ward TT, Steigbigel RT \"Effects of erythromycin in combination with penicillin, ampicillin, or gentamicin on the growth of listeria monocytogenes.\" Antimicrob Agents Chemother 22 (1982): 289-94"
+}

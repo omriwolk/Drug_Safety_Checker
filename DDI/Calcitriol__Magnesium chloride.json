@@ -1,0 +1,12 @@
+{
+  "name": "Calcitriol<->Magnesium chloride",
+  "Drug_A": "Calcitriol",
+  "Drug_B": "Magnesium chloride",
+  "Level": "Moderate",
+  "Interaction_ID": "53765",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of magnesium-containing products with a vitamin D analog may increase the risk of hypermagnesemia, particularly in chronic renal dialysis patients, due to potentially additive pharmacologic effects. Chronic hypermagnesemia may have a role in the pathogenesis of adynamic bone disease in dialysis patients.",
+  "Management": "Patients on chronic renal dialysis treated with a vitamin D analog should avoid magnesium-containing products.",
+  "References": "[1] \"Product Information. Zemplar (paricalcitol).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] \"Product Information. One-Alpha (alfacalcidol).\" Pharmel Inc, Montreal, IN. | [3] \"Product Information. Rocaltrol (calcitriol).\" Roche Laboratories, Nutley, NJ. | [4] \"Product Information. Hectorol (doxercalciferol).\" Genzyme Corporation, Cambridge, MA."
+}

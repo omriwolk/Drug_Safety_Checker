@@ -1,0 +1,12 @@
+{
+  "name": "Rifaximin<->Lonafarnib",
+  "Drug_A": "Rifaximin",
+  "Drug_B": "Lonafarnib",
+  "Level": "Moderate",
+  "Interaction_ID": "161756",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lonafarnib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) efflux transporter.",
+  "Management": "Caution is advised when lonafarnib is used concomitantly with drugs that are sensitive P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever lonafarnib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

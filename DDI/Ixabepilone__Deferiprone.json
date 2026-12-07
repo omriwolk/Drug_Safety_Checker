@@ -1,0 +1,12 @@
+{
+  "name": "Ixabepilone<->Deferiprone",
+  "Drug_A": "Ixabepilone",
+  "Drug_B": "Deferiprone",
+  "Level": "Major",
+  "Interaction_ID": "81856",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of deferiprone and other drugs that can cause neutropenia or agranulocytosis may increase the risk and/or severity of hematologic toxicity. Deferiprone alone can cause agranulocytosis, which may be preceded by neutropenia.",
+  "Management": "Concomitant use of deferiprone with other drugs known to be associated with neutropenia or agranulocytosis should generally be avoided. Otherwise, close monitoring of absolute neutrophil count (ANC) is recommended if coadministration is required.",
+  "References": "[1] \"Product Information. Ferriprox (deferiprone).\" ApoPharma USA Inc, Rockville, MD. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

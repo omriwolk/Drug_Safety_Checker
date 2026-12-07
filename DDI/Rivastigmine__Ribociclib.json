@@ -1,0 +1,12 @@
+{
+  "name": "Rivastigmine<->Ribociclib",
+  "Drug_A": "Rivastigmine",
+  "Drug_B": "Ribociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "161264",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Since acetylcholinesterase inhibitors can cause bradycardia and heart block due to vagotonic effects on the sinoatrial and atrioventricular nodes, additive effects may occur with other agents that also possess bradycardic effects such as beta-blockers, calcium channel blockers, digitalis, some protease inhibitors (atazanavir, lopinavir-ritonavir, saquinavir), amiodarone, dronedarone, moricizine, lacosamide, and mefloquine.",
+  "Management": "Caution is advised if acetylcholinesterase inhibitors are used concomitantly with bradycardic drugs. Patients with underlying structural heart disease, preexisting conduction system abnormalities, ischemic heart disease, or cardiomyopathies may be at increased risk for developing cardiac conduction disturbances and atrioventricular block. Patients should be advised to notify their physician if they experience dizziness, lightheadedness, fainting, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Razadyne (galantamine).\" Johnson and Johnson Medical Inc, Arlington, TX. | [2] \"Product Information. Cognex (tacrine).\" Parke-Davis, Morris Plains, NJ. | [3] Tiseo PJ, Perdomo CA, Friedhoff LT \"Concurrent administration of donepezil HCI and digoxin: assessment of pharmacokinetic changes.\" Br J Clin Pharmacol 46(Suppl 1) (1998): 40-4 | [4] Tavassoli N, Sommet A, Lapeyre-Mestre M, Bagheri H, Montrastruc JL \"Drug interactions with cholinesterase inhibitors : an analysis of the French pharmacovigilance database and a comparison of two national drug formularies (vidal, british national formulary).\" Drug Saf 30 (2007): 1063-71 | [5] \"Product Information. Exelon (rivastigmine)\" Novartis Pharmaceuticals, East Hanover, NJ. | [6] \"Product Information. Aricept (donepezil).\" Pfizer US Pharmaceuticals, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cinacalcet<->Pitolisant",
+  "Drug_A": "Cinacalcet",
+  "Drug_B": "Pitolisant",
+  "Level": "Major",
+  "Interaction_ID": "65896",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong inhibitors of CYP450 2D6 may increase plasma concentrations of pitolisant. The proposed mechanism is decreased clearance of pitolisant due to inhibition of its metabolism via this isoenzyme.",
+  "Management": "A dosage reduction is recommended for pitolisant during coadministration with strong inhibitors of CYP450 2D6. For patients receiving a strong CYP450 2D6 inhibitor, the dose of pitolisant should be initiated at 8.9 mg once daily and increased after 7 days to a maximum dosage of 17.8 mg once daily. For patients already receiving a stable dose of pitolisant, the dose of pitolisant should be reduced by half when initiating treatment with a strong CYP450 2D6 inhibitor. Patients should be monitored for clinical response and increased adverse effects such as headache, insomnia, nausea, anxiety, increased heart rate, QT prolongation, hallucinations, abdominal pain, upper respiratory tract infections, and musculoskeletal pain.",
+  "References": "[1] \"Product Information. Wakix (pitolisant).\" Harmony Biosciences, LLC, Plymouth Meeting, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Somatotropin<->Netupitant",
+  "Drug_A": "Somatotropin",
+  "Drug_B": "Netupitant",
+  "Level": "Moderate",
+  "Interaction_ID": "290778",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with human growth hormone may decrease the plasma concentrations of drugs that are metabolized by CYP450 3A4. Data from an interaction study performed in growth hormone deficient adults suggest that growth hormone (somatropin) administration can increase the clearance of compounds known to be metabolized by cytochrome P450 isoenzymes, especially CYP450 3A4.",
+  "Management": "Caution is advised when human growth hormone is used concurrently with drugs that are known CYP450 3A4 substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever human growth hormone is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Humatrope (somatropin).\" Lilly, Eli and Company (2003): | [2] \"Product Information. Zorbtive (somatropin).\" Serono Laboratories Inc (2004): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

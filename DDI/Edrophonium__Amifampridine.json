@@ -1,0 +1,12 @@
+{
+  "name": "Edrophonium<->Amifampridine",
+  "Drug_A": "Edrophonium",
+  "Drug_B": "Amifampridine",
+  "Level": "Moderate",
+  "Interaction_ID": "20536",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of amifampridine with direct or indirect cholinesterase inhibitors may result in additive cholinergic effects and increased adverse reactions such as nausea, diarrhea, abdominal pain, muscle weakness, dizziness, drowsiness, and seizures. Amifampridine may produce cholinergic effects by facilitating the release of acetylcholine from nerve endings and enhancing neuromuscular transmission.",
+  "Management": "Patients should be apprised of the potential for increased cholinergic effects when amifampridine is coadministered with other drugs that have cholinergic effects such as cholinesterase inhibitors.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] \"Product Information. Firdapse (amifampridine).\" Catalyst Pharmaceuticals, Inc., Coral Gables, FL."
+}

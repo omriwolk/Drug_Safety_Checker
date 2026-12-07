@@ -1,0 +1,12 @@
+{
+  "name": "Doxercalciferol<->Mineral oil",
+  "Drug_A": "Doxercalciferol",
+  "Drug_B": "Mineral oil",
+  "Level": "Moderate",
+  "Interaction_ID": "91834",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration of mineral oil and oral vitamin D (a fat soluble vitamin) may lead to decreased effectiveness of vitamin D. Mineral oil most likely decreases gastrointestinal absorption of vitamin D.",
+  "Management": "Consider either separating the doses by at least 3 hours, substituting mineral oil with alternative therapy or using parenteral vitamin D.",
+  "References": "[1] \"Product Information. Hectorol (doxercalciferol)\" Genzyme Corporation, Cambridge, MA."
+}

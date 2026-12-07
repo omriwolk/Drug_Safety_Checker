@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Dexfenfluramine",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Dexfenfluramine",
+  "Level": "Moderate",
+  "Interaction_ID": "159679",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ranolazine may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme. Ranolazine has been shown in vitro to be an inhibitor of CYP450 2D6. However, concomitant use of ranolazine with other drugs that are metabolized by CYP450 2D6 such as tricyclic antidepressants and antipsychotics has not been studied.",
+  "Management": "Caution is advised if ranolazine must be used concurrently with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ranolazine is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [2] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA."
+}

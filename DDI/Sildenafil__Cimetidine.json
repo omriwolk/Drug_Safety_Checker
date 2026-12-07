@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Cimetidine",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "65764",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the plasma concentrations of sildenafil. The mechanism is cimetidine inhibition of sildenafil metabolism via CYP450 isoenzymes in the intestinal wall and liver.",
+  "Management": "Based on the magnitude of the reported interaction, no dosage adjustment for sildenafil should be necessary during coadministration with cimetidine. However, patients should be advised to promptly notify their physician if they experience potential signs and symptoms of sildenafil toxicity such as pain or tightness in the chest or jaw, irregular heartbeat, nausea, shortness of breath, visual disturbances, syncope, or prolonged erection (greater than 4 hours).",
+  "References": "[1] Wilner K, Laboy L, LeBel M \"The effects of cimetidine and antacid on the pharmacokinetic profile of sildenafil citrate in healthy male volunteers.\" Br J Clin Pharmacol 53 Suppl 1 (2002): 31S-6S | [2] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [3] Hyland R, Roe GH, Jones BC, Smith DA \"Identification of the cytochrome P450 enzymes involved in the N-demethylation of sildenafil.\" Br J Clin Pharmaacol 51 (2001): 239-48 | [4] Warrington JS, Shader RI, vonMoltke LL, Greenblatt DJ \"In vitro biotransformation of sildenafil (Viagra): Identification of human cytochromes and potential drug interactions.\" Drug Metab Disposition 28 (2000): 392-7 | [5] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

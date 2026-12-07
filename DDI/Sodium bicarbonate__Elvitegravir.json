@@ -1,0 +1,12 @@
+{
+  "name": "Sodium bicarbonate<->Elvitegravir",
+  "Drug_A": "Sodium bicarbonate",
+  "Drug_B": "Elvitegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "97893",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: The concomitant use of antacids may significantly decrease the plasma concentrations of elvitegravir. The mechanism of interaction has not been described. In contrast, when the antacid was given 4 hours before or 4 hours after elvitegravir, no significant differences were observed in elvitegravir pharmacokinetics compared to administration of elvitegravir alone.",
+  "Management": "Antacid-containing preparations should be administered at least 2 hours before or 2 hours after the elvitegravir dose. Alternatively, H2-receptor antagonists or proton pump inhibitors may be considered, with no dosage adjustment needed.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Vitekta (elvitegravir).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA."
+}

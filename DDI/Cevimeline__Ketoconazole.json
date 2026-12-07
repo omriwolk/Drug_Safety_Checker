@@ -1,0 +1,12 @@
+{
+  "name": "Cevimeline<->Ketoconazole",
+  "Drug_A": "Cevimeline",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "61910",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 and/or 3A4 may increase the plasma concentrations of cevimeline, which is metabolized by these isoenzymes.",
+  "Management": "Dosage adjustments and clinical monitoring may be appropriate whenever a CYP450 2D6 and/or 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to notify their physician if they experience excessive adverse cholinergic effects of cevimeline such as nausea, vomiting, diarrhea, sweating, salivation, urinary frequency, visual disturbance, confusion, tremor, palpitations, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Evoxac (cevimeline)\" Daiichi Pharmaceuticals, Fort lee, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Colchicine<->Carfilzomib",
+  "Drug_A": "Colchicine",
+  "Drug_B": "Carfilzomib",
+  "Level": "Moderate",
+  "Interaction_ID": "58209",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with carfilzomib may increase the plasma concentrations of drugs that are substrates of P-glycoprotein (P-gp), such as digoxin and colchicine. The proposed mechanism is carfilzomib inhibition of P-gp-mediated efflux of these drugs.",
+  "Management": "Caution is advised if carfilzomib is used concomitantly with drugs that are substrates of the P-gp transport protein, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever carfilzomib is added to or withdrawn from therapy with these drugs. In patients receiving digoxin, serum digoxin levels should be monitored more closely and patients should be advised to contact their doctor if they experience signs and symptoms of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat. For those receiving colchicine, patients should be advised to contact their physician if they experience symptoms of toxicity such as abdominal pain, nausea, vomiting, diarrhea, fatigue, myalgia, asthenia, hyporeflexia, paraesthesia, and numbness.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [3] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

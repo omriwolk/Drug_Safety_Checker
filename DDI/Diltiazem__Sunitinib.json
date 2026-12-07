@@ -1,0 +1,12 @@
+{
+  "name": "Diltiazem<->Sunitinib",
+  "Drug_A": "Diltiazem",
+  "Drug_B": "Sunitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "58114",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "There is clinical evidence that sunitinib can prolong the PR interval of the electrocardiogram in some patients. Theoretically, coadministration with other agents that prolong the PR interval (e.g., beta blockers, calcium channel blockers, atazanavir, lopinavir, digoxin, lacosamide, mefloquine) may result in additive effects and increased risk of conduction disturbances and atrioventricular block.",
+  "Management": "Caution is advised if sunitinib is used concomitantly with other agents that prolong the PR interval, especially in the elderly and patients with known conduction problems (e.g., marked first-degree AV block; second-degree or higher AV block; sick sinus syndrome without pacemaker) or severe cardiac disease such as myocardial ischemia or heart failure. Patients should be advised to notify their doctor if they experience dizziness, lightheadedness, fainting, or irregular heartbeat.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

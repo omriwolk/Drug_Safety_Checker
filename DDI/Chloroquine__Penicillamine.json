@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Penicillamine",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Penicillamine",
+  "Level": "Moderate",
+  "Interaction_ID": "63158",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of penicillamine and chloroquine or hydroxychloroquine may potentiate the risk of hematologic and dermatologic adverse reactions due to overlapping toxicity profiles of these drugs. In addition, coadministration with chloroquine has been shown to increase the plasma concentrations of penicillamine.",
+  "Management": "In general, penicillamine and chloroquine or hydroxychloroquine therapy should not be administered concurrently. Caution is advised if these drugs must be used together. Pharmacologic response to penicillamine should be monitored more closely whenever chloroquine is added to or withdrawn from therapy, and the penicillamine dosage adjusted as necessary. Patients should be advised to notify their physician if they experience signs and symptoms of toxicity such as fever, chills, sore throat, unusual bruising or bleeding, hematuria, coughing, wheezing, unexplained shortness of breath, muscle weakness, or visual disturbances.",
+  "References": "[1] \"Product Information. Cuprimine (penicillamine).\" Merck & Co, Inc, West Point, PA. | [2] Seideman P, Linstrom B \"Pharmacokinetic interactions of pencillamine in rheumatoid arthritis.\" J Rheumatol 16 (1989): 473-4 | [3] Haagsma CJ \"Clinically important drug interactions with disease-modifying antirheumatic drugs.\" Drugs Aging 13 (1998): 281-9 | [4] Osman MA, Patel RB, Schuna A, Sundstrom WR, Welling PG \"Reduction in oral penicillamine absorption by food, antacid and ferrous sulfate.\" Clin Pharmacol Ther 33 (1983): 465-70 | [5] \"Product Information. Cuprimine (penicillamine).\" Merck & Co, Inc, West Point, PA. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

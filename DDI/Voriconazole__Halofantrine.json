@@ -1,0 +1,12 @@
+{
+  "name": "Voriconazole<->Halofantrine",
+  "Drug_A": "Voriconazole",
+  "Drug_B": "Halofantrine",
+  "Level": "Major",
+  "Interaction_ID": "176416",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Halofantrine can cause dose-related prolongation of the QT interval at recommended therapeutic doses. QTc interval prolongation and death have been reported during combination use of halofantrine and mefloquine. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of halofantrine with other drugs that can prolong the QT interval is considered contraindicated.",
+  "References": "[1] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Halfan (halofantrine).\" GlaxoSmithKline, Philadelphia, PA. | [4] Nosten F, ter Kuile FO, Luxemburger C, et al \"Cardiac effects of antimalarial treatment with halofantrine.\" Lancet 341 (1993): 1054-6 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Sudden death in a traveler following halofantrine administration--Togo, 2000.\" MMWR Morb Mortal Wkly Rep 50 (2001): 169-70, 179 | [7] Giao PT, de Vries PJ \"Pharmacokinetic interactions of antimalarial agents.\" Clin Pharmacokinet 40 (2001): 343-73 | [8] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [9] Abernethy DR, Wesche DL, Barbey JT, et al. \"Stereoselective halofantrine disposition and effect: concentration-related QTc prolongation.\" Br J Clin Pharmacol 51 (2001): 231-7 | [10] Giao PT, de Vries PJ \"Pharmacokinetic interactions of antimalarial agents.\" Clin Pharmacokinet 40 (2001): 343-73 | [11] \"Product Information. Halfan (halofantrine).\" GlaxoSmithKline, Philadelphia, PA. | [12] Abernethy DR, Wesche DL, Barbey JT, et al. \"Stereoselective halofantrine disposition and effect: concentration-related QTc prolongation.\" Br J Clin Pharmacol 51 (2001): 231-7 | [13] Charbit B, Becquemont L, Lepere B, Peytavin G, Funck-Bretano C \"Pharmacokinetic and pharmacodynamic interaction between grapefruit juice and halofantrine.\" Clin Pharmacol Ther 72 (2002): 514-23"
+}

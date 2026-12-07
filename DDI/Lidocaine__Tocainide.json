@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Tocainide",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Tocainide",
+  "Level": "Moderate",
+  "Interaction_ID": "3499",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "INTERVAL: Lidocaine and tocainide are structurally similar, and each crosses the blood-brain barrier. Their central nervous system side effects, such as agitation, disorientation, and seizures may be additive.",
+  "Management": "Management consists of cautiously starting patients on tocainide six hours before stopping lidocaine infusions, then starting the next maintenance dose of tocainide six hours after the lidocaine drip has ended. The patient's heart rhythm and clinical response should be monitored during this time.",
+  "References": "[1] Forrence E, Covinsky JO, Mullen C \"A seizure induced by concurrent lidocaine-tocainide therapy: is it just a case of additive toxicity?\" Drug Intell Clin Pharm 20 (1986): 56-9 | [2] \"Product Information. Tonocard (tocainide).\" Merck & Co, Inc, West Point, PA."
+}

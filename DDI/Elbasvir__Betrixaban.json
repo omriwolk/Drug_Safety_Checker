@@ -1,0 +1,12 @@
+{
+  "name": "Elbasvir<->Betrixaban",
+  "Drug_A": "Elbasvir",
+  "Drug_B": "Betrixaban",
+  "Level": "Moderate",
+  "Interaction_ID": "298967",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of betrixaban, which is a substrate of the efflux transporter.",
+  "Management": "Caution is advised when betrixaban is used with P-gp inhibitors. Closer monitoring of the pharmacologic effects of betrixaban may be appropriate whenever a P-gp inhibitor is added to or withdrawn from therapy. Patients should be routinely evaluated for signs and symptoms suggesting blood loss such as a drop in hemoglobin and/or hematocrit, hypotension, or fetal distress (in pregnant women). Concomitant use of betrixaban with P-gp inhibitors should be avoided in patients with severe renal impairment (CrCl<30 mL/min).",
+  "References": "[1] \"Product Information. Bevyxxa (betrixaban).\" Portola Pharmaceuticals (2017):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Edrophonium<->Ivabradine",
+  "Drug_A": "Edrophonium",
+  "Drug_B": "Ivabradine",
+  "Level": "Moderate",
+  "Interaction_ID": "121246",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of ivabradine with other drugs that can slow the heart rate such as beta-blockers, calcium channel blockers, and digitalis may increase the risk of excessive bradycardia or other conduction disturbances. Non-cardiac drugs that may also cause bradycardia include atazanavir, fingolimod, lacosamide, lithium, mefloquine, succinylcholine, thalidomide, H2-receptor antagonists, tricyclic antidepressants, and anticholinesterase or cholinergic agents.",
+  "Management": "Caution is advised when ivabradine is prescribed with other bradycardic drugs. Heart rate should be closely monitored, and the dosage of ivabradine adjusted accordingly. Patients should be advised to report significant decreases in heart rate or symptoms such as dizziness, lightheadedness, fatigue, and hypotension.",
+  "References": "[1] \"Product Information. Corlanor (ivabradine).\" Amgen USA, Thousand Oaks, CA. | [2] \"Product Information. Corlanor (ivabradine).\" Amgen USA, Thousand Oaks, CA. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

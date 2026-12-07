@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Bosutinib",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Bosutinib",
+  "Level": "Major",
+  "Interaction_ID": "46611",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of bosutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of bosutinib with potent or moderate CYP450 3A4 inhibitors should generally be avoided. Some authorities recommend avoiding concomitant use of bosutinib during and for 2 weeks after treatment with itraconazole. If use of a potent or moderate CYP450 3A4 inhibitor is required, an interruption or a dosage reduction of bosutinib therapy should be considered.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Abbas R, Hug BA, Leister C, Sonnichsen D \"A randomized, crossover, placebo- and moxifloxacin-controlled study to evaluate the effects of bosutinib (SKI-606), a dual Src/Abl tyrosine kinase inhibitor, on cardiac repolarization in healthy adult subjects.\" Int J Cancer 131 (2012): Epub | [7] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

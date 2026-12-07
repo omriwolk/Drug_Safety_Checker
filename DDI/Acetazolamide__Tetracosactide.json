@@ -1,0 +1,12 @@
+{
+  "name": "Acetazolamide<->Tetracosactide",
+  "Drug_A": "Acetazolamide",
+  "Drug_B": "Tetracosactide",
+  "Level": "Moderate",
+  "Interaction_ID": "6234",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of corticosteroids and agents that deplete potassium (e.g., potassium-wasting diuretics, amphotericin B, cation exchange resins) may result in increased risk of hypokalemia. Corticosteroids can produce hypokalemia and other electrolyte disturbances via mineralocorticoid effects, the degree of which varies with the agent and route of administration (i.e. systemic vs. local).",
+  "Management": "Patients receiving potassium-depleting agents with corticosteroids should be monitored closely for development of hypokalemia, particularly if fludrocortisone or large doses of another corticosteroid or adrenocorticotropic agent is given. Potassium supplementation may be necessary. Patients should be advised to notify their physician if they experience signs of electrolyte disturbances such as weakness, lethargy, and muscle pains or cramps.",
+  "References": "[1] Morris GC, Egan JG, Jones MK \"Hypokalaemic paralysis induced by bolus prednisolone in Graves' disease.\" Aust N Z J Med 22 (1992): 312 | [2] Thomas TP \"The complications of systemic corticosteroid therapy in the elderly.\" Gerontology 30 (1984): 60-5 | [3] \"Product Information. Hydeltrasol (prednisolone).\" Merck & Co, Inc, West Point, PA. | [4] Ramsahoye BH, Davies SV, el-Gaylani N, Sandeman D, Scanlon MF \"The mineralocorticoid effects of high dose hydrocortisone.\" BMJ 310 (1995): 656-7 | [5] Powell JR \"Steroid and hypokalemic myopathy after corticosteroids for ulcerative colitis. Systemic and tropical application.\" Am J Gastroenterol 52 (1969): 425-32 | [6] Thorn GW \"Clinical considerations in the use of corticosteroids.\" N Engl J Med 274 (1966): 775-81 | [7] Seale JP, Compton MR \"Side-effects of corticosteroid agents.\" Med J Aust 144 (1986): 139-42 | [8] Chrousos GA, Kattah JC, Beck RW, Cleary PA \"Side effects of glucocorticoid treatment. Experience of the Optic Neuritis Treatment Trial.\" JAMA 269 (1993): 2110-2"
+}

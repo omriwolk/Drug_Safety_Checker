@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Trovafloxacin",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Trovafloxacin",
+  "Level": "Minor",
+  "Interaction_ID": "4996",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "minor pharmacokinetic interaction between trovafloxacin and caffeine resulted in increases in the AUC and Cmax for caffeine. The mechanism is not known. The manufacturer does not consider these changes in caffeine exposure to be clinically significant.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Trovan (trovafloxacin).\" Pfizer US Pharmaceuticals, New York, NY. | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

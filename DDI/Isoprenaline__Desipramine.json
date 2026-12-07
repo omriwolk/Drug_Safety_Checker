@@ -1,0 +1,12 @@
+{
+  "name": "Isoprenaline<->Desipramine",
+  "Drug_A": "Isoprenaline",
+  "Drug_B": "Desipramine",
+  "Level": "Moderate",
+  "Interaction_ID": "83492",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of isoproterenol and tricyclic antidepressants may increase the risk of arrhythmias, especially at high doses. The mechanism has not been delineated. Tachycardia has been reported in clinical studies.",
+  "Management": "Some authorities suggest that the initial rate and dose of isoproterenol should be reduced in patients taking tricyclic antidepressants, and then titrated, as is usual according to clinical response to avoid the risk of developing hypertension or arrhythmias. Patients receiving this combination should be monitored and advised to notify their physician if they experience a fast or irregular pulse.",
+  "References": "[1] Kadar D \"Letter: Amitriptyline and isoproterenol: fatal drug combination.\" Can Med Assoc J 112 (1975): 556-7 | [2] Boakes AJ, Laurence DR, Teoh PC, Barar FS, Benedikter LT, Pritchard BN \"Interactions between sympathomimetic amines and antidepressant agents in man.\" Br Med J 1 (1973): 311-5 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

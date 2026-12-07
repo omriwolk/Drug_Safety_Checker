@@ -1,0 +1,12 @@
+{
+  "name": "Phenoxymethylpenicillin<->Neomycin",
+  "Drug_A": "Phenoxymethylpenicillin",
+  "Drug_B": "Neomycin",
+  "Level": "Moderate",
+  "Interaction_ID": "106914",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data suggest that concomitant administration of oral neomycin with oral penicillin may reduce serum concentrations of penicillin. The proposed mechanism is neomycin-induced malabsorption. The clinical significance is unknown.",
+  "Management": "It may be advisable to monitor patients for reduced penicillin efficacy, consider a different oral antibiotic, or consider administering parenteral penicillin.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Neomycin (neomycin)\" Pharma-Tek, Huntington, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Tamoxifen",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Tamoxifen",
+  "Level": "Moderate",
+  "Interaction_ID": "76825",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of tamoxifen with cyclophosphamide may increase the risk of thromboembolic complications. The mechanism of this interaction has not been delineated.",
+  "Management": "Patients receiving tamoxifen with cyclophosphamide should receive clinical and laboratory monitoring for the development of thromboembolic events. It is not known whether prophylactic anticoagulation or antiplatelet therapy may lessen the risk of thromboembolic events; however, some authorities suggest that prophylactic antithrombotic measures should be considered if cyclophosphamide is given with tamoxifen. Patients should be advised to seek medical attention if they develop potential signs and symptoms of thromboembolism such as chest pain, shortness of breath, and pain or swelling in the arms or legs.",
+  "References": "[1] Pritchard KI, Paterson AH, Paul NA, Zee B, Fine S, Pater J \"Increased thromboembolic complications with concurrent tamoxifen and chemotherapy in a randomized trial of adjuvant therapy for women with breast cancer. National Cancer Institute of Canada Clinical Trials Group Breast Cancer Site Group.\" J Clin Oncol 14 (1996): 2731-7 | [2] \"Product Information. Nolvadex (tamoxifen).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Cytoxan (cyclophosphamide).\" Bristol-Myers Squibb, Princeton, NJ. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

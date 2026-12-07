@@ -1,0 +1,12 @@
+{
+  "name": "Aminophylline<->St. John's Wort",
+  "Drug_A": "Aminophylline",
+  "Drug_B": "St. John's Wort",
+  "Level": "Moderate",
+  "Interaction_ID": "189003",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with St. John's wort may decrease the serum concentrations of theophylline. The proposed mechanism is accelerated clearance of theophylline due to induction of hepatic CYP450 isoenzymes, namely 1A2, by constituents of St. John's wort.",
+  "Management": "Patients should consult a healthcare provider before taking any herbal or alternative medicine. Pharmacologic response and serum theophylline levels should be monitored more closely whenever St. John's wort is added to or withdrawn from therapy, and the methylxanthine dosage adjusted as necessary. Patients should be advised to notify their physician if they experience loss of asthma control or worsening of respiratory symptoms.",
+  "References": "[1] Nebel A, Schneider BJ, Baker RK, Kroll DJ \"Potential metabolic interaction between St. John's wort and theophylline.\" Ann Pharmacother 33 (1999): 502 | [2] Fugh-Berman A \"Herb-drug interactions.\" Lancet 355 (2000): 134-8 | [3] Izzo AA, Ernst E \"Interactions between herbal medicines and prescribed drugs: a systematic review.\" Drugs 61 (2001): 2163-75 | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

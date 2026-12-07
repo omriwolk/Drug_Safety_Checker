@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->St. John's Wort",
+  "Drug_A": "Imatinib",
+  "Drug_B": "St. John's Wort",
+  "Level": "Major",
+  "Interaction_ID": "188029",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of imatinib, which is primarily metabolized by the isoenzyme. Therapeutic failure may occur.",
+  "Management": "Concomitant use of imatinib with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered whenever possible. If coadministration with a potent CYP450 3A4 inducer is required, some authorities recommend increasing the dosage of imatinib by at least 50% while carefully monitoring clinical response. Imatinib dosages up to 1200 mg/day (600 mg twice daily) have been given to patients receiving concomitant potent CYP450 3A4 inducers.",
+  "References": "[1] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Bolton AE, Peng B, Hubert M, et al. \"Effect of rifampicin on the pharmacokinetics of imatinib mesylate (Gleevec, STI571) in healthy subjects.\" Cancer Chemother Pharmacol 53 (2004): 102-6 | [4] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

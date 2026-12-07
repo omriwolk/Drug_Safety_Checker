@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Elagolix",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Elagolix",
+  "Level": "Major",
+  "Interaction_ID": "96523",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with rifampin may significantly increase the plasma concentrations of elagolix. The proposed mechanism is inhibition of organic anion transporting polypeptide (OATP) 1B1-mediated hepatic uptake of elagolix by rifampin.",
+  "Management": "Concomitant use of elagolix 200 mg twice daily with rifampin is not recommended. Concomitant use of elagolix 150 mg once daily with rifampin should be limited to 6 months.",
+  "References": "[1] \"Product Information. Orilissa (elagolix).\" AbbVie US LLC, North Chicago, IL."
+}

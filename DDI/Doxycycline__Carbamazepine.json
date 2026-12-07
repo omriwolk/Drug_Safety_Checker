@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Carbamazepine",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Carbamazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "7844",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Carbamazepine may significantly decrease serum levels and the half-life of doxycycline. The mechanism may be related to induction of doxycycline metabolism. Antimicrobial effectiveness may be decreased and therapeutic failure may occur.",
+  "Management": "If these drugs must be used together, close monitoring of the patient's clinical response is recommended. An increase in doxycycline dosage may be necessary, or it may be necessary to use an alternative antimicrobial therapy with a renally excreted tetracycline (demeclocycline, oxytetracycline, or tetracycline) or an antimicrobial agent of a different class.",
+  "References": "[1] Neuvonen PJ, Penttila O, Lehtovaara R, Aho K \"Effect of antiepileptic drugs on the elimination of various tetracycline derivatives.\" Eur J Clin Pharmacol 9 (1975): 147-54 | [2] Penttila O, Neuvonen PJ, Aho K, Lehtovaara R \"Interaction between doxycycline and some antiepileptic drugs.\" Br Med J 2 (1974): 470-2 | [3] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [4] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

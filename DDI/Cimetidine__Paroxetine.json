@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Paroxetine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Paroxetine",
+  "Level": "Moderate",
+  "Interaction_ID": "65704",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with cimetidine may increase the plasma concentrations of paroxetine. The mechanism is inhibition of hepatic first-pass metabolism of paroxetine by cimetidine.",
+  "Management": "During concomitant administration with cimetidine, the possibility of prolonged and/or increased pharmacologic effects of paroxetine should be considered, particularly in susceptible patients such as the elderly or debilitated. Pharmacologic response to paroxetine should be monitored more closely whenever cimetidine is added to or withdrawn from therapy in patients stabilized on their paroxetine regimen, and the dosage adjusted as necessary. Alternatively, other H2-receptor antagonists such as famotidine, nizatidine, and ranitidine may be considered, since they are unlikely to interact with paroxetine.",
+  "References": "[1] Bannister SJ, Houser VP, Hulse JD, Kisicki JC, Rasmussen JG \"Evaluation of the potential for interactions of paroxetine with diazepam, cimetidine, warfarin, and digoxin.\" Acta Psychiatr Scand Suppl 350 (1989): 102-6 | [2] Boyer WF, Blumhardt CL \"The safety profile of paroxetine.\" J Clin Psychiatry 53 Suppl (1992): 61-6 | [3] Greb WH, Buscher G, Dierdorf HD, Koster FE, Wolf D, Mellows G \"The effect of liver enzyme inhibition by cimetidine and enzyme induction by phenobarbitone on the pharmacokinetics of paroxetine.\" Acta Psychiatr Scand 80 Suppl (1989): 95-8 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

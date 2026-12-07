@@ -1,0 +1,12 @@
+{
+  "name": "Etoposide<->Ifosfamide",
+  "Drug_A": "Etoposide",
+  "Drug_B": "Ifosfamide",
+  "Level": "Moderate",
+  "Interaction_ID": "181010",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Limited data have revealed evidence of significantly decreased etoposide (VP-16) clearance in the presence of ifosfamide. The mechanism is not known, but could be ifosfamide-induced renal dysfunction and a consequent decrease in the renal clearance of etoposide.",
+  "Management": "Although more data are needed, it is recommended that the patient be monitored for etoposide side effects during coadministration, particularly in the presence of renal dysfunction.",
+  "References": "[1] Crom WR, Kearns CM, Meyer WH, Rodman JH \"Changes in etoposide pharmacokinetics during combination chemotherapy with ifofosfamide in Ewing sarcoma patients.\" Proc Annu Meet Am Assoc Cancer Res 32 (1991): a1038"
+}

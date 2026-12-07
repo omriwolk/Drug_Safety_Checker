@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Ritonavir",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Ritonavir",
+  "Level": "Moderate",
+  "Interaction_ID": "100762",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ritonavir may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by ritonavir.",
+  "Management": "Caution is advised if ritonavir must be used concurrently with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ritonavir is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] Olkkola KT, Palkama VJ, Neuvonen PJ \"Ritonavir's role in reducing fentanyl clearance and prolonging its half-life.\" Anesthesiology 91 (1999): 681-5 | [4] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [5] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

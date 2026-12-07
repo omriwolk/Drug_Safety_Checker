@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Tetracosactide",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Tetracosactide",
+  "Level": "Moderate",
+  "Interaction_ID": "12955",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Glucocorticoids may antagonize the immunoregulatory properties of aldesleukin and reduce its antitumor effectiveness.",
+  "Management": "Although glucocorticoids can attenuate aldesleukin-induced side effects including fever, renal insufficiency, hyperbilirubinemia, confusion and dyspnea, concomitant administration of these agents with aldesleukin should generally be avoided. However, patients who develop life-threatening signs or symptoms may be treated with dexamethasone until toxicity resolves to an acceptable level.",
+  "References": "[1] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA."
+}

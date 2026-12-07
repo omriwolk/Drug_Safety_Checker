@@ -1,0 +1,12 @@
+{
+  "name": "Loratadine<->Isavuconazonium",
+  "Drug_A": "Loratadine",
+  "Drug_B": "Isavuconazonium",
+  "Level": "Moderate",
+  "Interaction_ID": "11643",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with isavuconazonium sulfate (prodrug of isavuconazole) may increase the plasma concentrations of drugs that are substrates of CYP450 3A4 and/or P-glycoprotein (P-gp). The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity and/or P-gp-mediated efflux of these drugs by isavuconazole.",
+  "Management": "Caution is advised when isavuconazonium sulfate is used concomitantly with drugs that are substrates of the CYP450 3A4 isoenzyme or the P-gp transport protein, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever isavuconazonium sulfate is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Cresemba (isavuconazonium).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [4] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84"
+}

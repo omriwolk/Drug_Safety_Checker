@@ -1,0 +1,12 @@
+{
+  "name": "Vancomycin<->Naproxen",
+  "Drug_A": "Vancomycin",
+  "Drug_B": "Naproxen",
+  "Level": "Moderate",
+  "Interaction_ID": "103316",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "When administered concomitantly, vancomycin and ketorolac may have additive nephrotoxic effects. Ketorolac, like other nonsteroidal anti-inflammatory drugs (NSAIDs), inhibits vasodilatory renal prostaglandin synthesis. In addition, chronic use of NSAIDs may also be associated with renal toxicities, including renal failure. The mechanism of vancomycin-induced nephrotoxicity is unknown; however, the risk may be increased in patients with preexisting risk factors for nephrotoxicity, high vancomycin blood levels, or prolonged treatment.",
+  "Management": "Caution is recommended in patients receiving ketorolac or other NSAIDs in combination with IV vancomycin, particularly in patients with preexisting risk factors for nephrotoxicity. Renal function and vancomycin therapeutic drug monitoring is recommended according to local policies and protocols. The dose and duration of concomitant NSAID therapy should also be minimized where possible.",
+  "References": "[1] Hazlewood KA, Brouse SD, Pitcher WD, Hall RG \"Vancomycin-associated nephrotoxicity: grave concern or death by character assassination?\" Am J Med 123 (2010): 182.e1-7 | [2] \"Product Information. Toradol (ketorolac).\" Roche Laboratories, Nutley, NJ. | [3] Murray RP, Watson RC \"Acute renal failure and gastrointestinal bleed associated with postoperative toradol and vancomycin.\" Orthopedics 16 (1993): 1361-3 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Vancocin (vancomycin).\" Lilly, Eli and Company, Indianapolis, IN."
+}

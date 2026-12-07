@@ -1,0 +1,12 @@
+{
+  "name": "Prednisone<->Magaldrate",
+  "Drug_A": "Prednisone",
+  "Drug_B": "Magaldrate",
+  "Level": "Minor",
+  "Interaction_ID": "156781",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Antacids and agents with acid-neutralizing effects may impair the absorption of dexamethasone, prednisolone, prednisone, and other corticosteroids, although data from published studies are somewhat conflicting. The mechanism of interaction and clinical significance are unknown. No particular intervention is necessary during concomitant therapy with these agents, but clinicians should be aware of the potential for interaction.",
+  "Management": "-",
+  "References": "[1] Naggar VF, Khalil SA, Gouda MW \"Effect of concomitant administration of magnesium trisilicate on GI absorption of dexamethasone in humans.\" J Pharm Sci 67 (1978): 1029-30 | [2] Tanner AR, Caffin JA, Halliday JW, Powell LW \"Concurrent administration of antacids and prednisone: effect on serum levels of prednisolone.\" Br J Clin Pharmacol 7 (1979): 397-400 | [3] Albin H, Vincon G, Demotes-Mainard F, et al \"Effect of aluminium phosphate on the bioavailability of cimetidine and prednisolone.\" Eur J Clin Pharmacol 26 (1984): 271-3"
+}

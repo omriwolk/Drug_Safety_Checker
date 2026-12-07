@@ -1,0 +1,12 @@
+{
+  "name": "Almotriptan<->Ceritinib",
+  "Drug_A": "Almotriptan",
+  "Drug_B": "Ceritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "17647",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of almotriptan, which is partially metabolized by the isoenzyme.",
+  "Management": "Caution is advised if almotriptan is used in combination with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, nefazodone, cobicistat, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics. The possibility of prolonged and/or increased pharmacologic effects of almotriptan, including serious adverse effects such as vasospastic reactions, should be considered during concomitant therapy. Patients should be advised to notify their physician if they experience nausea; pain or tightness in the chest, neck, or jaw; irregular heartbeat; abnormal breathing; seizures; tremor; and/or tingling or numbness.",
+  "References": "[1] \"Product Information. Axert (almotriptan)\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

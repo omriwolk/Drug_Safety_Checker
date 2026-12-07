@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Gemifloxacin",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Gemifloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "136265",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Certain quinolones, including gemifloxacin, may cause dose-related prolongation of the QT interval in some patients. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Although the risk of a serious interaction is probably low, caution is recommended if gemifloxacin is used in combination with other drugs that can prolong the QT interval. Since the magnitude of QTc prolongation may increase with increasing plasma concentrations of gemifloxacin, the recommended dosage should not be exceeded, especially in patients with renal or hepatic impairment.",
+  "References": "[1] Iannini PB, Doddamani S, Byazrova E, Curciumaru I, Kramer H \"Risk of torsades de pointes with non-cardiac drugs.\" BMJ 322 (2001): 46-7 | [2] Ball P \"Quinolone-induced QT interval prolongation: a not-so-unexpected class effect.\" J Antimicrob Chemother 45 (2000): 557-9 | [3] \"Product Information. Factive (gemifloxacin).\" GeneSoft Inc, San Francisco, CA. | [4] Owens RC \"Risk assessment for antimicrobial agent-induced QTc interval prolongation and torsades de pointes.\" Pharmacotherapy 21 (2001): 301-19 | [5] Kang J, Wang L, Chen XL, Triggle DJ, Rampe D \"Interactions of a series of fluoroquinolone antibacterial drugs with the human cardiac K+ channel HERG.\" Mol Pharmacol 59 (2001): 122-6"
+}

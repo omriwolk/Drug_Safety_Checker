@@ -1,0 +1,12 @@
+{
+  "name": "Isoniazid<->Brentuximab vedotin",
+  "Drug_A": "Isoniazid",
+  "Drug_B": "Brentuximab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "301039",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Brentuximab vedotin can cause peripheral neuropathy, and concurrent use of other agents that are also associated with this adverse effect can potentiate the risk.",
+  "Management": "The potential for increased risk and/or severity of peripheral neuropathy and hepatotoxicity should be considered when brentuximab vedotin is used with other drugs that are also associated with these adverse effects. Patients should be closely monitored for symptoms of neuropathy such as burning, tingling, pain, numbness, or weakness. Liver enzymes and bilirubin should be measured before and during treatment, especially in patients with underlying hepatic disease or marked baseline transaminase elevations. Patients experiencing new, worsening, or recurrent neuropathy or hepatotoxicity may require a delay, change in dosage, or discontinuation of brentuximab vedotin in accordance with the product labeling. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice.",
+  "References": "[1] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc (2011):"
+}

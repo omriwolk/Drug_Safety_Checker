@@ -1,0 +1,12 @@
+{
+  "name": "Famotidine<->Lapatinib",
+  "Drug_A": "Famotidine",
+  "Drug_B": "Lapatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "6643",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Nonclinical data indicate that the solubility of lapatinib is pH-dependent. Therefore, long-term suppression of gastric acid secretion by H2-receptor antagonists or proton pump inhibitors may reduce lapatinib systemic exposure.",
+  "Management": "Caution may be advisable if lapatinib is used in combination with H2-receptor antagonists or proton pump inhibitors. Patients should be monitored for potentially reduced therapeutic response to lapatinib.",
+  "References": "[1] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Saw palmetto<->Ferrous gluconate",
+  "Drug_A": "Saw palmetto",
+  "Drug_B": "Ferrous gluconate",
+  "Level": "Minor",
+  "Interaction_ID": "190810",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The tannic acid present in some herbs like St. John's wort and saw palmetto may inhibit the absorption of iron. The administration of these herbs and iron-containing supplements should be separated by several hours.",
+  "Management": "-",
+  "References": "[1] Miller LG \"Herbal medicinals: selected clinical considerations focusing on known or potential drug-herb interactions.\" Arch Intern Med 158 (1998): 2200-11 | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

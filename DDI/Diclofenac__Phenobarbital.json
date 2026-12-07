@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Phenobarbital",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "54097",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Phenobarbital toxicity has been reported in a patient following initiation of diclofenac. The mechanism and clinical significance of this possible interaction is unknown. If these two drugs must be coadministered, the patient should be observed closely for phenobarbital toxicity such as slowness, ataxia, nystagmus, reduced reflexes and coma. Phenobarbital serum concentrations may need to be more closely monitored.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Arthrotec (diclofenac-misoprostol).\" Searle, Skokie, IL."
+}

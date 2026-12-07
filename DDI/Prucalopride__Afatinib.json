@@ -1,0 +1,12 @@
+{
+  "name": "Prucalopride<->Afatinib",
+  "Drug_A": "Prucalopride",
+  "Drug_B": "Afatinib",
+  "Level": "Minor",
+  "Interaction_ID": "10604",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of prucalopride, which is thought to be a weak substrate of the efflux transporter.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] \"Product Information. Resotran (prucalopride).\" Janssen Pharmaceuticals, Titusville, NJ. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [6] \"Product Information. Resotran (prucalopride).\" Janssen Pharmaceuticals, Titusville, NJ. | [7] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

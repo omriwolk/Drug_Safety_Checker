@@ -1,0 +1,12 @@
+{
+  "name": "Rivaroxaban<->Turmeric",
+  "Drug_A": "Rivaroxaban",
+  "Drug_B": "Turmeric",
+  "Level": "Minor",
+  "Interaction_ID": "162162",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretically, turmeric may potentiate the effects of anticoagulants, platelet inhibitors, and thrombolytic agents, possibly increasing the risk of bleeding. In vitro data suggest that turmeric may inhibit platelet-activating factor and platelet aggregation. Patients should consult a healthcare provider before taking any herbal or alternative medicine. In patients who have used turmeric extensively prior to receiving anticoagulation, antiplatelet, or thrombolytic therapy, the potential for an interaction should be considered. Clinical and laboratory observation for hematologic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "Management": "-",
+  "References": "[1] Abebe W \"Herbal medication: potential for adverse interactions with analgesic drugs.\" J Clin Pharm Ther 27 (2002): 391-401 | [2] Yang X, Thomas DP, Zhang X, et al \"Curcumin inhibits platelet-derived growth factor-stimulated vascular smooth muscle cell function and injury-induced neointima formation.\" Arterioscler Thromb Vasc Biol 26 (2006): 85-90 | [3] Heck AM, DeWitt BA, Lukes AL \"Potential interactions between alternative therapies and warfarin.\" Am J Health Syst Pharm 57 (2000): 1221-7; quiz 1228-30"
+}

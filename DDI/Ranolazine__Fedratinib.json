@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Fedratinib",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Fedratinib",
+  "Level": "Major",
+  "Interaction_ID": "159694",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ranolazine, which is primarily metabolized by the isoenzyme. Because ranolazine prolongs QT interval in a dose-dependent manner, high plasma levels of ranolazine may increase the risk of ventricular arrhythmias such as ventricular tachycardia, ventricular fibrillation, and torsade de pointes.",
+  "Management": "The dosage of ranolazine should not exceed 500 mg twice a day when coadministered with moderate inhibitors of CYP450 3A4, including but not limited to diltiazem, verapamil, aprepitant, erythromycin, fluconazole, and grapefruit juice. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [2] European Medicines Agency \"CHMP Assessment Report for Latixa. International nonproprietary name: ranolazine. Procedure No. EMEA/H/C/805. Available from: URL: http://www.emea.europa.eu/humandocs/PDFs/EPAR/latixa/H-805-en6.pdf.\" ([cited 2008]): | [3] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [4] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vancomycin<->Dobutamine",
+  "Drug_A": "Vancomycin",
+  "Drug_B": "Dobutamine",
+  "Level": "Moderate",
+  "Interaction_ID": "114879",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of parenteral vancomycin with dopamine or dobutamine may reduce the serum levels of vancomycin. Increased cardiac output and renal blood blow by the sympathomimetics enhances the renal clearance of vancomycin.",
+  "Management": "Therapeutic drug monitoring of vancomycin serum levels is advisable during coadministration.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

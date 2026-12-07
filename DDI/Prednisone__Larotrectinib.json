@@ -1,0 +1,12 @@
+{
+  "name": "Prednisone<->Larotrectinib",
+  "Drug_A": "Prednisone",
+  "Drug_B": "Larotrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127762",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with larotrectinib may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme.",
+  "Management": "Caution is advised when larotrectinib is used concomitantly with drugs that are substrates of CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever larotrectinib is added to or withdrawn from therapy. Patients should be monitored for the development of adverse effects. Some authorities recommend avoiding concomitant use of larotrectinib and sensitive CYP450 3A4 substrates or substrates with narrow therapeutic ranges. These drugs include, but are not limited to: alfentanil, cisapride, colchicine, cyclosporine, fentanyl, ivacaftor, lovastatin, simvastatin, oral midazolam, triazolam, pimozide, quinidine, sildenafil, ergot derivatives, macrolide immunosuppressants, and vinca alkaloids.",
+  "References": "[1] \"Product Information. Vitrakvi (larotrectinib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Vitrakvi (larotrectinib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

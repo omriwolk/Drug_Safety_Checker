@@ -1,0 +1,12 @@
+{
+  "name": "Pseudoephedrine<->Ammonium chloride",
+  "Drug_A": "Pseudoephedrine",
+  "Drug_B": "Ammonium chloride",
+  "Level": "Minor",
+  "Interaction_ID": "7540",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Acidic urine increases the elimination of ephedrine and pseudoephedrine and decreases the elimination half-life. The clinical significance is unknown. The therapeutic effects of these agents may be decreased.",
+  "Management": "-",
+  "References": "[1] Wilkinson GR, Beckett AH \"Absorption metabolism and excretion of the ephedrines in man. I. The influence of urinary pH and urine volume output.\" J Pharmacol Exp Ther 162 (1968): 139-47 | [2] Kuntzman RG, Tsai I, Brand L, Mark LC \"The influence of urinary pH on the plasma half-life of pseudoephedrine in man and dog and a sensitive assay for its determination in human plasma.\" Clin Pharmacol Ther 12 (1971): 62-7 | [3] Brater DC, Kaojarern S, Benet LZ, et al \"Renal excretion of pseudoephedrine.\" Clin Pharmacol Ther 28 (1980): 690-4"
+}

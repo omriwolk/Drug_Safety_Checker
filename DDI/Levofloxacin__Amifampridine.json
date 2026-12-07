@@ -1,0 +1,12 @@
+{
+  "name": "Levofloxacin<->Amifampridine",
+  "Drug_A": "Levofloxacin",
+  "Drug_B": "Amifampridine",
+  "Level": "Moderate",
+  "Interaction_ID": "20568",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of amifampridine is associated with a dose-related risk of seizures, and the risk may be further increased when coadministered with other drugs that can reduce the seizure threshold such as antidepressants, antimalarials, neuroleptics, phenothiazines, and quinolones.",
+  "Management": "Caution is advised if amifampridine is coadministered with any substance that can reduce the seizure threshold, particularly in the elderly and in patients with other risk factors for seizures (e.g., head trauma; brain tumor; severe hepatic cirrhosis; metabolic disorders; CNS infections; excessive use of alcohol or sedatives; addiction to opiates, cocaine, or stimulants; diabetes treated with oral hypoglycemic agents or insulin).",
+  "References": "[1] \"Product Information. Firdapse (amifampridine).\" Catalyst Pharmaceuticals, Inc., Coral Gables, FL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

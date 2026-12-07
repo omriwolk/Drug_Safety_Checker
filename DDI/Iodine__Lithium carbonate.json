@@ -1,0 +1,12 @@
+{
+  "name": "Iodine<->Lithium carbonate",
+  "Drug_A": "Iodine",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "131763",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Lithium has been reported to cause hypothyroidism in some patients, and this effect may be increased with concurrent use of oral iodine and iodide salts.",
+  "Management": "Patients receiving iodides should be monitored for symptoms of hypothyroidism such as dry skin, weight gain, cold intolerance, weakness, muscle cramps or stiffness, slow pulse, or constipation.",
+  "References": "[1] Luby ED, Schwartz D, Rosenbaum H \"Lithium-carbonate-induced myxedema.\" JAMA 218 (1971): 1298-9 | [2] Wiener JD \"Lithium carbonate-induced myxedema.\" JAMA 220 (1972): 587 | [3] Shopsin B, Shenkman L, Blum M, Hollander CS \"Iodine and lithium-induced hypothyroidism. Documentation of synergism.\" Am J Med 55 (1973): 695-9 | [4] Jorgensen JV, Brandrup F, Schroll M \"Possible synergism between iodine and lithium carbonate.\" JAMA 223 (1973): 192-3 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

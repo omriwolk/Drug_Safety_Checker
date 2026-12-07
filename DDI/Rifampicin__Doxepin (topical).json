@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Doxepin (topical)",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Minor",
+  "Interaction_ID": "91718",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Rifampin may decrease the serum concentration of tricyclic antidepressants and their therapeutic effects. The proposed mechanism is metabolic induction. The clinical significance is unknown. Dosage adjustments may be required if an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] Bebchuk JM, Stewart DE \"Drug interaction between rifampin and nortriptyline: a case report.\" Int J Psychiatry Med 21 (1991): 183-7"
+}

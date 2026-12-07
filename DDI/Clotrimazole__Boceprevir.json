@@ -1,0 +1,12 @@
+{
+  "name": "Clotrimazole<->Boceprevir",
+  "Drug_A": "Clotrimazole",
+  "Drug_B": "Boceprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "190133",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of an azole antifungal agent and hepatitis C virus (HCV) NS3/4A protease inhibitor (boceprevir, telaprevir) may result in increased plasma concentrations of both drugs. The mechanism may involve both competitive and noncompetitive inhibition of CYP450 3A4, since these drugs are all substrates as well as inhibitors of the isoenzyme. Clinically, high plasma levels of an azole antifungal agent may increase the risk of QT interval prolongation and torsade de pointes arrhythmia.",
+  "Management": "Caution is advised if azole antifungal agents are used in combination with HCV NS3/4A protease inhibitors. Dosage adjustments may be required. According to the product information for boceprevir and telaprevir, high dosages of ketoconazole and itraconazole (>200 mg/day) should be avoided.",
+  "References": "[1] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ. | [2] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

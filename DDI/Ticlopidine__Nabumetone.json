@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Nabumetone",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Nabumetone",
+  "Level": "Moderate",
+  "Interaction_ID": "125505",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Ticlopidine has been reported to potentiate the effect of nonsteroidal anti-inflammatory agents (NSAIDs) on platelet aggregation. The risk of bleeding may be increased, especially in patients with a history of gastrointestinal (GI) ulceration or bleeding.",
+  "Management": "Patients should be monitored for signs and symptoms of bleeding, especially GI bleeding, if NSAIDs and ticlopidine are coadministered. They should be advised to promptly report any signs of bleeding to their physician, including abdominal pain, vomiting blood, red or black stools, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, nosebleeds, bleeding of gums from brushing, red or brown urine, or other unusual bleeding or bruising. Patients should also be counseled to avoid any other over-the-counter NSAID products.",
+  "References": "[1] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

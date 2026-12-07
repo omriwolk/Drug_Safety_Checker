@@ -1,0 +1,12 @@
+{
+  "name": "Chlorpromazine<->Piperazine",
+  "Drug_A": "Chlorpromazine",
+  "Drug_B": "Piperazine",
+  "Level": "Moderate",
+  "Interaction_ID": "190061",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "A case report has suggested that piperazine may provoke seizures in patients being treated with chlorpromazine. The mechanism is unknown. Controlled clinical studies are needed to definitively document this interaction.",
+  "Management": "The patient should be closely observed for seizure activity and if a seizure occurs, this interaction may be suspected.",
+  "References": "[1] Boulos BM, Davis LE \"Hazard of simultaneous administration of phenothiazine and piperazine.\" N Engl J Med 280 (1969): 1245-6"
+}

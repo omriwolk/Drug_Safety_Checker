@@ -1,0 +1,12 @@
+{
+  "name": "Albendazole<->Primidone",
+  "Drug_A": "Albendazole",
+  "Drug_B": "Primidone",
+  "Level": "Moderate",
+  "Interaction_ID": "11748",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with anticonvulsant drugs such as carbamazepine, phenytoin, phenobarbital, and primidone may decrease the plasma concentrations and half-life of the active metabolite of albendazole, albendazole sulfoxide. The mechanism is unknown, but induction of hepatic metabolism by these anticonvulsant drugs has been proposed.",
+  "Management": "Caution and monitoring for altered clinical efficacy are recommended if albendazole is used concomitantly with anticonvulsant drugs such as carbamazepine, phenytoin, phenobarbital, or primidone in patients treated for systemic helminthic infections. Dose adjustments or alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Corti N, Heck A, Rentsch K, et al. \"Effect of ritonavir on the pharmacokinetics of the benzimidazoles albendazole and mebendazole: an interaction study in healthy volunteers.\" Eur J Clin Pharmacol 65 (2009): 999-1006 | [3] Lanchote VL, Garcia FS, Dreossi SA, Takayanagui OM \"Pharmacokinetic interaction between albendazole sulfoxide enantiomers and antiepileptic drugs in patients with neurocysticercosis.\" Ther Drug Monit 24 (2002): 338-45 | [4] Pawluk SA, Roels CA, Wilby KJ, Ensom MHH \"A review of pharmacokinetic drug–drug interactions with the anthelmintic medications albendazole and mebendazole.\" Clin Pharmacokinet 54 (2015): 371-83 | [5] Romo ML, Carpio A, Kelvin EA \"Routine drug and food interactions during antihelminthic treatment of neurocysticercosis: a reason for the variable efficacy of albendazole and praziquantel?\" J Clin Pharmacol 54 (2014): 361-7 | [6] \"Product Information. Albenza (albendazole).\" SmithKline Beecham, Philadelphia, PA. | [7] Nagy J, Schipper HG, Koopmans RP, Butter JJ, van Boxtel CJ, Kager PA \"Effect of grapefruit juice or cimetidine coadministration on albendazole bioavailability.\" Am J Trop Med Hyg 66 (2002): 260-3 | [8] Awadzi K, Hero M, Opoku NO, Buttner DW, Coventry PA, Prime MA, Orme ML, Edwards G \"The chemotherapy of onchocerciasis XVII. A clinical evaluation of albendazole in patients with onchocerciasis; effects of food and pretreatment with ivermectin on drug response and pharmacokinetics.\" Trop Med Parasitol 45 (1994): 203-8"
+}

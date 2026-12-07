@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Indinavir",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Indinavir",
+  "Level": "Minor",
+  "Interaction_ID": "32594",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with high dosages of vitamin C (1 g/day or more) may decrease the plasma concentrations of indinavir. The exact mechanism of interaction is unknown, although preliminary data suggest that vitamin C may induce CYP450 3A4, the isoenzyme responsible for the metabolic clearance of indinavir.",
+  "Management": "-",
+  "References": "[1] Slain D, Amsden JR, Khakoo RA, Fisher MA, Lalka D, Hobbs GR \"Effect of high-dose vitamin C on the steady-state pharmacokinetics of the protease inhibitor indinavir in healthy volunteers. Available from: URL: http://www.icaac.org/ICAAC.asp.\" ([2003 Sep 14-7]): | [2] \"Anti-HIV agents. High-dose vitamin C may affect indinavir users.\" TreatmentUpdate 15 (2003): 5-6 | [3] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [4] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [5] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8"
+}

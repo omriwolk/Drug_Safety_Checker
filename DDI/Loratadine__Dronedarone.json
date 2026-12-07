@@ -1,0 +1,12 @@
+{
+  "name": "Loratadine<->Dronedarone",
+  "Drug_A": "Loratadine",
+  "Drug_B": "Dronedarone",
+  "Level": "Moderate",
+  "Interaction_ID": "11626",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with dronedarone may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme, CYP450 3A4 isoenzyme, and/or P-glycoprotein (P-gp) efflux transporter.",
+  "Management": "Caution is advised when dronedarone is used concomitantly with drugs that are substrates of CYP450 2D6, CYP450 3A4 and/or P-gp, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever dronedarone is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Multaq (dronedarone).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Multaq (dronedarone).\" sanofi-aventis , Bridgewater, NJ. | [3] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [4] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Nafcillin",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Nafcillin",
+  "Level": "Minor",
+  "Interaction_ID": "3420",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 1A2 and/or 3A4 may decrease the plasma concentrations of lidocaine, which is primarily metabolized by these isoenzymes.",
+  "Management": "-",
+  "References": "[1] Heinonen J, Takki S, Jarho L \"Plasma lidocaine levels in patients treated with potential inducers of microsomal enzymes.\" Acta Anaesthesiol Scand 14 (1970): 89-95 | [2] Reichel C, Skodra T, Nacke A, Spengler U, Sauerbruch T \"The lignocaine metabolite (MEGX) liver function test and P-450 induction in humans.\" Br J Clin Pharmacol 46 (1998): 535-9 | [3] Perucca E, Richens A \"Reduction of oral bioavailability of lignocaine by induction of first pass metabolism in epileptic patients.\" Br J Clin Pharmacol 8 (1979): 21-31 | [4] Perucca E, Ruprah M, Richens A, Park BK, Betteridge DJ, Hedges AM \"Effect of low-dose phenobarbitone on five indirect indices of hepatic microsomal enzyme induction and plasma lipoproteins in normal subjects.\" Br J Clin Pharmacol 12 (1981): 592-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Liotrix",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Liotrix",
+  "Level": "Moderate",
+  "Interaction_ID": "100674",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Sorafenib impairs exogenous thyroid suppression in differentiated thyroid carcinoma (DTC).",
+  "Management": "TSH levels should be monitored monthly during sorafenib treatment for differentiated thyroid carcinoma, and the dosage of thyroid replacement medication adjusted as necessary.",
+  "References": "[1] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [4] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [5] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

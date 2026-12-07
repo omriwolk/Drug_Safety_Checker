@@ -1,0 +1,12 @@
+{
+  "name": "Desogestrel<->Lapatinib",
+  "Drug_A": "Desogestrel",
+  "Drug_B": "Lapatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "293018",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lapatinib may increase the plasma concentrations of drugs that are substrates of the CYP450 2C8 isoenzyme, CYP450 3A4 isoenzyme, and/or P-glycoprotein (P-gp) efflux transporter. The mechanism is decreased clearance via these routes due to inhibition by lapatinib.",
+  "Management": "Caution is advised if lapatinib must be used concurrently with medications that are substrates of the CYP450 2C8 isoenzyme, CYP450 3A4 isoenzyme, and/or P-gp efflux transporter, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever lapatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals (2007):"
+}

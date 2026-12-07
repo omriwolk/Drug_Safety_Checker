@@ -1,0 +1,12 @@
+{
+  "name": "Ivacaftor<->Somapacitan",
+  "Drug_A": "Ivacaftor",
+  "Drug_B": "Somapacitan",
+  "Level": "Moderate",
+  "Interaction_ID": "299300",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of ivacaftor, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of ivacaftor-containing medications should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals (2012): | [2] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals (2015): | [3] \"Product Information. Symdeko (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals (2022): | [4] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals (2019):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Eravacycline",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Eravacycline",
+  "Level": "Major",
+  "Interaction_ID": "178074",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of eravacycline, which undergoes oxidation by CYP450 3A4 and flavin monoxygenase (FMO).",
+  "Management": "Eravacycline dosage should be increased to 1.5 mg/kg every 12 hours when used with potent CYP450 3A4 inducers. No dosage adjustment is warranted when eravacycline is used with a weak or moderate inducer.",
+  "References": "[1] \"Product Information. Xerava (eravacycline).\" Tetraphase Pharmaceuticals, Inc, Watertown, MA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

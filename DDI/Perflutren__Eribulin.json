@@ -1,0 +1,12 @@
+{
+  "name": "Perflutren<->Eribulin",
+  "Drug_A": "Perflutren",
+  "Drug_B": "Eribulin",
+  "Level": "Moderate",
+  "Interaction_ID": "152784",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Perflutren lipid microsphere suspension (Definity) has been reported to cause prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is recommended if perflutren lipid microsphere suspension is used in combination with other drugs that can prolong the QT interval. Please refer to the prescribing information for these drugs for more information. No data are available regarding the effect of perflutren protein-type A microsphere suspension (Optison) on the QT interval of the electrocardiogram.",
+  "References": "[1] \"Product Information. Definity (perflutren).\" Lantheus Medical Imaging Inc, North Billerica, MA. | [2] \"Product Information. Optison (perflutren).\" Mallinckrodt Medical Inc, St. Louis, MO. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

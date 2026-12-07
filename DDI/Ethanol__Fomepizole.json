@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Fomepizole",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Fomepizole",
+  "Level": "Major",
+  "Interaction_ID": "12582",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "The manufacturer reports that oral doses of fomepizole (10 to 20 mg/kg) will significantly reduce the rate of elimination of moderate doses of ethanol by approximately 40% when given to healthy volunteers. The mechanism is via alcohol dehydrogenase inhibition. By a similar mechanism, ethanol will decrease the rate of elimination of fomepizole.",
+  "Management": "In general, ethanol and fomepizole should not be coadministered in the treatment of ethylene glycol poisoning.",
+  "References": "[1] \"Product Information. Antizol (fomepizole).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bumetanide<->Salicylic acid (sodium)",
+  "Drug_A": "Bumetanide",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Minor",
+  "Interaction_ID": "50822",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Salicylates in anti-inflammatory dosages may blunt the diuretic and natriuretic response to loop diuretics.",
+  "Management": "-",
+  "References": "[1] Tobert MB, Ostaszewski T, Reger B, Meisinger MA, Cook TJ \"Diflunisal-furosemide interaction.\" Clin Pharmacol Ther 27 (1980): 289-90 | [2] Valette H, Apoil E \"Interaction between salicylate and two loop diuretics.\" Br J Clin Pharmacol 8 (1979): 592-4 | [3] Bartoli E, Arras S, Faedda R, Soggia G, Satta A, Olmeo NA \"Blunting of furosemide diuresis by aspirin in man.\" J Clin Pharmacol 20 (1980): 452-8 | [4] Wilson TW, McCauley FA, Wells HD \"Effects of low-dose aspirin on responsses to furosemide.\" J Clin Pharmacol 26 (1986): 100-5 | [5] Kaufman J, Hamburger R, Matheson J, Flamenbaum W \"Bumetanide-induced diuresis and natriuresis: effect of prostaglandin synthetase inhibition.\" J Clin Pharmacol 21 (1981): 663-7 | [6] Planas R, Arroyo V, Rimola A, Perez-Ayuso RM, Rodes J \"Acetylsalicylic acid suppresses the renal hemodynamic effect and reduces the diuretic action of furosemide in cirrhosis with ascites.\" Gastroenterology 84 (1983): 247-52 | [7] Salerno F, Lorenzano E, Maggi A, Badalamenti S, Minuz P, Degan M, Chinea B, Scotti A \"Effects of imidazole-salicylate on renal function and the diuretic action of furosemide in cirrhotic patients with ascites.\" J Hepatol 19 (1993): 279-84"
+}

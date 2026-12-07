@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Carvedilol",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Carvedilol",
+  "Level": "Minor",
+  "Interaction_ID": "59648",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "In vitro and animal studies have suggested that chloroquine may increase serum levels of some oral beta-blockers. The possible mechanism is inhibition of CYP450 2D6 hepatic metabolism. It is recommended that the patient be monitored for beta-blocker toxicity during coadministration and for beta-blocker efficacy when chloroquine is discontinued. Renally excreted beta-blockers such as atenolol, carteolol, nadolol, or sotalol are not expected to interact.",
+  "Management": "-",
+  "References": "[1] Somer M, Kallio J, Pesonen U, Pyykko K, Huupponen R, Scheinin M \"Influence of hydroxychloroquine on the bioavailability of oral metoprolol.\" Br J Clin Pharmacol 49 (2000): 549-54 | [2] \"Product Information. Corgard (nadolol).\" Bristol-Myers Squibb, Princeton, NJ. | [3] \"Product Information. Tenormin (atenolol).\" ICN Pharmaceuticals Inc, Cost Mesa, CA. | [4] Seffart G ed. \"Drug Dosage in Renal Insufficiency.\" Dordrecht, South Holland, : Kluwer Academic Publishers (1991): | [5] \"Product Information. Betapace (sotalol).\" Berlex, Richmond, CA. | [6] Lancaster DL, Adio RA, Tai KK, Simooya OO, Broadhead GD, Tucker GT, Lennard MS \"Inhibition of metoprolol metabolism by chloroquine and other antimalarial drugs.\" J Pharm Pharmacol 42 (1990): 267-71 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

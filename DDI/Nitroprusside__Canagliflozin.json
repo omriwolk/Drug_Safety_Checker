@@ -1,0 +1,12 @@
+{
+  "name": "Nitroprusside<->Canagliflozin",
+  "Drug_A": "Nitroprusside",
+  "Drug_B": "Canagliflozin",
+  "Level": "Moderate",
+  "Interaction_ID": "296158",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sodium-glucose co-transporter 2 (SGLT-2) inhibitors may potentiate the hypotensive effects of diuretics and other antihypertensive agents or vasodilators. Inhibition of glucose and sodium co-transport produces mild diuresis and transient natriuresis, resulting in intravascular volume contraction.",
+  "Management": "Caution is advised if SGLT-2 inhibitors are coadministered with diuretics and other hypotensive agents, particularly in the elderly and patients with impaired renal function. Prior to initiating SGLT-2 inhibitors, volume status should be assessed and corrected, if necessary. Clinical and laboratory monitoring are recommended during therapy, including electrolytes, fluid status, renal function, and blood pressure. If volume depletion occurs, treatment with SGLT-2 inhibitors should be interrupted until the condition is corrected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Invokana (canagliflozin).\" Janssen Pharmaceuticals (2013): | [4] \"Product Information. Farxiga (dapagliflozin).\" Bristol-Myers Squibb (2014): | [5] \"Product Information. Jardiance (empagliflozin).\" Boehringer Ingelheim (2014): | [6] \"Product Information. Brenzavvy (bexagliflozin).\" TheracosBio, LLC (2023):"
+}

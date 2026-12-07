@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Diethylstilbestrol",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Diethylstilbestrol",
+  "Level": "Minor",
+  "Interaction_ID": "188399",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with indinavir may increase the plasma concentrations of estrogens and progestins. The proposed mechanism is indinavir inhibition of CYP450 3A4, the isoenzyme involved in the metabolism of estrogens, some (if not all) progestins, and other steroids. The clinical significance of these alterations is unknown but should be considered when selecting oral contraceptive and hormone replacement doses.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [2] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [3] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [4] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8 | [5] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [6] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

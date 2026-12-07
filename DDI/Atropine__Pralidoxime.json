@@ -1,0 +1,12 @@
+{
+  "name": "Atropine<->Pralidoxime",
+  "Drug_A": "Atropine",
+  "Drug_B": "Pralidoxime",
+  "Level": "Minor",
+  "Interaction_ID": "36141",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Pralidoxime and other drugs within the family of compounds called oximes, such as obidoxime, may potentiate the pharmacologic effects of atropine. Signs of atropinization such as flushing, mydriasis, tachycardia, and dry mouth and nose may occur earlier than expected during coadministration with pralidoxime relative to administration of atropine alone, particularly if the total dose of atropine has been large and the administration of pralidoxime was delayed. Clinicians should be aware of the potential interaction and monitor patients as appropriate. Pralidoxime may be used in conjunction with atropine in the treatment of organophosphate insecticide poisoning and nerve agent poisoning in terrorism or chemical warfare.",
+  "Management": "-",
+  "References": "[1] \"Product Information. DuoDote (atropine-pralidoxime).\" Meridian Medical Technologies Inc, Columbia, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Trimethobenzamide<->Metyrosine",
+  "Drug_A": "Trimethobenzamide",
+  "Drug_B": "Metyrosine",
+  "Level": "Moderate",
+  "Interaction_ID": "139812",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of metyrosine in combination with haloperidol, phenothiazines, or other dopamine antagonists may increase the risk of extrapyramidal disorders. Extrapyramidal effects have been reported during metyrosine therapy. The mechanism is inhibition of catecholamine synthesis by metyrosine. In addition, sedative effects of both drugs may be increased.",
+  "Management": "When concurrent use is required, patients should be monitored for extrapyramidal symptoms and instructed to notify their physician if they experience symptoms such as bradykinesia, hypertonia, rigidity, restlessness, and dysphagia. Patients should also avoid driving or operating hazardous machinery until they know how the medications affect them.",
+  "References": "[1] \"Product Information. Demser (metyrosine).\" Merck & Co, Inc, West Point, PA. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

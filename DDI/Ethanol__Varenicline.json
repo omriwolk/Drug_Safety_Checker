@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Varenicline",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Varenicline",
+  "Level": "Moderate",
+  "Interaction_ID": "12854",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Varenicline may enhance the effects of alcohol as well as alter the way an individual reacts to alcohol.",
+  "Management": "Patients should be advised to limit their consumption of alcohol until they know whether varenicline affects their tolerance for alcohol, and to exercise caution driving or operating machinery until they know how quitting smoking and/or varenicline may affect them. Patients should immediately stop taking varenicline and contact their physician if they develop agitation, hostility, aggressive behavior, depressed mood, or changes in behavior or thinking that are not typical for them, or if they develop suicidal ideation or behavior.",
+  "References": "[1] \"Product Information. Chantix (varenicline).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] FDA. U.S. Food and Drug Administration \"Drug Safety Communications: FDA updates label for stop smoking drug Chantix (varenicline) to include potential alcohol interaction, rare risk of seizures, and studies of side effects on mood, behavior, and thinking. Safety announcement. Available from: UR\" ([2015 Mar 9]): | [3] FDA. U.S. Food and Drug Administration \"Drug Safety Communications: FDA updates label for stop smoking drug Chantix (varenicline) to include potential alcohol interaction, rare risk of seizures, and studies of side effects on mood, behavior, and thinking. Safety announcement. Available from: UR\" ([2015 Mar 9]): | [4] \"Product Information. Chantix (varenicline).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

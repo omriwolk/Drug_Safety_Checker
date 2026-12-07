@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Tipranavir",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Tipranavir",
+  "Level": "Major",
+  "Interaction_ID": "89106",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Tipranavir capsules contain alcohol, which can produce severe reactions when coadministered with disulfiram. The mechanism is inhibition of aldehyde dehydrogenase (ALDH) by disulfiram. Following ingestion of alcohol, inhibition of ALDH results in increased concentration of acetaldehyde, the accumulation of which produces an unpleasant physiologic response referred to as the 'disulfiram reaction'. Symptoms include flushing, throbbing in head and neck, throbbing headache, respiratory difficulty, nausea, vomiting, sweating, thirst, chest pain, palpitation, dyspnea, hyperventilation, tachycardia, hypotension, syncope, weakness, vertigo, blurred vision, and confusion. Severe reactions may result in respiratory depression, cardiovascular collapse, arrhythmias, myocardial infarction, acute congestive heart failure, unconsciousness, convulsions, and death.",
+  "Management": "Concomitant use of tipranavir capsules and disulfiram should be avoided.",
+  "References": "[1] Jones RO \"Death following the ingestion of alcohol in an antabuse treated patient.\" Can Med Assoc J 60 (1949): 609-12 | [2] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [3] \"Product Information. Antabuse (disulfiram).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [4] Stoll D, King LE \"Disulfiram-alcohol skin reaction to beer-containing shampoo.\" JAMA 244 (1980): 2045 | [5] van Ieperen L \"Sudden death during disulfiram-ethanol reaction.\" S Afr Med J 66 (1984): 165 | [6] Elenbaas RM \"Drug therapy reviews: management of the disulfiram-alcohol reaction.\" Am J Hosp Pharm 34 (1977): 827-31 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [10] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

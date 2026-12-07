@@ -1,0 +1,12 @@
+{
+  "name": "Brigatinib<->Goldenseal",
+  "Drug_A": "Brigatinib",
+  "Drug_B": "Goldenseal",
+  "Level": "Moderate",
+  "Interaction_ID": "48115",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of brigatinib, which is partially metabolized by the isoenzyme.",
+  "Management": "If coadministration with CYP450 3A4 inhibitors is needed, patients should be closely monitored for increased adverse reactions such as nausea, vomiting, diarrhea, hypertension, bradycardia, hyperglycemia, visual disturbances, lymphopenia, anemia, and elevations in pancreatic enzymes and creatine phosphokinase.",
+  "References": "[1] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [5] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

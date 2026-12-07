@@ -1,0 +1,12 @@
+{
+  "name": "Azithromycin<->Glasdegib",
+  "Drug_A": "Azithromycin",
+  "Drug_B": "Glasdegib",
+  "Level": "Moderate",
+  "Interaction_ID": "37791",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Glasdegib may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of glasdegib with other drugs that can prolong the QT interval should generally be avoided. Caution and clinical monitoring are recommended if concomitant use is required. Patients should have electrocardiograms (ECGs) performed prior to initiation of treatment with glasdegib, approximately one week after initiation, and then once monthly for the next two months, although patients with risk factors may require more frequent and ongoing ECG monitoring.",
+  "References": "[1] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

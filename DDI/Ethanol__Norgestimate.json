@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Norgestimate",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Norgestimate",
+  "Level": "Minor",
+  "Interaction_ID": "292740",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The central nervous system effects and blood levels of ethanol may be increased in patients taking oral contraceptives, although data are lacking and reports are contradictory. The mechanism may be due to enzyme inhibition.",
+  "Management": "Consider counseling women about this interaction which is unpredictable.",
+  "References": "[1] Hobbes J, Boutagy J, Shenfield GM \"Interactions between ethanol and oral contraceptive steroids.\" Clin Pharmacol Ther 38 (1985): 371-80"
+}

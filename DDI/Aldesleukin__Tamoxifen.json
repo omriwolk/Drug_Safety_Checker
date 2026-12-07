@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Tamoxifen",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Tamoxifen",
+  "Level": "Moderate",
+  "Interaction_ID": "13245",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The use of sequential high-dose aldesleukin with tamoxifen has been associated with hypersensitivity reactions requiring medical intervention. Symptoms occurred within a few hours after chemotherapy administration and included erythema, pruritus, and hypotension.",
+  "Management": "Caution and monitoring for signs and symptoms of hypersensitivity reactions is advisable.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

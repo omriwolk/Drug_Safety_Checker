@@ -1,0 +1,12 @@
+{
+  "name": "Diltiazem<->Copanlisib",
+  "Drug_A": "Diltiazem",
+  "Drug_B": "Copanlisib",
+  "Level": "Moderate",
+  "Interaction_ID": "57725",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and P-glycoprotein (P-gp) may increase the plasma concentrations of copanlisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Caution is advised when copanlisib is used with CYP450 3A4 inhibitors. Patients should be monitored for potentially increased adverse effects such as nausea, vomiting, diarrhea, stomatitis, hyperglycemia, hypertension, noninfectious pneumonitis, cutaneous reactions (e.g., exfoliative dermatitis, maculopapular rash), anemia, neutropenia, thrombocytopenia, and infections. Dosage adjustments for copanlisib may be necessary and should be done in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

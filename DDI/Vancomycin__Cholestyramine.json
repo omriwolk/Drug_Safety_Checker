@@ -1,0 +1,12 @@
+{
+  "name": "Vancomycin<->Cholestyramine",
+  "Drug_A": "Vancomycin",
+  "Drug_B": "Cholestyramine",
+  "Level": "Moderate",
+  "Interaction_ID": "64828",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: The concomitant use of oral vancomycin and cholestyramine may antagonize the effects of vancomycin. Cholestyramine binds to vancomycin in the gut.",
+  "Management": "It is recommended to administer doses of oral vancomycin 1 hour before, or 4 to 6 hours after cholestyramine.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Suvorexant<->Lorlatinib",
+  "Drug_A": "Suvorexant",
+  "Drug_B": "Lorlatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "132916",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of suvorexant, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished therapeutic effects of suvorexant should be considered when prescribed with inducers of CYP450 3A4. Pharmacologic effects of suvorexant should be monitored more closely whenever an inducer is added to or withdrawn from therapy, and the suvorexant dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Belsomra (suvorexant).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] \"Product Information. Belsomra (suvorexant).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

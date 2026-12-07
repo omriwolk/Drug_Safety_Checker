@@ -1,0 +1,12 @@
+{
+  "name": "Docetaxel<->Gilteritinib",
+  "Drug_A": "Docetaxel",
+  "Drug_B": "Gilteritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "185453",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with gilteritinib may increase the plasma concentrations and the risk of adverse effects of orally administered drugs that are substrates of the intestinal P-glycoprotein (P-gp), breast cancer resistance protein (BCRP), and/or organic cation transporter 1 (OCT1) transporters, such as dabigatran, digoxin, rosuvastatin, methotrexate, and metformin.",
+  "Management": "Until more information is available, caution is advised if gilteritinib is used concomitantly with drugs that are substrates of the intestinal P-gp, BCRP, and/or OCT1 transport proteins, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever gilteritinib is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Xospata (gilteritinib).\" Astellas Pharma US, Inc, Deerfield, IL. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

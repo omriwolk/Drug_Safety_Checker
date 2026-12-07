@@ -1,0 +1,12 @@
+{
+  "name": "Praziquantel<->Etravirine",
+  "Drug_A": "Praziquantel",
+  "Drug_B": "Etravirine",
+  "Level": "Moderate",
+  "Interaction_ID": "156551",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of praziquantel, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of praziquantel with CYP450 3A4 inducers should generally be avoided, since therapeutically effective blood levels of praziquantel may not be achieved. Alternative agents for schistosomiasis should be considered whenever possible in patients receiving treatment with a CYP450 3A4 inducer. Otherwise, clinical response to praziquantel should be closely monitored.",
+  "References": "[1] Ridtitid W, Wongnawa M, Mahatthanatrakul W, Punyo J, Sunbhanich M \"Rifampin markedly decreases plasma concentrations of praziquantel in healthy volunteers.\" Clin Pharmacol Ther 72 (2002): 505-13 | [2] Bittencourt PR, Gracia CM, Martins R, et al \"Phenytoin and carbamazepine decrease oral bioavailability of praziquantel.\" Neurology 42 (1992): 492-6 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Biltricide (praziquantel).\" Bayer, West Haven, CT. | [5] Castro N, Medina R, Sotelo J, Jung H \"Bioavailability of praziquantel increases with concomitant administration of food.\" Antimicrob Agents Chemother 44 (2000): 2903-4 | [6] Castro N, Jung H, Medina R, Gonzalez-Esquivel D, Lopez M, Sotelo J \"Interaction between grapefruit juice and praziquantel in humans.\" Antimicrob Agents Chemother 46 (2002): 1614-6"
+}

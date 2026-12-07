@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Zanubrutinib",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Zanubrutinib",
+  "Level": "Major",
+  "Interaction_ID": "176948",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of zanubrutinib, which is primarily metabolized by the isoenzyme. Increased zanubrutinib exposure may potentiate the risk of toxicities such as hemorrhage, infection, cytopenias, malignancies, and atrial fibrillation or flutter.",
+  "Management": "The manufacturer recommends reducing the dosage of zanubrutinib to 80 mg twice daily when coadministered with moderate CYP450 3A4 inhibitors. Patients should be closely monitored for development of zanubrutinib-related toxicities, and further dosage adjustments made or treatment withheld as needed in accordance with the product labeling. Following discontinuation of the CYP450 3A4 inhibitor, the previous dosage of zanubrutinib should be resumed.",
+  "References": "[1] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA. | [2] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA."
+}

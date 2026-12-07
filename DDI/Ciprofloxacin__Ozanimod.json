@@ -1,0 +1,12 @@
+{
+  "name": "Ciprofloxacin<->Ozanimod",
+  "Drug_A": "Ciprofloxacin",
+  "Drug_B": "Ozanimod",
+  "Level": "Major",
+  "Interaction_ID": "66212",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Due to the risk of bradycardia and atrioventricular (AV) block, the risk of QT prolongation and torsade de pointes arrhythmia may be increased during initiation of ozanimod treatment in patients receiving drugs that prolong the QT interval.",
+  "Management": "Ozanimod has not been studied in patients receiving drugs that can prolong the QT interval. Because bradycardia and AV block are recognized risk factors for QT prolongation and torsade de pointes arrhythmia, treatment with ozanimod should generally not be initiated in patients who are concurrently treated with QT prolonging drugs with known arrhythmogenic properties.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

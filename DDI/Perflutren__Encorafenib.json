@@ -1,0 +1,12 @@
+{
+  "name": "Perflutren<->Encorafenib",
+  "Drug_A": "Perflutren",
+  "Drug_B": "Encorafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "99031",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Perflutren lipid microsphere suspension (Definity) has been reported to cause prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Concomitant use of perflutren lipid microsphere suspension with other agents that can prolong the QT interval should be avoided in some cases. Please refer to the prescribing information for these drugs for more information. No data are available regarding the effect of perflutren protein-type A microsphere suspension (Optison) on the QT interval of the electrocardiogram.",
+  "References": "[1] \"Product Information. Definity (perflutren).\" Lantheus Medical Imaging Inc, North Billerica, MA. | [2] \"Product Information. Optison (perflutren).\" Mallinckrodt Medical Inc, St. Louis, MO. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

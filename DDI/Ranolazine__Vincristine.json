@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Vincristine",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Vincristine",
+  "Level": "Moderate",
+  "Interaction_ID": "135314",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ranolazine may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 3A4 by ranolazine. The interaction may be significant for sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index.",
+  "Management": "Caution is advised if ranolazine is used in combination with sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index (e.g., ergot alkaloids, colchicine, fentanyl, macrolide immunosuppressants, midazolam, triazolam, vinca alkaloids). Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever ranolazine is added to or withdrawn from therapy.",
+  "References": "[1] Pierce DA, Reeves-Daniel AM \"Ranolazine-tacrolimus interaction.\" Ann Pharmacother 44 (2010): 1844-9 | [2] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [3] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA."
+}

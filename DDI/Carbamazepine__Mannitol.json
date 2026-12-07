@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Mannitol",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Mannitol",
+  "Level": "Moderate",
+  "Interaction_ID": "56450",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Carbamazepine may cause clinically significant hyponatremia. Data show that the risk of hyponatremia may be additive when carbamazepine and hydrochlorothiazide are used concurrently. Carbamazepine and other diuretics may interact in a similar manner.",
+  "Management": "Clinical monitoring of patient mental status and periodic measurement of serum sodium concentrations is recommended. Patients should be advised to notify their caregiver if they experience possible symptoms of hyponatremia such as nausea, vomiting, lethargy, weakness, muscle cramps, twitching, confusion, or seizures.",
+  "References": "[1] \"Product Information. Carbatrol (carbamazepine).\" Athena Neurosciences Inc, South San Francisco, CA. | [2] Yassa R, Nastase C, Camille Y, Henderson M, Belzile L, Beland F \"Carbamazepine, diuretics, and hyponatremia: a possible interaction.\" J Clin Psychiatry 48 (1987): 281-3 | [3] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [4] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dabrafenib<->Cobicistat",
+  "Drug_A": "Dabrafenib",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "72743",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 and/or 2C8 may increase the plasma concentrations of dabrafenib and its active metabolites. Coadministration with dabrafenib may decrease the plasma concentrations of drugs that are substrates of CYP450 3A4, including many of the known inhibitors of the isoenzyme such as conivaptan, delavirdine, nefazodone, telithromycin, and most azole antifungal agents, macrolide antibiotics, and protease inhibitors.",
+  "Management": "The use of dabrafenib with potent CYP450 2C8 inhibitors such as gemfibrozil or potent CYP450 3A4 inhibitors such as ceritinib, clarithromycin, cobicistat, conivaptan, delavirdine, erythromycin, idelalisib, nefazodone, telithromycin, and most protease inhibitors and azole antifungal agents should generally be avoided if possible. Some authorities recommend avoiding concomitant use of dabrafenib during and for 2 weeks after treatment with itraconazole. Otherwise, patients should be closely monitored for development of adverse effects such as febrile reactions (high fever or fever accompanied by rigors, hypotension, dehydration, or renal failure), hyperglycemia, uveitis, and cutaneous malignancies (e.g., squamous cell carcinoma, keratoacanthoma, melanoma).",
+  "References": "[1] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [6] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

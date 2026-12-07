@@ -1,0 +1,12 @@
+{
+  "name": "Entrectinib<->Lithium carbonate",
+  "Drug_A": "Entrectinib",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "131681",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Entrectinib may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of entrectinib with other drugs that can prolong the QT interval should generally be avoided. Caution and clinical monitoring are recommended if concomitant use is required. Patients should have electrocardiograms (ECGs) performed prior to initiation of entrectinib and periodically during treatment as appropriate based on individual risk factors.",
+  "References": "[1] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lamotrigine<->Methotrexate",
+  "Drug_A": "Lamotrigine",
+  "Drug_B": "Methotrexate",
+  "Level": "Minor",
+  "Interaction_ID": "106149",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Lamotrigine is a weak inhibitor of dihydrofolate reductase. Theoretically, coadministration with other dihydrofolate reductase inhibitors may have additive effects on rapidly proliferating tissues such as bone marrow, possibly increasing the risk of megaloblastic anemia and other hematologic adverse effects. However, a clinically significant interaction has not been reported. During prolonged human dosing, lamotrigine did not induce significant changes in the hemoglobin concentration, mean corpuscular volume, or serum or red blood cell folate concentrations for up to one year. No significant effects on red blood cell folate concentration have been observed for up to five years.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lamictal (lamotrigine).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

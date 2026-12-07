@@ -1,0 +1,12 @@
+{
+  "name": "Tamoxifen<->Ospemifene",
+  "Drug_A": "Tamoxifen",
+  "Drug_B": "Ospemifene",
+  "Level": "Moderate",
+  "Interaction_ID": "112228",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concurrent use of ospemifene with estrogens or other estrogen agonists/antagonists has not been evaluated. Safety and efficacy of this combination are unknown.",
+  "Management": "Due to the lack of clinical data, concomitant use of ospemifene with estrogens or other estrogen agonists/antagonists is not recommended.",
+  "References": "[1] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [4] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]): | [5] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ."
+}

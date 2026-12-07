@@ -1,0 +1,12 @@
+{
+  "name": "Quinine<->Lumacaftor",
+  "Drug_A": "Quinine",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301323",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of quinine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if quinine is used in combination with CYP450 3A4 inducers such as carbamazepine, phenobarbital, phenytoin, and St. John's wort. The possibility of diminished therapeutic efficacy should be considered. rifampin",
+  "References": "[1] Twum-Barima Y, Carruthers SG \"Quinidine-rifampin interaction.\" N Engl J Med 304 (1981): 1466-9 | [2] \"Product Information. Rifadin (rifampin).\" Hoechst Marion Roussel (2001): | [3] Wanwimolruk S, Kang W, Coville PF, Viriyayudhakorn S, Thitiarchakul S \"Marked enhancement by rifampicin and lack of effect of isoniazid on the elimination of quinine in man.\" Br J Clin Pharmacol 40 (1995): 87-91 | [4] Pukrittayakamee S, Prakongpan S, Wanwimolruk S, Clemens R, Looareesuwan S, White NJ \"Adverse effect of rifampin on quinine efficacy in uncomplicated falciparum malaria.\" Antimicrob Agents Chemother 47 (2003): 1509-1513 | [5] Fabre C, Criddle J, Nolder D, Klein JL \"Recrudescence of imported falciparum malaria after quinine therapy: potential drug interaction with phenytoin.\" Trans R Soc Trop Med Hyg 99 (2005): 871-3 | [6] \"Product Information. Qualaquin (quinine).\" AR Scientific Inc (2006):"
+}

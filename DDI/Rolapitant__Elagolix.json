@@ -1,0 +1,12 @@
+{
+  "name": "Rolapitant<->Elagolix",
+  "Drug_A": "Rolapitant",
+  "Drug_B": "Elagolix",
+  "Level": "Moderate",
+  "Interaction_ID": "96531",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of rolapitant, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of rolapitant should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Varubi (rolapitant).\" Tesaro Inc., Waltham, MA."
+}

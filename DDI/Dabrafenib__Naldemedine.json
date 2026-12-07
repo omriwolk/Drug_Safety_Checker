@@ -1,0 +1,12 @@
+{
+  "name": "Dabrafenib<->Naldemedine",
+  "Drug_A": "Dabrafenib",
+  "Drug_B": "Naldemedine",
+  "Level": "Moderate",
+  "Interaction_ID": "77742",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with dabrafenib may decrease the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4 and/or 2C9. Dabrafenib has been found in vitro to be an inducer of these isoenzymes.",
+  "Management": "Caution is advised when dabrafenib is prescribed with drugs that undergo metabolism by CYP450 3A4 and/or 2C9. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever dabrafenib is added to or withdrawn from therapy. Significantly reduced plasma concentrations and loss of efficacy may occur with sensitive substrates of CYP450 3A4 or 2C9 such as hormonal contraceptives, immunosuppressants (cyclosporine, everolimus, sirolimus, tacrolimus), ivacaftor, and warfarin-type anticoagulants. Alternatives to these medications should be considered if possible.",
+  "References": "[1] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [4] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84 | [5] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

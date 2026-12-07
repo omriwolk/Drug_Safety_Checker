@@ -1,0 +1,12 @@
+{
+  "name": "Pantoprazole<->Modafinil",
+  "Drug_A": "Pantoprazole",
+  "Drug_B": "Modafinil",
+  "Level": "Moderate",
+  "Interaction_ID": "123791",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with modafinil (the racemate) or armodafinil (the R-enantiomer) may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 2C19 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 2C19 activity by modafinil and armodafinil.",
+  "Management": "Caution is advised if modafinil or armodafinil must be used concurrently with medications that undergo metabolism by CYP450 2C19, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever modafinil or armodafinil is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [2] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA. | [3] Dequardo JR \"Modafinil-associated clozapine toxicity.\" Am J Psychiatry 159 (2002): 1243-1244 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Robertson P, Decory HH, Madan A, Parkinson A \"In vitro inhibition and induction of human hepatic cytochrome P450 enzymes by modafinil.\" Drug Metab Dispos 28 (2000): 664-71 | [6] Olanoff LS, Walle T, Cowart TD, et al \"Food effects on propranolol systemic and oral clearance: support for a blood flow hypothesis.\" Clin Pharmacol Ther 40 (1986): 408-14 | [7] Byrne AJ, McNeil JJ, Harrison PM, Louis W, Tonkin AM, McLean AJ \"Stable oral availability of sustained release propranolol when co-administered with hydralazine or food: evidence implicating substrate delivery rate as a determinant of presystemic drug interactions.\" Br J Clin Pharmacol 17 (1984): s45-50 | [8] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [9] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA."
+}

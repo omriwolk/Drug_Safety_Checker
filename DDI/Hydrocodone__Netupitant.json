@@ -1,0 +1,12 @@
+{
+  "name": "Hydrocodone<->Netupitant",
+  "Drug_A": "Hydrocodone",
+  "Drug_B": "Netupitant",
+  "Level": "Major",
+  "Interaction_ID": "290626",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of hydrocodone, which is substantially metabolized by the isoenzyme. Increased hydrocodone concentrations could conceivably increase or prolong adverse drug effects and may cause potentially fatal respiratory depression. Because hydrocodone is also partially metabolized by CYP450 2D6, the magnitude of interaction may be even greater with concomitant use of a CYP450 3A4 and a CYP450 2D6 inhibitor, or concomitant use of a drug that is a dual inhibitor of both isoenzymes.",
+  "Management": "Extreme caution is advised if hydrocodone is prescribed with CYP450 3A4 inhibitors, particularly potent and moderate inhibitors (e.g., azole antifungal agents, protease inhibitors, aprepitant, ceritinib, ciprofloxacin, chloramphenicol, clarithromycin, cobicistat, conivaptan, crizotinib, delavirdine, diltiazem, dronedarone, erythromycin, fusidic acid, idelalisib, imatinib, letermovir, mibefradil, mifepristone, nefazodone, netupitant, quinupristin-dalfopristin, telithromycin, verapamil) or weak inhibitors that also inhibit CYP450 2D6 (e.g., abiraterone, amiodarone, cimetidine, pazopanib, ranolazine). A fatal overdose may occur following the initiation of a CYP450 3A4 inhibitor in patients already receiving hydrocodone. Patients should be closely monitored for signs and symptoms of sedation, respiratory depression, and hypotension. Following discontinuation of the CYP450 3A4 inhibitor, patients should be monitored for reduced efficacy of hydrocodone or development of withdrawal symptoms due to reduced plasma hydrocodone levels.",
+  "References": "[1] Hutchinson MR, Menelaou A, Foster DJ, Coller JK, Somogyi AA \"CYP2D6 and CYP3A4 involvement in the primary oxidative metabolism of hydrocodone by human liver microsomes.\" Br J Clin Pharmacol 57 (2004): 287-97 | [2] \"Product Information. Zohydro ER (hydrocodone).\" Zogenix, Inc (2013):"
+}

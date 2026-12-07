@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Amiodarone",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Amiodarone",
+  "Level": "Moderate",
+  "Interaction_ID": "21407",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Amiodarone serum concentrations may be increased during concomitant therapy with cimetidine and toxicity could result. The mechanism is not known but may involve inhibition of amiodarone hepatic metabolism or of uptake by hepatocytes. Given the long half-life of amiodarone, it may take several weeks for the full effect of the interaction to be realized.",
+  "Management": "If amiodarone and cimetidine must be used concomitantly, monitoring of amiodarone serum concentrations is recommended.",
+  "References": "[1] Hogan C, Landau S, Tepper D, Somberg J \"Cimetidine-amiodarone interaction.\" J Clin Pharmacol 28 (1988): 909 | [2] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [3] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [4] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

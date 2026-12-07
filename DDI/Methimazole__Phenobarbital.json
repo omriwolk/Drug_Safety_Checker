@@ -1,0 +1,12 @@
+{
+  "name": "Methimazole<->Phenobarbital",
+  "Drug_A": "Methimazole",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "181837",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Studies of rats have suggested that phenobarbital may cause a striking increase in the uptake and oxidation of methimazole in the thyroid. The clinical implications of this finding for humans is unknown.",
+  "Management": "-",
+  "References": "[1] Lees JF, Alexander WD \"Effect of phenobarbitone on metabolism of methimazole.\" Lancet 1 (1973): 616"
+}

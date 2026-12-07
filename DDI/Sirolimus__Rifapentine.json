@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Rifapentine",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Rifapentine",
+  "Level": "Major",
+  "Interaction_ID": "159992",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein may significantly decrease the plasma concentrations and pharmacologic effects of sirolimus. The mechanism probably involves reduced absorption as well as accelerated clearance of sirolimus due to induction of both intestinal P-glycoprotein drug efflux transporter and hepatic/intestinal CYP450 3A4 isoenzymes.",
+  "Management": "Given the risk of organ rejection associated with inadequate immunosuppressant levels, the use of sirolimus with potent inducers of CYP450 3A4 and/or P-gp is not recommended. Alternative therapeutic agents with less enzyme induction potential should be considered.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

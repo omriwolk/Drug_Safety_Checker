@@ -1,0 +1,12 @@
+{
+  "name": "Alteplase<->Isosorbide dinitrate",
+  "Drug_A": "Alteplase",
+  "Drug_B": "Isosorbide dinitrate",
+  "Level": "Moderate",
+  "Interaction_ID": "19670",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Limited data suggest that average plasma tPA levels and tPA-induced thrombolysis may be significantly reduced in the presence of nitroglycerin. The mechanism is not known, but may be due to nitroglycerin-induced increases in hepatic blood flow, which may result in increased hepatic metabolism of tPA. Isosorbide may theoretically also have an effect.",
+  "Management": "While more data are needed, clinicians are warned of the possibility of decreased effectiveness of alteplase when these drugs are given together.",
+  "References": "[1] White CM, Fan CD, Chen BP, Kluger J, Chow MSS \"Assessment of the drug interaction between alteplase and nitroglycerin: An in vitro study.\" Pharmacotherapy 20 (2000): 380-2 | [2] Nicolini FA, Ferrini D, Ottani F, et al. \"Concurrent nitroglycerin therapy impairs tissue-type plasminogen activator-induced thrombolysis in patients with acute myocardial infarction.\" Am J Cardiol 74 (1994): 662-6 | [3] Romeo F, Rosano GMC, Martuscelli E, Deluca F, Bianco C, Colistra C, Comito M, Cardona N, Miceli F, Rosano V, Mehta JL \"Concurrent nitroglycerin administration reduces the efficacy of recombinant tissue-type plasminogen activator in patients with acute anterior wall myocardial infarction.\" Am Heart J 130 (1995): 692-7"
+}

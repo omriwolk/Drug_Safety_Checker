@@ -1,0 +1,12 @@
+{
+  "name": "Posaconazole<->Ibrutinib",
+  "Drug_A": "Posaconazole",
+  "Drug_B": "Ibrutinib",
+  "Level": "Major",
+  "Interaction_ID": "155907",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ibrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The use of ibrutinib with potent CYP450 3A4 inhibitors should generally be avoided. Alternative agents with no or minimal CYP450 3A4 inhibitory potential are recommended whenever possible. If no alternatives exist and the CYP450 3A4 inhibitor is used short-term for 7 days or less, consider interrupting or delaying initiation of ibrutinib treatment until therapy with the inhibitor is complete. If concomitant use with posaconazole or voriconazole at any dose is required, the dose of ibrutinib should be modified according to the manufacturer product labeling. Patients should be closely monitored for signs of ibrutinib toxicity such as myelosuppression, bleeding, infection, and renal impairment.",
+  "References": "[1] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [7] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

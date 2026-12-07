@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Gallium chloride Ga-67",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Gallium chloride Ga-67",
+  "Level": "Moderate",
+  "Interaction_ID": "76713",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "If gallium citrate Ga-67 is administered during or after a course of COPP chemotherapy (cyclophosphamide, vincristine, procarbazine, prednisone), thymic uptake may occur.",
+  "Management": "Clinicians should be aware of the potential for an interaction.",
+  "References": "[1] \"Product Information. Gallium Citrate Ga-67 (gallium citrate 67 Ga (gallium citrate 67Ga)).\" Bristol-Myers Squibb, Princeton, NJ."
+}

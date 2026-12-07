@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Rifampicin",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "71732",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with rifampin may increase the metabolic activation of the prodrug clopidogrel, resulting in enhanced antiplatelet effects. The proposed mechanism is rifampin induction of CYP450 2C19, the isoenzyme mostly responsible for the conversion of clopidogrel to its pharmacologically active form. Other isoenzymes thought to contribute to the conversion of clopidogrel to its active form include CYP450 3A4, 3A, 2B6, and 1A2.",
+  "Management": "Coadministration of clopidogrel with strong CYP450 2C19 inducers, such as rifampin, should be avoided when possible. If concomitant use is unavoidable, monitoring for altered efficacy of clopidogrel may be advisable when rifampin is added to or discontinued from a regimen. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Lau WC, Waskell LA, Watkins PB, et al. \"Atorvastatin reduces the ability of clopidogrel to inhibit platelet aggregation: a new drug-drug interaction.\" Circulation 107 (2003): 32-7"
+}

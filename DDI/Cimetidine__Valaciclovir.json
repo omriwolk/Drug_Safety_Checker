@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Valaciclovir",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Valaciclovir",
+  "Level": "Minor",
+  "Interaction_ID": "65812",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Cimetidine may increase the serum concentration of acyclovir. The mechanism is competitive inhibition of the renal tubular secretion of acyclovir. Initial dosage adjustments usually are not necessary. Patients should, however, be monitored for acyclovir-related toxicities. Also, cimetidine reduces the rate at which valacyclovir is converted to acyclovir. The extent of conversion is unaffected, and this interaction is not considered to be clinically significant.",
+  "Management": "-",
+  "References": "[1] Rolan PE, Maillot F, On NT, Posner J \"The effects of cimetidine and probenecid on the conversion of a valine ester of acyclovir, 256U, to acyclovir and acyclovir renal clearance in healthy volunteers.\" Br J Clin Pharmacol 33 (1993): 533 | [2] \"Product Information. Valtrex (valacyclovir).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

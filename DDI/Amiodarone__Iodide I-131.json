@@ -1,0 +1,12 @@
+{
+  "name": "Amiodarone<->Iodide I-131",
+  "Drug_A": "Amiodarone",
+  "Drug_B": "Iodide I-131",
+  "Level": "Major",
+  "Interaction_ID": "21811",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Amiodarone may induce iodine overload and hyperthyroidism, resulting in reduced uptake and efficacy of radioactive iodine therapy.",
+  "Management": "The use of radioactive iodine therapy for the treatment of amiodarone-induced hyperthyroidism is contraindicated by the manufacturer.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] \"Product Information. Cordarone Intravenous (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [4] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [5] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

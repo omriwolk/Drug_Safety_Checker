@@ -1,0 +1,12 @@
+{
+  "name": "Phenoxybenzamine<->Iobenguane (I-123)",
+  "Drug_A": "Phenoxybenzamine",
+  "Drug_B": "Iobenguane (I-123)",
+  "Level": "Moderate",
+  "Interaction_ID": "122216",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "High doses of phenoxybenzamine (e.g., when used presurgically to control blood pressure in patients with phaeochromocytoma or paraganglioma) may interfere with tumor uptake of the radioiodides in iobenguane, resulting in false-negative or suboptimal diagnostic studies.",
+  "Management": "Clinicians should be aware of potential interference with study results in these patients.",
+  "References": "[1] Daily Med. U.S. National Library of Medicine. National Institutes of Health \"I 123 MIBG META IODOBENZYLGUANIDINE (i 123 mibg) injection, powder, lyophilized, for solution Available from: URL: http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fc6228a-faf3-4ba7-80e1-ff56ae934383\" ([2012 May]):"
+}

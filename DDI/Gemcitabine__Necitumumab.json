@@ -1,0 +1,12 @@
+{
+  "name": "Gemcitabine<->Necitumumab",
+  "Drug_A": "Gemcitabine",
+  "Drug_B": "Necitumumab",
+  "Level": "Minor",
+  "Interaction_ID": "142000",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with necitumumab may increase the plasma concentrations of gemcitabine. The mechanism of interaction has not been described.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Portrazza (necitumumab).\" Eli Lilly and Company, Indianapolis, IN."
+}

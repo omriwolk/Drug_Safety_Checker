@@ -1,0 +1,12 @@
+{
+  "name": "Nicotine<->Famotidine",
+  "Drug_A": "Nicotine",
+  "Drug_B": "Famotidine",
+  "Level": "Minor",
+  "Interaction_ID": "6676",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "H2 antagonists may reduce the clearance of nicotine. Patients should be monitored for increased nicotine effects when using the patches or gum for smoking cessation and dosage adjustments should be made as appropriate.",
+  "Management": "-",
+  "References": "[1] Bendayan R, Sullivan JT, Shaw C, Frecker RC, Sellers EM \"Effect of cimetidine and ranitidine on the hepatic and renal elimination of nicotine in humans.\" Eur J Clin Pharmacol 38 (1990): 165-9"
+}

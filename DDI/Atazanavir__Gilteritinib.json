@@ -1,0 +1,12 @@
+{
+  "name": "Atazanavir<->Gilteritinib",
+  "Drug_A": "Atazanavir",
+  "Drug_B": "Gilteritinib",
+  "Level": "Major",
+  "Interaction_ID": "16000",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of gilteritinib, which is primarily metabolized by the isoenzyme. Increased exposure to gilteritinib may increase the risk of serious adverse effects such as QT interval prolongation, pancreatitis, liver transaminase and bilirubin elevations, edema, infections, and stomatitis.",
+  "Management": "Concomitant use of gilteritinib with potent CYP450 3A4 inhibitors should generally be avoided. Alternative agents with no or minimal CYP450 3A4 inhibitory potential are recommended whenever possible. Otherwise, close monitoring for increased adverse effects is advisable, including more frequent ECG monitoring. Gilteritinib treatment should be interrupted or dosage reduced in patients with serious or life-threatening toxicity in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Xospata (gilteritinib).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

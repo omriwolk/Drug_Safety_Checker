@@ -1,0 +1,12 @@
+{
+  "name": "Palbociclib<->Lumacaftor",
+  "Drug_A": "Palbociclib",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301295",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of palbociclib, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of palbociclib with potent CYP450 3A4 inducers should generally be avoided. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group (2015):"
+}

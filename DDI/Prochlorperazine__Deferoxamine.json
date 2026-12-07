@@ -1,0 +1,12 @@
+{
+  "name": "Prochlorperazine<->Deferoxamine",
+  "Drug_A": "Prochlorperazine",
+  "Drug_B": "Deferoxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "73799",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that the concomitant administration of deferoxamine and prochlorperazine may result in transient metabolic encephalopathy. The mechanism is unknown.",
+  "Management": "The manufacturer recommends that concomitant use should be avoided.",
+  "References": "[1] \"Product Information. Desferal (deferoxamine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

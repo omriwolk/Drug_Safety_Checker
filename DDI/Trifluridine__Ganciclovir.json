@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Ganciclovir",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Ganciclovir",
+  "Level": "Moderate",
+  "Interaction_ID": "301490",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of ganciclovir with other potentially myelotoxic and/or nephrotoxic agents may increase the risk and severity of hematologic toxicity and/or nephrotoxicity due to both additive pharmacodynamic effects and additive effects on the kidney.",
+  "Management": "Ganciclovir or its prodrug, valganciclovir, should generally not be combined with other drugs associated with myelosuppression and/or nephrotoxicity unless the benefits are anticipated to outweigh the potential risks. Extreme caution is advised if they are used in patients who have recently received or are receiving treatment with myelotoxic and/or nephrotoxic drugs, and vice versa. If coadministration is required, reduced dosages of one or more of the drugs may be required, and the patient should be monitored for the development of hematologic and/or renal adverse effects both during and after discontinuation of therapy.",
+  "References": "[1] \"Product Information. Cytovene (ganciclovir).\" Genentech (2002): | [2] \"Product Information. Valcyte (valganciclovir).\" Roche Laboratories (2001): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

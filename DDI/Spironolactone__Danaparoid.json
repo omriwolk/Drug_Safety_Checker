@@ -1,0 +1,12 @@
+{
+  "name": "Spironolactone<->Danaparoid",
+  "Drug_A": "Spironolactone",
+  "Drug_B": "Danaparoid",
+  "Level": "Moderate",
+  "Interaction_ID": "59225",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of potassium-sparing diuretics and heparin or low molecular weight heparins may increase the risk of hyperkalemia. Both types of medications have individually been associated with increased potassium levels or hyperkalemia. Patients with renal impairment, diabetes, old age, and severe or worsening heart failure may be at a greater risk.",
+  "Management": "Caution is advised if potassium-sparing diuretics are used with heparin or low molecular weight heparin. Serum potassium levels and renal function should be checked regularly.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]):"
+}

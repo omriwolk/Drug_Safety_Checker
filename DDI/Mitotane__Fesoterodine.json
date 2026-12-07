@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Fesoterodine",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Fesoterodine",
+  "Level": "Moderate",
+  "Interaction_ID": "123283",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of fesoterodine's active metabolite, 5-hydroxymethyl tolterodine, which is partially metabolized by the isoenzyme.",
+  "Management": "No dosing adjustments are recommended when fesoterodine is used with CYP450 3A4 inducers. However, the possibility of diminished therapeutic effects should be considered.",
+  "References": "[1] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

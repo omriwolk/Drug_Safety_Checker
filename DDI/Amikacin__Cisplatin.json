@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin<->Cisplatin",
+  "Drug_A": "Amikacin",
+  "Drug_B": "Cisplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "20807",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Combining cisplatin and aminoglycosides may increase the risk of renal toxicity. Both cisplatin and aminoglycosides have been reported to cause renal magnesium wasting. The exact mechanism of the interaction is unknown.",
+  "Management": "In patients currently receiving cisplatin therapy, the use of less nephrotoxic antimicrobials is preferable. If cisplatin and an aminoglycoside must be used together, renal function and serum magnesium should be monitored carefully.",
+  "References": "[1] Hass A, Anderson L, Lad T \"The influence of aminoglycosides on the nephrotoxicity of cis-diamminedichlorophatinum in cancer patients.\" J Infect Dis 147 (1983): 363 | [2] Blachley JD, Hill JB \"Renal and electrolyte disturbances associated with cisplatin.\" Ann Intern Med 95 (1981): 628-32 | [3] Dentino M, Luft FC, Yum MN, et al \"Long term effect of cis-diamminedichloride platinum (CDDP) on renal function and structure in man.\" Cancer 41 (1978): 1274-81 | [4] Stewart CF, Christensen ML, Crom WR, Evans WE \"The effect of cisplatin therapy on gentamicin pharmacokinetics.\" Drug Intell Clin Pharm 18 (1984): 512 | [5] \"Product Information. Arikayce (amikacin liposome).\" Insmed Incorporated, Bridgewater, NJ. | [6] Christensen ML, Stewart CF, Crom WR \"Evaluation of aminoglycoside disposition in patients previously treated with cisplatin.\" Ther Drug Monit 11 (1989): 631-6 | [7] Patel R, Savage A \"Symptomatic hypomagnesemia associated with gentamicin therapy.\" Nephron 23 (1979): 50-2"
+}

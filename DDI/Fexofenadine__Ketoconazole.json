@@ -1,0 +1,12 @@
+{
+  "name": "Fexofenadine<->Ketoconazole",
+  "Drug_A": "Fexofenadine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "123063",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with ketoconazole has been shown to significantly increase the oral bioavailability of fexofenadine. The proposed mechanism is ketoconazole inhibition of the intestinal efflux of fexofenadine via P-glycoprotein transporter. No studies have been performed using other azole antifungal agents, but similar results are possible given their similarities to ketoconazole. Fexofenadine had no effect on the pharmacokinetics of ketoconazole.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Allegra-D (fexofenadine-pseudoephedrine).\" Chattem Consumer Products, Chattanooga, TN. | [2] \"Product Information. Allegra (fexofenadine).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] Bailey DG, Dresser GK, Munoz C, Freemar DJ, Kim RB \"Reduction of fexofenadine bioavailability by fruit juices.\" Clin Pharmacol Ther 69 (2001): PI-82 | [4] Dresser GK, Bailey DG, Leake BF, et al. \"Fruit juices inhibit organic anion transporting polypeptide-mediated drug uptake to decrease the oral availability of fexofenadine.\" Clin Pharmacol Ther 71 (2002): 11-20"
+}

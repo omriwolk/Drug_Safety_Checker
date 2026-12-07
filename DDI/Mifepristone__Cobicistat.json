@@ -1,0 +1,12 @@
+{
+  "name": "Mifepristone<->Cobicistat",
+  "Drug_A": "Mifepristone",
+  "Drug_B": "Cobicistat",
+  "Level": "Major",
+  "Interaction_ID": "72831",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of mifepristone, which is primarily metabolized by the isoenzyme. The clinical impact of this interaction has not been studied.",
+  "Management": "Due to its potent antiglucocorticoid effects and potential to cause dose-related prolongation of the QT interval, extreme caution is advised when mifepristone is prescribed in combination with strong CYP450 3A4 inhibitors such as, but not limited to, itraconazole, ketoconazole, posaconazole, voriconazole, clarithromycin, conivaptan, delavirdine, nefazodone, telithromycin, and protease inhibitors. When used daily to control hyperglycemia secondary to hypercortisolism in patients with endogenous Cushing's syndrome, the dosage of mifepristone should be limited to 300 mg/day and used only when necessary.",
+  "References": "[1] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [2] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY. | [3] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [4] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY."
+}

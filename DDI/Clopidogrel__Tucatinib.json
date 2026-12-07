@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Tucatinib",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Tucatinib",
+  "Level": "Major",
+  "Interaction_ID": "71761",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 2C8 may increase the plasma concentrations of tucatinib, which is primarily metabolized by the isoenzyme. Increased exposure to tucatinib may increase the risk of toxicity. In clinical trials involving tucatinib, serious adverse reactions such as death, hepatotoxicity, diarrhea, vomiting, nausea, abdominal pain, and seizure were reported.",
+  "Management": "Concomitant use of tucatinib with potent CYP450 2C8 inhibitors should be avoided. If coadministration is required, a reduction in the dosage of tucatinib to 100 mg orally twice daily is recommended. After discontinuation of the potent CYP450 2C8 inhibitor for 3 elimination half-lives, the tucatinib dosage that was taken prior to initiating the inhibitor may be resumed.",
+  "References": "[1] \"Product Information. Tukysa (tucatinib).\" Seattle Genetics Inc, Bothell, WA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (lipid complex)<->Amiodarone",
+  "Drug_A": "Amphotericin B (lipid complex)",
+  "Drug_B": "Amiodarone",
+  "Level": "Major",
+  "Interaction_ID": "21326",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Amiodarone can cause dose-related prolongation of the QT interval. Theoretically, coadministration with agents that can produce hypokalemia and/or hypomagnesemia (e.g., potassium-wasting diuretics, amphotericin B, cation exchange resins, stimulant laxatives) may result in elevated risk of ventricular arrhythmias, including ventricular tachycardia and torsades de pointes, because of additive arrhythmogenic potential.",
+  "Management": "Coadministration of amiodarone with medications that can cause potassium and/or magnesium disturbances should generally be avoided. Serum electrolytes should be evaluated and any abnormalities corrected prior to initiating therapy with amiodarone. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsades de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] Antonelli D, Atar S, Freedberg NA, Rosenfeld T \"Torsade de pointes in patients on chronic amiodarone treatment: contributing factors and drug interactions.\" Isr Med Assoc J 7 (2005): 163-5 | [2] \"Product Information. Amiodarone Hydrochloride (amiodarone).\" Bedford Laboratories, Bedford, OH. | [3] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [4] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [5] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bendroflumethiazide<->Amphotericin B (cholesteryl sulfate)",
+  "Drug_A": "Bendroflumethiazide",
+  "Drug_B": "Amphotericin B (cholesteryl sulfate)",
+  "Level": "Moderate",
+  "Interaction_ID": "189137",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of amphotericin and potassium-wasting diuretics may result in increased risk of hypokalemia due to additive effects.",
+  "Management": "Patients receiving diuretics with amphotericin should be monitored closely for development of hypokalemia. Potassium supplementation may be necessary. Patients should be advised to notify their physician if they experience signs of electrolyte disturbances such as weakness, lethargy, and muscle pains or cramps.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

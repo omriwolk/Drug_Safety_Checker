@@ -1,0 +1,12 @@
+{
+  "name": "Brimonidine (topical)<->Tizanidine",
+  "Drug_A": "Brimonidine (topical)",
+  "Drug_B": "Tizanidine",
+  "Level": "Moderate",
+  "Interaction_ID": "49117",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topically administered alpha-2 adrenergic agonists such as apraclonidine and brimonidine may potentiate the hypotensive and sedative effects of tizanidine, which is a muscle relaxant with centrally-acting alpha-2 adrenergic activity. Pharmacologic studies have found tizanidine to possess between 1/10 to 1/50 of the potency of clonidine, a structurally similar agent, in lowering blood pressure.",
+  "Management": "Caution is advised if tizanidine is used in combination with topical alpha-2 adrenergic agonists. Close monitoring for development of hypotension is recommended. Patients should be advised to avoid rising abruptly from a sitting or recumbent position, and to notify their physician if they experience dizziness, lightheadedness, syncope, orthostasis, or tachycardia. Patients should also avoid activities requiring mental alertness until they know how these agents affect them.",
+  "References": "[1] \"Product Information. Zanaflex (tizanidine).\" Acorda Therapeutics, Hawthorne, NY. | [2] Coleman AL, Robin AL, Pollack IP, Rudikoff MT, Enger C, Mayer PR \"Cardiovascular and intraocular pressure effects and plasma concentrations of apraclonidine.\" Arch Ophthalmol 108 (1990): 1264-7 | [3] Walters TR \"Development and use of brimonidine in treating acute and chronic elevations of intraocular pressure: a review of safety, efficacy, dose response, and dosing studies.\" Surv Ophthalmol 41 ( Suppl (1996): s19-26 | [4] \"Product Information. Mirvaso (brimonidine topical).\" Galderma Laboratories Inc, Cranbury, NJ. | [5] \"Product Information. Alphagan (brimonidine ophthalmic).\" Allergan Inc, Irvine, CA. | [6] King MH, Richards DW \"Near syncope and chest tightness after administration of apraclonidine before argon laser iridotomy.\" Am J Ophthalmol 110 (1990): 308-9 | [7] Nordlund JR, Pasquale LR, Robin AL, Rudikoff MT, Ordman J, Chen KS, Walt J \"The cardiovascular, pulmonary, and ocular hypotensive effects of 0.2% brimonidine.\" Arch Ophthalmol 113 (1995): 77-83 | [8] \"Product Information. Iopidine (apraclonidine).\" Alcon Laboratories Inc, Fort Worth, TX. | [9] Pekdemir M, Yanturali S, Karakus G \"More than just an ocular solution.\" Emerg Med J 22 (2005): 753-4"
+}

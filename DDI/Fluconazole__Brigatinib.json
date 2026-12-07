@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Brigatinib",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Brigatinib",
+  "Level": "Major",
+  "Interaction_ID": "48110",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of brigatinib, which is partially metabolized by the isoenzyme.",
+  "Management": "Concomitant use of moderate CYP450 3A4 inhibitors should generally be avoided during therapy with brigatinib. If coadministration is required, the brigatinib dose should be reduced by approximately 40% (i.e., from 180 mg to 120 mg, 120 mg to 90 mg, or from 90 mg to 60 mg). There are authorities (AU and UK) that state that no dose adjustment is required, however, patients should be closely monitored. Patients should be monitored for increased brigatinib adverse reactions such as nausea, vomiting, diarrhea, hypertension, bradycardia, hyperglycaemia, visual disturbances, lymphopenia, anemia, and elevations in pancreatic enzymes and creatine phosphokinase. If a dose adjustment is made, the brigatinib dose that was tolerated previously may be resumed following discontinuation of the CYP450 3A4 inhibitor.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [4] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

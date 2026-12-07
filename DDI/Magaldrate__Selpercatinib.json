@@ -1,0 +1,12 @@
+{
+  "name": "Magaldrate<->Selpercatinib",
+  "Drug_A": "Magaldrate",
+  "Drug_B": "Selpercatinib",
+  "Level": "Major",
+  "Interaction_ID": "165229",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with drugs that increase gastric pH may significantly decrease the oral bioavailability of selpercatinib and reduce its concentrations in plasma.",
+  "Management": "Concomitant use of selpercatinib with locally-acting antacids or other agents with acid neutralizing or reducing effects should generally be avoided. If coadministration is required, the manufacturer recommends taking selpercatinib 2 hours before or 2 hours after the antacid.",
+  "References": "[1] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

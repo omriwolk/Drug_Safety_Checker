@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Diclofenac",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Diclofenac",
+  "Level": "Moderate",
+  "Interaction_ID": "53914",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with CYP450 2C9 inducers, such as rifampin, may decrease the plasma concentrations and therapeutic effects of diclofenac. The proposed mechanism is rifampin-mediated induction of CYP450 2C9, the isoenzyme responsible for the metabolic clearance of diclofenac.",
+  "Management": "The potential for diminished pharmacologic effects of diclofenac should be considered during coadministration with CYP450 2C9 inducers, such as rifampin. Pharmacologic response to diclofenac should be monitored and the diclofenac dosage adjusted as necessary whenever a CYP450 2C9 inducer is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Voltaren (diclofenac).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Kumar JS, Rao Mamidi NVS, Chakrapani T \"Rifampicin pretreatment reduces bioavailability of diclofenac sodium.\" Indian J Pharmacol 27 (1995): 183-5 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

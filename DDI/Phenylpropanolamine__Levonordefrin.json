@@ -1,0 +1,12 @@
+{
+  "name": "Phenylpropanolamine<->Levonordefrin",
+  "Drug_A": "Phenylpropanolamine",
+  "Drug_B": "Levonordefrin",
+  "Level": "Moderate",
+  "Interaction_ID": "296265",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Central nervous system (CNS) stimulants, particularly the amphetamines, can potentiate the adrenergic response to vasopressors and other sympathomimetic agents. Additive increases in blood pressure and heart rate may occur due to enhanced peripheral sympathetic activity.",
+  "Management": "Caution is advised if CNS stimulants are used with vasopressors or other sympathomimetic agents. Pulse and blood pressure should be closely monitored.",
+  "References": "[1] Rosenblatt JE, Lake CR, van Kammen DP, Ziegler MG, Bunney WE Jr \"Interactions of amphetamine, pimozide, and lithium on plasma norepineophrine and dopamine-beta-hydroxylase in schizophrenic patients.\" Psychiatry Res 1 (1979): 45-52 | [2] Cavanaugh JH, Griffith JD, Oates JA \"Effect of amphetamine on the pressor response to tyramine: formation of p-hydroxynorephedrine from amphetamine in man.\" Clin Pharmacol Ther 11 (1970): 656 | [3] \"Product Information. Adderall (amphetamine-dextroamphetamine).\" Shire Richwood Pharmaceutical Company Inc (2001): | [4] \"Product Information. Tenuate (diethylpropion).\" Aventis Pharmaceuticals (2001): | [5] \"Product Information. Sanorex (mazindol).\" Novartis Pharmaceuticals (2001): | [6] \"Product Information. Focalin (dexmethylphenidate).\" Mikart Inc (2001): | [7] \"Product Information. Strattera (atomoxetine).\" Lilly, Eli and Company (2002):"
+}

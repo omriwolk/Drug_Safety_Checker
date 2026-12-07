@@ -1,0 +1,12 @@
+{
+  "name": "Ticagrelor<->Lomitapide",
+  "Drug_A": "Ticagrelor",
+  "Drug_B": "Lomitapide",
+  "Level": "Moderate",
+  "Interaction_ID": "171393",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lomitapide may increase the plasma concentrations of drugs that are substrates of P-glycoprotein. The proposed mechanism is decreased clearance in the intestine and/or liver due to inhibition of P-glycoprotein-mediated drug efflux by lomitapide. Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of lomitapide, which is primarily metabolized by the isoenzyme.",
+  "Management": "The maximum recommended dosage of lomitapide is 30 mg daily when used in combination with weak CYP450 3A4 inhibitors such as cyclosporine, lapatinib, nilotinib, ranolazine, ticagrelor, and tipranavir/ritonavir. Since lomitapide may also increase the plasma concentrations of these agents, therapeutic response should be closely monitored and their dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA."
+}

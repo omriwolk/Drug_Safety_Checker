@@ -1,0 +1,12 @@
+{
+  "name": "Toremifene<->Pomalidomide",
+  "Drug_A": "Toremifene",
+  "Drug_B": "Pomalidomide",
+  "Level": "Major",
+  "Interaction_ID": "155486",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant treatment with agents that can cause thrombosis such as erythropoiesis-stimulating agents, estrogens, selective estrogen receptor modulators, or C1 esterase inhibitors may potentiate the risk of venous thromboembolic events associated with the use of pomalidomide. Deep venous thrombosis (DVT) and pulmonary embolism (PE) occur in patients with multiple myeloma treated with pomalidomide.",
+  "Management": "Agents that are known to cause thrombosis should be used with caution in multiple myeloma patients receiving pomalidomide. Prophylactic antithrombotic measures should be considered after assessing underlying risk factors such as health history and concomitant medications. Patients should be advised to seek medical attention if they develop potential signs and symptoms of thromboembolism such as chest pain; shortness of breath; rapid pulse; pain, swelling, and/or discoloration in an arm or leg; and numbness or weakness on one side of the body.",
+  "References": "[1] \"Product Information. Pomalyst (pomalidomide).\" QLT Phototherapeutics Inc, Vancouver, AZ. | [2] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [3] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]): | [4] \"Product Information. Pomalyst (pomalidomide).\" QLT Phototherapeutics Inc, Vancouver, AZ."
+}

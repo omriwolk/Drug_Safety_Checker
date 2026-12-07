@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Rifabutin",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Rifabutin",
+  "Level": "Moderate",
+  "Interaction_ID": "7951",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifamycins may decrease the therapeutic effect of doxycycline. Increased hepatic metabolism of doxycycline by the rifamycin may lead to a decreased serum concentration and half-life of doxycycline.",
+  "Management": "Monitor the patient for decreased clinical effect and increase the dose of doxycycline if needed.",
+  "References": "[1] Colmenero JD, Fernandezgallardo LC, Agundez JAG, Sedeno J, Benitez J, Valverde E \"Possible implications of doxycycline-rifampin interaction for treatment of brucellosis.\" Antimicrob Agents Chemother 38 (1994): 2798-802 | [2] \"Product Information. Mycobutin (rifabutin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

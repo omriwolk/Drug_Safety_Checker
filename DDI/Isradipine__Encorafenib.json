@@ -1,0 +1,12 @@
+{
+  "name": "Isradipine<->Encorafenib",
+  "Drug_A": "Isradipine",
+  "Drug_B": "Encorafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "94858",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with encorafenib may alter the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4, resulting in increased toxicity or decreased efficacy of these drugs.",
+  "Management": "Concomitant use of encorafenib and sensitive CYP450 3A4 substrates or substrates with narrow therapeutic ranges should generally be avoided. These drugs include, but are not limited to: alfentanil, cisapride, colchicine, cyclosporine, fentanyl, ivacaftor, lovastatin, simvastatin, oral midazolam, triazolam, pimozide, quinidine, sildenafil, ergot derivatives, macrolide immunosuppressants, and vinca alkaloids.",
+  "References": "[1] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [2] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Spironolactone<->Mitotane",
+  "Drug_A": "Spironolactone",
+  "Drug_B": "Mitotane",
+  "Level": "Major",
+  "Interaction_ID": "59333",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Some case reports have suggested that spironolactone may inhibit the adrenolytic effects of mitotane.",
+  "Management": "This combination should be avoided. If these drugs must be used together, the biochemical effects of mitotane should be closely monitored.",
+  "References": "[1] Wortsman J, Soler NG \"Mitotane: spironolactone antagonism in Cushing's syndrome.\" JAMA 238 (1977): 2527"
+}

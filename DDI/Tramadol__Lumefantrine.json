@@ -1,0 +1,12 @@
+{
+  "name": "Tramadol<->Lumefantrine",
+  "Drug_A": "Tramadol",
+  "Drug_B": "Lumefantrine",
+  "Level": "Major",
+  "Interaction_ID": "293516",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Artemether-lumefantrine and tramadol may each cause prolongation of the QT interval. Theoretically, coadministration of multiple agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of artemether-lumefantrine with tramadol should generally be avoided. If concomitant use is required, careful consideration of the effects on tramadol and M1 is recommended. Patients should be monitored for opioid withdrawal, seizures, and serotonin syndrome, and care should be exercised in patients suspected to be at an increased risk of torsade de pointes. If artemether-lumefantrine is discontinued, consider reducing the tramadol dose (taking into account the elimination half-life of lumefantrine [3 to 6 days]) until stable drug effects are achieved and monitor for respiratory depression and sedation. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Ultram (tramadol).\" McNeil Pharmaceutical (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid\" (2007): | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009): | [6] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [7] Saarikoski T, Saari TI, Hagelberg NM, et al. \"Effects of terbinafine and itraconazole on the pharmacokinetics of orally administered tramadol.\" Eur J Clin Pharmacol 71 (2015): 321-7"
+}

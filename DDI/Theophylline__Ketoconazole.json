@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Ketoconazole",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "97503",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of ketoconazole with a slow-release preparation of theophylline has been reported to decrease serum theophylline concentration. The mechanism may be related to decreased absorption. Ketoconazole has not been shown to interfere with the pharmacokinetics of intravenous theophylline. Theophylline dosages should be adjusted if necessary. Patients should be monitored for altered efficacy of theophylline if ketoconazole is added to their regimen.",
+  "Management": "-",
+  "References": "[1] Brown MW, Maldonado AL, Meredith CG, Speeg KV \"Effect of ketoconazole on hepatic oxidative drug metabolism.\" Clin Pharmacol Ther 37 (1985): 290-7 | [2] Heusner JJ, Dukes GE, Rollins DE, et al \"Effect of chronically administered ketoconazole on the elimination of theophylline in man.\" Drug Intell Clin Pharm 21 (1987): 514-7"
+}

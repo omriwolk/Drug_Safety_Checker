@@ -1,0 +1,12 @@
+{
+  "name": "Bevacizumab<->Zoledronic acid",
+  "Drug_A": "Bevacizumab",
+  "Drug_B": "Zoledronic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "43000",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Osteonecrosis of the jaw (ONJ) has been reported with the use of angiogenesis inhibitors including denosumab, bevacizumab, and sunitinib. Concomitant exposure with other risk factors such as bisphosphonates (potency, route of administration, and cumulative dose), cancer, chemotherapy, corticosteroids, radiotherapy to the head and neck, dental disease, invasive dental procedures, or poor oral hygiene may increase the risk. Most reported cases with bevacizumab have occurred in patients who received prior or concomitant treatment with intravenous bisphosphonates or had a history of dental disease requiring invasive dental procedures.",
+  "Management": "Caution is advised if bisphosphonates are used simultaneously or sequentially with denosumab or bevacizumab. Prior to initiating treatment, a thorough dental examination and appropriate preventive dentistry should be considered. If possible, invasive dental procedures should be avoided in patients who have previously received or are receiving intravenous bisphosphonates. Good oral hygiene practices should be maintained during treatment. Patients should be advised to seek medical attention if they experience signs and symptoms of osteonecrosis in the jaw, such as: pain in the mouth, teeth, or jaw, swelling or sores inside the mouth, numbness or a feeling of heaviness in the jaw, loosening of a tooth, or exposure of bone in the jaw. Temporary interruption of treatment should be considered if clinically appropriate, until the condition resolves.",
+  "References": "[1] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Prolia (denosumab).\" Amgen USA, Thousand Oaks, CA. | [5] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

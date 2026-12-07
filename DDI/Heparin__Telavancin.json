@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Telavancin",
+  "Drug_A": "Heparin",
+  "Drug_B": "Telavancin",
+  "Level": "Major",
+  "Interaction_ID": "169151",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Although telavancin does not interfere with coagulation, it may artificially prolong activated partial thromboplastin time (aPTT) test results for up to 18 hours following its administration. Telavancin binds to the artificial phospholipid surfaces added to common anticoagulation tests, thereby interfering with the ability of the coagulation complexes to assemble on the surface of the phospholipids and promote clotting in vitro.",
+  "Management": "Concomitant use of telavancin and intravenous unfractionated heparin sodium is considered contraindicated. For patients who require aPTT monitoring while being treated with telavancin, a non-phospholipid dependent coagulation test such as a Factor Xa (chromogenic) assay or an alternative anticoagulant not requiring aPTT monitoring may be considered.",
+  "References": "[1] \"Product Information. Vibativ (telavancin).\" Theravance Inc, South San Francisco, CA."
+}

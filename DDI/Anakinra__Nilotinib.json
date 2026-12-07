@@ -1,0 +1,12 @@
+{
+  "name": "Anakinra<->Nilotinib",
+  "Drug_A": "Anakinra",
+  "Drug_B": "Nilotinib",
+  "Level": "Moderate",
+  "Interaction_ID": "25166",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of interleukin-1 blockers with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Interleukin-1 blockade alone may cause neutropenia and serious infections, and the risk may be increased in the presence of other immunosuppressive therapy. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents , and long-term topical or inhaled corticosteroids.",
+  "Management": "The safety and efficacy of interleukin-1 blockers in immunosuppressed patients have not been established. Until more information is available, interleukin-1 blockers should preferably not be administered to immunosuppressed patients, or they should be prescribed with extreme caution.",
+  "References": "[1] \"Product Information. Kineret (anakinra).\" Amgen, Thousand Oaks, CA. | [2] \"Product Information. Arcalyst (rilonacept).\" Regeneron Pharmaceuticals Inc, Tarrytown, NY. | [3] \"Product Information. Ilaris (canakinumab).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

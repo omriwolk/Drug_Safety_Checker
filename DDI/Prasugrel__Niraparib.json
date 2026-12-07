@@ -1,0 +1,12 @@
+{
+  "name": "Prasugrel<->Niraparib",
+  "Drug_A": "Prasugrel",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "144875",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of niraparib and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications.",
+  "Management": "Concomitant use of anticoagulants or other medications known to reduce platelet count should be approached with caution. For hematologic adverse reactions requiring transfusion, withhold niraparib and consider interrupting any drugs that interfere with platelet function or coagulation. any signs or symptoms of bleeding to their primary care provider.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Zejula (niraparib).\" Tesaro Inc., Waltham, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (lipid complex)<->Arsenic trioxide",
+  "Drug_A": "Amphotericin B (lipid complex)",
+  "Drug_B": "Arsenic trioxide",
+  "Level": "Major",
+  "Interaction_ID": "24496",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Arsenic trioxide can cause QT interval prolongation and complete atrioventricular block. Since hypokalemia and hypomagnesemia are known risk factors for arrhythmia associated with QT prolongation, coadministration of arsenic trioxide with agents that can cause significant potassium and/or magnesium loss (e.g., potassium-wasting diuretics, amphotericin B, cation exchange resins) may increase the risk of ventricular arrhythmias such as torsade de pointes and sudden death.",
+  "Management": "Caution is advised if arsenic trioxide must be used concomitantly with medications that can cause significant potassium and/or magnesium loss. Serum electrolytes should be evaluated and any abnormalities corrected prior to initiating therapy with arsenic trioxide. Patients should also have frequent ECGs and be monitored for serious arrhythmias when QT intervals are prolonged. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] Ohnishi K, Yoshida H, Shigeno K, et al. \"Prolongation of the QT interval and ventricular tachycardia in patients treated with arsenic trioxide for acute promyelocytic leukemia.\" Ann Intern Med 133 (2000): 881-5 | [2] \"Product Information. Trisenox (arsenic trioxide)\" Cephalon Inc, West Chester, PA."
+}

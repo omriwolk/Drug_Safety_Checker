@@ -1,0 +1,12 @@
+{
+  "name": "Trimethoprim<->Ethanol",
+  "Drug_A": "Trimethoprim",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12845",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Two cases have been reported in which patients on sulfamethoxazole-trimethoprim therapy, after consuming beer, reported flushing, heart palpitations, dyspnea, headache, and nausea (disulfiram - alcohol type reactions). The proposed mechanism is inhibition of acetaldehyde dehydrogenase resulting in acetaldehyde accumulation.",
+  "Management": "Patients should be alerted to the potential for this interaction, and advised to avoid alcohol while taking sulfamethoxazole-trimethoprim.",
+  "References": "[1] Heelon MW, White M \"Disulfiram-cotrimoxazole reaction.\" Pharmacotherapy 18 (1998): 869-70"
+}

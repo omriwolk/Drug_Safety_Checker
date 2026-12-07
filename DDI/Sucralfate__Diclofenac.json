@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Diclofenac",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Diclofenac",
+  "Level": "Minor",
+  "Interaction_ID": "54151",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Sucralfate may delay or decrease the pharmacologic effects of oral diclofenac. The mechanism may be related to reduced absorption. Data have conflicting and some studies suggest that sucralfate may have a protective effect on the gastric mucosa when taken with NSAIDs.",
+  "Management": "-",
+  "References": "[1] Pedrazzoli Junior J, Pierossi M de A, Muscara MN, Dias HF, da Silva CM, Mendes FD, de Nucci G \"Short-term sucralfate administration alters potassium diclofenac absorption in healthy male volunteers.\" Br J Clin Pharmacol 43 (1997): 104-8 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

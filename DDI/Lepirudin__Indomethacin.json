@@ -1,0 +1,12 @@
+{
+  "name": "Lepirudin<->Indomethacin",
+  "Drug_A": "Lepirudin",
+  "Drug_B": "Indomethacin",
+  "Level": "Moderate",
+  "Interaction_ID": "188474",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretically, the coadministration of nonsteroidal anti-inflammatory drugs (NSAIDs) and thrombin inhibitors may potentiate the risk of bleeding. NSAIDs interfere with platelet adhesion and aggregation and may prolong bleeding time in healthy individuals.",
+  "Management": "Until further data are available, products containing NSAIDs, especially if given chronically or in high dosages, should preferably be avoided in patients receiving thrombin inhibitors. Close clinical and laboratory observation for bleeding complications is recommended if concurrent therapy is necessary.",
+  "References": "[1] \"Product Information. Angiomax (bivalirudin)\" The Medicines Compny, Cambridge, MA. | [2] \"Product Information. Acova (argatroban)\" SmithKline Beecham, Philadelphia, PA. | [3] \"Product Information. Refludan (lepirudin).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

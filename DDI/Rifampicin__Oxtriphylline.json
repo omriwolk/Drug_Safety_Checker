@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Oxtriphylline",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Oxtriphylline",
+  "Level": "Moderate",
+  "Interaction_ID": "161492",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin may decrease the plasma concentrations of theophyllines by inducing CYP450 3A4 and 1A2 hepatic metabolism.",
+  "Management": "While receiving rifampin, patients should be monitored for changes in theophylline serum concentrations or inadequate response to theophylline. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms. Dosages should be adjusted as necessary.",
+  "References": "[1] Strayhorn VA, Baciewicz AM, Self TH \"Update on rifampin drug interactions, III.\" Arch Intern Med 157 (1997): 2453-8 | [2] Dal Negro R, Turco P, Trevisan F, De Conti F \"Rifampicin-isoniazid and delayed elimination of theophylline: a case report.\" Int J Clin Pharmacol Res 8 (1988): 275-7 | [3] Venkatesan K \"Pharmacokinetic drug interactions with rifampicin.\" Clin Pharmacokinet 22 (1992): 47-65 | [4] Borcherding SM, Baciewicz AM, Self TH \"Update on rifampin drug interactions.\" Arch Intern Med 152 (1992): 711-6 | [5] Boyce EG, Dukes GE, Rollins DE, Sudds TW \"The effect of rifampin on theophylline kinetics.\" J Clin Pharmacol 26 (1986): 696-9 | [6] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part I).\" Clin Pharmacokinet 20 (1991): 66-80 | [7] Boyce EG, Dukes GE, Rollins DE, Sudds TW \"The effect of rifampin on theophylline kinetics.\" Clin Pharmacol Ther 37 (1985): 183 | [8] Powell-Jackson PR, Jamieson AP, Gray BJ, et al \"Effect of rifampicin administration on theophyllin pharmacokinetics in humans.\" Am Rev Respir Dis 131 (1985): 939-40"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pemetrexed<->Moxetumomab Pasudotox",
+  "Drug_A": "Pemetrexed",
+  "Drug_B": "Moxetumomab Pasudotox",
+  "Level": "Moderate",
+  "Interaction_ID": "242662",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with drugs that are nephrotoxic may delay and/or decrease the clearance of pemetrexed, which is primarily eliminated unchanged by the kidney via glomerular filtration and active tubular secretion.",
+  "Management": "Caution is advised if pemetrexed is used in patients who have recently received or are receiving treatment with potentially nephrotoxic drugs (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; tenofovir; foscarnet; cisplatin; deferasirox; gallium nitrate; lithium; mesalamine; certain immunosuppressants; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents). The potential for increased toxicity of pemetrexed such as bone marrow suppression should be considered. Renal function should be closely monitored during therapy. Pemetrexed should not be administered to patients whose creatinine clearance is below 45 mL/min.",
+  "References": "[1] \"Product Information. Alimta (pemetrexed).\" Lilly, Eli and Company (2004):"
+}

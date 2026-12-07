@@ -1,0 +1,12 @@
+{
+  "name": "Pazopanib<->Selpercatinib",
+  "Drug_A": "Pazopanib",
+  "Drug_B": "Selpercatinib",
+  "Level": "Major",
+  "Interaction_ID": "151336",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Selpercatinib can cause concentration-dependent prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is recommended if selpercatinib is used in combination with other drugs that can prolong the QT interval. An electrocardiogram and serum electrolyte levels should be obtained prior to initiating selpercatinib therapy and periodically during treatment as appropriate based on individual risk factors including diarrhea. Correct hypokalemia, hypomagnesemia, and/or hypocalcemia before starting treatment and during treatment, as they may be risk factors for ventricular arrhythmias.",
+  "References": "[1] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Magnesium carbonate",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "168262",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "In vitro data suggest that the presence of antacids may reduce the bioavailability of tacrolimus. Sodium bicarbonate has been reported to cause widely variable trough plasma levels and reduced blood concentrations of tacrolimus when given close to the time of administration of tacrolimus. No other details were available in the report.",
+  "Management": "-",
+  "References": "[1] Steeves M, Abdallah HY, Venkataramanan R, et al \"In-vitro activation of a novel immunosuppressant, FK 506, and antacids.\" J Pharm Pharmacol 43 (1991): 574-7 | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

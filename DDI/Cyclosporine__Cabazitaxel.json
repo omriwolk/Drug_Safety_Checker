@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Cabazitaxel",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Cabazitaxel",
+  "Level": "Moderate",
+  "Interaction_ID": "52669",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of cabazitaxel, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if cabazitaxel is prescribed with CYP450 3A4 inhibitors. Pharmacologic response to cabazitaxel should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the cabazitaxel dosage adjusted as necessary. Regular monitoring of peripheral blood counts between treatment cycles is recommended, and patients should be advised to contact their physician if they experience potential signs and symptoms of cabazitaxel toxicity such as infection, fever, chills, diarrhea, unusual bruising or bleeding, and burning, tingling, or numbness in the hands and feet.",
+  "References": "[1] \"Product Information. Jevtana (cabazitaxel).\" sanofi-aventis , Bridgewater, NJ."
+}

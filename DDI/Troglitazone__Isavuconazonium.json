@@ -1,0 +1,12 @@
+{
+  "name": "Troglitazone<->Isavuconazonium",
+  "Drug_A": "Troglitazone",
+  "Drug_B": "Isavuconazonium",
+  "Level": "Moderate",
+  "Interaction_ID": "119683",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of isavuconazole, which is primarily metabolized by CYP450 3A4 and 3A5 and subsequently by uridine diphosphate glucuronosyltransferases (UGT).",
+  "Management": "Caution is advised during concomitant use of isavuconazonium sulfate with CYP450 3A4 inducers. The potential for decreased efficacy of isavuconazonium sulfate should be considered.",
+  "References": "[1] \"Product Information. Cresemba (isavuconazonium).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

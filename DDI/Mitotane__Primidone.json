@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Primidone",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Primidone",
+  "Level": "Minor",
+  "Interaction_ID": "123362",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Mitotane could theoretically decrease the plasma levels and clinical effectiveness of barbiturates by inducing their hepatic metabolism. Until more data are available, be cognizant of the possibility of decreased clinical effectiveness from barbiturates when mitotane is added to a patient's regimen, as well as the risk of barbiturate toxicity upon mitotane withdrawal.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lysodren (mitotane).\" Bristol-Myers Squibb, Princeton, NJ."
+}

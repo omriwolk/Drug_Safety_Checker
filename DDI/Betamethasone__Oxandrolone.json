@@ -1,0 +1,12 @@
+{
+  "name": "Betamethasone<->Oxandrolone",
+  "Drug_A": "Betamethasone",
+  "Drug_B": "Oxandrolone",
+  "Level": "Moderate",
+  "Interaction_ID": "42016",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of androgens with adrenocorticotropic hormone (ACTH) or corticosteroids may result in increased fluid retention and edema due to additive steroidal effects.",
+  "Management": "Caution is advised if androgens are used in combination with ACTH or corticosteroids, particularly in patients with conditions that may be aggravated by fluid retention such as cardiovascular, renal, or hepatic diseases.",
+  "References": "[1] \"Product Information. Oxandrin (oxandrolone).\" Bio-Tech, Levittown, PA. | [2] \"Product Information. AndroGel (testosterone).\" Unimed Pharmaceuticals, Buffalo Grove, IL."
+}

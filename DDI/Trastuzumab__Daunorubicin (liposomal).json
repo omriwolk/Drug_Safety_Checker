@@ -1,0 +1,12 @@
+{
+  "name": "Trastuzumab<->Daunorubicin (liposomal)",
+  "Drug_A": "Trastuzumab",
+  "Drug_B": "Daunorubicin (liposomal)",
+  "Level": "Major",
+  "Interaction_ID": "81069",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of trastuzumab and anthracyclines in combination has been associated with a high risk of cardiotoxicity. Trastuzumab and agents in the anthracycline class are individually cardiotoxic and may have additive effects during coadministration.",
+  "Management": "Trastuzumab and cardiotoxic agents such as anthracyclines should not be used in combination except in settings where cardiac monitoring is possible. The use of anthracycline-based therapy should be avoided, if possible, for up to 7 months after stopping trastuzumab. If anthracyclines must be used sooner, the patient's cardiac function should be closely monitored.",
+  "References": "[1] Strasser F, Betticher DC, Suter TM \"Trastuzumab and breast cancer.\" N Engl J Med 345 (2001): 996 | [2] \"Product Information. DOXOrubicin Hydrochloride (DOXOrubicin).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Herceptin (trastuzumab).\" Genentech, South San Francisco, CA. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

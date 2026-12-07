@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Alpelisib",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Alpelisib",
+  "Level": "Major",
+  "Interaction_ID": "301054",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of alpelisib with potent inducers of CYP450 3A4 may significantly reduce the plasma concentrations of alpelisib. The proposed mechanism, based on in vitro data, is increased clearance due to induction of CYP450 3A4, which is one of the routes of metabolism of alpelisib.",
+  "Management": "According to the manufacturer, concomitant use of alpelisib with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered.",
+  "References": "[1] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals (2019):"
+}

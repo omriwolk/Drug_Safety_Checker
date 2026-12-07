@@ -1,0 +1,12 @@
+{
+  "name": "Apomorphine<->Carbinoxamine",
+  "Drug_A": "Apomorphine",
+  "Drug_B": "Carbinoxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "28593",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Central nervous system (CNS) depressant effects may be additively or synergistically increased in patients using apomorphine in combination with other drugs that can also cause these effects. Apomorphine alone has been frequently associated with somnolence and dizziness. Patients may suddenly fall asleep during activities of daily living.",
+  "Management": "The use of other sedating drugs should generally be avoided during apomorphine treatment. Patients prescribed these agents concurrently should be monitored for potentially excessive or prolonged CNS depression, especially if they are elderly or debilitated. Ambulatory patients should be made aware of the possibility of additive CNS effects (e.g., drowsiness, dizziness, lightheadedness, confusion) and counseled to avoid activities requiring mental alertness until they know how these agents affect them.",
+  "References": "[1] \"Product Information. Apokyn (apomorphine).\" Mylan Pharmaceuticals Inc, Morgantown, WV. | [2] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA."
+}

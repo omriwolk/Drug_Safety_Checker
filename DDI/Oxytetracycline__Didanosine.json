@@ -1,0 +1,12 @@
+{
+  "name": "Oxytetracycline<->Didanosine",
+  "Drug_A": "Oxytetracycline",
+  "Drug_B": "Didanosine",
+  "Level": "Minor",
+  "Interaction_ID": "86333",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The buffer system of didanosine may impair absorption of tetracycline antibiotics. Separation of doses by at least two hours is recommended. It may be best to administer tetracycline before didanosine.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Videx (didanosine).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [3] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [4] \"Product Information. Videx (didanosine).\" Bristol-Myers Squibb, Princeton, NJ."
+}

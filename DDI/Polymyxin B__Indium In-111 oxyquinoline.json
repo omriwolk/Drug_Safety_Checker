@@ -1,0 +1,12 @@
+{
+  "name": "Polymyxin B<->Indium In-111 oxyquinoline",
+  "Drug_A": "Polymyxin B",
+  "Drug_B": "Indium In-111 oxyquinoline",
+  "Level": "Moderate",
+  "Interaction_ID": "191813",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Certain medications may decrease chemotaxis and cause false-negative results with Indium In-111-labeled leukocyte studies.",
+  "Management": "Clinicians should be aware of possible diagnostic interference in patients who are on long-term antibiotic treatment, corticosteroids, interleukin-2, parenteral nutrition, or high doses or supratherapeutic concentrations of lidocaine or procainamide.",
+  "References": "[1] \"Product Information. Indium Oxyquinoline In-111 (indium oxyquinoline In-111).\" GE Healthcare, Princeton, NJ."
+}

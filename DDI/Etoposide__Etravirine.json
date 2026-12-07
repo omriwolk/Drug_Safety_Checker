@@ -1,0 +1,12 @@
+{
+  "name": "Etoposide<->Etravirine",
+  "Drug_A": "Etoposide",
+  "Drug_B": "Etravirine",
+  "Level": "Moderate",
+  "Interaction_ID": "180980",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with etravirine may decrease the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is accelerated clearance due to induction of CYP450 3A4 activity by etravirine.",
+  "Management": "Caution is advised if etravirine must be used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever etravirine is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ."
+}

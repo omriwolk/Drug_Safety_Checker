@@ -1,0 +1,12 @@
+{
+  "name": "Furosemide<->Teriflunomide",
+  "Drug_A": "Furosemide",
+  "Drug_B": "Teriflunomide",
+  "Level": "Moderate",
+  "Interaction_ID": "170299",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with teriflunomide may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of organic anion transporter 3 (OAT3). The proposed mechanism, based on in vivo data, is decreased clearance due to teriflunomide-mediated inhibition of OAT3 transporter.",
+  "Management": "Caution is advised if teriflunomide is used concomitantly with drugs that are substrates of OAT3. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever teriflunomide is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Aubagio (teriflunomide).\" Genzyme Corporation, Cambridge, MA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

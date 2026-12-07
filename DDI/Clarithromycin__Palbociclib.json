@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Palbociclib",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Palbociclib",
+  "Level": "Major",
+  "Interaction_ID": "67979",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of palbociclib, which is a substrate of the isoenzyme. The risk of adverse effects such as infections, neutropenia, leukopenia, anemia, thrombocytopenia, anorexia, nausea, vomiting, diarrhea, stomatitis, alopecia, asthenia, peripheral neuropathy, and epistaxis may be increased.",
+  "Management": "Concomitant use of palbociclib with potent CYP450 3A4 inhibitors should generally be avoided. Alternative agents with no or minimal CYP450 3A4 inhibitory potential are recommended whenever possible. If no alternatives exist, consider reducing the palbociclib dosage to 75 mg once daily. Following discontinuation of the potent CYP450 3A4 inhibitor, the palbociclib dosage should be returned (after 3 to 5 half-lives of the inhibitor) to that used prior to initiation of the inhibitor.",
+  "References": "[1] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

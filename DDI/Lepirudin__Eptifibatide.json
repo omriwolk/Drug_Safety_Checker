@@ -1,0 +1,12 @@
+{
+  "name": "Lepirudin<->Eptifibatide",
+  "Drug_A": "Lepirudin",
+  "Drug_B": "Eptifibatide",
+  "Level": "Major",
+  "Interaction_ID": "178710",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of thrombin inhibitors and antiplatelet agents may increase the risk of bleeding complications due to additive or synergistic effects on the clotting cascade.",
+  "Management": "Coadministration of thrombin inhibitors and antiplatelet agents should be undertaken with caution and only after thorough assessment of risks and benefits. Close clinical and laboratory observation for bleeding complications is recommended.",
+  "References": "[1] \"Product Information. Angiomax (bivalirudin)\" The Medicines Compny, Cambridge, MA. | [2] \"Product Information. Acova (argatroban)\" SmithKline Beecham, Philadelphia, PA. | [3] \"Product Information. Refludan (lepirudin).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

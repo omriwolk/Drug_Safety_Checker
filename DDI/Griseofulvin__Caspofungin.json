@@ -1,0 +1,12 @@
+{
+  "name": "Griseofulvin<->Caspofungin",
+  "Drug_A": "Griseofulvin",
+  "Drug_B": "Caspofungin",
+  "Level": "Moderate",
+  "Interaction_ID": "186352",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers or mixed inducer/inhibitors of certain metabolic pathways may produce clinically meaningful reductions in the plasma concentrations of caspofungin.",
+  "Management": "Caspofungin product labeling recommends that during coadministration with efavirenz, nelfinavir, nevirapine, phenytoin, rifampin, dexamethasone or carbamazepine, an increase in the daily dosage to 70 mg (following the usual 70 mg loading dose) should be considered in patients who are not clinically responding.",
+  "References": "[1] \"Product Information. Cancidas (caspofungin)\" Merck & Co, Inc, West Point, PA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

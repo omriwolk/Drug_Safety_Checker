@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Amprenavir",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Amprenavir",
+  "Level": "Moderate",
+  "Interaction_ID": "12879",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The use of aldesleukin may increase blood levels of some protease inhibitors by inhibiting their metabolism via the CYP450 3A4 pathway.",
+  "Management": "Monitoring for signs and symptoms of protease inhibitor toxicity (e.g., hyperbilirubinemia, nausea, vomiting, diarrhea, flank pain, nephrolithiasis, urolithiasis) is recommended when aldesleukin is added or the dosage increased.",
+  "References": "[1] Piscitelli SC, Vogel S, Figg WD, et al. \"Alteration in indinavir clearance during interleukin-2 infusions in patients infected with the human immunodeficiency virus.\" Pharmacotherapy 18 (1998): 1212-6 | [2] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Eagling VA, Profit L, Back DJ \"Inhibition of the CYP3A4-mediated metabolism and P-glycoprotein-mediated transport of the HIV-I protease inhibitor saquinavir by grapefruit juice components.\" Br J Clin Pharmacol 48 (1999): 543-52 | [5] Kupferschmidt HHT, Fattinger KE, Ha HR, Follath F, Krahenbuhl S \"Grapefruit juice enhances the bioavailability of the HIV protease inhibitor saquinavir in man.\" Br J Clin Pharmacol 45 (1998): 355-9 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ."
+}

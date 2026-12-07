@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Ibutilide",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Ibutilide",
+  "Level": "Moderate",
+  "Interaction_ID": "3382",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Amide-type local anesthetics may have additive cardiac effects (e.g., bradycardia, chest pain, heart block, arrhythmias, ECG abnormalities, cardiac arrest) with class III antiarrhythmic agents.",
+  "Management": "Patients treated with class III antiarrhythmic agents (e.g., amiodarone, dofetilide, ibutilide, sotalol) should be under close surveillance during administration of amide-type local anesthetics. ECG monitoring should be considered.",
+  "References": "[1] Keidar S, Grenadier E, Palant A \"Sinoatrial arrest due to lidocaine injection in sick sinus syndrome during amiodarone administration.\" Am Heart J 104 (1982): 1384-5 | [2] \"Product Information. Naropin (ropivacaine).\" Astra USA, Westborough, MA."
+}

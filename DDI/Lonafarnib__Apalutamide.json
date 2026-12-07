@@ -1,0 +1,12 @@
+{
+  "name": "Lonafarnib<->Apalutamide",
+  "Drug_A": "Lonafarnib",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27649",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of lonafarnib. In vitro, lonafarnib has been shown to be primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 1A2, 2A6, 2C8, 2C9, 2C19, and 2E1.",
+  "Management": "Concomitant use of lonafarnib with potent or moderate CYP450 3A4 inducers is considered contraindicated.",
+  "References": "[1] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

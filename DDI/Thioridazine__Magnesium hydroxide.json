@@ -1,0 +1,12 @@
+{
+  "name": "Thioridazine<->Magnesium hydroxide",
+  "Drug_A": "Thioridazine",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "192403",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Others",
+  "Interaction": "Overuse of certain laxatives including magnesium hydroxide may cause electrolyte loss and increase the risk of torsade de pointes ventricular arrhythmia in patients treated with drugs that prolong the QT interval. Electrolyte disturbances including hypokalemia and hypomagnesemia have been reported with laxative abuse and are known risk factors for torsade de pointes associated with QT interval prolongation. Coadministration with aluminum- or magnesium-containing antacids may decrease the serum concentrations of orally administered phenothiazines. The proposed mechanism is antacid adsorption resulting in reduced phenothiazine bioavailability. The interaction has been reported for chlorpromazine but may occur with other phenothiazines.",
+  "Management": "Patients treated with drugs that prolong the QT interval should exercise caution when self-medicating with laxatives including magnesium hydroxide. The recommended dosage and duration of use should not be exceeded. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Covington TR, Lawson LC, Young LL, eds. \"Handbook of Nonprescription Drugs. 10th ed.\" Washington, DC: American Pharmaceutical Association (1993): | [2] Muller-Lissner SA \"Adverse effects of laxatives: fact and fiction.\" Pharmacology 47 (1993): 138-45 | [3] Schaefer DC, Cheskin LJ \"Constipation in the elderly.\" Am Fam Physician 58 (1998): 907-14 | [4] Forrest FM, Forrest IS, Serra MT \"Modification of chlorpromazine metabolism by some other drugs frequently administered to psychiatric patients.\" Biol Psychiatry 2 (1970): 53-8 | [5] Fann WE \"Interactions of psychotropic drugs in the elderly.\" Postgrad Med 53 (1973): 182-6 | [6] Fann WE, Davis JM, Janowsky DS, Sekerke HJ, Schmidt DM \"Chlorpromazine: effects of antacids on its gastrointestinal absorption.\" J Clin Pharmacol 13 (1973): 388-90 | [7] Chin RL \"Laxative-induced hypokalemia.\" Ann Emerg Med 32 (1998): 517-8 | [8] Romankiewicz JA \"Effects of antacids on gastrointestinal absorption of drugs.\" Prim Care 3 (1976): 537-50"
+}

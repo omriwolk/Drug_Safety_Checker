@@ -1,0 +1,12 @@
+{
+  "name": "Trimethoprim<->Enzalutamide",
+  "Drug_A": "Trimethoprim",
+  "Drug_B": "Enzalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "113070",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 2C9 and 3A4 may decrease the plasma concentrations of sulfamethoxazole and trimethoprim. A small amount of sulfamethoxazole is metabolized by CYP450 2C9, while trimethoprim is partially metabolized by both CYP450 2C9 and 3A4.",
+  "Management": "The potential for diminished pharmacologic effects of sulfamethoxazole-trimethoprim should be considered during coadministration with potent CYP450 2C9 ad 3A4 inducers, particularly when sulfamethoxazole-trimethoprim is used for prevention of toxoplasmic encephalitis in HIV patients because adequate drug levels are required in the central nervous system. It may be advisable to refrain from low-dose prophylactic regimens (less than 4 DS tablets per week). Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Ribera E, Pou L, Fernandez-Sola A, et al. \"Rifampin reduces concentrations of trimethoprim and sulfamethoxazole in serum in human immunodeficiency virus-infected patients.\" Antimicrob Agents Chemother 45 (2001): 3238-41 | [2] Ribera E, FernandezSola A, Juste C, Rovira A, Romero FJ, ArmadansGil L, Ruiz I, Ocana I, Pahissa A \"Comparison of high and low doses of trimethoprim-sulfamethoxazole for primary prevention of toxoplasmic encephalitis in human immunodeficiency virus-infected patients.\" Clin Infect Dis 29 (1999): 1461-6 | [3] Bhatia RS, Uppal R, Malhi R, Behera D, Jindal SK \"Drug interaction between rifampicin and cotrimazole in patients with tuberculosis.\" Hum Exp Toxicol 10 (1991): 419-21 | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

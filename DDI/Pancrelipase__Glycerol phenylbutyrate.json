@@ -1,0 +1,12 @@
+{
+  "name": "Pancrelipase<->Glycerol phenylbutyrate",
+  "Drug_A": "Pancrelipase",
+  "Drug_B": "Glycerol phenylbutyrate",
+  "Level": "Moderate",
+  "Interaction_ID": "75696",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Concomitant use of glycerol phenylbutyrate with pancreatic enzyme replacement therapies containing lipase may increase the amount of phenylbutyrate available for absorption as well as the amount of its active metabolite, phenylacetic acid (PAA), available in the circulation. Increased levels of PAA may increase the risk of adverse events such as neurotoxicity. However, clinical data are not available.",
+  "Management": "Caution and close monitoring of ammonia levels is recommended if glycerol phenylbutyrate is to be administered with pancreatic enzyme replacement therapies containing lipase. The dose of glycerol phenylbutyrate should be adjusted as necessary per local guidelines.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ravicti (glycerol phenylbutyrate).\" Hyperion Therapeutics Inc, South San Francisco, CA."
+}

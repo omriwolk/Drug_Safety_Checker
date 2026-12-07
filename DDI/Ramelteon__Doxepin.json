@@ -1,0 +1,12 @@
+{
+  "name": "Ramelteon<->Doxepin",
+  "Drug_A": "Ramelteon",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "91327",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant use of doxepin and ramelteon may increase the systemic exposure to ramelteon. The mechanism has not been reported.",
+  "Management": "Close monitoring of patients is recommended during coadministration.",
+  "References": "[1] \"Product Information. Rozerem (ramelteon).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [2] \"Product Information. Rozerem (ramelteon).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

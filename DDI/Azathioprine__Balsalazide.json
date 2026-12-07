@@ -1,0 +1,12 @@
+{
+  "name": "Azathioprine<->Balsalazide",
+  "Drug_A": "Azathioprine",
+  "Drug_B": "Balsalazide",
+  "Level": "Moderate",
+  "Interaction_ID": "37186",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Aminosalicylate derivatives (e.g., balsalazide, mesalamine, olsalazine, sulfasalazine) may potentiate the pharmacologic effects of purine antagonist antimetabolites (e.g., azathioprine, mercaptopurine, thioguanine).",
+  "Management": "Caution is advised if aminosalicylate derivatives must be used concomitantly with purine antagonist antimetabolites. Patients receiving the combination should be closely monitored for hematologic toxicity, and the antimetabolite dosage adjusted accordingly.",
+  "References": "[1] Lowry PW, Szumlanski CL, Weinshilboum RM, Sandborn WJ \"Balsalazide and azathiprine or 6-mercaptopurine: evidence for a potentially serious drug interaction [letter; comment.\" Gastroenterology 116 (1999): 1505-6 | [2] \"Product Information. Imuran (azathioprine).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Product Information. Purinethol (mercaptopurine).\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] Lewis LD, Benin A, Szumlanski CL, Otterness DM, Lennard L, Weinshilboum RM, Nierenberg DW \"Olsalazine and 6-mercaptopurine-related bone marrow suppression: A possible drug-drug interaction (Vol 62, pg 464, 1997).\" Clin Pharmacol Ther 67 (2000): 431 | [5] Lewis LD, Benin A, Szumlanski CL, et al. \"Olsalazine and 6-mercaptopurine-related bone marrow suppression: a possible drug-drug interaction.\" Clin Pharmacol Ther 62 (1997): 464-75 | [6] \"Product Information. Tabloid (thioguanine).\" Prasco Laboratories, Cincinnati, OH. | [7] Szumlanski CL, Weinshilboum RM \"Sulphasalazine inhibition of thiopurine methyltransferase: possible mechanism for interaction with 6-mercaptopurine and azathioprine.\" Br J Clin Pharmacol 39 (1995): 456-9 | [8] Lowry PW, Franklin CL, Weaver AL, et al. \"Leucopenia resulting from a drug interaction between azathioprine or 6-mercaptopurine and mesalamine, sulphasalazine, or balsalazide.\" Gut 49 (2001): 656-64"
+}

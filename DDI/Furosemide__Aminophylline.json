@@ -1,0 +1,12 @@
+{
+  "name": "Furosemide<->Aminophylline",
+  "Drug_A": "Furosemide",
+  "Drug_B": "Aminophylline",
+  "Level": "Minor",
+  "Interaction_ID": "184699",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Furosemide has reportedly increased, decreased, or not affected serum theophylline levels. The mechanism and clinical significance is unknown. Dosage adjustments may be required if an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] Conlon PF, Grambau GR, Johnson CE, Weg JG \"Effect of intravenous furosemide on serum theophylline concentration.\" Am J Hosp Pharm 38 (1981): 1345-7 | [2] Sigurd B, Olesen KH \"The supra-additive natriuretic effect addition of theophylline ethylenediamine and bumetanide in congestive heart failure. Permutation trial tests in patients in long-term treatment with bumetanide.\" Am Heart J 94 (1977): 168-74 | [3] Toback JW, Gilman ME \"Theophylline-furosemide inactivation?\" Pediatrics 71 (1983): 140-1 | [4] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [5] Carpentiere G, Marino S, Castello F \"Furosemide and theophylline.\" Ann Intern Med 103 (1985): 957"
+}

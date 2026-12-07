@@ -1,0 +1,12 @@
+{
+  "name": "Regorafenib<->Enzalutamide",
+  "Drug_A": "Regorafenib",
+  "Drug_B": "Enzalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "160307",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of regorafenib.",
+  "Management": "The use of regorafenib in combination with potent CYP450 3A4 inducers such as carbamazepine, dexamethasone, phenobarbital, phenytoin, rifampin, and St. John's wort should generally be avoided. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible.",
+  "References": "[1] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

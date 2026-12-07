@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Tamsulosin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Tamsulosin",
+  "Level": "Moderate",
+  "Interaction_ID": "65781",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the plasma concentrations of tamsulosin. The proposed mechanism is cimetidine inhibition of tamsulosin metabolism via CYP450 3A4 and 2D6.",
+  "Management": "Caution is advised if tamsulosin is used concomitantly with cimetidine, particularly at a dosage higher than 0.4 mg/day. The potential for increased risk of adverse effects such as postural hypotension, syncope, and priapism should be considered. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their doctor if they experience dizziness, lightheadedness, syncope, orthostasis, or tachycardia. Patients should also avoid driving or operating hazardous machinery until they know how the medication affects them.",
+  "References": "[1] Kamimura H, Oishi S, Matsushima H, et al. \"Identification of cytochrome P450 isozymes involved in metabolism of the alpha1-adrenoceptor blocker tamsulosin in human liver microsomes.\" Xenobiotica 28 (1998): 909-22 | [2] Franco-Salinas G, de la Rosette JJ, Michel MC \"Pharmacokinetics and pharmacodynamics of tamsulosin in its modified-release and oral controlled absorption system formulations.\" Clin Pharmacokinet 49 (2010): 177-88 | [3] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Etravirine",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Etravirine",
+  "Level": "Major",
+  "Interaction_ID": "123277",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 isoenzymes may significantly decrease the plasma concentrations of etravirine, which is a substrate of CYP450 2C19, 2C9, and 3A4.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, etravirine should not be used with potent CYP450 inducers.",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ."
+}

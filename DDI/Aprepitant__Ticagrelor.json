@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Ticagrelor",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Ticagrelor",
+  "Level": "Moderate",
+  "Interaction_ID": "29674",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of ticagrelor, which is primarily metabolized by the isoenzyme.",
+  "Management": "Although administration with moderate CYP450 3A4 inhibitors is thought to be generally safe, it may be advisable to monitor pharmacologic response to ticagrelor more closely following the addition and withdrawal of these agents. Discontinuation of the concomitant medication may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fosphenytoin<->Lorlatinib",
+  "Drug_A": "Fosphenytoin",
+  "Drug_B": "Lorlatinib",
+  "Level": "Major",
+  "Interaction_ID": "132765",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of lorlatinib, which has been found to be metabolized primarily by CYP450 3A4 and UGT1A4 in vitro. In addition to the potential for diminished efficacy of lorlatinib, the risk of serious hepatotoxicity may be increased due to activation of the pregnane X receptor (PXR) by both lorlatinib and CYP450 3A4 inducers.",
+  "Management": "Concomitant use of lorlatinib with potent CYP450 3A4 inducers is considered contraindicated. Lorlatinib should not be initiated until after discontinuation of potent CYP450 3A4 inducers for at least 3 plasma half-lives.",
+  "References": "[1] \"Product Information. Lorbrena (lorlatinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Lorbrena (lorlatinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

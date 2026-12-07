@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Fostemsavir",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Fostemsavir",
+  "Level": "Major",
+  "Interaction_ID": "123289",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fostemsavir with potent CYP450 3A4 inducers may significantly decrease the plasma concentrations of temsavir, the active moiety of fostemsavir. According to the prescribing information, temsavir is a substrate of CYP450 3A4, esterases, P-glycoprotein (P-gp), and breast cancer resistance protein (BCRP).",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of fostemsavir with potent CYP450 3A4 inducers is considered contraindicated.",
+  "References": "[1] \"Product Information. Rukobia (fostemsavir).\" ViiV Healthcare, Research Triangle Park, NC. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

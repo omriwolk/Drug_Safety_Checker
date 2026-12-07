@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Pexidartinib",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Pexidartinib",
+  "Level": "Major",
+  "Interaction_ID": "34180",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors (PPIs) may significantly decrease the bioavailability and therapeutic effects of pexidartinib. The proposed mechanism is a pH-dependent reduction in drug dissolution and/or absorption. The effect of coadministration with an H2-receptor antagonist or locally-acting antacids on pexidartinib pharmacokinetics is unknown.",
+  "Management": "Concomitant use of pexidartinib with proton pump inhibitors should be avoided. If acid-suppression therapy is required, pexidartinib may be administered 2 hours before or 2 hours after taking a locally-acting antacid, or if using an H2-receptor antagonist, administer pexidartinib at least 2 hours before or 10 hours after taking the H2-receptor antagonist.",
+  "References": "[1] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [3] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

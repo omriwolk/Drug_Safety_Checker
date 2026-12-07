@@ -1,0 +1,12 @@
+{
+  "name": "Pseudoephedrine<->Thyroid, porcine",
+  "Drug_A": "Pseudoephedrine",
+  "Drug_B": "Thyroid, porcine",
+  "Level": "Moderate",
+  "Interaction_ID": "7783",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of thyroid hormones, especially large doses, with sympathomimetic drugs may potentiate sympathomimetic effects and increase the risk of cardiac insufficiency in patients who have coronary artery disease.",
+  "Management": "Monitoring for increased sympathomimetic effects and cardiac function may be advisable.",
+  "References": "[1] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [2] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

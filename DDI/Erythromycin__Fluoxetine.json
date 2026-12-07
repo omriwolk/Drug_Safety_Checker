@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Fluoxetine",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Fluoxetine",
+  "Level": "Moderate",
+  "Interaction_ID": "95539",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The use of some macrolide antibiotics has been associated with increased blood levels of some selective serotonin reuptake inhibitors (SSRIs), resulting in excessive serotonergic effects or serotonin syndrome. The mechanism is inhibition of the CYP450 3A4 isoenzyme, which metabolizes SSRIs.",
+  "Management": "In cases where both drugs are necessary, one could consider using a macrolide antibiotic that does not inhibit CYP450 3A4, such as azithromycin or dirithromycin.",
+  "References": "[1] Martin TG \"Serotonin syndrome.\" Ann Emerg Med 28 (1996): 520-6 | [2] Pollak PT, Slayter KL \"Delirium probably induced by clarithromycin in a patient receiving fluoxetine - reply.\" Ann Pharmacother 30 (1996): 1200 | [3] Timothy P, Sketris IS, Mackenzie SL, Hewlett TJ \"Delirium probably induced by clarithromycin in a patient receiving fluoxetine.\" Ann Pharmacother 29 (1995): 486-8 | [4] Tracy TS, Cupp MJ \"Delirium probably induced by clarithromycin in a patient receiving fluoxetine - comment.\" Ann Pharmacother 30 (1996): 1199-200 | [5] Lee DO, Lee CD \"Serotonin syndrome in a child associated with erythromycin and sertraline.\" Pharmacotherapy 19 (1999): 894-6 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Ueda N, Yoshimura R, Umene-Nakano W, et al. \"Grapefruit juice alters plasma sertraline levels after single ingestion of sertraline in healthy volunteers.\" World J Biol Psychiatry 10(4 Pt 3) (2009): 832-5 | [8] \"Product Information. Zoloft (sertraline).\" Roerig Division, New York, NY. | [9] Lee AJ, Chan WK, Harralson AF, Buffum J, Bui BCC \"The effects of grapefruit juice on sertraline metabolism: An in vitro and in vivo study.\" Clin Ther 21 (1999): 1890-9"
+}

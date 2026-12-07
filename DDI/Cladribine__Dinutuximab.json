@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Dinutuximab",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Dinutuximab",
+  "Level": "Major",
+  "Interaction_ID": "67455",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of cladribine with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Cladribine alone may cause severe and prolonged myelosuppression, lymphopenia, and opportunistic infections. The risk may theoretically increase when coadministered with other immunosuppressive therapy. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids.",
+  "Management": "Concomitant use of oral cladribine with immunosuppressive or myelosuppressive agents should be avoided if possible. Acute short-term therapy with corticosteroids can be administered. Caution is advised if IV cladribine must be used in patients who have recently received or are receiving treatment with other immunosuppressive or myelosuppressive drugs, and vice versa. Close clinical and laboratory monitoring for the development of severe hematologic adverse effects is recommended both during and after discontinuation of therapy. In patients who have previously been treated with immunomodulatory or immunosuppressive drugs, consider potential additive effect, mode of action, and duration of effect of the other drugs prior to initiation of cladribine. Patients should be advised to contact their physician if they develop signs and symptoms of infection such as fever, chills, diarrhea, sore throat, muscle aches, shortness of breath, blood in phlegm, weight loss, red or inflamed skin, body sores, and pain or burning during urination.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [3] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

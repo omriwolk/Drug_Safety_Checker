@@ -1,0 +1,12 @@
+{
+  "name": "Budesonide<->Bempedoic acid",
+  "Drug_A": "Budesonide",
+  "Drug_B": "Bempedoic acid",
+  "Level": "Major",
+  "Interaction_ID": "40451",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant administration of bempedoic acid may potentiate the risk of tendon rupture or injury associated with fluoroquinolones and corticosteroids. The mechanism is unknown. Tendon rupture or injury have most frequently involved the rotator cuff (the shoulder), biceps tendon, or Achilles tendon. Tendon rupture may occur within weeks to months of starting treatment with bempedoic acid.",
+  "Management": "Caution is recommended if bempedoic acid is prescribed in combination with corticosteroids or fluoroquinolones, particularly in patients with other concomitant risk factors (e.g., age over 60 years, renal failure, previous tendon disorders). Treatment with bempedoic acid should be stopped immediately if rupture of a tendon occurs. Discontinuation of treatment with bempedoic acid should be considered if the patient experiences joint pain, swelling, or inflammation. At the first sign of tendinitis or tendon rupture, the patient should be instructed to rest, avoid exercise, avoid using the affected area, and to contact their healthcare provider. An alternative therapy should be considered in patients with a history of tendon disorders or tendon rupture.",
+  "References": "[1] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [2] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI."
+}

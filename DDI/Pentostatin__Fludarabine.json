@@ -1,0 +1,12 @@
+{
+  "name": "Pentostatin<->Fludarabine",
+  "Drug_A": "Pentostatin",
+  "Drug_B": "Fludarabine",
+  "Level": "Major",
+  "Interaction_ID": "152461",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of fludarabine and pentostatin may increase the risk of potentially fatal pulmonary toxicity (interstitial pneumonitis). The mechanism is unknown but may be related to additive pulmonary toxicity.",
+  "Management": "Concurrent use should be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Nipent (pentostatin).\" Hospira Inc, Lake Forest, IL. | [5] \"Product Information. Fludara (fludarabine).\" Berlex, Richmond, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Methadone<->Naloxone",
+  "Drug_A": "Methadone",
+  "Drug_B": "Naloxone",
+  "Level": "Moderate",
+  "Interaction_ID": "88392",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "This warning does not apply to the naloxone component in non-injectable formulations of naloxone-containing combination medicines. Naloxone injection is an antagonist that will reverse the actions of opiates. This reversal can occur when the opiate drug is being used clinically and when it is being abused. Physically dependent patients may experience withdrawal symptoms. Abrupt postoperative opioid reversal has resulted in hypotension, ventricular tachycardia and fibrillation, pulmonary edema, cardiac arrest, encephalopathy, and death.",
+  "Management": "Patients receiving naloxone injection should be monitored for changes in vital signs, nausea, vomiting, diarrhea, aches, fever, runny nose, sneezing, nervousness, irritability, shivering, abdominal cramps.",
+  "References": "[1] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Narcan (naloxone).\" DuPont Pharmaceuticals, Wilmington, DE. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] D'Arcy PF \"Tobacco smoking and drugs: a clinically important interaction?\" Drug Intell Clin Pharm 18 (1984): 302-7 | [6] \"Product Information. Talacen (acetaminophen-pentazocine).\" Sanofi-Synthelabo Inc, New York, NY. | [7] Miller LG \"Recent developments in the study of the effects of cigarette smoking on clinical pharmacokinetics and clinical pharmacodynamics.\" Clin Pharmacokinet 17 (1989): 90-108"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Interferon beta-1a<->Natalizumab",
+  "Drug_A": "Interferon beta-1a",
+  "Drug_B": "Natalizumab",
+  "Level": "Major",
+  "Interaction_ID": "117579",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Use of natalizumab in combination with immunomodulatory agents such as interferon beta has resulted in rare cases of progressive multifocal leukoencephalopathy (PML), a severely disabling, potentially fatal opportunistic viral infection of the brain. The mechanism has not been described.",
+  "Management": "Although data are limited with respect to the risk of PML, the use of natalizumab in combination with immunomodulatory agents including interferon beta should generally be avoided. All patients treated with natalizumab should be monitored closely and the drug discontinued immediately at the first sign or symptom suggestive of PML. However, it is not known if early detection of PML and discontinuation of natalizumab will mitigate the disease.",
+  "References": "[1] \"Product Information. Tysabri (natalizumab).\" Elan Pharmaceutical/Athena Neurosciences Inc, South San Francisco, CA."
+}

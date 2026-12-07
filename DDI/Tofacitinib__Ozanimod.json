@@ -1,0 +1,12 @@
+{
+  "name": "Tofacitinib<->Ozanimod",
+  "Drug_A": "Tofacitinib",
+  "Drug_B": "Ozanimod",
+  "Level": "Major",
+  "Interaction_ID": "150065",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of ozanimod with antineoplastic, immunosuppressive, or other immune-modulating therapies may increase the risk of unintended additive immunosuppressive effects. Ozanimod causes reversible sequestration of lymphocytes in lymphoid tissues. The safety and efficacy of ozanimod in combination with antineoplastic, immunosuppressive, or immune-modulating agents have not been evaluated.",
+  "Management": "Concomitant use of ozanimod with antineoplastic, immunosuppressive, or immune-modulating agents should be avoided according to some authorities (UK); however, other authorities (AU, US) advise caution and close monitoring during coadministration and for up to 3 months after the last dose of ozanimod. When switching from drugs with prolonged immune effects to ozanimod, the half-life and mode of action of these drugs must be considered to avoid unintended additive immunosuppressive effects while at the same time minimizing risk of disease reactivation.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ."
+}

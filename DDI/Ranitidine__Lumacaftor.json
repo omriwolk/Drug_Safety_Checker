@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine<->Lumacaftor",
+  "Drug_A": "Ranitidine",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301326",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Based on in vitro data demonstrating both inhibition and induction of P-glycoprotein (P-gp) efflux transporter, lumacaftor has the potential to alter the plasma concentrations of drugs that are substrates of P-gp. Additionally, a clinical study with ivacaftor monotherapy showed that ivacaftor is a weak inhibitor of P-gp. Therefore, concomitant use of lumacaftor/ivacaftor with P-gp substrates may alter the systemic exposure to these substrates.",
+  "Management": "Caution is advised when lumacaftor is used concurrently with medications that are substrates of the P-glycoprotein efflux transporter, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever lumacaftor is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals (2015):"
+}

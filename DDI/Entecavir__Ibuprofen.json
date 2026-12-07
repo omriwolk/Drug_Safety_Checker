@@ -1,0 +1,12 @@
+{
+  "name": "Entecavir<->Ibuprofen",
+  "Drug_A": "Entecavir",
+  "Drug_B": "Ibuprofen",
+  "Level": "Moderate",
+  "Interaction_ID": "10242",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Because entecavir is primarily eliminated by renal excretion, coadministration with drugs that affect renal function may alter the plasma concentrations of entecavir and/or the coadministered drug. In patients with renal impairment, the apparent oral clearance of entecavir has been shown to decrease as the creatinine clearance decreases.",
+  "Management": "Caution is advised if entecavir is prescribed in combination with potentially nephrotoxic drugs (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; tenofovir; foscarnet; cisplatin; deferasirox; gallium nitrate; lithium; mesalamine; certain immunosuppressants; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents). Renal function should be evaluated prior to and during therapy with entecavir.",
+  "References": "[1] \"Product Information. Baraclude (entecavir).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Baraclude (entecavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

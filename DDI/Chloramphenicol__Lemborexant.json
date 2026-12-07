@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Lemborexant",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Lemborexant",
+  "Level": "Major",
+  "Interaction_ID": "62348",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of lemborexant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of lemborexant with potent or moderate CYP450 3A4 inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ. | [2] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ."
+}

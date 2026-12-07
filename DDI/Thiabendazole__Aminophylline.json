@@ -1,0 +1,12 @@
+{
+  "name": "Thiabendazole<->Aminophylline",
+  "Drug_A": "Thiabendazole",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "189007",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theophylline toxicity has been reported during concomitant administration of theophylline and thiabendazole. Decreases in clearance have been noted up to nine days after discontinuation of thiabendazole. The proposed mechanism is inhibition of hepatic metabolism by thiabendazole.",
+  "Management": "Clinical monitoring of patient response and tolerance and serum theophylline levels is recommended. Patients should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physicians. The theophylline dosage may require reduction or alternatives agents could be considered during thiabenzole therapy.",
+  "References": "[1] Schneider D, Gannon R, Sweeney K, Shore E \"Theophylline and antiparasitic drug interactions: a case report and study of the influence of thiabendazole and mebendazole on theophylline pharmacokinetics in adult.\" Chest 97 (1990): 84-7 | [2] Lew G, Murray WE, Lane JR, Haeger E \"Theophylline-thiabendazole drug interaction.\" Clin Pharm 8 (1989): 225-7 | [3] Sugar AM, Kearns PJ, Haulk AA, Rushing JL \"Possible thiabendazole-induced theophylline toxicity.\" Am Rev Respir Dis 122 (1980): 501-3 | [4] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50"
+}

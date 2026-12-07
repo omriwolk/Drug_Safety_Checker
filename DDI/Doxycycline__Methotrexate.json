@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Methotrexate",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Methotrexate",
+  "Level": "Moderate",
+  "Interaction_ID": "7917",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Distribution",
+  "Interaction": "Concomitant use of tetracyclines may elevate or reduce serum methotrexate concentrations. One mechanism may involve displacement of methotrexate from its binding to plasma proteins. Individual cases of methotrexate toxicity have been reported with doxycycline and tetracycline. In contrast, it has also been reported that oral antibiotics such as tetracyclines may reduce the intestinal absorption of methotrexate or interfere with its enterohepatic circulation or by inhibiting bowel flora and suppressing the metabolism of methotrexate by bacteria. However, the clinical significance of this effect has not been established.",
+  "Management": "If these drugs must be used together, close monitoring for evidence of serious methotrexate toxicity or reduced therapeutic efficacy is recommended. If broad-spectrum antibiotic coverage is needed during high-dose methotrexate therapy, the use of an alternate anti-infective may be considered.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Tortajada-Ituren JJ, Ordovas-Baines JP, Llopis-Salvia P, Jimenez-Torres NV \"High-dose methotrexate-doxycycline interaction.\" Ann Pharmacother 33 (1999): 804-8 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Methotrexate (methotrexate).\" Lederle Laboratories, Wayne, NJ. | [6] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572 | [7] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [8] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

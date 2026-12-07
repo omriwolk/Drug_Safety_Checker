@@ -1,0 +1,12 @@
+{
+  "name": "Arsenic trioxide<->Midostaurin",
+  "Drug_A": "Arsenic trioxide",
+  "Drug_B": "Midostaurin",
+  "Level": "Major",
+  "Interaction_ID": "31666",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Arsenic trioxide can cause QT interval prolongation and complete atrioventricular block. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "If possible, medications that are known to prolong the QT interval should be discontinued prior to initiating therapy with arsenic trioxide and withheld for at least several weeks after completion of therapy. Caution is advised if concomitant use cannot be avoided. Patients should have frequent ECGs and be monitored for arrhythmias when QT interval is prolonged. An absolute QT interval exceeding 500 msec will require immediate action to correct concomitant risk factors, if any, as well as a thorough assessment of the need for continued therapy. Patients who develop syncope or arrhythmia should be hospitalized for clinical and laboratory monitoring.",
+  "References": "[1] \"Product Information. Trisenox (arsenic trioxide)\" Cephalon Inc, West Chester, PA. | [2] Ohnishi K, Yoshida H, Shigeno K, et al. \"Prolongation of the QT interval and ventricular tachycardia in patients treated with arsenic trioxide for acute promyelocytic leukemia.\" Ann Intern Med 133 (2000): 881-5 | [3] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Foscarnet<->Levofloxacin",
+  "Drug_A": "Foscarnet",
+  "Drug_B": "Levofloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "130286",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that coadministration of foscarnet and ciprofloxacin may potentiate the risk of seizures. Both agents are individually epileptogenic and may have additive effects when combined. Specifically, foscarnet can decrease the seizure threshold by chelating ionized calcium and magnesium, while ciprofloxacin inhibits gamma-aminobutyric acid (GABA).",
+  "Management": "Caution is advised during coadministration of foscarnet and ciprofloxacin, particularly in elderly patients and those with renal impairment, electrolyte and metabolic abnormalities, or underlying neurologic disorders. The same precaution may be applicable during therapy with other quinolones, although clinical data are lacking.",
+  "References": "[1] \"Product Information. Factive (gemifloxacin).\" GeneSoft Inc, San Francisco, CA. | [2] \"Product Information. Zagam (sparfloxacin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [3] \"Product Information. Tequin (gatifloxacin)\" Bristol-Myers Squibb, Princeton, NJ. | [4] \"Product Information. Levaquin (levofloxacin).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [5] \"Product Information. Floxin (ofloxacin).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [6] \"Product Information. Cipro (ciprofloxacin).\" Bayer, West Haven, CT. | [7] \"Product Information. Avelox (moxifloxacin)\" Bayer, West Haven, CT. | [8] \"Product Information. Penetrex (enoxacin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [9] Fan-Havard P, Sanchorawala V, Oh J, Moser EM, Smith SP \"Concurrent use of foscarnet and ciprofloxacin may increase the propensity for seizures.\" Ann Pharmacother 28 (1994): 869-72 | [10] \"Product Information. Raxar (grepafloxacin).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

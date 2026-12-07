@@ -1,0 +1,12 @@
+{
+  "name": "Abatacept<->Golimumab",
+  "Drug_A": "Abatacept",
+  "Drug_B": "Golimumab",
+  "Level": "Major",
+  "Interaction_ID": "908",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of abatacept in combination with a tumor necrosis factor (TNF) blocker may increase the risk of infections, possibly due to additive immunosuppressive effects.",
+  "Management": "Concomitant use of abatacept and TNF blockers is not recommended. When transitioning from TNF antagonist therapy to abatacept therapy, patients should be monitored closely for signs of infection such as fever, chills, or sore throat.",
+  "References": "[1] \"Product Information. Simponi (golimumab).\" Centocor Inc, Malvern, PA. | [2] \"Product Information. Orencia (abatacept).\" Bristol-Myers Squibb, Princeton, NJ."
+}

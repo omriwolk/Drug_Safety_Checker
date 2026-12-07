@@ -1,0 +1,12 @@
+{
+  "name": "Phentolamine<->Insulin detemir",
+  "Drug_A": "Phentolamine",
+  "Drug_B": "Insulin detemir",
+  "Level": "Minor",
+  "Interaction_ID": "107796",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Phentolamine can increase the endogenous secretion of insulin in patients with type II diabetes mellitus. Theoretically, this effect could decrease insulin requirements. However, since phentolamine is usually administered only in single doses, the clinical importance is probably limited. Management consists of carefully monitoring blood glucose after the administration of phentolamine if the situation warrants.",
+  "Management": "-",
+  "References": "[1] Linde J, Deckert T \"Increase of insulin concentration in maturity-onset diabetics by phentolamine (Regitine) infusion.\" Horm Metab Res 5 (1973): 391-5 | [2] Persson I, Larsen L \"Serum insulin concentration after alpha-adrenergic blockade and secretin in diabetics.\" Acta Endocrinol (Copenh) 71 (1972): 331-7 | [3] Skillman TG, Feldman JM \"The pharmacology of sulfonylureas.\" Am J Med 70 (1981): 361-72 | [4] Jerntorp P, Almer LO \"Chlorpropamide-alcohol flushing in relation to macroangiopathy and peripheral neuropathy in non-insulin dependent diabetes.\" Acta Med Scand 656 (1981): 33-6 | [5] \"Product Information. Glucotrol (glipizide).\" Pfizer US Pharmaceuticals, New York, NY. | [6] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [7] \"Product Information. Diabeta (glyburide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [8] Jerntorp P, Almer LO, Holin H, et al \"Plasma chlorpropamide: a critical factor in chlorpropamide-alcohol flush.\" Eur J Clin Pharmacol 24 (1983): 237-42 | [9] Hartling SG, Faber OK, Wegmann ML, Wahlin-Boll E, Melander A \"Interaction of ethanol and glipizide in humans.\" Diabetes Care 10 (1987): 683-6 | [10] Barnett AH, Spiliopoulos AJ, Pyke DA, et al \"Metabolic studies in chlorpropamide-alcohol flush positive and negative type 2 (non-insulin dependent) diabetic patients with and without retinopathy.\" Diabetologia 24 (1983): 213-5 | [11] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [12] \"Product Information. Diabinese (chlorpropamide).\" Pfizer US Pharmaceuticals, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Idelalisib<->Istradefylline",
+  "Drug_A": "Idelalisib",
+  "Drug_B": "Istradefylline",
+  "Level": "Major",
+  "Interaction_ID": "120875",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations and risk of adverse effects of istradefylline, which is primarily metabolized by CYP450 3A4 and 1A1.",
+  "Management": "The manufacturer suggests that the maximum dose of istradefylline when coadministered with potent CYP450 3A4 inhibitors be reduced to 20 mg once daily. Patients should be monitored for adverse effects including dyskinesia, impulse control issues, dizziness, constipation, nausea, hallucinations, and insomnia.",
+  "References": "[1] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc, Bedminster, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc, Bedminster, NJ."
+}

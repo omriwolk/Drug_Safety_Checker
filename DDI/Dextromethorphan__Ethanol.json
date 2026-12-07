@@ -1,0 +1,12 @@
+{
+  "name": "Dextromethorphan<->Ethanol",
+  "Drug_A": "Dextromethorphan",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12525",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The central nervous system-depressant effects of dextromethorphan and ethanol may be additive. The combination of these agents may result in additive CNS depression and impairment of judgment, thinking, and psychomotor skills.",
+  "Management": "Patients should be cautioned about the concomitant ingestion of dextromethorphan and ethanol. Consumption of large doses of either substance should be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

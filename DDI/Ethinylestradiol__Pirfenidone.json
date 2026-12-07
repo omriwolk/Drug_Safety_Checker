@@ -1,0 +1,12 @@
+{
+  "name": "Ethinylestradiol<->Pirfenidone",
+  "Drug_A": "Ethinylestradiol",
+  "Drug_B": "Pirfenidone",
+  "Level": "Moderate",
+  "Interaction_ID": "10937",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 may increase the plasma concentrations of pirfenidone, which is primarily (70% to 80%) metabolized by the isoenzyme. Other CYP450 isoenzymes also contribute to a minor extent, including CYP450 2C9, 2C19, 2D6, and 2E1. Concomitant inhibition of one or more of these isoenzymes in addition to CYP450 1A2 is expected to further increase the magnitude of interaction.",
+  "Management": "Caution is advised when pirfenidone is used concomitantly with CYP450 1A2 inhibitors. Patients should be closely monitored for adverse reactions such as hepatotoxicity, photosensitivity, rash, nausea, diarrhea, vomiting and dyspepsia, and consideration be given to dosage reduction, brief interruption, or permanent discontinuation of pirfenidone if clinically necessary in accordance with the product labeling. Coadministration of pirfenidone with CYP450 1A2 inhibitors in addition to inhibitors of other CYP450 isoenzymes involved in the metabolism of pirfenidone should be avoided, including significant inhibitors of CYP450 2C9 (e.g., amiodarone, fluconazole, imatinib, gemfibrozil, miconazole), 2C19 (e.g., chloramphenicol, cimetidine, esomeprazole, fluconazole, lansoprazole, omeprazole), and/or 2D6 (e.g., bupropion, cinacalcet, fluoxetine, paroxetine, quinidine, terbinafine).",
+  "References": "[1] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc, Brisbane, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc, Brisbane, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

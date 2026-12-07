@@ -1,0 +1,12 @@
+{
+  "name": "Oxaprozin<->Acalabrutinib",
+  "Drug_A": "Oxaprozin",
+  "Drug_B": "Acalabrutinib",
+  "Level": "Major",
+  "Interaction_ID": "2930",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of acalabrutinib and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications.",
+  "Management": "Concomitant use of acalabrutinib in patients receiving other medications that interfere with platelet function or coagulation should be approached with caution. Close clinical and laboratory monitoring for bleeding complications is recommended during therapy. Patients should be advised to promptly report any signs and symptoms of bleeding to their physician.",
+  "References": "[1] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA."
+}

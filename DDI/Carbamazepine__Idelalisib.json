@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Idelalisib",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Idelalisib",
+  "Level": "Major",
+  "Interaction_ID": "56387",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Excretion",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of idelalisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Concomitant use of idelalisib with potent CYP450 3A4 or P-gp inducers such as carbamazepine, enzalutamide, mitotane, phenobarbital, phenytoin, rifampin, and St. John's wort should generally be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Zydelig (idelalisib).\" Gilead Sciences, Foster City, CA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

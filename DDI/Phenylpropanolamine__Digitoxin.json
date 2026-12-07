@@ -1,0 +1,12 @@
+{
+  "name": "Phenylpropanolamine<->Digitoxin",
+  "Drug_A": "Phenylpropanolamine",
+  "Drug_B": "Digitoxin",
+  "Level": "Moderate",
+  "Interaction_ID": "191758",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of sympathomimetic agents and cardiac glycosides may increase the risk of cardiac arrhythmias. The mechanism of this interaction is not known. Increased ectopic pacemaker activity has been reported to occur in patients taking digoxin in combination with pseudoephedrine.",
+  "Management": "Caution should be exercised if these two drugs are coadministered. Electrocardiogram monitoring (ECG) is recommended. The use of epinephrine (adrenaline) with high doses of digitalis glycosides is not recommended.",
+  "References": "[1] \"Product Information. Claritin-D (loratadine-pseudoephedrine).\" Schering-Plough, Liberty Corner, NJ. | [2] \"Product Information. Epinephrine Hydrochloride Injection (epinephrine).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Lanoxin (digoxin).\" Glaxo Wellcome, Research Triangle Park, NC. | [4] \"Product Information. Isuprel (isoproterenol).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Allegra-D (fexofenadine-pseudoephedrine).\" Chattem Consumer Products, Chattanooga, TN. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA. | [9] Mendelson J, Jones RT, Upton R, Jacob P 3rd \"Methamphetamine and ethanol interactions in humans.\" Clin Pharmacol Ther 57 (1995): 559-68 | [10] \"Product Information. Didrex (benzphetamine)\" Pharmacia and Upjohn, Kalamazoo, MI. | [11] \"Product Information. Suprenza (phentermine).\" Akrimax Pharmaceuticals, Cranford, NJ."
+}

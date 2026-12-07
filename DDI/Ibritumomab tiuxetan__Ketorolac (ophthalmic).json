@@ -1,0 +1,12 @@
+{
+  "name": "Ibritumomab tiuxetan<->Ketorolac (ophthalmic)",
+  "Drug_A": "Ibritumomab tiuxetan",
+  "Drug_B": "Ketorolac (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "301612",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Systemically and topically administered nonsteroidal anti-inflammatory drugs (NSAIDs) may potentiate the risk of bleeding in patients treated with anticoagulants and other drugs that affect hemostasis such as platelet inhibitors, thrombin inhibitors, thrombolytic agents, or agents that commonly cause thrombocytopenia.",
+  "Management": "Caution is advised if NSAIDs are used in combination with other drugs that affect hemostasis. Close clinical and laboratory observation for hematologic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their doctor, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] \"Product Information. Acular (ketorolac).\" Allergan Inc (2001): | [2] \"Product Information. Xibrom (bromfenac ophthalmic).\" ISTA Pharmaceuticals (2005): | [3] \"Product Information. Nevanac (nepafenac ophthalmic).\" Alcon Laboratories Inc (2005):"
+}

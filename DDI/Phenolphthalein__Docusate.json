@@ -1,0 +1,12 @@
+{
+  "name": "Phenolphthalein<->Docusate",
+  "Drug_A": "Phenolphthalein",
+  "Drug_B": "Docusate",
+  "Level": "Moderate",
+  "Interaction_ID": "89636",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Docusate may increase the toxicity of phenolphthalein by increasing intestinal absorption of the drug.",
+  "Management": "Concomitant use of docusate and phenolphthalein should be avoided.",
+  "References": "[1] \"Product Information. Colace (docusate).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

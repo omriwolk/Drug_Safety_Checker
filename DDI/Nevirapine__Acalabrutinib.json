@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Acalabrutinib",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Acalabrutinib",
+  "Level": "Moderate",
+  "Interaction_ID": "2918",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of acalabrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of acalabrutinib should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Quinine<->Silodosin",
+  "Drug_A": "Quinine",
+  "Drug_B": "Silodosin",
+  "Level": "Moderate",
+  "Interaction_ID": "159211",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with potent inhibitors of the P-glycoprotein (P-gp) efflux transporter may significantly increase the oral bioavailability of silodosin, which has been shown in vitro to be a substrate of P-gp.",
+  "Management": "Concomitant use of silodosin with potent P-gp inhibitors such as cyclosporine is not recommended.",
+  "References": "[1] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA."
+}

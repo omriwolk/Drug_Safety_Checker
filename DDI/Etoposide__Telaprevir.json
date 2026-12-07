@@ -1,0 +1,12 @@
+{
+  "name": "Etoposide<->Telaprevir",
+  "Drug_A": "Etoposide",
+  "Drug_B": "Telaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "181040",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with telaprevir may increase the plasma concentrations of drugs that are metabolized by CYP450 3A4. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by telaprevir.",
+  "Management": "Caution is advised if telaprevir must be used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever telaprevir is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

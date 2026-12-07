@@ -1,0 +1,12 @@
+{
+  "name": "Iloperidone<->Cabozantinib",
+  "Drug_A": "Iloperidone",
+  "Drug_B": "Cabozantinib",
+  "Level": "Major",
+  "Interaction_ID": "53125",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Iloperidone may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of iloperidone with other drugs that can prolong the QT interval should generally be avoided. Caution and clinical monitoring are recommended if concomitant use is required. Patients should have regular ECGs and be monitored for arrhythmias when QT interval is prolonged. Persistent QTc measurements exceeding 500 msec will require suspension of iloperidone therapy and immediate action to correct any concomitant risk factors before resuming treatment.",
+  "References": "[1] \"Product Information. Exforge HCT (amlodipine/hydrochlorothiazide/valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

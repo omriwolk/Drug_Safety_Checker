@@ -1,0 +1,12 @@
+{
+  "name": "Raloxifene<->Diazoxide",
+  "Drug_A": "Raloxifene",
+  "Drug_B": "Diazoxide",
+  "Level": "Minor",
+  "Interaction_ID": "85654",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "Raloxifene is more than 95% protein bound. Caution should be exercised if raloxifene is coadministered with other highly protein-bound drugs. The mechanism is displacement of the drug from its protein-binding site by raloxifene. Displacement may lead to increased free plasma concentrations and potentiate toxicity of drugs affected by raloxifene. Formal in-vitro studies indicate that raloxifene did not affect the binding of warfarin, phenytoin, or tamoxifen. The clinician may want to use caution when raloxifene is used with other highly-protein bound drugs, such as diazepam, diazoxide, or lidocaine.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Evista (raloxifene).\" Lilly, Eli and Company, Indianapolis, IN."
+}

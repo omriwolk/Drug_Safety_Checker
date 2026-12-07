@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Cilostazol",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Cilostazol",
+  "Level": "Moderate",
+  "Interaction_ID": "65183",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Distribution; Excretion",
+  "Interaction": "Oral bioavailability and systemic exposure of cladribine may be increased by potent inhibitors of breast cancer resistance protein (BCRP) while intracellular distribution and renal elimination of cladribine may be altered by potent inhibitors of equilibrative nucleoside transporter 1 (ENT1) and concentrative nucleoside transporter 3 (CNT3). The mechanism involves inhibition of ENT1, CNT3, and/or BCRP as cladribine is a substrate of each of these transporter systems.",
+  "Management": "Coadministration of potent ENT1, CNT3, or BCRP transporter inhibitors should be avoided during the 4 to 5-day oral cladribine treatment cycles. If coadministration is required, consider concomitant alternatives that exhibit no or minimal inhibition of ENT1, CNT3, or BCRP. If this is not possible, dose reduction to the minimum mandatory dose, separation in the timing of administration, and careful patient monitoring is recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

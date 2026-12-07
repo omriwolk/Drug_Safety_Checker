@@ -1,0 +1,12 @@
+{
+  "name": "Hydrocodone<->Azilsartan medoxomil",
+  "Drug_A": "Hydrocodone",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "291986",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Many psychotherapeutic and CNS-active agents (e.g., anxiolytics, sedatives, hypnotics, antidepressants, antipsychotics, opioids, alcohol, muscle relaxants) exhibit hypotensive effects, especially during initiation of therapy and dose escalation. Coadministration with antihypertensives and other hypotensive agents, in particular vasodilators and alpha-blockers, may result in additive effects on blood pressure and orthostasis.",
+  "Management": "Caution and close monitoring for development of hypotension is advised during coadministration of these agents. Some authorities recommend avoiding alcohol in patients receiving vasodilating antihypertensive drugs. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their physician if they experience dizziness, lightheadedness, syncope, orthostasis, or tachycardia.",
+  "References": "[1] Sternbach H \"Fluoxetine-associated potentiation of calcium-channel blockers.\" J Clin Psychopharmacol 11 (1991): 390-1 | [2] Feder R \"Bradycardia and syncope induced by fluoxetine.\" J Clin Psychiatry 52 (1991): 139 | [3] Ellison JM, Milofsky JE, Ely E \"Fluoxetine-induced bradycardia and syncope in two patients.\" J Clin Psychiatry 51 (1990): 385-6 | [4] Rodriguez de la Torre B, Dreher J, Malevany I, et al. \"Serum levels and cardiovascular effects of tricyclic antidepressants and selective serotonin reuptake inhibitors in depressed patients.\" Ther Drug Monit 23 (2001): 435-40 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Pacher P, Kecskemeti V \"Cardiovascular side effects of new antidepressants and antipsychotics: new drugs, old concerns?\" Curr Pharm Des 10 (2004): 2463-75 | [7] Andrews C, Pinner G \"Postural hypotension induced by paroxetine.\" BMJ 316 (1998): 595"
+}

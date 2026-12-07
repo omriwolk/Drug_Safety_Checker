@@ -1,0 +1,12 @@
+{
+  "name": "Dexmedetomidine<->Diazoxide",
+  "Drug_A": "Dexmedetomidine",
+  "Drug_B": "Diazoxide",
+  "Level": "Moderate",
+  "Interaction_ID": "84850",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Dexmedetomidine has been associated with hypotensive and negative chronotropic effects. Coadministration with other agents causing these effects, especially vasodilators and alpha-2 agonists, may result in additive effects on blood pressure and heart rate.",
+  "Management": "Caution and monitoring of the patient's hemodynamic status are recommended during coadministration.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] \"Product Information. Precedex (dexmedetomidine)\" Abbott Pharmaceutical, Abbott Park, IL. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

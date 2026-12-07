@@ -1,0 +1,12 @@
+{
+  "name": "Sulfasalazine<->Mycophenolic acid",
+  "Drug_A": "Sulfasalazine",
+  "Drug_B": "Mycophenolic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "125110",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Theoretically, drugs that alter the gastrointestinal flora (e.g., antibiotics) may reduce the oral bioavailability of mycophenolic acid products. Some investigators believe that antimicrobials may interfere with the enterohepatic recirculation of mycophenolic acid by decreasing bacterial hydrolytic enzymes in the gastrointestinal tract that are responsible for regenerating mycophenolic acid from its glucuronide metabolite following first-pass metabolism.",
+  "Management": "Close clinical and laboratory monitoring for evidence of diminished immunosuppressive effect of mycophenolic acid is recommended during concomitant therapy with anti-infective agents.",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

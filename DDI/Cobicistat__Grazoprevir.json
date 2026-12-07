@@ -1,0 +1,12 @@
+{
+  "name": "Cobicistat<->Grazoprevir",
+  "Drug_A": "Cobicistat",
+  "Drug_B": "Grazoprevir",
+  "Level": "Major",
+  "Interaction_ID": "298999",
+  "DDInter_Level": "Major",
+  "Mechanism": "Distribution; Metabolism",
+  "Interaction": "Coadministration with cobicistat may increase plasma concentrations of elbasvir and grazoprevir. The proposed mechanism is cobicistat-mediated inhibition of CYP450 3A4 and the hepatic uptake OATP1B transporter. Elbasvir and grazoprevir are both substrates of CYP450 3A4 and grazoprevir is also a substrate of OATP1B.",
+  "Management": "Concomitant use of elbasvir-grazoprevir with the fixed-dose cobicistat-containing antiretroviral regimen elvitegravir/cobicistat/emtricitabine/tenofovir disoproxil fumarate or alafenamide should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Co., Inc (2016):"
+}

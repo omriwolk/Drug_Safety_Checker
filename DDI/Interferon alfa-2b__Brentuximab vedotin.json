@@ -1,0 +1,12 @@
+{
+  "name": "Interferon alfa-2b<->Brentuximab vedotin",
+  "Drug_A": "Interferon alfa-2b",
+  "Drug_B": "Brentuximab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "47072",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Brentuximab vedotin can cause peripheral neuropathy, and concurrent use of other agents that are also associated with this adverse effect can potentiate the risk. The peripheral neuropathy associated with brentuximab vedotin treatment is cumulative and primarily sensory, but cases of peripheral motor neuropathy have also been reported. Coadministration of brentuximab vedotin with other agents known to induce hepatotoxicity may potentiate the risk of liver injury. Serious cases of hepatotoxicity, some fatal, have occurred in patients treated with brentuximab vedotin.",
+  "Management": "The potential for increased risk and/or severity of peripheral neuropathy and hepatotoxicity should be considered when brentuximab vedotin is used with other drugs that are also associated with these adverse effects. Patients should be closely monitored for symptoms of neuropathy such as burning, tingling, pain, numbness, or weakness. Liver enzymes and bilirubin should be measured before and during treatment, especially in patients with underlying hepatic disease or marked baseline transaminase elevations. Patients experiencing new, worsening, or recurrent neuropathy or hepatotoxicity may require a delay, change in dosage, or discontinuation of brentuximab vedotin in accordance with the product labeling. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice.",
+  "References": "[1] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc, Bothell, WA. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

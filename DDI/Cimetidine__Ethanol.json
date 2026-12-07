@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Ethanol",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Ethanol",
+  "Level": "Minor",
+  "Interaction_ID": "12498",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Concurrent use of cimetidine and ethanol may result in increased ethanol concentrations. The mechanism appears to be due to inhibition of gastric alcohol dehydrogenase by cimetidine, leading to increased bioavailability of the alcohol and inhibition of hepatic metabolism of alcohol. The clinical significance of this interaction is limited. More importantly, patients requiring cimetidine for gastrointestinal disease should be counseled to avoid alcohol to prevent worsening of their disease. The other H-2 receptor antagonists appear to have minimal effects on the concentrations of alcohol.",
+  "Management": "-",
+  "References": "[1] Feely J, Wood AJ \"Effects of cimetidine on the elimination and actions of ethanol.\" JAMA 247 (1982): 2819-21 | [2] Hansten PD \"Effects of H2-receptor antagonists on blood alcohol levels.\" JAMA 267 (1992): 2469"
+}

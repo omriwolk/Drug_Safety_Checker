@@ -1,0 +1,12 @@
+{
+  "name": "Losartan<->Ketoconazole",
+  "Drug_A": "Losartan",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "101289",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "In vitro data suggests that potent inhibitors of CYP450 3A4 isoenzymes may decrease the formation of the active metabolite of losartan. The clinical significance of this interaction is unknown. The clinician should remain aware of this potential interaction and adjust dosages if needed. (Data have shown that eprosartan, a similar compound to losartan, is not affected by inhibition of this enzyme.)",
+  "Management": "-",
+  "References": "[1] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA. | [2] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [3] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA. | [4] Zaidenstein R, Soback S, Gips M, Avni B, Dishi V, Weissgarten Y, Golik A, Scapa E \"Effect of grapefruit juice on the pharmacokinetics of losartan and its active metabolite E3174 in healthy volunteers.\" Ther Drug Monit 23 (2001): 369-73"
+}

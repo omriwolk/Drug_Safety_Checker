@@ -1,0 +1,12 @@
+{
+  "name": "Activated charcoal<->Ipecac",
+  "Drug_A": "Activated charcoal",
+  "Drug_B": "Ipecac",
+  "Level": "Moderate",
+  "Interaction_ID": "188697",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Administration of activated charcoal with ipecac may decrease the effectiveness of the ipecac. The alkaloids of ipecac may be adsorbed onto the charcoal. The concomitant use of ipecac and charcoal does not appear to improve patient outcome over charcoal alone.",
+  "Management": "Ipecac and activated charcoal are generally not administered together routinely; although the prior administration of one agent should not be considered a contraindication to the administration of the other agent if it is deemed necessary by the attending physician. If both agents are used to treat a patient, the ipecac is generally given first and the charcoal is given after vomiting has stopped.",
+  "References": "[1] Covington TR, Lawson LC, Young LL, eds. \"Handbook of Nonprescription Drugs. 10th ed.\" Washington, DC: American Pharmaceutical Association (1993): | [2] Bond GR \"The role of activated charcoal and gastric emptying in gastrointestinal decontamination: A state-of-the-art review.\" Ann Emerg Med 39 (2002): 273-86 | [3] Chyka PA, Seger D \"Position statement: single-dose activated charcoal. American Academy of Clinical Toxicology; European Association of Poisons Centres an Clinical Toxicologists.\" J Toxicol Clin Toxicol 35 (1997): 721-41 | [4] Krenzelok EP, McGuigan M, Lheur P \"Position statement: ipecac syrup. American Academy of Clinical Toxicology; European Association of Poisons Centres and Clinica Toxicologists.\" J Toxicol Clin Toxicol 35 (1997): 699-709"
+}

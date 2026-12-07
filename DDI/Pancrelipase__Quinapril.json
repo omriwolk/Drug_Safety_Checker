@@ -1,0 +1,12 @@
+{
+  "name": "Pancrelipase<->Quinapril",
+  "Drug_A": "Pancrelipase",
+  "Drug_B": "Quinapril",
+  "Level": "Moderate",
+  "Interaction_ID": "75704",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Administration of quinapril with some oral medications may significantly decrease their absorption and may result in subtherapeutic serum concentrations. The proposed mechanism is chelation of the drug by the magnesium hydroxide excipient in quinapril tablets.",
+  "Management": "The manufacturer does not make a specific recommendation, but generally the administration of these drugs and magnesium-containing products should be separated by at least two to three hours.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Multum Information Services, Inc. Expert Review Panel\" | [3] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [4] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538 | [5] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [6] \"Product Information. Tequin (gatifloxacin)\" Bristol-Myers Squibb, Princeton, NJ. | [7] Wallace AW, Victory JM, Amsden GW \"Lack of bioequivalence of gatifloxacin when coadministered with calcium-fortified orange juice in healthy volunteers.\" J Clin Pharmacol 43 (2003): 92-6"
+}

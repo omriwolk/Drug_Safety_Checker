@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Telaprevir",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Telaprevir",
+  "Level": "Major",
+  "Interaction_ID": "168302",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with the hepatitis C virus (HCV) NS3/4A protease inhibitors, boceprevir and telaprevir, may significantly increase the plasma concentrations of tacrolimus. The proposed mechanism is inhibition of intestinal and hepatic CYP450 3A4, the isoenzyme responsible for the metabolic clearance of tacrolimus. Enhanced tacrolimus oral bioavailability due to inhibition of intestinal P-glycoprotein efflux transporter may also contribute.",
+  "Management": "Caution is advised when tacrolimus is used with boceprevir or telaprevir. Dosage reduction and/or prolongation of the dosing interval for tacrolimus will likely be required. Tacrolimus blood levels and renal function should be checked frequently and the dosage adjusted accordingly, particularly following initiation or discontinuation of the HCV NS3/4A protease inhibitor. Patients should be advised to seek medical attention if they experience adverse effects such as fever, infection, diarrhea, tremor, decreased urination, headache, paraesthesia, seizures, and changes in motor function, mental status, or sensory function. Some authorities recommend against the use of telaprevir in organ transplant candidates or patients.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ. | [3] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [5] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [6] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

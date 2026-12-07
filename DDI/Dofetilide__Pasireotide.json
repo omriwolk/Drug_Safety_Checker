@@ -1,0 +1,12 @@
+{
+  "name": "Dofetilide<->Pasireotide",
+  "Drug_A": "Dofetilide",
+  "Drug_B": "Pasireotide",
+  "Level": "Major",
+  "Interaction_ID": "89795",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Like other class III antiarrhythmic agents, dofetilide can cause dose-related QT interval prolongation. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of dofetilide with other drugs that can prolong the QT interval has not been studied and is not recommended.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA. | [5] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA. | [6] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [7] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [8] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA."
+}

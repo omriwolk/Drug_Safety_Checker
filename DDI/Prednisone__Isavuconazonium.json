@@ -1,0 +1,12 @@
+{
+  "name": "Prednisone<->Isavuconazonium",
+  "Drug_A": "Prednisone",
+  "Drug_B": "Isavuconazonium",
+  "Level": "Moderate",
+  "Interaction_ID": "119616",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of isavuconazonium sulfate (prodrug of isavuconazole), a substrate as well as a moderate inhibitor of CYP450 3A4/5, with drugs that are both a substrate as well as inducer of CYP450 3A4/5 may result in decreased plasma concentrations of isavuconazole and increased plasma concentrations of the other drug. Isavuconazole may inhibit the metabolism of the coadministered drug while its own metabolism may be induced by the coadministered drug.",
+  "Management": "Caution is advised if isavuconazonium sulfate is used concomitantly with drugs that are both a substrate and inducer of CYP450 3A4/5, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever these drugs are added to or withdrawn from combination therapy.",
+  "References": "[1] \"Product Information. Emend (aprepitant).\" Merck & Company Inc, West Point, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Emend for Injection (fosaprepitant).\" Merck & Company Inc, West Point, PA. | [4] \"Product Information. Cresemba (isavuconazonium).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

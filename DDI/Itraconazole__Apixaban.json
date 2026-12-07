@@ -1,0 +1,12 @@
+{
+  "name": "Itraconazole<->Apixaban",
+  "Drug_A": "Itraconazole",
+  "Drug_B": "Apixaban",
+  "Level": "Major",
+  "Interaction_ID": "28022",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 that can also inhibit P-glycoprotein (P-gp) may significantly increase the plasma concentrations of apixaban, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "The use of apixaban should either be avoided or the dosage reduced during concomitant systemic treatment with dual P-gp and potent CYP450 3A4 inhibitors. In addition, some authorities recommend avoiding concomitant use of apixaban during and for 2 weeks after treatment with itraconazole. For patients receiving apixaban 5 mg or 10 mg twice daily, the prescribing information recommends reducing the dosage by 50%. In patients already taking apixaban at a dosage of 2.5 mg twice daily (e,g., patients meeting at least 2 of the following criteria: age >=80 years; body weight <=60 kg; serum creatinine >=1.5 mg/dL), coadministration with dual P-gp and potent CYP450 3A4 inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Eliquis (apixaban).\" Bristol-Myers Squibb Canada Inc, Montreal, IN. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

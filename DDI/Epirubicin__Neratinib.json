@@ -1,0 +1,12 @@
+{
+  "name": "Epirubicin<->Neratinib",
+  "Drug_A": "Epirubicin",
+  "Drug_B": "Neratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "143538",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with neratinib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by neratinib.",
+  "Management": "Caution is advised when neratinib is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever neratinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [4] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA."
+}

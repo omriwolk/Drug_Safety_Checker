@@ -1,0 +1,12 @@
+{
+  "name": "Probenecid<->Selexipag",
+  "Drug_A": "Probenecid",
+  "Drug_B": "Selexipag",
+  "Level": "Moderate",
+  "Interaction_ID": "165068",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong inhibitors of the uridine diphosphate glucuronosyltransferase (UGT) 1A3 and 2B7 enzymes may increase plasma concentrations of selexipag, which are involved in the glucuronidation of its active metabolite.",
+  "Management": "Caution and clinical monitoring are recommended if selexipag is used with strong UGT 1A3 and UGT 2B7 inhibitors, such as valproic acid.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA."
+}

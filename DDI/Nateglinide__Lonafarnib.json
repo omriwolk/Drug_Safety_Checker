@@ -1,0 +1,12 @@
+{
+  "name": "Nateglinide<->Lonafarnib",
+  "Drug_A": "Nateglinide",
+  "Drug_B": "Lonafarnib",
+  "Level": "Moderate",
+  "Interaction_ID": "141882",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 may increase the plasma concentrations of lonafarnib. In vitro, lonafarnib has been shown to be primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 1A2, 2A6, 2C8, 2C9, 2C19, and 2E1. Increased exposure to lonafarnib may increase the risk and/or severity of adverse effects such as nausea, vomiting, diarrhea, anorexia, electrolyte disturbances, liver enzyme elevations, myelosuppression, infection, and hypertension.",
+  "Management": "The manufacturer recommends avoiding concomitant use of lonafarnib with CYP450 2C9 inhibitors. If coadministration is required, patients should be closely monitored for common adverse effects as well as arrhythmias and events such as syncope and heart palpitations, since the effect of increased exposures on the QT interval is unknown.",
+  "References": "[1] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

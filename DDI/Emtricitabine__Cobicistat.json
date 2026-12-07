@@ -1,0 +1,12 @@
+{
+  "name": "Emtricitabine<->Cobicistat",
+  "Drug_A": "Emtricitabine",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "34827",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cobicistat may increase the plasma concentrations of antiretroviral agents. The plasma concentrations of cobicistat may also be increased or reduced in the presence of antiretroviral agents. The proposed mechanism is cobicistat inhibition of the CYP450 3A4 isoenzyme, of which antiretroviral agents may be substrates, and the inhibition or induction of CYP450 3A4 by concomitant antiretroviral medications.",
+  "Management": "Cobicistat is not intended for use with more than one antiretroviral medication that requires pharmacokinetic enhancement, such as two protease inhibitors or elvitegravir in combination with a protease inhibitor. In addition, cobicistat should not be used concomitantly with ritonavir due to their similar effects on CYP450 3A4. According to some authorities, use of the antiretroviral combinations of atazanavir-cobicistat or darunavir-cobicistat concomitantly with the CYP450 3A4 inducers efavirenz, etravirine, or nevirapine is also not recommended.",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Viramune (nevirapine).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] \"Product Information. Evotaz (atazanavir-cobicistat).\" Bristol-Myers Squibb, Princeton, NJ. | [5] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Prezcobix (cobicistat-darunavir).\" Janssen Pharmaceuticals, Titusville, NJ. | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] \"Product Information. Prezista (darunavir).\" Ortho Biotech Inc, Bridgewater, NJ. | [10] \"Product Information. Tybost (cobicistat).\" Gilead Sciences, Foster City, CA. | [11] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [12] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [13] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [14] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

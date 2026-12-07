@@ -1,0 +1,12 @@
+{
+  "name": "Everolimus<->Fosnetupitant",
+  "Drug_A": "Everolimus",
+  "Drug_B": "Fosnetupitant",
+  "Level": "Major",
+  "Interaction_ID": "290960",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 and P-glycoprotein may significantly increase the plasma concentrations of everolimus following oral administration. Everolimus is a substrate of both the CYP450 3A4 isoenzyme and P-glycoprotein drug efflux transporter, thus their inhibition in the intestine can enhance the absorption of everolimus.",
+  "Management": "Blood trough levels should be closely monitored, and the dosage adjusted accordingly during concomitant administration and after discontinuation of moderate CYP450 3A4 and P-glycoprotein inhibitors. The manufacturer's drug product labeling should be consulted for specific recommendations.",
+  "References": "[1] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals (2009):"
+}

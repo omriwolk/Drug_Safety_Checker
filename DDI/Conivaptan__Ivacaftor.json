@@ -1,0 +1,12 @@
+{
+  "name": "Conivaptan<->Ivacaftor",
+  "Drug_A": "Conivaptan",
+  "Drug_B": "Ivacaftor",
+  "Level": "Major",
+  "Interaction_ID": "74350",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with conivaptan may significantly increase the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4. Conivaptan is a mechanism-based inhibitor of CYP450 3A4.",
+  "Management": "Concomitant use of conivaptan with sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index should generally be avoided. Subsequent treatment with CYP450 3A4 substrates may be initiated no sooner than 1 week after completion of conivaptan treatment.",
+  "References": "[1] \"Product Information. Vaprisol (conivaptan).\" Cumberland Pharmaceuticals Inc, Nashville, TN. | [2] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

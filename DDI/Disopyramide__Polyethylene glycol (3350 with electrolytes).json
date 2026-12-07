@@ -1,0 +1,12 @@
+{
+  "name": "Disopyramide<->Polyethylene glycol (3350 with electrolytes)",
+  "Drug_A": "Disopyramide",
+  "Drug_B": "Polyethylene glycol (3350 with electrolytes)",
+  "Level": "Major",
+  "Interaction_ID": "68996",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of bowel cleansing preparations may increase the risk of ventricular arrhythmia, particularly torsade de pointes, in patients treated with drugs that prolong the QT interval.",
+  "Management": "Caution is advised when bowel cleansing preparations are prescribed in patients treated with drugs that prolong the QT interval. Monitoring of baseline and posttreatment serum electrolyte levels is recommended, particularly in the elderly. Patients should be instructed to drink plenty of clear liquids before, during, and after the bowel preparation process.",
+  "References": "[1] \"Product Information. Suclear (polyethylene glycol 3350 with electrolytes).\" Braintree Laboratories, Braintree, MA. | [2] Hill AG, Parry BR \"Hypokalaemia following bowel cleansing with sodium phosphate.\" N Z Med J 109 (1996): 347 | [3] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories, Braintree, MA. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Fleet Phospho Soda (sodium biphosphate-sodium phosphate).\" Fleet, CB, Lynchburg, VA. | [7] \"Product Information. Visicol (sodium biphosphate-sodium phosphate).\" Salix Pharmaceuticals, Raleigh, NC. | [8] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [9] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [10] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [11] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [12] \"Product Information. Prepopik (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc, Tarrytown, NY. | [13] \"Product Information. Golytely (polyethylene glycol electrolyte solution).\" Braintree, Braintree, MA."
+}

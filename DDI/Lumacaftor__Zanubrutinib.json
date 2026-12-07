@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Zanubrutinib",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Zanubrutinib",
+  "Level": "Major",
+  "Interaction_ID": "301409",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of zanubrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of zanubrutinib with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc (2023): | [2] \"Product Information. Brukinsa (zanubrutinib).\" Innomar Strategies Inc. (2022): | [3] \"Product Information. Brukinsa (zanubrutinib).\" Beigene Aus Pty Ltd (2022):"
+}

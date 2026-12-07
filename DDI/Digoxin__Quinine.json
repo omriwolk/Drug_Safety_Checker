@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Quinine",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Quinine",
+  "Level": "Moderate",
+  "Interaction_ID": "86811",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "High doses of quinine (greater than 600 mg/day) may decrease the plasma clearance of digoxin in some patients. Serum digoxin levels and risk of toxicity may be increased. The mechanism is believed to be decreased biliary clearance of digoxin.",
+  "Management": "During coadministration, the patient should be monitored for signs and symptoms of digoxin toxicity and serum digoxin levels should be checked when clinically necessary. Patients should be advised to notify their physician if they experience nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeats.",
+  "References": "[1] Hedman A, Angelin B, Arvidsson A, et al \"Interactions in the renal and biliary elimination of digoxin: stereoselective difference between quinine and quinidine.\" Clin Pharmacol Ther 47 (1990): 20-6 | [2] Hedman A \"Inhibition by basic drugs of digoxin secretion into human bile.\" Eur J Clin Pharmacol 42 (1992): 457-9 | [3] Doering W \"Is there a clinically relevant interaction between quinine and digoxin in human beings?\" Am J Cardiol 48 (1981): 975-6 | [4] Brater DC, Morrelli HF \"Systemic alkalosis and digitalis related arrhythmias.\" Acta Med Scand Suppl 647 (1981): 79-85 | [5] \"Product Information. Qualaquin (quinine).\" AR Scientific Inc, Philadelphia, PA. | [6] Ho PC, Chalcroft SC, Coville PF, Wanwimolruk S \"Grapefruit juice has no effect on quinine pharmacokinetics.\" Eur J Clin Pharmacol 55 (1999): 393-8 | [7] Zhang H, Coville PF, Walker RJ, Miners JO, Birkett DJ, Wanwimolruk S \"Evidence for involvement of human CYP3A in the 3-hydroxylation of quinine.\" Br J Clin Pharmacol 43 (1997): 245-52 | [8] Mirghani RA, Yasar U, Zheng T, et al \"Enzyme kinetics for the formation of 3-hydroxyquinine and three new metabolites of quinine in vitro; 3-hydroxylation by CYP3A4 is indeed the major metabolic pathway.\" Drug Metab Dispos 30 (2002): 1368-71 | [9] Hermans K, Stockman D, Van den Branden F \"Grapefruit and tonic: a deadly combination in a patient with the long QT syndrome.\" Am J Med 114 (2003): 511-2 | [10] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [11] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

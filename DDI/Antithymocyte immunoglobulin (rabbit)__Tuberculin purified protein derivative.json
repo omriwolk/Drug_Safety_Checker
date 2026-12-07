@@ -1,0 +1,12 @@
+{
+  "name": "Antithymocyte immunoglobulin (rabbit)<->Tuberculin purified protein derivative",
+  "Drug_A": "Antithymocyte immunoglobulin (rabbit)",
+  "Drug_B": "Tuberculin purified protein derivative",
+  "Level": "Moderate",
+  "Interaction_ID": "27030",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Immunosuppressed patients may have diminished response to diagnostic skin test antigens due to suppression of cell-mediated, delayed-type hypersensitivity. Falsely insignificant or false-negative results may occur in such patients, which may include those who have recently received or are receiving immunosuppressive agents, antilymphocyte globulins, alkylating agents, antimetabolites, radiation, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, or long-term topical or inhaled corticosteroids.",
+  "Management": "Clinicians should be aware of the potential for falsely insignificant or false-negative results when administering diagnostic skin test antigens to patients treated with immunosuppressive agents.",
+  "References": "[1] \"Product Information. Spherulin (coccidioidin skin test).\" ALK Laboratories Inc, Wallingford, CT. | [2] \"Product Information. Tuberculin PPD (Mantoux) (tuberculin purified protein derivative).\" Connaught Laboratories Ltd, Toronto, ON. | [3] \"Product Information. Candin (candida albicans extract).\" Nielsen Biosciences Inc, San Diego, CA. | [4] \"Product Information. MSTA Mumps Skin Test Antigen (mumps skin test antigen).\" Aventis Pharmaceuticals, Swiftwater, PA. | [5] \"Product Information. Multitest CMI (skin test antigens, multiple).\" Aventis Pharmaceuticals, Swiftwater, PA. | [6] \"Product Information. Histolyn-Cyl (histoplasmin).\" ALK Laboratories Inc, Wallingford, CT."
+}

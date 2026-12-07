@@ -1,0 +1,12 @@
+{
+  "name": "Fingolimod<->Levamlodipine",
+  "Drug_A": "Fingolimod",
+  "Drug_B": "Levamlodipine",
+  "Level": "Moderate",
+  "Interaction_ID": "129756",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of bradycardia and atrioventricular (AV) block may be increased during initiation of fingolimod treatment in patients receiving beta-blockers, calcium channel blockers, digitalis, or other drugs that can slow the heart rate or AV conduction such as alectinib, atazanavir, flecainide, ivabradine, lacosamide, lithium, mefloquine, moricizine, propafenone, succinylcholine, thalidomide, H2-receptor antagonists, tricyclic antidepressants, and anticholinesterase or cholinergic agents.",
+  "Management": "Fingolimod has not been adequately studied in patients receiving other drugs that can slow the heart rate or AV conduction. Close monitoring is recommended during initiation of fingolimod treatment in these patients. The first dose should always be administered in a setting where resources to appropriately manage symptomatic bradycardia are available.",
+  "References": "[1] FDA. U.S. Food and Drug Administration \"FDA Drug Safety Communication: Revised recommendations for cardiovascular monitoring and use of multiple sclerosis drug Gilenya (fingolimod). Available from: URL: http://www.fda.gov/Drugs/DrugSafety/ucm303192.htm#data.\" ([2012 May 14]): | [2] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

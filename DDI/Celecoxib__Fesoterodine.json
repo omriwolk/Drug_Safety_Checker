@@ -1,0 +1,12 @@
+{
+  "name": "Celecoxib<->Fesoterodine",
+  "Drug_A": "Celecoxib",
+  "Drug_B": "Fesoterodine",
+  "Level": "Moderate",
+  "Interaction_ID": "23516",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may increase the plasma concentrations of fesoterodine's active metabolite, 5-hydroxymethyl tolterodine, which is partially metabolized by the isoenzyme.",
+  "Management": "No initial dosing adjustments are recommended when fesoterodine is used in combination with CYP450 2D6 inhibitors. Patients should be advised to notify their physician if they experience potential adverse effects of fesoterodine such as irregular heartbeat, blurry vision, difficulty urinating, dry mouth, headache, drowsiness, dizziness, gastrointestinal upset, or constipation.",
+  "References": "[1] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

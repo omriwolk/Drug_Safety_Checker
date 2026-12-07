@@ -1,0 +1,12 @@
+{
+  "name": "Pentamidine<->Didanosine",
+  "Drug_A": "Pentamidine",
+  "Drug_B": "Didanosine",
+  "Level": "Major",
+  "Interaction_ID": "86341",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of intravenous pentamidine with didanosine or zalcitabine may increase the risk of pancreatitis. These drugs have individually been associated with pancreatitis and additive toxicity may occur during concomitant use. Fatalities have been reported.",
+  "Management": "The manufacturer recommends that the antiretroviral drugs should be interrupted, if clinically feasible, when treatment with intravenous pentamidine is initiated. If concomitant use cannot be avoided, patients should be closely monitored for clinical and laboratory signs of pancreatitis.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

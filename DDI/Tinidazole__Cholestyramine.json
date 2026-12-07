@@ -1,0 +1,12 @@
+{
+  "name": "Tinidazole<->Cholestyramine",
+  "Drug_A": "Tinidazole",
+  "Drug_B": "Cholestyramine",
+  "Level": "Moderate",
+  "Interaction_ID": "64820",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Cholestyramine may bind to and decrease the oral bioavailability of nitroimidazoles. Data are limited. An in vitro study found no physicochemical interaction between metronidazole and cholestyramine when mixed in solution at pH 7.38 at various ratios.",
+  "Management": "To minimize the potential for interaction, patients should be advised to separate the times of administration of cholestyramine and the nitroimidazole by at least several hours.",
+  "References": "[1] Wall GC, Almoazen H, Maki ED \"Lack of a physicochemical interaction between metronidazole and cholestyramine.\" Int J Antimicrob Agents 30 (2007): 372-4 | [2] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [3] Visapaa JP, Tillonen JS, Kaihovaara PS, Salaspuro MP \"Lack of disulfiram-like reaction with metronidazole and ethanol.\" Ann Pharmacother 36 (2002): 971-4 | [4] Giannini AJ, DeFrance DT \"Metronidazole and alcohol: potential for combinative abuse.\" J Toxicol Clin Toxicol 20 (1983): 509-15 | [5] Edwards DL, Fink PC, Van Dyke PO \"Disulfiram-like reaction associated with intravenous trimethoprim-sulfamethoxazole and metronidazole.\" Clin Pharm 5 (1986): 999-1000 | [6] Williams CS, Woodcock KR \"Do ethanol and metronidazole interact to produce a disulfiram-like reaction?.\" Ann Pharmacother 34 (2000): 255-7 | [7] Alexander I \"Alcohol-antabuse syndrome in patients receiving metronidazole during gynaecological treatment.\" Br J Clin Pract 39 (1985): 292-3 | [8] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [9] Harries DP, Teale KF, Sunderland G \"Metronidazole and alcohol: potential problems.\" Scott Med J 35 (1990): 179-80 | [10] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [11] Krulewitch CJ \"An unexpected adverse drug effect.\" J Midwifery Womens Health 48 (2003): 67-8"
+}

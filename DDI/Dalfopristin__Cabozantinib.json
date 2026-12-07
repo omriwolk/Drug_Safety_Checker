@@ -1,0 +1,12 @@
+{
+  "name": "Dalfopristin<->Cabozantinib",
+  "Drug_A": "Dalfopristin",
+  "Drug_B": "Cabozantinib",
+  "Level": "Moderate",
+  "Interaction_ID": "297437",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of cabozantinib, which is a substrate of the isoenzyme.",
+  "Management": "Caution is advised if cabozantinib is used with moderate CYP450 3A4 inhibitors. Patients should be monitored for potentially increased side effects such as nausea, vomiting, diarrhea, anorexia, weight loss, stomatitis, gastrointestinal perforations and fistulas, palmar-plantar erythrodysesthesia syndrome, hemorrhage, wound complications, hypertension, neutropenia, and thrombocytopenia.",
+  "References": "[1] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc (2012):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Digitoxin<->Teriparatide",
+  "Drug_A": "Digitoxin",
+  "Drug_B": "Teriparatide",
+  "Level": "Moderate",
+  "Interaction_ID": "170422",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of digitalis preparations with human parathyroid hormone analogs may theoretically potentiate the risk of digitalis toxicity and arrhythmias.",
+  "Management": "Caution is recommended during concomitant use of digitalis and human parathyroid hormone analogs. Serum calcium and digitalis levels should be closely monitored, and the digitalis dosage adjusted as necessary. Patients should be advised to seek medical attention if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Forteo (teriparatide).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Benson CT, Voelker JR \"Teriparatide has no effect on the calcium-mediated pharmacodynamics of digoxin.\" Clin Pharmacol Ther 73 (2003): 87-94"
+}

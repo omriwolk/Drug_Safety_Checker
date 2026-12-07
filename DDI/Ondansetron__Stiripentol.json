@@ -1,0 +1,12 @@
+{
+  "name": "Ondansetron<->Stiripentol",
+  "Drug_A": "Ondansetron",
+  "Drug_B": "Stiripentol",
+  "Level": "Moderate",
+  "Interaction_ID": "148039",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with stiripentol may increase the plasma concentrations of ondansetron. The interaction has not been studied nor reported, and clinical significance is unknown. According to the prescribing information, ondansetron is metabolized by CYP450 3A4, 2D6 and 1A2. Due to the multiple routes of metabolism, inhibition or reduced activity (e.g., CYP450 2D6 genetic deficiency) of one metabolic pathway is normally compensated by other pathways and is not expected to cause significant change in overall ondansetron clearance or dose requirement. However, stiripentol is an inhibitor of CYP450 3A4 and has also been shown to inhibit CYP450 2D6 and 1A2 in vitro, thus a pharmacokinetic interaction is theoretically possible if all three routes of ondansetron metabolism are significantly inhibited.",
+  "Management": "Caution may be advisable if ondansetron is coadministered with stiripentol. Patients should be monitored more closely for serious adverse effects of ondansetron such as QT prolongation and serotonin syndrome.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Zofran (ondansetron).\" Cerenex Pharmaceuticals, Research Triangle Pk, NC. | [4] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR. | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [7] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR."
+}

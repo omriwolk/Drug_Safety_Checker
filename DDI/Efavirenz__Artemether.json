@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Artemether",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Artemether",
+  "Level": "Major",
+  "Interaction_ID": "293232",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of artemether-lumefantrine with the nonnucleoside reverse transcriptase inhibitors efavirenz, etravirine, or nevirapine may result in decreased plasma concentrations of one or both drugs. These drugs are all primarily metabolized by CYP450 3A4 but are also inducers of the isoenzyme.",
+  "Management": "Patients should be closely monitored for reduced antimalarial efficacy if artemether-lumefantrine must be used in combination with a nonnucleoside reverse transcriptase inhibitor. Food consumption should be encouraged at dosing times to compensate for the decrease in artemether-lumefantrine bioavailability. Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, close clinical and laboratory monitoring of antiretroviral response is also recommended.",
+  "References": "[1] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009):"
+}

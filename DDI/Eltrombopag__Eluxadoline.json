@@ -1,0 +1,12 @@
+{
+  "name": "Eltrombopag<->Eluxadoline",
+  "Drug_A": "Eltrombopag",
+  "Drug_B": "Eluxadoline",
+  "Level": "Major",
+  "Interaction_ID": "97647",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of organic anion transporting polypeptide (OATP) 1B1 may significantly increase the plasma concentrations of eluxadoline. Based on available data, inhibition of OATP1B1-mediated hepatic uptake appears to reduce both the hepatic first-pass extraction and systemic biliary clearance of eluxadoline.",
+  "Management": "The recommended dosage of eluxadoline is 75 mg twice daily when used with OATP1B1 inhibitors. Patients should be monitored for adverse effects such as sedation, nausea, vomiting, constipation, abdominal pain, liver enzyme elevations, and pancreatitis.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Davenport JM, Covington P, Bonifacio L, McIntyre G, Venitz J \"Effect of uptake transporters OAT3 and OATPIBI and efflux transporter MRP2 on the pharmacokinetics of eluxadoline.\" J Clin Pharmacol 55 (2015): 534-42 | [3] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [4] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [8] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

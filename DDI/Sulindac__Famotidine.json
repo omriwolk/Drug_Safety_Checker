@@ -1,0 +1,12 @@
+{
+  "name": "Sulindac<->Famotidine",
+  "Drug_A": "Sulindac",
+  "Drug_B": "Famotidine",
+  "Level": "Minor",
+  "Interaction_ID": "6748",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "H2 antagonists may alter the disposition of nonsteroidal anti-inflammatory drugs (NSAIDs), resulting in increased or decreased plasma concentrations. Data are varied, even for the same NSAID. The mechanism may be related to inhibition of metabolism, changes in gastric pH that decrease absorption, and/or reduced urinary elimination. Statistically significant changes have been small and of limited clinical significance. Clinical monitoring of patient response and tolerance is recommended.",
+  "Management": "-",
+  "References": "[1] Said SA, Foda AM \"Influence of cimetidine on the pharmacokinetics of piroxicam in rat and man.\" Arzneimittelforschung 39 (1989): 790-2 | [2] \"Product Information. Daypro (oxaprozin).\" Searle, Skokie, IL. | [3] Scavone JM, Greenblatt DJ, Matlis R, Harmatz JS \"Interaction of oxaprozin with acetaminophen, cimetidine, and ranitidine.\" Eur J Clin Pharmacol 31 (1986): 371-4"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mifepristone<->Fedratinib",
+  "Drug_A": "Mifepristone",
+  "Drug_B": "Fedratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "140703",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of mifepristone, which is primarily metabolized by the isoenzyme. The clinical impact of this interaction has not been studied.",
+  "Management": "Due to its potent antiglucocorticoid effects and potential to cause dose-related prolongation of the QT interval, caution is advised if mifepristone is prescribed in combination with CYP450 3A4 inhibitors, particularly when used daily to control hyperglycemia secondary to hypercortisolism in patients with endogenous Cushing's syndrome.",
+  "References": "[1] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY. | [2] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [5] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY."
+}

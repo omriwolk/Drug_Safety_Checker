@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->Imatinib",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "Imatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127181",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with imatinib may increase the plasma concentrations of lansoprazole. The proposed mechanism is imatinib inhibition of lansoprazole metabolism via CYP450 2C9 and 3A4.",
+  "Management": "Until more data are available, caution is advised if imatinib must be used in combination with lansoprazole.",
+  "References": "[1] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [3] Katsuki H, Hamada A, Nakamura C, Arimori K, Nakano M \"Role of CYP3A4 and CYP2C19 in the stereoselective metabolism of lansoprazole by human liver microsomes.\" Eur J Clin Pharmacol 57 (2001): 709-15 | [4] Severino G, Chillotti C, De Lisa R, Del Zompo M, Ardau R \"Adverse reactions during imatinib and lansoprazole treatment in gastrointestinal stromal tumors.\" Ann Pharmacother 39 (2005): 162-4 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

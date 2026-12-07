@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->Atazanavir",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "Atazanavir",
+  "Level": "Major",
+  "Interaction_ID": "34571",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent use of proton pump inhibitors may decrease the oral bioavailability of atazanavir and substantially reduce its concentrations in plasma. Atazanavir solubility decreases with increasing pH, thus inhibition of gastric acid secretion may interfere with dissolution of the drug.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, use of proton pump inhibitors is not recommended in treatment-experienced patients receiving atazanavir with or without ritonavir or cobicistat. In treatment-naive patients receiving atazanavir with ritonavir or cobicistat, it is recommended that the dose of the proton-pump inhibitor not exceed 20 mg/day of omeprazole, or equivalent, and doses should be separated by 12 hours. Atazanavir without ritonavir or cobicistat should not be coadministered with proton pump inhibitors in treatment-naive patients.",
+  "References": "[1] \"Drug interactions. Atazanavir and acid-reducing agents.\" TreatmentUpdate 18 (2006): 4 | [2] \"Product Information. Evotaz (atazanavir-cobicistat).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Ray JE, Marriott D, Bloch MT, McLachlan AJ \"Therapeutic drug monitoring of atazanavir: surveillance of pharmacotherapy in the clinic.\" Br J Clin Pharmacol 60 (2005): 291-9 | [4] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Durant J, Clevenbergh P, Garraffo R, Halfon P, Icard S, DelGiudice P, Montagne N, Schapiro JM, Dellamonica P \"Importance of protease inhibitor plasma levels in HIV-infected patients treated with genotypic-guided therapy: pharmacological data from the Viradapt Study.\" Aids 14 (2000): 1333-9 | [8] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

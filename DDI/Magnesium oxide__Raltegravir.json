@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium oxide<->Raltegravir",
+  "Drug_A": "Magnesium oxide",
+  "Drug_B": "Raltegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "68844",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with aluminum- and magnesium-containing antacids has been shown to reduce the oral bioavailability of raltegravir. The proposed mechanism is chelation of raltegravir by polyvalent cations, but changes in solubility and lipophilicity of raltegravir related to pH increases may also contribute.",
+  "Management": "It is not known to what extent non-antacid aluminum and magnesium salts may interact with raltegravir. Until more information is available, it may be advisable to avoid taking raltegravir with any aluminum- and/or magnesium-containing product. According to the manufacturer, antacids containing calcium carbonate may be used without dose adjustment for raltegravir.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] Kiser JJ, Bumpass JB, Meditz AL, et al. \"Effect of antacids on the pharmacokinetics of raltegravir in human immunodeficiency virus seronegative volunteers.\" Antimicrob Agents Chemother 54 (2010): 4999-5003 | [5] \"Product Information. Isentress (raltegravir).\" Merck & Company Inc, West Point, PA. | [6] Moss DM, Siccardi M, Murphy M, et al. \"Divalent metals and pH alter raltegravir disposition in vitro.\" Antimicrob Agents Chemother 56 (2012): 3020-6"
+}

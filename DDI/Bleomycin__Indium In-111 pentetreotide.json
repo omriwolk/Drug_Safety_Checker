@@ -1,0 +1,12 @@
+{
+  "name": "Bleomycin<->Indium In-111 pentetreotide",
+  "Drug_A": "Bleomycin",
+  "Drug_B": "Indium In-111 pentetreotide",
+  "Level": "Moderate",
+  "Interaction_ID": "45400",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Indium In-111 pentetreotide may accumulate in the lungs when given concomitantly with bleomycin.",
+  "Management": "Clinicians should be aware of possible diagnostic interference in patients who are undergoing bleomycin treatment. To help reduce the radiation dose to the lungs and other target organs (e.g., thyroid, kidneys, bladder), patients should be well hydrated prior to the administration of indium In-111 pentetreotide. They should increase fluid intake and void frequently for one day after the scintigraphy. In addition, it is recommended that patients be given a mild laxative (e.g., bisacodyl or lactulose) before and after administration of indium In-111 pentetreotide.",
+  "References": "[1] \"Product Information. Octreoscan (indium pentetreotide In-111).\" Mallinckrodt Medical Inc, St. Louis, MO."
+}

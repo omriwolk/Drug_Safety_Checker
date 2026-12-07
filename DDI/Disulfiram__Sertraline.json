@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Sertraline",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Sertraline",
+  "Level": "Major",
+  "Interaction_ID": "89095",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Sertraline oral concentrate contains 12% alcohol and may cause an interaction with disulfiram. Disulfiram is an irreversible inhibitor of aldehyde dehydrogenase (ALDH). Following ingestion of alcohol, the inhibition of ALDH results in increased concentration of acetaldehyde, the accumulation of which produces an unpleasant physiologic response referred to as the 'disulfiram reaction'. Symptoms include flushing, throbbing in head and neck, throbbing headache, respiratory difficulty, nausea, vomiting, sweating, thirst, chest pain, palpitation, dyspnea, hyperventilation, tachycardia, hypotension, syncope, weakness, vertigo, blurred vision, and confusion. Severe reactions may result in respiratory depression, cardiovascular collapse, arrhythmias, myocardial infarction, acute congestive heart failure, unconsciousness, convulsions, and death.",
+  "Management": "The use of sertraline oral concentrate with disulfiram is considered contraindicated. A different formulation of sertraline or another selective serotonin reuptake inhibitor should be prescribed in patients receiving therapy with disulfiram.",
+  "References": "[1] \"Product Information. Zoloft (sertraline).\" Roerig Division, New York, NY. | [2] \"Product Information. Antabuse (disulfiram).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Ueda N, Yoshimura R, Umene-Nakano W, et al. \"Grapefruit juice alters plasma sertraline levels after single ingestion of sertraline in healthy volunteers.\" World J Biol Psychiatry 10(4 Pt 3) (2009): 832-5 | [5] \"Product Information. Zoloft (sertraline).\" Roerig Division, New York, NY. | [6] Lee AJ, Chan WK, Harralson AF, Buffum J, Bui BCC \"The effects of grapefruit juice on sertraline metabolism: An in vitro and in vivo study.\" Clin Ther 21 (1999): 1890-9"
+}

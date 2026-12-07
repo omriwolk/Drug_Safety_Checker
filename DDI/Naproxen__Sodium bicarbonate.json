@@ -1,0 +1,12 @@
+{
+  "name": "Naproxen<->Sodium bicarbonate",
+  "Drug_A": "Naproxen",
+  "Drug_B": "Sodium bicarbonate",
+  "Level": "Minor",
+  "Interaction_ID": "113332",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Antacids and some oral aluminum, calcium, or magnesium containing preparations may decrease the gastrointestinal absorption of enteric-coated naproxen, which requires an acidic environment for dissolution. The proposed mechanism is an increase in gastric pH (i.e. decreased gastric acidity) produced by antacids. In patients treated with antacids, the possibility of a reduced or subtherapeutic response to enteric-coated naproxen should be considered. Concomitant use of these drugs is generally not recommended. Aluminum hydroxide and some magnesium-containing antacids have also been reported to reduce the absorption of regular naproxen. The interaction may be minimized by separating the times of administration by at least 2 hours.",
+  "Management": "-",
+  "References": "[1] Segre EJ, Sevelius H, Varady J \"Effects of antacids on naproxen absorption.\" N Engl J Med 291 (1974): 582-3 | [2] Brogden RN, Heel RC, Speight TM, Avery GS \"Naproxen up to date: a review of its pharmacological properties and therapeutic efficacy and use in rheumatic diseases and pain states.\" Drugs 18 (1979): 241-77"
+}

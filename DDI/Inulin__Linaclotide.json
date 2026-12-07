@@ -1,0 +1,12 @@
+{
+  "name": "Inulin<->Linaclotide",
+  "Drug_A": "Inulin",
+  "Drug_B": "Linaclotide",
+  "Level": "Minor",
+  "Interaction_ID": "100367",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant use of linaclotide with proton pump inhibitors, laxatives, or nonsteroidal anti-inflammatory drugs may increase the risk of diarrhea.",
+  "Management": "-",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] \"Product Information. Linzess (linaclotide).\" Forest Pharmaceuticals, St. Louis, MO. | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\""
+}

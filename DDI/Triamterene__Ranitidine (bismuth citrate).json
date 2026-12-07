@@ -1,0 +1,12 @@
+{
+  "name": "Triamterene<->Ranitidine (bismuth citrate)",
+  "Drug_A": "Triamterene",
+  "Drug_B": "Ranitidine (bismuth citrate)",
+  "Level": "Minor",
+  "Interaction_ID": "173877",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Ranitidine, famotidine, and nizatidine may interfere with the absorption of triamterene. The diuretic effect of triamterene may be decreased when it is taken with any of these drugs. No special precaution appears necessary.",
+  "Management": "-",
+  "References": "[1] Muirhead M, Bochner F, Somogyi A \"Pharmacokinetic drug interactions between triamterene and ranitidine in humans: alterations in renal and hepatic clearances and gastrointestinal absorption.\" J Pharmacol Exp Ther 244 (1988): 734-9"
+}

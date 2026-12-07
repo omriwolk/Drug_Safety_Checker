@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Dienogest",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Dienogest",
+  "Level": "Major",
+  "Interaction_ID": "298503",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with mycophenolic acid may decrease the plasma concentrations and, theoretically, the efficacy of contraceptive hormones. The mechanism of interaction has not been established.",
+  "Management": "Although clinical significance of the interaction is unknown, caution is advised when mycophenolic acid is prescribed in combination with hormonal contraceptives, including all oral, injectable, transdermal, vaginal, and implantable forms. Because use of mycophenolic acid is associated with an increased risk of pregnancy loss in the first trimester and congenital malformations, it is particularly important that female patients not become pregnant during treatment. An acceptable barrier method (e.g., diaphragm with spermicide, cervical cap with spermicide, contraceptive sponge, male condom, female condom) should be used in addition to the hormonal contraceptive of choice during the entire duration of mycophenolic acid therapy and for 6 weeks after discontinuation. Input from a gynecologist or similar expert on adequate contraception should be sought as needed. Intrauterine systems are unlikely to be significantly affected because of their local action.",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories (2001): | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals (2004):"
+}

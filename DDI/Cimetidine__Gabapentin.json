@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Gabapentin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Gabapentin",
+  "Level": "Minor",
+  "Interaction_ID": "15581",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may decrease the clearance of gabapentin by about 14%. The creatinine clearance has also been reported to be decreased by about 10% when cimetidine and gabapentin are coadministered. The mechanism of this interaction is unknown. This interaction is probably not clinically significant.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Neurontin (gabapentin).\" Parke-Davis, Morris Plains, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

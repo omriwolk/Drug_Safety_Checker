@@ -1,0 +1,12 @@
+{
+  "name": "Moexipril<->Estramustine",
+  "Drug_A": "Moexipril",
+  "Drug_B": "Estramustine",
+  "Level": "Moderate",
+  "Interaction_ID": "123917",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant administration of estramustine and angiotensin enzyme converting (ACE) inhibitors may increase the risk of angioedema. The mechanism is unknown. Cases of angioedema have been associated with estramustine administration; many of these patients were also receiving ACE inhibitors.",
+  "Management": "It is recommended to monitor patients for adverse reactions during concomitant therapy. Clinicians and patients should be aware of the potential for increased risk of angioedema when estramustine is prescribed with ACE inhibitors. Patients should be advised to promptly discontinue these medications and seek medical attention if they develop signs or symptoms suggestive of angioedema such as swelling of the face, extremities, eyes, lips, or tongue, and difficulty swallowing or breathing.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [4] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [5] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538 | [6] \"Product Information. Emcyt (estramustine).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

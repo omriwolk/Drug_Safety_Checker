@@ -1,0 +1,12 @@
+{
+  "name": "Benazepril<->Peginesatide",
+  "Drug_A": "Benazepril",
+  "Drug_B": "Peginesatide",
+  "Level": "Minor",
+  "Interaction_ID": "40580",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Angiotensin-converting enzyme (ACE) inhibitors may interfere with the effects of both endogenous and exogenous erythropoietin. Until further data are available, it may be appropriate to monitor patients for potentially diminished hematopoietic response to recombinant erythropoietin therapy following the addition of an ACE inhibitor. It is not known if other erythropoiesis-stimulating agents are similarly affected.",
+  "Management": "-",
+  "References": "[1] Walter J \"Does captopril decrease the effect of human recombinant erythropoietin in hemodialysis patients?\" Nephrol Dial Transplant 8 (1993): 1428-31 | [2] Conlon PJ, Albers F, Butterly D, Schwab SJ \"ACE inhibitors do not affect erythropoietin efficacy in haemodialysis patients.\" Nephrol Dial Transplant 9 (1994): 1358 | [3] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [4] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [5] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

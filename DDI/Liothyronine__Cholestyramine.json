@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Cholestyramine",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Cholestyramine",
+  "Level": "Moderate",
+  "Interaction_ID": "64785",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Bile acid sequestrants may bind to and decrease the gastrointestinal absorption of thyroid hormones. There have been isolated reports of worsening hypothyroidism and increased TSH levels following the addition of cholestyramine in patients receiving thyroid replacement therapy.",
+  "Management": "Thyroid hormone preparations and bile acid sequestrants should be administered at least 4 hours apart. Close clinical and laboratory monitoring of thyroid function is recommended during coadministration, since adjusting the dosing interval may not completely prevent the interaction.",
+  "References": "[1] Harmon SM, Seifert CF \"Levothyroxine-cholestyramine interaction reemphasized.\" Ann Intern Med 115 (1991): 658-9 | [2] Cashin-Hemphill L, Spencer CA, Nicoloff JT, Blankenhorn DH, Nessim SA, Chin HP, Lee NA \"Alterations in serum thyroid hormonal indices with colestipol-niacin therapy.\" Ann Intern Med 107 (1987): 324-9 | [3] Northcutt RC, Stiel JN, Hollifield JW, Stant EG \"The influence of cholestyramine on thyroxine absorption.\" JAMA 208 (1969): 1857-61 | [4] \"Product Information. Questran (cholestyramine).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [5] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [6] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [8] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

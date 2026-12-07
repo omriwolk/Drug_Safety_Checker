@@ -1,0 +1,12 @@
+{
+  "name": "Zidovudine<->Doxorubicin (liposomal)",
+  "Drug_A": "Zidovudine",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "288",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Doxorubicin has been shown to inhibit the phosphorylation of zidovudine to its active triphosphate form in vitro. The mechanism and clinical significance of this interaction is unknown. However, the potential for diminished antiretroviral activity of zidovudine should be considered. In addition, the myelotoxic effects of these agents may be additive when given in combination.",
+  "Management": "The concomitant use of zidovudine and doxorubicin should be avoided.",
+  "References": "[1] Hoggard PG, Veal GJ, Wild MJ, Barry MG, Back DJ \"Drug interactions with zidovudine phosphorylation in vitro.\" Antimicrob Agents Chemother 39 (1995): 1376-8 | [2] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [4] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [5] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [6] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60"
+}

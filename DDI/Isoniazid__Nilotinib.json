@@ -1,0 +1,12 @@
+{
+  "name": "Isoniazid<->Nilotinib",
+  "Drug_A": "Isoniazid",
+  "Drug_B": "Nilotinib",
+  "Level": "Moderate",
+  "Interaction_ID": "144138",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein may increase the plasma concentrations of nilotinib, which is a substrate of both the isoenzyme and the efflux transporter. Data are not available for nilotinib in combination with other CYP450 3A4 or P-glycoprotein inhibitors. Theoretically, a reverse interaction may also occur, since many CYP450 3A4 and P-glycoprotein inhibitors are also substrates, and nilotinib is an inhibitor of both.",
+  "Management": "Caution is advised if nilotinib is prescribed in combination with CYP450 3A4 and/or P-glycoprotein inhibitors. Pharmacologic response to nilotinib should be monitored more closely whenever a CYP450 3A4 or P-glycoprotein inhibitor is added to or withdrawn from therapy, and the nilotinib dosage adjusted as necessary. Patients should have frequent ECGs and be monitored for arrhythmias when QT interval is prolonged. A QTc interval exceeding 480 msec will require suspension of nilotinib therapy and immediate action to correct any concomitant risk factors before resuming treatment. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope. Patients should also be monitored for altered efficacy and safety of the concomitant administered drug.",
+  "References": "[1] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

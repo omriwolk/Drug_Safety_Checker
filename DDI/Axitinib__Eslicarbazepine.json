@@ -1,0 +1,12 @@
+{
+  "name": "Axitinib<->Eslicarbazepine",
+  "Drug_A": "Axitinib",
+  "Drug_B": "Eslicarbazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "36878",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of axitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of axitinib should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Pithavala YK, Tortorici M, Toh M, et al \"Effect of rifampin on the pharmacokinetics of axitinib (AG-013736) in Japanese and Caucasian healthy volunteers.\" Cancer Chemother Pharmacol 65 (2010): 563-70 | [2] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

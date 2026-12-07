@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Tolbutamide",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Tolbutamide",
+  "Level": "Minor",
+  "Interaction_ID": "89347",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "Valproate may displace tolbutamide from plasma protein-binding sites. However, the clinical significance of the increased refraction of tolbutamide in plasma has not been determined.",
+  "Management": "-",
+  "References": "[1] Fernandez MC, Erill S, Lucena MI, et al \"Serum protein binding of tolbutamide in patients treated with antileptic drugs.\" Clin Pharmacokinet 10 (1985): 451-5 | [2] Skillman TG, Feldman JM \"The pharmacology of sulfonylureas.\" Am J Med 70 (1981): 361-72 | [3] Jerntorp P, Almer LO \"Chlorpropamide-alcohol flushing in relation to macroangiopathy and peripheral neuropathy in non-insulin dependent diabetes.\" Acta Med Scand 656 (1981): 33-6 | [4] \"Product Information. Glucotrol (glipizide).\" Pfizer US Pharmaceuticals, New York, NY. | [5] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [6] \"Product Information. Diabeta (glyburide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [7] Jerntorp P, Almer LO, Holin H, et al \"Plasma chlorpropamide: a critical factor in chlorpropamide-alcohol flush.\" Eur J Clin Pharmacol 24 (1983): 237-42 | [8] Hartling SG, Faber OK, Wegmann ML, Wahlin-Boll E, Melander A \"Interaction of ethanol and glipizide in humans.\" Diabetes Care 10 (1987): 683-6 | [9] Barnett AH, Spiliopoulos AJ, Pyke DA, et al \"Metabolic studies in chlorpropamide-alcohol flush positive and negative type 2 (non-insulin dependent) diabetic patients with and without retinopathy.\" Diabetologia 24 (1983): 213-5 | [10] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [11] \"Product Information. Diabinese (chlorpropamide).\" Pfizer US Pharmaceuticals, New York, NY. | [12] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [13] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [14] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [15] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

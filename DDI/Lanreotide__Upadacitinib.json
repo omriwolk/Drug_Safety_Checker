@@ -1,0 +1,12 @@
+{
+  "name": "Lanreotide<->Upadacitinib",
+  "Drug_A": "Lanreotide",
+  "Drug_B": "Upadacitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127148",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of upadacitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is recommended if upadacitinib is used with moderate CYP450 3A4 inhibitors. Pharmacologic effects of upadacitinib should be monitored more closely whenever a moderate CYP450 3A4 inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Rinvoq (upadacitinib).\" AbbVie US LLC, North Chicago, IL."
+}

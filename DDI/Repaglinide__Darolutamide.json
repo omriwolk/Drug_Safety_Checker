@@ -1,0 +1,12 @@
+{
+  "name": "Repaglinide<->Darolutamide",
+  "Drug_A": "Repaglinide",
+  "Drug_B": "Darolutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "79686",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with darolutamide may increase the plasma concentrations of drugs that are substrates of the organic anion transporting polypeptides (OATP) 1B1 and 1B3. The proposed mechanism, based on in vitro data, involves decreased metabolic clearance due to inhibition of OATP 1B1- and 1B3-mediated hepatic uptake by darolutamide. Increased adverse reactions of the OATP 1B1 and 1B3 substrates may result.",
+  "Management": "Caution is advised when darolutamide is used concurrently with drugs that are known OATP 1B1 and 1B3 substrates. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever darolutamide is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ. | [3] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL. | [4] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Phenylephrine (nasal)<->Halothane",
+  "Drug_A": "Phenylephrine (nasal)",
+  "Drug_B": "Halothane",
+  "Level": "Major",
+  "Interaction_ID": "191522",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The combination of phenylephrine and halothane may increase the risk of ventricular irritability and cardiac arrhythmias. Adverse events have been reported in anesthetized patients after administration of phenylephrine ophthalmic drops.",
+  "Management": "This combination should be avoided or used very cautiously and the patient's hemodynamic status should be closely monitored.",
+  "References": "[1] \"Product Information. Neo-Synephrine (phenylephrine).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

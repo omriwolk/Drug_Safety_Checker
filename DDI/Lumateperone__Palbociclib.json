@@ -1,0 +1,12 @@
+{
+  "name": "Lumateperone<->Palbociclib",
+  "Drug_A": "Lumateperone",
+  "Drug_B": "Palbociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "133598",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of lumateperone, which is metabolized by the isoenzyme in vitro.",
+  "Management": "Caution is advised when lumateperone is used with CYP450 3A4 inhibitors. Patients should be monitored for increased adverse effects such as dizziness, drowsiness, abnormal muscle movements, seizures, high blood sugar, diabetes, high cholesterol, weight gain, low white blood cell count, difficulty swallowing, and heat-related disorders such as heat intolerance or heat stroke.",
+  "References": "[1] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY."
+}

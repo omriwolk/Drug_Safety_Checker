@@ -1,0 +1,12 @@
+{
+  "name": "Bortezomib<->Melphalan",
+  "Drug_A": "Bortezomib",
+  "Drug_B": "Melphalan",
+  "Level": "Minor",
+  "Interaction_ID": "46019",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of melphalan plus prednisone has been shown to increase bortezomib systemic exposure. However, the interaction is unlikely to be clinically relevant.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Velcade (bortezomib).\" Millennium Pharmaceuticals Inc, Cambridge, MA."
+}

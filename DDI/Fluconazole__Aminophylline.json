@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Aminophylline",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "182970",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concurrent use of fluconazole may increase the serum concentrations of theophylline in some patients. The mechanism is unknown. Toxicity could occur in patients whose theophylline levels are at the upper end of the therapeutic range.",
+  "Management": "Clinical and laboratory monitoring is warranted if these agents are given concurrently. Dose adjustments are recommended if an interaction is suspected. Patients receiving this combination should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their doctor.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Konishi H, Morita K, Yamaji A \"Effect of fluconazole on theophylline disposition in humans.\" Eur J Clin Pharmacol 46 (1994): 309-12 | [3] \"Product Information. Diflucan (fluconazole).\" Roerig Division, New York, NY. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Tett S, Carey D, Lee H-S \"Drug interactions with fluconazole.\" Med J Aust 156 (1992): 365"
+}

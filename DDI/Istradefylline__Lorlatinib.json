@@ -1,0 +1,12 @@
+{
+  "name": "Istradefylline<->Lorlatinib",
+  "Drug_A": "Istradefylline",
+  "Drug_B": "Lorlatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "120888",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inducers of CYP450 3A4 may decrease the plasma concentrations of istradefylline, which is primarily metabolized by CYP450 3A4 and 1A1. No data are available regarding the effects that other, less potent CYP450 3A4 inducers will have on the pharmacokinetics of istradefylline.",
+  "Management": "Caution is advised if istradefylline is used with moderate CYP450 3A4 inducers. Clinical monitoring of istradefylline should be considered whenever a moderate CYP450 3A4 inducer is added to or withdrawn from therapy. Patients should be monitored for diminished therapeutic effects.",
+  "References": "[1] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc, Bedminster, NJ. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [3] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc, Bedminster, NJ."
+}

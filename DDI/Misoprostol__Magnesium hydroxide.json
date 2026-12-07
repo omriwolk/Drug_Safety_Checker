@@ -1,0 +1,12 @@
+{
+  "name": "Misoprostol<->Magnesium hydroxide",
+  "Drug_A": "Misoprostol",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "86055",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Magnesium-containing antacids can exacerbate misoprostol-induced diarrhea. Additionally, antacids in general can reduce the bioavailability of misoprostol acid (the active metabolite of misoprostol), although clinical trials of misoprostol conducted with concomitant antacid use suggest that this effect is not clinically important.",
+  "Management": "Use of misoprostol in combination with magnesium-containing antacids is not recommended. If an antacid is needed, one that contains aluminum or calcium should be prescribed.",
+  "References": "[1] Karim A, Rozek LF, Smith ME, Kowalski KG \"Effects of food and antacid on oral absorption of misoprostol, a synthetic prostaglandin E1 analog.\" J Clin Pharmacol 29 (1989): 439-43 | [2] \"Product Information. Arthrotec (diclofenac-misoprostol).\" Searle, Skokie, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Anti-inhibitor coagulant complex<->Emicizumab",
+  "Drug_A": "Anti-inhibitor coagulant complex",
+  "Drug_B": "Emicizumab",
+  "Level": "Major",
+  "Interaction_ID": "26573",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of emicizumab with activated prothrombin complex concentrate (aPCC) may increase the risk of thrombosis.",
+  "Management": "Close monitoring is recommended when activated prothrombin complex concentrate must be used during emicizumab prophylaxis. Immediately discontinue aPCC and suspend dosing of emicizumab if clinical symptoms, imaging, and/or laboratory findings consistent with TMA or thromboembolism occur, and manage as clinically indicated. Consider the benefits and risks of resuming emicizumab prophylaxis following complete resolution of TMA or thromboembolism on a case-by-case basis.",
+  "References": "[1] \"Product Information. Hemlibra (emicizumab).\" Genentech, South San Francisco, CA."
+}

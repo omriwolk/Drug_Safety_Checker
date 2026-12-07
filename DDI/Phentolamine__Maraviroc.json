@@ -1,0 +1,12 @@
+{
+  "name": "Phentolamine<->Maraviroc",
+  "Drug_A": "Phentolamine",
+  "Drug_B": "Maraviroc",
+  "Level": "Moderate",
+  "Interaction_ID": "107816",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Maraviroc may potentiate the hypotensive effect of some medications.",
+  "Management": "Caution is advised when maraviroc is prescribed to patients on concomitant medications known to lower blood pressure. Close monitoring for development of hypotension is recommended. Ambulatory patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their doctor if they experience dizziness, lightheadedness, syncope, orthostasis, or tachycardia.",
+  "References": "[1] \"Product Information. Selzentry (maraviroc).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Selzentry (maraviroc).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

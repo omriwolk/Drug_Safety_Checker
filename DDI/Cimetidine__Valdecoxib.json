@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Valdecoxib",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Valdecoxib",
+  "Level": "Moderate",
+  "Interaction_ID": "65813",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 and/or 3A4 may increase the plasma concentrations of valdecoxib, which is metabolized by these isoenzymes.",
+  "Management": "The possibility of prolonged and/or increased pharmacologic effects of valdecoxib or parecoxib, including serious adverse effects such as gastrointestinal ulceration and bleeding, should be considered during concomitant therapy with CYP450 2C9 or 3A4 inhibitors, particularly combination (2C9/3A4) inhibitors such as fluconazole, fluvoxamine, imatinib, and zafirlukast. Dose reductions of the COX-2 inhibitor may be required.",
+  "References": "[1] \"Product Information. Bextra (valdecoxib).\" Pharmacia Corporation, Peapack, NJ."
+}

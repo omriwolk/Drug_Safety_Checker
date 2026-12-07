@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Pentazocine",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Pentazocine",
+  "Level": "Moderate",
+  "Interaction_ID": "54093",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Grand mal seizures following a single diclofenac dose have been reported in a patient on long-term pentazocine therapy. Seizures recurred upon inadvertent rechallenge with diclofenac. The role pentazocine played in this case remains to be determined. However, pentazocine is known to reduce the seizure threshold.",
+  "Management": "Patients receiving this combination should be monitored for increased CNS stimulation (tremors, involuntary muscle movements, seizures) and should be advised to notify their physician if they experience such symptoms.",
+  "References": "[1] Heim M, Nadvorna H, Azaria M \"Grand mal seizures following treatment with diclofenac and pentazocine.\" S Afr Med J 78 (1990): 700-1 | [2] D'Arcy PF \"Tobacco smoking and drugs: a clinically important interaction?\" Drug Intell Clin Pharm 18 (1984): 302-7 | [3] \"Product Information. Talacen (acetaminophen-pentazocine).\" Sanofi-Synthelabo Inc, New York, NY. | [4] Miller LG \"Recent developments in the study of the effects of cigarette smoking on clinical pharmacokinetics and clinical pharmacodynamics.\" Clin Pharmacokinet 17 (1989): 90-108"
+}

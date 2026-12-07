@@ -1,0 +1,12 @@
+{
+  "name": "Verapamil<->Alectinib",
+  "Drug_A": "Verapamil",
+  "Drug_B": "Alectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "13383",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of alectinib with other agents that can slow the heart rate may increase the risk of bradycardia.",
+  "Management": "Caution is advised when alectinib is prescribed with other drugs that can cause bradycardia (e.g., beta-blockers; calcium channel blockers; digitalis; dolasetron; flecainide; ivabradine; lacosamide; mefloquine; moricizine; propafenone; quinine; succinylcholine; sunitinib; thalidomide; anticholinesterase or cholinergic agents; protease inhibitors such as atazanavir, lopinavir/ritonavir, and saquinavir/ritonavir). Heart rate and blood pressure should be monitored regularly, and patients should be counseled to seek medical attention if they experience dizziness, lightheadedness, fainting, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Alecensa (alectinib).\" Genentech, South San Francisco, CA. | [2] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Alecensa (alectinib).\" Genentech, South San Francisco, CA. | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

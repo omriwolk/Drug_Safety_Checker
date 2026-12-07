@@ -1,0 +1,12 @@
+{
+  "name": "Dronedarone<->Axitinib",
+  "Drug_A": "Dronedarone",
+  "Drug_B": "Axitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "36869",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of axitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if axitinib is prescribed with CYP450 3A4 inhibitors. Alternative agents with no or minimal CYP450 3A4 inhibition potential are recommended whenever possible. Otherwise, patients should be monitored closely for development of toxicity such as hypertension/hypertensive crisis, arterial and venous thromboembolic complications, hemorrhage, gastrointestinal perforation or fistula, thyroid dysfunction, reversible posterior leukoencephalopathy syndrome, proteinuria, and liver enzyme elevations or hepatic impairment.",
+  "References": "[1] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

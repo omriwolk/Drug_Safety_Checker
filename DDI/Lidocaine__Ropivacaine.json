@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Ropivacaine",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Ropivacaine",
+  "Level": "Moderate",
+  "Interaction_ID": "3465",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The effect of ropivacaine may be additive when used concomitantly with other amide type local anesthetics.",
+  "Management": "Use caution if these drugs are coadministered.",
+  "References": "[1] \"Product Information. Naropin (ropivacaine).\" Astra USA, Westborough, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Diphenhydramine<->Vemurafenib",
+  "Drug_A": "Diphenhydramine",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "87719",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with vemurafenib may increase the plasma concentrations of drugs that are substrates of the CYP450 1A2 and/or 2D6 isoenzymes. The mechanism is decreased clearance due to inhibition of CYP450 1A2 and 2D6 activity by vemurafenib. The interaction has been studied with caffeine and dextromethorphan, probe substrates for CYP450 1A2 and 2D6, respectively.",
+  "Management": "Caution is advised if vemurafenib must be used concurrently with drugs that undergo metabolism by CYP450 1A2 and/or 2D6. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever vemurafenib is added to or withdrawn from therapy. Concomitant use of vemurafenib and substrates of CYP450 1A2 and/or 2D6 with a narrow therapeutic index (e.g., antiarrhythmics; theophylline) should be avoided if possible.",
+  "References": "[1] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA."
+}

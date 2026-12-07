@@ -1,0 +1,12 @@
+{
+  "name": "Ruxolitinib<->Suvorexant",
+  "Drug_A": "Ruxolitinib",
+  "Drug_B": "Suvorexant",
+  "Level": "Minor",
+  "Interaction_ID": "163625",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with mild or moderate inhibitors of CYP450 3A4 may modestly increase the plasma concentrations of ruxolitinib, which is primarily metabolized by the isoenzyme. No dosage adjustment is recommended when ruxolitinib is coadministered with mild or moderate CYP450 3A4 inhibitors.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE."
+}

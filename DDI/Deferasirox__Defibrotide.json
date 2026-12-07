@@ -1,0 +1,12 @@
+{
+  "name": "Deferasirox<->Defibrotide",
+  "Drug_A": "Deferasirox",
+  "Drug_B": "Defibrotide",
+  "Level": "Major",
+  "Interaction_ID": "81445",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with drugs that have known ulcerogenic or hemorrhagic potential may increase the risk of gastrointestinal bleeding associated with the use of deferasirox. Fatal gastrointestinal hemorrhages have been reported during deferasirox therapy, especially in elderly patients with advanced hematologic malignancies and/or low platelet counts.",
+  "Management": "Caution is advised if deferasirox is prescribed with drugs that have known ulcerogenic or hemorrhagic potential, including but not limited to NSAIDs, salicylates, corticosteroids, oral bisphosphonates, platelet inhibitors, anticoagulants, thrombolytic agents, or agents that commonly cause thrombocytopenia. Patients should be advised to contact their physician if they develop potential signs and symptoms of gastrointestinal injury such as abdominal pain, bloating, dizziness, lightheadedness, hematemesis, anorexia, and/or black, tarry stools.",
+  "References": "[1] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA. | [3] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

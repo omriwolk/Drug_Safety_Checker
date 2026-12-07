@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Magnesium hydroxide",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "86735",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent administration of antacids may decrease the oral bioavailability of digoxin and digitoxin. When digoxin and digitoxin are coadministered with Suprep Bowel Prep (magnesium/potassium/sodium sulfates), the manufacturer recommends administering digoxin or digitoxin at least 2 hours before and not less than 6 hours after Suprep Bowel Prep to avoid chelation with magnesium.",
+  "Management": "-",
+  "References": "[1] McElnay JC, Harron DW, D'Arcy PF, Eagle MR \"Interaction of digoxin with antacid constituents.\" Br Med J 1 (1978): 1554 | [2] Marcus FI \"Pharmacokinetic interactions between digoxin and other drugs.\" J Am Coll Cardiol 5 (1985): a82-90 | [3] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories, Braintree, MA. | [4] Saris SD, Lowenthal DT, Affrime MB \"Steady-state digoxin concentration during oral mexiletine administration.\" Curr Ther Res Clin Exp 34 (1983): 662-6 | [5] Rodin SM, Johnson BF \"Pharmacokinetic interactions with digoxin.\" Clin Pharmacokinet 15 (1988): 227-44 | [6] Allen MD, Greenblatt DJ, Harmatz JS, Smith TW \"Effect of magnesium--aluminum hydroxide and kaolin--pectin on absorption of digoxin from tablets and capsules.\" J Clin Pharmacol 21 (1981): 26-30 | [7] Bonelli J, Hruby K, Magometschnigg D, Hitzenberger G, Kaik G \"The bio-availability of beta-acetyldigoxine alone and combined with aluminum hydroxide and magnesium hydroxide (Alucol).\" Int J Clin Pharmacol Biopharm 15 (1977): 337-9 | [8] Brown DD, Juhl RP \"Decreased bioavailability of digoxin due to antacids and kaolin-pectin.\" N Engl J Med 295 (1976): 1034-7 | [9] D'Arcy PF, McElnay JC \"Drug-antacid interactions: assessment of clinical importance.\" Drug Intell Clin Pharm 21 (1987): 607-17"
+}

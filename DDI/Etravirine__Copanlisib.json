@@ -1,0 +1,12 @@
+{
+  "name": "Etravirine<->Copanlisib",
+  "Drug_A": "Etravirine",
+  "Drug_B": "Copanlisib",
+  "Level": "Moderate",
+  "Interaction_ID": "181065",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may decrease the plasma concentrations of copanlisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "The potential for diminished pharmacologic effects of copanlisib should be considered during coadministration with CYP450 3A4 and/or P-gp inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

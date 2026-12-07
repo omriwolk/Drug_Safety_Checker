@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Aminophylline",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "88997",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Disulfiram may inhibit the metabolism of theophyllines. Serum theophylline levels may be increased (by up to 50% ), as may adverse effects.",
+  "Management": "Clinical monitoring of patient response and tolerance and serum theophylline levels is recommended. Patients should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physicians.",
+  "References": "[1] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [2] Loi CM, Day JD, Jue SG, et al \"Dose-dependent inhibition of theophylline metabolism by disulfiram in recovering alcoholics.\" Clin Pharmacol Ther 45 (1989): 476-86 | [3] Sato J, Nakata H, Owada E, Kikuta T, Umetsu M, Ito K \"Influence of usual intake of dietary caffeine on single-dose kinetics of theophylline in healthy human subjects.\" Eur J Clin Pharmacol 44 (1993): 295-8 | [4] Jonkman JH, Sollie FA, Sauter R, Steinijans VW \"The influence of caffeine on the steady-state pharmacokinetics of theophylline.\" Clin Pharmacol Ther 49 (1991): 248-55 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

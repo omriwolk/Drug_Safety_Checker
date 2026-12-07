@@ -1,0 +1,12 @@
+{
+  "name": "Tretinoin<->Abiraterone",
+  "Drug_A": "Tretinoin",
+  "Drug_B": "Abiraterone",
+  "Level": "Moderate",
+  "Interaction_ID": "1637",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with abiraterone acetate may increase the plasma concentrations of drugs that are primarily metabolized by CYP450 2C8. Abiraterone is a potent inhibitor of CYP450 2C8 in vitro.",
+  "Management": "Caution is advised if abiraterone acetate is prescribed with medications that undergo metabolism by CYP450 2C8, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever abiraterone acetate is added to or withdrawn from therapy.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA."
+}

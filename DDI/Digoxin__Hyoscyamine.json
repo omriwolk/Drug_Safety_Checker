@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Hyoscyamine",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Hyoscyamine",
+  "Level": "Minor",
+  "Interaction_ID": "25322",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Anticholinergic agents may increase the absorption and oral bioavailability of some digoxin formulations. The proposed mechanism involves increased gastrointestinal transit time due to reduction of stomach and intestinal motility by anticholinergic agents. Patients should be advised to notify their physician if they experience potential signs and symptoms of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, and irregular heartbeats.",
+  "Management": "-",
+  "References": "[1] Brown DD, Schmid J, Long RA, Hull JH \"A steady-state evaluation of the effects of propantheline bromide and cholestyramine on the bioavailability of digoxin when administered as tablets or capsules.\" J Clin Pharmacol 25 (1985): 360-4 | [2] Manninen V, Apajalahti A, Simonen H, Reissell P \"Effect of propantheline and metoclopramide on absorption of digoxin.\" Lancet 1 (1973): 1118-9 | [3] Johnson BF, O'Grady J, Bye C \"The influence of digoxin particle size on absorption of digoxin and the effect of propantheline and metoclopramide.\" Br J Clin Pharmacol 5 (1978): 465-7 | [4] Binnion PF, McDermott M, LeSher D \"Bioavailability of digoxin.\" Lancet 1 (1973): 1118 | [5] \"Product Information. Lanoxicaps (digoxin).\" Glaxo Wellcome, Research Triangle Park, NC. | [6] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [7] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

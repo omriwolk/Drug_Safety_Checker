@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine<->Procainamide",
+  "Drug_A": "Ranitidine",
+  "Drug_B": "Procainamide",
+  "Level": "Moderate",
+  "Interaction_ID": "6878",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "A study in healthy volunteers suggests that ranitidine may increase the plasma concentrations of procainamide and its active metabolite, N-acetylprocainamide (NAPA), in a dose-dependent manner. The proposed mechanism is competitive inhibition of renal tubular secretion by ranitidine.",
+  "Management": "Until more information is available, caution is advised when prescribing procainamide with high dosages of ranitidine such as those used in the treatment of Zollinger-Ellison syndrome. In addition, caution may be advisable in certain patient populations such as the elderly or those with liver disease who may experience elevated ranitidine levels at lower dosages. If an interaction is suspected, a dosage adjustment for procainamide or a switch to famotidine or nizatidine may be considered.",
+  "References": "[1] Somogyi A, Bochner F \"Dose and concentration dependent effect of ranitidine on procainamide disposition and renal clearance in man.\" Br J Clin Pharmacol 18 (1984): 175-81 | [2] Rodvold KA, Paloucek FP, Jung D, Gallastegui J \"Interaction of steady-state procainamide with H2-receptor antagonists cimetidine and ranitidine.\" Ther Drug Monit 9 (1987): 378-83 | [3] Martin BK \"Effect of ranitidine on procainamide disposition.\" Br J Clin Pharmacol 19 (1985): 858-60 | [4] Rocci ML, Kosoglou T, Ferguson RK, Vlasses PH \"Ranitidine-induced changes in the renal and hepatic clearances of procainamide are correlated.\" J Pharmacol Exp Ther 248 (1989): 923-8"
+}

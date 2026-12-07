@@ -1,0 +1,12 @@
+{
+  "name": "Sotalol<->Calcium lactate",
+  "Drug_A": "Sotalol",
+  "Drug_B": "Calcium lactate",
+  "Level": "Moderate",
+  "Interaction_ID": "166986",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration with calcium salts may decrease the oral bioavailability of atenolol and possibly other beta-blockers. The exact mechanism of interaction is unknown. The investigators suggest that prolongation of the elimination half-life induced by calcium coadministration may have led to atenolol cumulation during long-term dosing, which compensated for the reduced bioavailability.",
+  "Management": "It may help to separate the administration times of beta-blockers and calcium products by at least 2 hours. Patients should be monitored for potentially diminished beta-blocking effects following the addition of calcium therapy.",
+  "References": "[1] Kirch W, Schafer-Korting M, Axthelm T, Kohler H, Mutschler E \"Interaction of atenolol with furosemide and calcium and aluminum salts.\" Clin Pharmacol Ther 30 (1981): 429-35 | [2] Davies NT \"Anti-nutrient factors affecting mineral utilization.\" Proc Nutr Soc 38 (1979): 121-8 | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Mangels AR \"Bone nutrients for vegetarians.\" Am J Clin Nutr 100 (2014): epub | [7] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

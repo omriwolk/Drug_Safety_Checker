@@ -1,0 +1,12 @@
+{
+  "name": "Bicalutamide<->Pimavanserin",
+  "Drug_A": "Bicalutamide",
+  "Drug_B": "Pimavanserin",
+  "Level": "Moderate",
+  "Interaction_ID": "43608",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of pimavanserin, which is primarily metabolized by the isoenzyme. High plasma levels of pimavanserin may increase the risk of QT interval prolongation, which has been associated with ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is advised when pimavanserin is used with CYP450 3A4 inhibitors. Patients should be monitored for adverse effects such as peripheral edema and QT prolongation, and the pimavanserin dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Nuplazid (pimavanserin).\" Accelis Pharma, East Windsor, NJ. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

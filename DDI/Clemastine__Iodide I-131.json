@@ -1,0 +1,12 @@
+{
+  "name": "Clemastine<->Iodide I-131",
+  "Drug_A": "Clemastine",
+  "Drug_B": "Iodide I-131",
+  "Level": "Moderate",
+  "Interaction_ID": "68348",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Certain drugs may affect the pharmacokinetics, pharmacodynamics, and/or diagnostic results of radioiodides.",
+  "Management": "Antithyroid agents such as carbimazole or propylthiouracil should generally be withheld for 1 week before administration of sodium iodide I-131 or I-123, and for a few days afterward. Salicylates, steroids, anticoagulants, antihistamines, antiparasitics, penicillins, sulfonamides, tolbutamide, thiopental, and nitroprusside should generally be withheld for 1 week. Amiodarone, lithium, and benzodiazepines should be withheld for at least 4 weeks.",
+  "References": "[1] \"Product Information. Sodium Iodide I-123 (sodium iodide I-123).\" GE Healthcare, Princeton, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ."
+}

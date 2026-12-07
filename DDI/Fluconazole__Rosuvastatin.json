@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Rosuvastatin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Rosuvastatin",
+  "Level": "Minor",
+  "Interaction_ID": "162951",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with fluconazole may slightly increase the plasma concentrations of rosuvastatin. The mechanism of interaction has not been described. This increase is not considered clinically significant.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Crestor (rosuvastatin).\" AstraZeneca Pharma Inc, Mississauga, ON."
+}

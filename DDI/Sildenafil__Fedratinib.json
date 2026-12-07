@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Fedratinib",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Fedratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "165788",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of sildenafil, which is primarily metabolized by the isoenzyme. The possibility of prolonged and/or increased pharmacologic effects of sildenafil should be considered.",
+  "Management": "Caution is advised if sildenafil is coadministered with CYP450 3A4 inhibitors. Dosage adjustments may be appropriate for sildenafil whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy based on efficacy and side effects. Patients should be advised to promptly notify their physician if they experience pain or tightness in the chest or jaw, irregular heartbeat, nausea, shortness of breath, visual disturbances, syncope, or prolonged erection (greater than 4 hours).",
+  "References": "[1] \"Product Information. Revatio (sildenafil).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [3] Warrington JS, Shader RI, vonMoltke LL, Greenblatt DJ \"In vitro biotransformation of sildenafil (Viagra): Identification of human cytochromes and potential drug interactions.\" Drug Metab Disposition 28 (2000): 392-7 | [4] Hyland R, Roe GH, Jones BC, Smith DA \"Identification of the cytochrome P450 enzymes involved in the N-demethylation of sildenafil.\" Br J Clin Pharmaacol 51 (2001): 239-48 | [5] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

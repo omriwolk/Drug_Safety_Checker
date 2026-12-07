@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Epoprostenol",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Epoprostenol",
+  "Level": "Minor",
+  "Interaction_ID": "86665",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Epoprostenol may decrease clearance of oral digoxin. The mechanism has not been determined. Theoretically, this interaction could lead to higher digoxin plasma concentrations and could potentiate toxicity. Epoprostenol and digoxin have been used safely together during epoprostenol clinical trials.",
+  "Management": "-",
+  "References": "[1] Carlton LD, Patterson JH, Mattson CN, Schmith VD \"The effects of epoprostenol on drug disposition. 1: a pilot study of the pharmacokinetics of digoxin with and without epoprostenol in patients with congestive heart failure.\" J Clin Pharmacol 36 (1996): 247-56"
+}

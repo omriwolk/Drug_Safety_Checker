@@ -1,0 +1,12 @@
+{
+  "name": "Midodrine<->Phentolamine",
+  "Drug_A": "Midodrine",
+  "Drug_B": "Phentolamine",
+  "Level": "Moderate",
+  "Interaction_ID": "107824",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Midodrine, an alpha agonist, when used in combination with alpha adrenergic blockers may lead to a decreased therapeutic effect in some patients. The mechanism is due to pharmacologic antagonism at the alpha adrenoreceptor.",
+  "Management": "Alpha adrenergic blockers should be avoided, if possible, in patients taking midodrine for orthostatic hypotension.",
+  "References": "[1] \"Product Information. ProAmatine (midodrine).\" Roberts Pharmaceutical Corporation, Eatontown, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON."
+}

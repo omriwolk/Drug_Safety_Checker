@@ -1,0 +1,12 @@
+{
+  "name": "Anagrelide<->Enoxacin",
+  "Drug_A": "Anagrelide",
+  "Drug_B": "Enoxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "24752",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with drugs that are inhibitors of CYP450 1A2 may increase the plasma concentrations of anagrelide, which is a substrate of the isoenzyme.",
+  "Management": "Clinicians should recognize the potential for interaction with drugs that inhibit CYP450 1A2 and monitor for evidence of anagrelide toxicities during coadministration. Since platelet reduction from anagrelide therapy is dose-related, thrombocytopenia may occur due to reduced clearance of anagrelide and may be a sign of overdosage. Patients should also be monitored for cardiovascular adverse effects such as tachycardia, palpitations, hypotension, edema, and congestive heart failure.",
+  "References": "[1] \"Product Information. Agrylin (anagrelide).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

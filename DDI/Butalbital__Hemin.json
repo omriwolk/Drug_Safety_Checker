@@ -1,0 +1,12 @@
+{
+  "name": "Butalbital<->Hemin",
+  "Drug_A": "Butalbital",
+  "Drug_B": "Hemin",
+  "Level": "Major",
+  "Interaction_ID": "11535",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with drugs that are capable of increasing the activity of delta-aminolevulinic acid synthetase (e.g., estrogens, barbiturates, steroid metabolites, rifampin) may negate the pharmacologic effect of hemin. In the treatment of porphyria, hemin is thought to limit the rate of porphyrin/heme biosynthesis by inhibiting delta-aminolevulinic acid synthetase, thus any induction of this enzyme would be expected to counteract the therapeutic effect of hemin.",
+  "Management": "Drugs capable of increasing the activity of delta-aminolevulinic acid synthetase should be avoided during hemin therapy.",
+  "References": "[1] \"Product Information. Panhematin (hemin).\" Recordati Rare Diseases Inc, Lebanon, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Phentolamine",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Phentolamine",
+  "Level": "Moderate",
+  "Interaction_ID": "107856",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sildenafil may potentiate the hypotensive effect of alpha blockers, resulting in symptomatic hypotension in some patients. Sildenafil inhibits phosphodiesterase-5-mediated degradation of cyclic guanosine monophosphate (cGMP), which in vascular smooth muscles can cause peripheral vasodilation that may be additive with that induced by alpha blockers.",
+  "Management": "Caution is advised if sildenafil is used in combination with alpha blockers. Patients who demonstrate hemodynamic instability on alpha blocker therapy alone are at increased risk of symptomatic hypotension with concomitant use of sildenafil. Therefore, patients should be stable on alpha blocker therapy prior to initiating sildenafil, and sildenafil should be initiated at the lowest recommended dosage when used for erectile dysfunction (i.e., 25 mg). No dosage adjustment is necessary if used in the treatment of pulmonary arterial hypertension. In those patients already on an optimized dosage of sildenafil, alpha blocker therapy should be initiated at the lowest dosage. The safety of sildenafil in combination with alpha blockers may be affected by other variables such as intravascular volume depletion and use of other antihypertensive medications.",
+  "References": "[1] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [2] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [3] \"Product Information. Revatio (sildenafil).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [4] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

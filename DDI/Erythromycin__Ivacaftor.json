@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Ivacaftor",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Ivacaftor",
+  "Level": "Major",
+  "Interaction_ID": "95591",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ivacaftor, which is primarily metabolized by the isoenzyme.",
+  "Management": "Please consult manufacturer's product labeling for complete dosing information. For ivacaftor - The frequency of dosing should be reduced to 1 tablet or packet once a day when coadministered with moderate CYP450 3A4 inhibitors. Patients should continue to receive the same tablet or oral granule packet strength, but instead of dosing twice a day, the frequency should be reduced to once a day.",
+  "References": "[1] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

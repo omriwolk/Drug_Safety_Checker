@@ -1,0 +1,12 @@
+{
+  "name": "Melphalan<->Sipuleucel-T",
+  "Drug_A": "Melphalan",
+  "Drug_B": "Sipuleucel-T",
+  "Level": "Moderate",
+  "Interaction_ID": "136756",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Neither the leukapheresis procedure nor sipuleucel-T have been studied for use in combination with chemotherapy or immunosuppressive agents (e.g., systemic corticosteroids). Since sipuleucel-T is designed to stimulate the immune system, concurrent use of myelo- or immunosuppressive agents may alter the efficacy and/or safety of sipuleucel-T.",
+  "Management": "Patients should be carefully evaluated to determine whether it is medically appropriate to reduce or discontinue chemotherapy or immunosuppressive agents prior to treatment with sipuleucel-T.",
+  "References": "[1] \"Product Information. Provenge (sipuleucel-T).\" Dendreon Corporation, Seattle, WA."
+}

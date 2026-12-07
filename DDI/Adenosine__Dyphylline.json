@@ -1,0 +1,12 @@
+{
+  "name": "Adenosine<->Dyphylline",
+  "Drug_A": "Adenosine",
+  "Drug_B": "Dyphylline",
+  "Level": "Moderate",
+  "Interaction_ID": "9488",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: Methylxanthines (e.g., caffeine, theophylline) are nonspecific, competitive antagonists of adenosine receptors. As such, they may interfere with the pharmacologic effects of adenosine and other adenosine receptor agonists such as dipyridamole and regadenoson. There have been case reports of patients receiving theophylline who required higher than normal dosages of adenosine for the treatment of paroxysmal supraventricular tachycardia.",
+  "Management": "Clinicians should be aware that adenosine and other adenosine receptor agonists may be less effective in the presence of methylxanthines. Methylxanthines including caffeine should be withheld for 12 to 24 hours (or five half-lives) prior to administration of adenosine receptor agonists for myocardial perfusion imaging. However, parenteral aminophylline should be readily available for treating severe or persistent adverse reactions to adenosine receptor agonists such as bronchospasm or chest pain.",
+  "References": "[1] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] Smits P, Schouten J, Thien T \"Respiratory stimulant effects of adenosine in man after caffeine and enprofylline.\" Br J Clin Pharmacol 24 (1987): 816-9 | [3] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [4] Minton NA, Henry JA \"Pharmacodynamic interactions between infused adenosine and oral theophylline.\" Hum Exp Toxicol 10 (1991): 411-8 | [5] \"Product Information. Adenoscan (adenosine).\" Fujisawa, Deerfield, IL. | [6] Conti CR \"Adenosine: clinical pharmacology and applications.\" Clin Cardiol 14 (1991): 91-3 | [7] \"Product Information. Lexiscan (regadenoson).\" Astellas Pharma US, Inc, Deerfield, IL. | [8] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6 | [9] \"Product Information. Adenocard (adenosine).\" Fujisawa, Deerfield, IL. | [10] \"Product Information. Lexiscan (regadenoson).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

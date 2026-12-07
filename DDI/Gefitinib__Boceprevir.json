@@ -1,0 +1,12 @@
+{
+  "name": "Gefitinib<->Boceprevir",
+  "Drug_A": "Gefitinib",
+  "Drug_B": "Boceprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "185109",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of gefitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if gefitinib is administered with CYP450 3A4 inhibitors, particularly potent ones like itraconazole, ketoconazole, nefazodone, delavirdine, ketolide and certain macrolide antibiotics, and most protease inhibitors. Pharmacologic response to gefitinib should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the dosage adjusted as necessary. Patients should be advised to contact their doctor if they experience possible symptoms of gefitinib toxicity such as severe diarrhea, nausea, dyspnea, cough, and fever.",
+  "References": "[1] Li J, Zhao M, He P, Hidalgo M, Baker SD \"Differential metabolism of gefitinib and erlotinib by human cytochrome p450 enzymes.\" Clin Cancer Res 13 (2007): 3731-7 | [2] \"Product Information. Iressa (gefitinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ."
+}

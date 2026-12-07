@@ -1,0 +1,12 @@
+{
+  "name": "Acetylsalicylic acid<->Metoclopramide",
+  "Drug_A": "Acetylsalicylic acid",
+  "Drug_B": "Metoclopramide",
+  "Level": "Minor",
+  "Interaction_ID": "33937",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with metoclopramide may enhance the rate and extent of absorption of drugs that are mainly absorbed in the small intestine, such as paracetamol, aspirin, and tetracycline. The proposed mechanism is a metoclopramide-mediated increase in gastric emptying. Clinical and laboratory monitoring should be considered and the dose adjusted as appropriate. The clinical significance of this interaction is unknown.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Reglan (metoclopramide).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Nimmo J, Heading RC, Tothill P, Prescott LF \"Pharmacological modification of gastric emptying: effects of propantheline and metoclopramide on paracetamol absorption.\" Br Med J 1 (1973): 587-9 | [5] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [6] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [10] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

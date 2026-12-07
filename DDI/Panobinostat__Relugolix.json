@@ -1,0 +1,12 @@
+{
+  "name": "Panobinostat<->Relugolix",
+  "Drug_A": "Panobinostat",
+  "Drug_B": "Relugolix",
+  "Level": "Major",
+  "Interaction_ID": "150552",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Panobinostat can cause dose-dependent prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Concomitant use of panobinostat with other drugs that can prolong the QT interval should generally be avoided. Anti-emetic drugs with known QT prolonging risk such as dolasetron, granisetron, ondansetron, palonosetron, and tropisetron may be used with frequent ECG monitoring. ECG and serum electrolytes, including potassium, magnesium and calcium, should be monitored before starting panobinostat therapy and periodically during treatment as clinically indicated.",
+  "References": "[1] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

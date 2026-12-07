@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Hydrocortisone",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Hydrocortisone",
+  "Level": "Moderate",
+  "Interaction_ID": "11160",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Systemically administered corticosteroids may induce hypokalemia and possibly increase the risk of digoxin toxicity. In addition, corticosteroid-induced sodium and water retention can result in edema leading to heart failure. These effects may be more common with the natural corticosteroids (cortisone, hydrocortisone) which have greater mineralocorticoid activity.",
+  "Management": "Electrolyte levels should be monitored carefully in patients who must receive concomitant therapy.",
+  "References": "[1] Hardman JG, Gilman AG, Limbird LE eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 9th ed.\" New York, NY: McGraw-Hill (1995): | [2] \"Product Information. Hydeltrasol (prednisolone).\" Merck & Co, Inc, West Point, PA."
+}

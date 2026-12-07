@@ -1,0 +1,12 @@
+{
+  "name": "Bacitracin<->Pipecuronium",
+  "Drug_A": "Bacitracin",
+  "Drug_B": "Pipecuronium",
+  "Level": "Moderate",
+  "Interaction_ID": "38159",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Like other polypeptide antibiotics, systemically administered bacitracin may prolong apnea and respiratory paralysis associated with the use of nondepolarizing neuromuscular blocking agents. The mechanism may involve decreased intracellular potassium or decreased ionized serum calcium, as intravenous calcium administration has been reported to be helpful in reversing paralysis caused by polymyxin B in some cases.",
+  "Management": "Patients should be closely monitored for prolonged or excessive neuromuscular blockade.",
+  "References": "[1] Kronenfeld MA, Thomas SJ, Turndorf H \"Recurrence of neuromuscular blockade after reversal of vecuronium in a patient receiving polymyxin/amikacin sternal irrigation.\" Anesthesiology 65 (1986): 93-4 | [2] Huang KC, Heise A, Shrader AK, Tsueda K \"Vancomycin enhances the neuromuscular blockade of vecuronium.\" Anesth Analg 71 (1990): 194-6"
+}

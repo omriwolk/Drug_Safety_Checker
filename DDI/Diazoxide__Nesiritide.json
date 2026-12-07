@@ -1,0 +1,12 @@
+{
+  "name": "Diazoxide<->Nesiritide",
+  "Drug_A": "Diazoxide",
+  "Drug_B": "Nesiritide",
+  "Level": "Moderate",
+  "Interaction_ID": "85628",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The coadministration of nesiritide with intravenous vasodilators such as nitroglycerin, nitroprusside, and milrinone has not been evaluated. Theoretically, an increase in symptomatic hypotension may occur due to possible additive pharmacodynamic effects in the vasculature. A similar risk may exist during coadministration with oral vasodilators such as hydralazine and minoxidil and other agents with vasodilating effects.",
+  "Management": "Whether used alone or with other agents, nesiritide should be administered only in settings where blood pressure can be closely monitored. The dosage should be reduced or the drug discontinued in patients who develop hypotension.",
+  "References": "[1] \"Product Information. Natrecore (nesiritide)\" Scios Inc, Sunnyvale, CA."
+}

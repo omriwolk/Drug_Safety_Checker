@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Fostemsavir",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Fostemsavir",
+  "Level": "Moderate",
+  "Interaction_ID": "15399",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4, P-glycoprotein (P-gp), and/or breast cancer resistance protein (BCRP) may increase the plasma concentrations of temsavir, the active moiety of fostemsavir. Increased temsavir exposure may increase the risk of QT prolongation.",
+  "Management": "No dosage adjustments are recommended for fostemsavir when used with potent CYP450 3A4, P-gp, and/or BCRP inhibitors. It may be advisable to monitor patients for increased adverse effects such as QT prolongation during coadministration, particularly in the elderly and patients with risk factors for torsade de pointes.",
+  "References": "[1] \"Product Information. Rukobia (fostemsavir).\" ViiV Healthcare, Research Triangle Park, NC. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

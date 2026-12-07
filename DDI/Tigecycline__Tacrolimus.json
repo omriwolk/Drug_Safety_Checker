@@ -1,0 +1,12 @@
+{
+  "name": "Tigecycline<->Tacrolimus",
+  "Drug_A": "Tigecycline",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "113682",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of tigecycline with calcineurin inhibitors (e.g., tacrolimus, cyclosporine) may lead to an increase in serum trough concentrations of the calcineurin inhibitors. The mechanism for this interaction is unknown.",
+  "Management": "Close monitoring is recommended whenever tigecycline is used concomitantly with a calcineurin inhibitor. Clinical and laboratory monitoring should be considered whenever tigecycline is added to or withdrawn from therapy with a calcineurin inhibitor, and the dosage of the calcineurin inhibitor adjusted as necessary. Patients should be monitored for development of adverse effects associated with the calcineurin inhibitor.",
+  "References": "[1] Stumpf AN, Schmidt C, Hiddemann W, Gerbitz A \"High serum concentrations of ciclosporin related to administration of tigecycline.\" Eur J Clin Pharmacol (2008): | [2] Pavan M, Chaudhari AP, Ranganth R \"Altered bioavailability of tacrolimus following intravenous administration of tigecycline.\" Am J Kidney Dis 57 (2011): 354 | [3] Chow KM, Pang WF, Chan GCK, Leung CB, Szeto CC, Li PKT \"Beware of drug interaction between tigecycline and tacrolimus.\" Nephrology (Carlton) 25 (2020): 99-100 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [7] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11"
+}

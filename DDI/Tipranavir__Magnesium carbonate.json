@@ -1,0 +1,12 @@
+{
+  "name": "Tipranavir<->Magnesium carbonate",
+  "Drug_A": "Tipranavir",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "171909",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of antacids or other agents with acid-neutralizing effects may decrease the oral bioavailability of tipranavir and reduce its concentrations in plasma. The mechanism of interaction has not been described. The clinical significance of these changes is unknown. However, subtherapeutic antiretroviral drug levels may lead to reduced viral susceptibility and development of resistance.",
+  "Management": "Consideration should be given to separating tipranavir/ritonavir dosing from antacid administration to prevent reduced absorption of tipranavir.",
+  "References": "[1] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] Durant J, Clevenbergh P, Garraffo R, Halfon P, Icard S, DelGiudice P, Montagne N, Schapiro JM, Dellamonica P \"Importance of protease inhibitor plasma levels in HIV-infected patients treated with genotypic-guided therapy: pharmacological data from the Viradapt Study.\" Aids 14 (2000): 1333-9 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

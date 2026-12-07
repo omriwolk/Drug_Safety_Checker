@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Avatrombopag",
+  "Drug_A": "Primidone",
+  "Drug_B": "Avatrombopag",
+  "Level": "Moderate",
+  "Interaction_ID": "36817",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of avatrombopag with strong CYP450 3A4/5 or CYP450 2C9 inducers may decrease the systemic exposure (AUC) of avatrombopag which may lead to reduced efficacy.",
+  "Management": "No dose adjustment is recommended; however, it may be advisable to monitor platelet count for signs of decreased efficacy of avatrombopag.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Atovaquone",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Atovaquone",
+  "Level": "Moderate",
+  "Interaction_ID": "35956",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of atovaquone (750 mg twice a day with food) and indinavir (800 mg three times a day without food) for 14 days has been shown to decrease the trough plasma concentration (Cmin) of indinavir by 23%. The mechanism and clinical significance of this interaction are unknown. Steady-state indinavir peak plasma concentration (Cmax) and systemic exposure (AUC) were not altered by atovaquone.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, caution is recommended in patients receiving indinavir in combination with atovaquone. Antiretroviral response should be closely monitored.",
+  "References": "[1] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8 | [6] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [7] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA."
+}

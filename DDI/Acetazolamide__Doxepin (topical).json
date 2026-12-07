@@ -1,0 +1,12 @@
+{
+  "name": "Acetazolamide<->Doxepin (topical)",
+  "Drug_A": "Acetazolamide",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Minor",
+  "Interaction_ID": "6252",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Acetazolamide may decrease urinary excretion of tricyclic antidepressants by alkalinizing the urine.",
+  "Management": "-",
+  "References": "[1] Gram LF, Kofod B, Christiansen J, Rafaelsen OJ \"Imipramine metabolism: pH-dependent distribution and urinary excretion.\" Clin Pharmacol Ther 12 (1971): 239-44"
+}

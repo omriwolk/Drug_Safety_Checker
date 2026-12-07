@@ -1,0 +1,12 @@
+{
+  "name": "Deferoxamine<->Vigabatrin",
+  "Drug_A": "Deferoxamine",
+  "Drug_B": "Vigabatrin",
+  "Level": "Major",
+  "Interaction_ID": "81983",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretical concerns exist that oculotoxic effects of vigabatrin may be additive with those of other drugs that are associated with serious adverse ophthalmic effects. Vigabatrin causes permanent bilateral concentric visual field constriction in 30% or more of patients, with severity ranging from mild to severe. Vigabatrin can also damage the central retina and decrease visual acuity. The onset of vision loss is unpredictable, occurring within weeks of starting treatment to months or even years later. The risk of vision loss increases with increasing dose and cumulative exposure, although there is no dose or exposure known to be risk-free. It is possible that vision loss can worsen even after discontinuation of vigabatrin.",
+  "Management": "Vigabatrin should generally not be used with other drugs associated with serious adverse ophthalmic effects such as retinopathy or glaucoma unless the benefits clearly outweigh the risks. These drugs may include amiodarone, deferoxamine, ethambutol, quinine derivatives, tamoxifen, and long-term corticosteroids. Vision testing at baseline (no later than 4 weeks after starting vigabatrin) and at least every 3 months during therapy is required for adults. Vision testing is also required about 3 to 6 months after the discontinuation of vigabatrin therapy. Due to the risk of irreversible vision loss, vigabatrin should be withdrawn from patients who fail to show substantial clinical benefit within 3 months of initiation, or sooner if treatment failure becomes obvious. The patient's response and continued need for vigabatrin should be periodically reassessed. The lowest dosage and shortest duration of treatment consistent with clinical objectives should be employed.",
+  "References": "[1] \"Product Information. Sabril (vigabatrin).\" Lundbeck Inc, Deerfield, IL. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

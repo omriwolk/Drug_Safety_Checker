@@ -1,0 +1,12 @@
+{
+  "name": "Clofarabine<->Pitolisant",
+  "Drug_A": "Clofarabine",
+  "Drug_B": "Pitolisant",
+  "Level": "Moderate",
+  "Interaction_ID": "70157",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with pitolisant may increase plasma concentrations of substrates of the hepatic and intestinal uptake transporter, organic cation transporter 1 (OCT1). Pitolisant has demonstrated inhibitory potential towards OCT1 in vitro. The clinical significance of this effect has not been established.",
+  "Management": "Caution is recommended when pitolisant is administered with OCT1 substrates.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Relistor (methylnaltrexone).\" Wyeth Laboratories, Philadelphia, PA."
+}

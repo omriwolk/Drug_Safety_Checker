@@ -1,0 +1,12 @@
+{
+  "name": "Vitamin A<->Bexarotene",
+  "Drug_A": "Vitamin A",
+  "Drug_B": "Bexarotene",
+  "Level": "Moderate",
+  "Interaction_ID": "43404",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Bexarotene is structurally related to vitamin A and may theoretically share some of the same toxicities. However, unlike vitamin A and other retinoids that bind retinoic acid receptors, bexarotene selectively activates retinoid X receptors, which can produce biologic activity distinct from the others.",
+  "Management": "Patients should be advised to limit vitamin A supplements to 15,000 IU/day to avoid potential additive toxic effects.",
+  "References": "[1] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA."
+}

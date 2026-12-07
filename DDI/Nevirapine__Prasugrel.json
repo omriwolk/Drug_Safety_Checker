@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Prasugrel",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Prasugrel",
+  "Level": "Minor",
+  "Interaction_ID": "143741",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with prasugrel may alter the metabolism of drugs that are substrates of CYP450 2B6. Prasugrel is a weak inhibitor of the isoenzyme.This change is not considered clinically significant. Therefore, prasugrel is not anticipated to have a significant effect on the pharmacokinetics of drugs that are primarily metabolized by CYP450 2B6 such as cyclophosphamide, efavirenz, halothane, nevirapine, propofol, selegiline, and tamoxifen.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Effient (prasugrel).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Ito D, Amano T, Sato H, Fukuuchi Y \"Paroxysmal hypertensive crises induced by selegiline in a patient with Parkinson's disease.\" J Neurol 248 (2001): 533-4 | [4] McGrath PJ, Stewart JW, Quitkin FM \"A possible L-deprenyl induced hypertensive reaction.\" J Clin Psychopharmacol 9 (1989): 310-1 | [5] Zetin M, Plon L, DeAntonio M \"MAOI reaction with powdered protein dietary supplement.\" J Clin Psychiatry 48 (1987): 499 | [6] Pohl R, Balon R, Berchou R \"Reaction to chicken nuggets in a patient taking an MAOI.\" Am J Psychiatry 145 (1988): 651 | [7] Tailor SA, Shulman KI, Walker SE, Moss J, Gardner D \"Hypertensive episode associated with phenelzine and tap beer--a reanalysis of the role of pressor amines in beer.\" J Clin Psychopharmacol 14 (1994): 5-14 | [8] \"Product Information. Emsam (selegiline).\" Bristol-Myers Squibb, Princeton, NJ. | [9] Sweet RA, Liebowitz MR, Holt CS, Heimberg RG \"Potential interactions between monoamine oxidase inhibitors and prescribed dietary supplements.\" J Clin Psychopharmacol 11 (1991): 331-2 | [10] \"Product Information. Eldepryl (selegiline).\" Somerset Pharmaceuticals Inc, Tampa, FL. | [11] Domino EF, Selden EM \"Red wine and reactions.\" J Clin Psychopharmacol 4 (1984): 173-4 | [12] Nuessle WF, Norman FC, Miller HE \"Pickled herring and tranylcypromine reaction.\" JAMA 192 (1965): 142-3 | [13] Goldberg LI \"Monoamine oxidase inhibitors: adverse reactions and possible mechanisms.\" JAMA 190 (1964): 456-62 | [14] Lefebvre H, Noblet C, Morre N, Wolf LM \"Pseudo-phaeochromocytoma after multiple drug interactions involving the selective monoamine oxidase inhibitor selegiline.\" Clin Endocrinol (Oxf) 42 (1995): 95-8"
+}

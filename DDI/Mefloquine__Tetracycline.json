@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Tetracycline",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Tetracycline",
+  "Level": "Minor",
+  "Interaction_ID": "113367",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Plasma concentrations of mefloquine are significantly higher in the presence of tetracycline. The mechanism of this interaction may be a reduction in enterohepatic recycling or a decrease in the volume of mefloquine distribution. It has been suggested that this interaction may be beneficial in the treatment of multidrug resistant Plasmodium falciparum malaria.",
+  "Management": "-",
+  "References": "[1] Karbwang J, Bangchang KN, Back DJ, et al \"Effect of tetracycline on mefloquine pharmacokinetics in thai males.\" Eur J Clin Pharmacol 43 (1992): 567-9 | [2] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [3] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [4] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502 | [5] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ."
+}

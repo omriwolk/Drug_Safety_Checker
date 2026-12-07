@@ -1,0 +1,12 @@
+{
+  "name": "Agalsidase beta<->Migalastat",
+  "Drug_A": "Agalsidase beta",
+  "Drug_B": "Migalastat",
+  "Level": "Moderate",
+  "Interaction_ID": "11044",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with migalastat may significantly increase the plasma concentrations of agalsidase. Agalsidase had no effect on the pharmacokinetics of migalastat.",
+  "Management": "Migalastat is not intended for concomitant use with enzyme replacement therapy and should not be used with agalsidase.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] \"Product Information. Galafold (migalastat).\" Amicus Therapeutics U.S., Inc., Cranbury, NJ."
+}

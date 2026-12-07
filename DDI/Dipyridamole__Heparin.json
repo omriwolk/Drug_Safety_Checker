@@ -1,0 +1,12 @@
+{
+  "name": "Dipyridamole<->Heparin",
+  "Drug_A": "Dipyridamole",
+  "Drug_B": "Heparin",
+  "Level": "Minor",
+  "Interaction_ID": "87931",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although their use may overlap in clinical practice, platelet inhibitors may increase the risk of bleeding in heparinized patients. Although adverse events and interactions have not been reported, the manufacturer recommends caution when these drugs are coadministered.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Heparin Sodium (heparin).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [3] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6 | [4] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Peginterferon alfa-2b<->Theophylline",
+  "Drug_A": "Peginterferon alfa-2b",
+  "Drug_B": "Theophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "97556",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with interferons has been associated with decreases in clearance and increases in plasma concentration and elimination half-life of theophylline. The mechanism is unknown but may be related to interferon-induced suppression of hepatic CYP450 enzymes, particularly, CYP450 1A2.",
+  "Management": "Caution is advised if theophylline or other methylxanthines are administered with an interferon. Pharmacologic response and serum theophylline levels should be monitored and the dosage adjusted accordingly, particularly following initiation or discontinuation of interferon therapy in patients who are stabilized on their methylxanthine regimen. Patients should be advised to contact their physician if they experience signs and symptoms of theophylline toxicity such as nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Intron A (interferon alfa-2b).\" Schering Laboratories, Kenilworth, NJ. | [2] Sakai H, Okamoto T, Kikkawa Y \"Suppression of hepatic drug metabolism by the interferon inducer polyriboinosinic acid:polyribocitidylic acid.\" J Pharmacol Exp Ther 263 (1992): 381-6 | [3] Jonkman JH, Nicholson KG, Farrow PR, et al \"Effects of alpha-interferon on theophylline pharmacokinetics and metabolism.\" Br J Clin Pharmacol 27 (1989): 795-802 | [4] Kramer P, Tsuru M, Cook CE, et al \"Effect of influenza vaccine on warfarin anticoagulation.\" Clin Pharmacol Ther 35 (1984): 416-8 | [5] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [6] Okuno H, Takasu M, Kano H, Seki T, Shiozaki Y, Inoue K \"Depression of drug-metabolizing activity in the human liver by interferon-beta.\" Hepatology 17 (1993): 65-9 | [7] Williams SJ, Baird-Lambert JA, Farrell GC \"Inhibition of theophylline metabolism by interferon.\" Lancet 10/24/87 (1987): 939-41 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

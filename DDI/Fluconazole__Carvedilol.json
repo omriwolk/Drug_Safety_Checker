@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Carvedilol",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Carvedilol",
+  "Level": "Moderate",
+  "Interaction_ID": "59725",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Fluconazole may increase serum levels of carvedilol. The mechanism is inhibition of CYP450 2C9, one of the isoenzymes involved in the metabolism of carvedilol. Further reductions in heart rate or cardiac conduction may occur.",
+  "Management": "Patients should be monitored for signs of increased carvedilol effects, such as bradycardia or heart block.",
+  "References": "[1] \"Product Information. Coreg (carvedilol).\" SmithKline Beecham, Philadelphia, PA."
+}

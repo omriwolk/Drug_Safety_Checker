@@ -1,0 +1,12 @@
+{
+  "name": "Penicillamine<->Ferrous fumarate",
+  "Drug_A": "Penicillamine",
+  "Drug_B": "Ferrous fumarate",
+  "Level": "Moderate",
+  "Interaction_ID": "152161",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Oral administration of aluminum, copper, iron, zinc, magnesium, and possibly other minerals such as calcium may decrease the gastrointestinal absorption of penicillamine, and vice versa. The proposed mechanism involves chelation of penicillamine to polyvalent cations, which leads to formation of a nonabsorbable complex.",
+  "Management": "Mineral supplements or other products containing polyvalent cations (e.g., antacids or preparations containing antacids such as didanosine buffered tablets or pediatric oral solution) should be administered at least two hours before or two hours after the penicillamine dose. In addition, pharmacologic response to penicillamine should be monitored more closely whenever these products are added to or withdrawn from therapy, and the penicillamine dosage adjusted as necessary.",
+  "References": "[1] Lyle WH \"Penicillamine and iron.\" Lancet 2 (1976): 420 | [2] \"Product Information. Cuprimine (penicillamine).\" Merck & Co, Inc, West Point, PA. | [3] Netter P, Bannwarth B, Pere P, Nicolas A \"Clinical pharmacokinetics of D-penicillamine.\" Clin Pharmacokinet 13 (1987): 317-33 | [4] Haagsma CJ \"Clinically important drug interactions with disease-modifying antirheumatic drugs.\" Drugs Aging 13 (1998): 281-9 | [5] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories, Braintree, MA. | [6] Joyce DA \"D-penicillamine pharmacokinetics and pharmacodynamics in man.\" Pharmacol Ther 42 (1989): 405-27 | [7] Osman MA, Patel RB, Schuna A, Sundstrom WR, Welling PG \"Reduction in oral penicillamine absorption by food, antacid and ferrous sulfate.\" Clin Pharmacol Ther 33 (1983): 465-70 | [8] Harkness JA, Blake DR \"Penicillamine nephropathy and iron.\" Lancet 2 (1982): 1368-9 | [9] Osman MA, Patel RB, Schuna A, Sundstrom WR, Welling PG \"Reduction in oral penicillamine absorption by food, antacid and ferrous sulfate.\" Clin Pharmacol Ther 33 (1983): 465-70 | [10] \"Product Information. Cuprimine (penicillamine).\" Merck & Co, Inc, West Point, PA. | [11] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

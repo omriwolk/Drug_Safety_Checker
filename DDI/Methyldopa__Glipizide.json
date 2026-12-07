@@ -1,0 +1,12 @@
+{
+  "name": "Methyldopa<->Glipizide",
+  "Drug_A": "Methyldopa",
+  "Drug_B": "Glipizide",
+  "Level": "Minor",
+  "Interaction_ID": "185849",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Methyldopa may inhibit the metabolism of some antidiabetic agents. The serum half-life and the effectiveness of those agents may be increased, and unexpected hypoglycemia could result. When methyldopa is added to or deleted from a medical regimen that includes antidiabetic agents, the patient should be made aware of this interaction. Blood glucose should be checked more frequently, if necessary.",
+  "Management": "-",
+  "References": "[1] Gachalyi B, Tornyossy, Vas A, Kaldor A \"Effect of alphamethyldopa on the half-lives of antipyrine, tolbutamide and D-glucaric acid excretion in man.\" Int J Clin Pharmacol Ther Toxicol 18 (1980): 133-5 | [2] Skillman TG, Feldman JM \"The pharmacology of sulfonylureas.\" Am J Med 70 (1981): 361-72 | [3] \"Product Information. Diabinese (chlorpropamide).\" Pfizer US Pharmaceuticals, New York, NY. | [4] \"Product Information. Diabeta (glyburide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [5] Jerntorp P, Almer LO, Holin H, et al \"Plasma chlorpropamide: a critical factor in chlorpropamide-alcohol flush.\" Eur J Clin Pharmacol 24 (1983): 237-42 | [6] Barnett AH, Spiliopoulos AJ, Pyke DA, et al \"Metabolic studies in chlorpropamide-alcohol flush positive and negative type 2 (non-insulin dependent) diabetic patients with and without retinopathy.\" Diabetologia 24 (1983): 213-5 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Jerntorp P, Almer LO \"Chlorpropamide-alcohol flushing in relation to macroangiopathy and peripheral neuropathy in non-insulin dependent diabetes.\" Acta Med Scand 656 (1981): 33-6 | [9] \"Product Information. Glucotrol (glipizide).\" Pfizer US Pharmaceuticals, New York, NY. | [10] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [11] Hartling SG, Faber OK, Wegmann ML, Wahlin-Boll E, Melander A \"Interaction of ethanol and glipizide in humans.\" Diabetes Care 10 (1987): 683-6"
+}

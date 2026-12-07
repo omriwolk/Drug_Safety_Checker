@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Iron sucrose",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Iron sucrose",
+  "Level": "Moderate",
+  "Interaction_ID": "7962",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with sucroferric oxyhydroxide may reduce the oral bioavailability of tetracyclines. The proposed mechanism is chelation of tetracyclines to the ferric ion component of sucroferric oxyhydroxide, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Doxycycline should be administered at least 1 hour before sucroferric oxyhydroxide. Omadacycline administration with sucroferric oxyhydroxide should be separated by 4 hours. No dosing recommendations are available for use with other tetracyclines, although patients should consider following the same precaution.",
+  "References": "[1] Neuvonen PJ \"Interactions with the absorption of tetracyclines.\" Drugs 11 (1976): 45-54 | [2] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [3] \"Product Information. Velphoro (sucroferric oxyhydroxide).\" Fresenius Medical Care North America, Lexington, MA. | [4] Campbell NR, Hasinoff BB \"Iron supplements: a common cause of drug interactions.\" Br J Clin Pharmacol 31 (1991): 251-5 | [5] Greenberger NJ \"Absorption of tetracyclines: interference by iron.\" Ann Intern Med 74 (1971): 792-3 | [6] Neuvonen PJ, Gothoni G, Hackman R, Bjorksten K \"Interference of iron with the absorption of tetracyclines in man.\" Br Med J 4 (1970): 532-4 | [7] Gothoni G, Neuvonen PJ, Mattila M, Hackman R \"Iron-tetracycline interaction: effect of time interval between the drugs.\" Acta Med Scand 191 (1972): 409-11 | [8] Venho VM, Salonen RO, Mattila MJ \"Modification of the pharmacokinetics of doxycycline in man by ferrous sulphate or charcoal.\" Eur J Clin Pharmacol 14 (1978): 277-80 | [9] Neuvonen PJ, Penttila O \"Effect of oral ferrous sulphate on the half-life of doxycycline in man.\" Eur J Clin Pharmacol 7 (1974): 361-3 | [10] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [11] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [12] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

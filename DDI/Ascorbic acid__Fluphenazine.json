@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Fluphenazine",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Fluphenazine",
+  "Level": "Minor",
+  "Interaction_ID": "32593",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "case report suggests that ascorbic acid may reduce the therapeutic effect of fluphenazine.",
+  "Management": "-",
+  "References": "[1] Dysken MW, Cumming RJ, Channon RA, Davis JM \"Drug interaction between ascorbic acid and fluphenazine.\" JAMA 241 (1979): 2008"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Cyclophosphamide",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Cyclophosphamide",
+  "Level": "Minor",
+  "Interaction_ID": "62235",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Chloramphenicol may inhibit the hepatic metabolism of cyclophosphamide. Since cyclophosphamide requires hepatic metabolism to be active (it is a prodrug with active metabolites), activation may be delayed or decreased and half-life may be increased. The effectiveness of cyclophosphamide could be decreased, although the clinical significance of the interaction is unclear. Monitoring of cyclophosphamide effectiveness during coadministration is recommended.",
+  "Management": "-",
+  "References": "[1] Mouridsen HT, Witten J, Frederiksen PL, Hulsbaek I \"Studies on the correlation between rate of biotransformation and haematological toxicity of cyclophosphamide .\" Acta Pharmacol Toxicol (Copenh) 43 (1978): 328-30 | [2] Ambrose PJ \"Clinical pharmacokinetics of chloramphenicol and chloramphenicol succinate.\" Clin Pharmacokinet 9 (1984): 222-38 | [3] Faber OK, Mouridsen HT, Skovsted L \"The effect of chloramphenicol and sulphaphenazole on the biotransformation of cyclophosphamide in man.\" Br J Clin Pharmacol 2 (1975): 281-5"
+}

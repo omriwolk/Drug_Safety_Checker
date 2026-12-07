@@ -1,0 +1,12 @@
+{
+  "name": "Dihydroergotamine<->Ticagrelor",
+  "Drug_A": "Dihydroergotamine",
+  "Drug_B": "Ticagrelor",
+  "Level": "Moderate",
+  "Interaction_ID": "87089",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ticagrelor may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 3A4 by ticagrelor, which is a mild inhibitor. The interaction may be significant for sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index.",
+  "Management": "Concomitant use of ticagrelor with sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index (e.g., cisapride, ergot alkaloids, colchicine, fentanyl, macrolide immunosuppressants, midazolam, pimozide, triazolam, vinca alkaloids) is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

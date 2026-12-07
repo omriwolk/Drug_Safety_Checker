@@ -1,0 +1,12 @@
+{
+  "name": "Ribociclib<->Doravirine",
+  "Drug_A": "Ribociclib",
+  "Drug_B": "Doravirine",
+  "Level": "Minor",
+  "Interaction_ID": "90706",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of doravirine, which is primarily metabolized by the isoenzyme.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Pifeltro (doravirine).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

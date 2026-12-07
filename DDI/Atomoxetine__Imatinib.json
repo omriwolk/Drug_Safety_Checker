@@ -1,0 +1,12 @@
+{
+  "name": "Atomoxetine<->Imatinib",
+  "Drug_A": "Atomoxetine",
+  "Drug_B": "Imatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "35548",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are inhibitors of CYP450 2D6 may increase the plasma concentrations of atomoxetine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to atomoxetine should be monitored more closely whenever a CYP450 2D6 inhibitor is added to or withdrawn from therapy, as dosage adjustment of atomoxetine may be necessary in extensive metabolizers. During coadministration, patients should be advised to contact their physician if they experience excessive adverse effects of atomoxetine such as dizziness, dry mouth, anorexia, sleep disturbances, and palpitations.",
+  "References": "[1] \"Product Information. Strattera (atomoxetine).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Belle DJ, Ernest CS, Sauer JM, Smith BP, Thomasson HR, Witcher JW \"Effect of potent CYP2D6 inhibition by paroxetine on atomoxetine pharmacokinetics.\" J Clin Pharmacol 42 (2002): 1219-27 | [3] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

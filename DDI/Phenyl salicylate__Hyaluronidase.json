@@ -1,0 +1,12 @@
+{
+  "name": "Phenyl salicylate<->Hyaluronidase",
+  "Drug_A": "Phenyl salicylate",
+  "Drug_B": "Hyaluronidase",
+  "Level": "Minor",
+  "Interaction_ID": "293962",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Larger amounts of hyaluronidase may be required to achieve equivalent dispersing effects if patients are concomitantly receiving large doses of salicylates, cortisone, ACTH, estrogens, or antihistamines. These drugs may render tissues partially resistant to the dispersing action of hyaluronidase.",
+  "Management": "Larger amounts of hyaluronidase may be required to achieve equivalent dispersing effects if patients are concomitantly receiving large doses of salicylates, cortisone, ACTH, estrogens, or antihistamines. These drugs may render tissues partially resistant to the dispersing action of hyaluronidase.",
+  "References": "[1] \"Product Information. Vitrase (hyaluronidase).\" Bausch and Lomb Americas, Inc. (2004):"
+}

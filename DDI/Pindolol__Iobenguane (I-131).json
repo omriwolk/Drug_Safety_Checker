@@ -1,0 +1,12 @@
+{
+  "name": "Pindolol<->Iobenguane (I-131)",
+  "Drug_A": "Pindolol",
+  "Drug_B": "Iobenguane (I-131)",
+  "Level": "Major",
+  "Interaction_ID": "118746",
+  "DDInter_Level": "Major",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with drugs that reduce catecholamine uptake or deplete catecholamine stores may interfere with iobenguane I-131 uptake into neuroendocrine tumors such as pheochromocytoma and paraganglioma that express high levels of norepinephrine transporter on their cell surfaces. Since iobenguane is similar in structure to norepinephrine and is subject to the same uptake and accumulation pathways as norepinephrine, drugs that alter norepinephrine disposition in adrenergic nerve terminals and presynaptic storage vesicles will likewise affect iobenguane.",
+  "Management": "Drugs that reduce catecholamine uptake or deplete catecholamine stores should be discontinued for at least five biological half-lives before administration of either the dosimetry dose or a therapeutic dose of iobenguane I-131. Do not administer these drugs until at least 7 days after each iobenguane I-131 dose. Patients should be monitored for the occurrence of clinically significant withdrawal symptoms, especially patients with elevated levels of circulating catecholamines and their metabolites.",
+  "References": "[1] \"Product Information. Azedra (iobenguane I-131).\" Progenics Pharmaceuticals, Inc., New York, NY."
+}

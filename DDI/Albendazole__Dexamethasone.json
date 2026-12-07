@@ -1,0 +1,12 @@
+{
+  "name": "Albendazole<->Dexamethasone",
+  "Drug_A": "Albendazole",
+  "Drug_B": "Dexamethasone",
+  "Level": "Minor",
+  "Interaction_ID": "11707",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant use of albendazole with cimetidine, dexamethasone, or praziquantel may increase plasma concentrations of albendazole's active metabolite. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Albenza (albendazole).\" SmithKline Beecham, Philadelphia, PA. | [3] Castro N, Medina R, Sotelo J, Jung H \"Bioavailability of praziquantel increases with concomitant administration of food.\" Antimicrob Agents Chemother 44 (2000): 2903-4 | [4] Castro N, Jung H, Medina R, Gonzalez-Esquivel D, Lopez M, Sotelo J \"Interaction between grapefruit juice and praziquantel in humans.\" Antimicrob Agents Chemother 46 (2002): 1614-6 | [5] \"Product Information. Albenza (albendazole).\" SmithKline Beecham, Philadelphia, PA. | [6] Nagy J, Schipper HG, Koopmans RP, Butter JJ, van Boxtel CJ, Kager PA \"Effect of grapefruit juice or cimetidine coadministration on albendazole bioavailability.\" Am J Trop Med Hyg 66 (2002): 260-3 | [7] Awadzi K, Hero M, Opoku NO, Buttner DW, Coventry PA, Prime MA, Orme ML, Edwards G \"The chemotherapy of onchocerciasis XVII. A clinical evaluation of albendazole in patients with onchocerciasis; effects of food and pretreatment with ivermectin on drug response and pharmacokinetics.\" Trop Med Parasitol 45 (1994): 203-8"
+}

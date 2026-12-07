@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Aliskiren",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Aliskiren",
+  "Level": "Moderate",
+  "Interaction_ID": "16795",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Nonsteroidal anti-inflammatory drugs (NSAIDs) may attenuate the antihypertensive effects of aliskiren. The proposed mechanism is NSAID-induced inhibition of renal prostaglandin synthesis, which results in unopposed pressor activity producing hypertension. In addition, NSAIDs can cause fluid retention, which also affects blood pressure. Clinical data are limited. Concomitant use of NSAIDs and aliskiren may cause deterioration in renal function, particularly in patients who are elderly or volume-depleted (including those on diuretic therapy) or have compromised renal function. Acute renal failure may occur, although effects are usually reversible.",
+  "Management": "Patients receiving aliskiren who require prolonged (greater than 1 week) concomitant therapy with an NSAID should have blood pressure monitored more closely following initiation, discontinuation, or change of dosage of the NSAID. Renal function should also be evaluated periodically during prolonged coadministration. The interaction is not expected to occur with low doses (e.g., low-dose aspirin) or intermittent short-term administration of NSAIDs.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Tapaninen T, Neuvonen PJ, Niemi M \"Grapefruit juice greatly reduces the plasma concentrations of the OATP2B1 and CYP3A4 substrate aliskiren.\" Clin Pharmacol Ther 88 (2010): 339-42 | [5] Vaidyanathan S, Jarugula V, Dieterich HA, Howard D, Dole WP \"Clinical pharmacokinetics and pharmacodynamics of aliskiren.\" Clin Pharmacokinet 47 (2008): 515-31 | [6] \"Product Information. Tekturna (aliskiren).\" Novartis Pharmaceuticals, East Hanover, NJ. | [7] Tapaninen T, Neuvonen PJ, Niemi M \"Orange and apple juices greatly reduce the plasma concentrations of the OATP2B1 substrate aliskiren.\" Br J Clin Pharmacol 71 (2010): 718-26"
+}

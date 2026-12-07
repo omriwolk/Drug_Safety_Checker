@@ -1,0 +1,12 @@
+{
+  "name": "Doxorubicin (liposomal)<->Mercaptopurine",
+  "Drug_A": "Doxorubicin (liposomal)",
+  "Drug_B": "Mercaptopurine",
+  "Level": "Moderate",
+  "Interaction_ID": "137507",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of mercaptopurine with doxorubicin may increase the risk of hepatotoxicity. The mechanism is unknown. Hepatotoxic effects have been reported in patients receiving doxorubicin and high doses of intravenous mercaptopurine. The applicability to therapy with oral mercaptopurine is unknown.",
+  "Management": "If concomitant therapy is needed, it is recommended to monitor patients for clinical and laboratory signs and symptoms of hepatotoxicity.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Purinethol (mercaptopurine).\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [5] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Modafinil<->Ticagrelor",
+  "Drug_A": "Modafinil",
+  "Drug_B": "Ticagrelor",
+  "Level": "Moderate",
+  "Interaction_ID": "123869",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of ticagrelor, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ticagrelor with CYP450 3A4 inducers should generally be avoided. Otherwise, caution is advised, and patients should be closely monitored for diminished clinical response to ticagrelor therapy. Alternative treatment may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Weeks P, Sieg A, Vahdat K, Raissi F, Nathan S \"Improved ticagrelor antiplatelet effect on discontinuation of phenytoin.\" Ann Pharmacother 48 (2014): 644-7 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Teng R, Mitchell P, Butler K \"Effect of rifampicin on the pharmacokinetics and pharmacodynamics of ticagrelor in healthy subjects.\" Eur J Clin Pharmacol 69 (2013): 877-83 | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Cyclophosphamide",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Cyclophosphamide",
+  "Level": "Minor",
+  "Interaction_ID": "76797",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ranolazine may theoretically alter the metabolism of drugs that are substrates of CYP450 2B6. Clinical data are lacking and the clinical significance is unknown; however, caution is advisable during concomitant use.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA."
+}

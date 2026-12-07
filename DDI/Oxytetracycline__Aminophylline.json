@@ -1,0 +1,12 @@
+{
+  "name": "Oxytetracycline<->Aminophylline",
+  "Drug_A": "Oxytetracycline",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "188994",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of a tetracycline may decrease theophylline plasma clearance and increase theophylline levels. Data are available for minocycline, tetracycline, and doxycycline, but are conflicting in some cases. This interaction appears to be more problematic if a tetracycline is administered for more than five days. Patients with chronic obstructive pulmonary disease, congestive heart failure, or cirrhosis may have slower theophylline clearance rates; therefore, they may be at greater risk of developing theophylline toxicity.",
+  "Management": "If these drugs are given concurrently, close clinical and laboratory monitoring of response and tolerance is recommended. Patients should be advised to notify their physician if they experience any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, or irregular heartbeats. It may be necessary to reduce theophylline dosage.",
+  "References": "[1] McCormack JP, Reid SE, Lawson LM \"Theophylline toxicity induced by tetracycline.\" Clin Pharm 9 (1990): 546-9 | [2] Gotz VP, Ryerson GG \"Evaluation of tetracycline on theophylline disposition in patients with chronic obstructive airways disease.\" Drug Intell Clin Pharm 20 (1986): 694-6 | [3] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part I).\" Clin Pharmacokinet 20 (1991): 66-80 | [4] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [5] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

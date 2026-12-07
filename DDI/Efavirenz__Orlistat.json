@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Orlistat",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Orlistat",
+  "Level": "Moderate",
+  "Interaction_ID": "96109",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Orlistat may theoretically reduce the gastrointestinal absorption and therapeutic efficacy of antiretroviral agents. The mechanism may involve retention of lipophilic medicines in the gastrointestinal tract or reduced gastrointestinal tract transit time.",
+  "Management": "The potential reduction in antiretroviral efficacy should be considered before initiating treatment with orlistat. Patients who take antiretroviral medications should be advised to consult their physician before using the non-prescription brand of orlistat.",
+  "References": "[1] MHRA. Medicines and Healthcare Products Regulatory Agency \"Orlistat: theoretical interaction with antiretroviral HIV medicines. Available from: URL: http://www.mhra.gov.uk/Safetyinformation/DrugSafetyUpdate/CON392868\" ([2014 Mar]): | [2] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

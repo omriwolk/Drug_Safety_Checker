@@ -1,0 +1,12 @@
+{
+  "name": "Pseudoephedrine<->Lactic acid",
+  "Drug_A": "Pseudoephedrine",
+  "Drug_B": "Lactic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "7770",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Alkalization of the urine decreases the urinary excretion increases the elimination half-life of ephedrine, pseudoephedrine, and related drugs. Toxicity from long-term use of pseudoephedrine has been demonstrated in patients with persistently alkaline urine.",
+  "Management": "Patients should be monitored for toxic effects such as tremor, anxiety, insomnia, irritability, or nervousness. Dosage reductions may be required.",
+  "References": "[1] Wilkinson GR, Beckett AH \"Absorption metabolism and excretion of the ephedrines in man. I. The influence of urinary pH and urine volume output.\" J Pharmacol Exp Ther 162 (1968): 139-47 | [2] Brater DC, Kaojarern S, Benet LZ, et al \"Renal excretion of pseudoephedrine.\" Clin Pharmacol Ther 28 (1980): 690-4 | [3] Kuntzman RG, Tsai I, Brand L, Mark LC \"The influence of urinary pH on the plasma half-life of pseudoephedrine in man and dog and a sensitive assay for its determination in human plasma.\" Clin Pharmacol Ther 12 (1971): 62-7"
+}

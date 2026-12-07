@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan (liposomal)<->Atracurium",
+  "Drug_A": "Irinotecan (liposomal)",
+  "Drug_B": "Atracurium",
+  "Level": "Minor",
+  "Interaction_ID": "189276",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Theoretically, irinotecan may antagonize the pharmacologic effect of nondepolarizing neuromuscular blocking agents due to its anticholinesterase activity, resulting in increased dosage requirements for adequate skeletal muscle relaxation.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Camptosar (irinotecan).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

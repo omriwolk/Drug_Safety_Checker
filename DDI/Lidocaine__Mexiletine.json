@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Mexiletine",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Mexiletine",
+  "Level": "Moderate",
+  "Interaction_ID": "3412",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Mexiletine may increase the serum lidocaine levels and toxicity. The mechanism is unknown.",
+  "Management": "Management consists of monitoring the patient for symptoms of neurotoxicity, monitoring plasma levels and decreasing the lidocaine dosage if an interaction is suspected.",
+  "References": "[1] Geraets DR, Scott SD, Ballew KA \"Toxicity potential of oral lidocaine in a patient receiving mexiletine.\" Ann Pharmacother 26 (1992): 1380-1 | [2] Christie JM, Valdes C, Markowsky SJ \"Neurotoxicity of lidocaine combined with mexiletine.\" Anesth Analg 77 (1993): 1291-4"
+}

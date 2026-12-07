@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Propranolol",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Propranolol",
+  "Level": "Moderate",
+  "Interaction_ID": "136359",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of mefloquine and propranolol may increase the risk of bradycardia. Cardiopulmonary arrest has been reported after a single dose of mefloquine in a patient taking propranolol. The mechanism is unknown and causality is unclear. Mefloquine monotherapy or combination therapy with other drugs that affect cardiac conduction may cause ECG changes.",
+  "Management": "Clinical monitoring is advisable for patients receiving this combination. The potential risk to patients with heart disease should be weighed against the expected benefits of mefloquine treatment.",
+  "References": "[1] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ. | [2] Olanoff LS, Walle T, Cowart TD, et al \"Food effects on propranolol systemic and oral clearance: support for a blood flow hypothesis.\" Clin Pharmacol Ther 40 (1986): 408-14 | [3] Byrne AJ, McNeil JJ, Harrison PM, Louis W, Tonkin AM, McLean AJ \"Stable oral availability of sustained release propranolol when co-administered with hydralazine or food: evidence implicating substrate delivery rate as a determinant of presystemic drug interactions.\" Br J Clin Pharmacol 17 (1984): s45-50 | [4] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ. | [5] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502"
+}

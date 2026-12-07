@@ -1,0 +1,12 @@
+{
+  "name": "Metoclopramide<->Dihydrocodeine",
+  "Drug_A": "Metoclopramide",
+  "Drug_B": "Dihydrocodeine",
+  "Level": "Moderate",
+  "Interaction_ID": "289850",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "By diminishing gastrointestinal motility, narcotic analgesics may antagonize the pharmacologic effects of gastrointestinal prokinetic agents.",
+  "Management": "The potential for reduced efficacy of gastrokinetic agents should be considered during coadministration with opioid analgesics. Ambulatory patients should be counseled to avoid hazardous activities requiring mental alertness and motor coordination until they know how these agents affect them, and to notify their doctor if they experience excessive or prolonged CNS effects that interfere with their normal activities.",
+  "References": "[1] Manara AR, Shelly MP, Quinn K, Park GR \"The effect of metoclopramide on the absorption of oral controlled release morphine.\" Br J Clin Pharmacol 25 (1988): 518-21 | [2] \"Product Information. Reglan (metoclopramide).\" Wyeth-Ayerst Laboratories (2001): | [3] Greiff JMC, Rowbotham D \"Pharmacokinetic drug interactions with gastrointestinal motility modifying agents.\" Clin Pharmacokinet 27 (1994): 447-61"
+}

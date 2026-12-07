@@ -1,0 +1,12 @@
+{
+  "name": "Streptozocin<->Doxorubicin (liposomal)",
+  "Drug_A": "Streptozocin",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "167399",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of streptozocin and doxorubicin may prolong the elimination half-life of doxorubicin, and increase the risk of severe bone marrow suppression and hepatotoxicity.",
+  "Management": "It is recommended to monitor patients for clinical and laboratory signs and symptoms of toxicity. The US manufacturer also suggests decreasing the dosage of doxorubicin.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] \"Product Information. Zanosar (streptozocin).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

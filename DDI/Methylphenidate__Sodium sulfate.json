@@ -1,0 +1,12 @@
+{
+  "name": "Methylphenidate<->Sodium sulfate",
+  "Drug_A": "Methylphenidate",
+  "Drug_B": "Sodium sulfate",
+  "Level": "Moderate",
+  "Interaction_ID": "297174",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of seizures induced by the use of bowel cleansing preparations may be increased in patients on concomitant medications that can lower the seizure threshold such as selective serotonin reuptake inhibitors (SSRI antidepressants or anorectics), monoamine oxidase inhibitors, neuroleptic agents, central nervous system stimulants, opioids, tricyclic antidepressants, other tricyclic compounds (e.g., cyclobenzaprine, phenothiazines), systemic steroids, carbapenems, cholinergic agents, fluoroquinolones, interferons, chloroquine, mefloquine, lindane, and theophylline.",
+  "Management": "Caution is advised when bowel cleansing preparations are prescribed in patients treated with agents that can lower the seizure threshold. Bowel cleansing preparations should not be used if these patients have impaired renal function or perfusion, dehydration, or uncorrected electrolyte abnormalities. Baseline and postprocedure labs including serum electrolytes, calcium, phosphate, BUN, and creatinine should be considered, particularly in the elderly. Patients should be advised not to exceed the recommended dosage of their bowel cleansing preparation and to drink sufficient quantities of clear fluids before, during, and after the bowel preparation process. Administration of an electrolyte rehydration solution may help attenuate the electrolyte abnormalities and hypovolemia.",
+  "References": "[1] Salik JM, Kurtin P \"Severe hyponatremia after colonoscopy preparation in a patient with the acquired immune deficiency syndrome.\" Am J Gastroenterol 80 (1985): 177-9 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Fleet Phospho Soda (sodium acid phophate-sodium phosphate).\" Fleet, CB (2007): | [4] \"Product Information. Visicol (sodium acid phophate-sodium phosphate).\" Salix Pharmaceuticals (2007): | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories (2010): | [7] \"Product Information. Suclear (polyethylene glycol 3350 with electrolytes).\" Braintree Laboratories (2013):"
+}

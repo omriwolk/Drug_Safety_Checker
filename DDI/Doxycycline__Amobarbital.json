@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Amobarbital",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Amobarbital",
+  "Level": "Moderate",
+  "Interaction_ID": "7814",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Barbiturates may decrease serum concentrations and half-life of oral doxycycline to subtherapeutic levels. The mechanism may be induction of the hepatic metabolism of doxycycline.",
+  "Management": "Other tetracyclines which are primarily renally excreted (e.g., tetracycline, demeclocycline, oxytetracycline) should be considered, as they are not expected to interact. If the patient must receive doxycycline, close monitoring for altered efficacy is recommended.",
+  "References": "[1] Neuvonen PJ, Penttila O \"Interaction between doxycycline and barbiturates.\" Br Med J 1 (1974): 535-6 | [2] Neuvonen PJ, Penttila O, Lehtovaara R, Aho K \"Effect of antiepileptic drugs on the elimination of various tetracycline derivatives.\" Eur J Clin Pharmacol 9 (1975): 147-54"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dabrafenib<->Velpatasvir",
+  "Drug_A": "Dabrafenib",
+  "Drug_B": "Velpatasvir",
+  "Level": "Major",
+  "Interaction_ID": "111995",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 isoenzymes may decrease the plasma concentrations of velpatasvir, which has been shown in vitro to be metabolized by CYP450 2B6, 2C8, and 3A4.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiviral drug levels, concomitant use of sofosbuvir-velpatasvir with potent or moderate CYP450 inducers is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Epclusa (sofosbuvir-velpatasvir).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ."
+}

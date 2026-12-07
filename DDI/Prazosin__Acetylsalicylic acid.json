@@ -1,0 +1,12 @@
+{
+  "name": "Prazosin<->Acetylsalicylic acid",
+  "Drug_A": "Prazosin",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "33986",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Nonsteroidal anti-inflammatory drugs (NSAIDs) may decrease the antihypertensive effect of prazosin. The proposed mechanism is NSAID-induced inhibition of prostaglandin synthesis. Data are available for indomethacin. A similar interaction is expected with other NSAIDs.",
+  "Management": "The patient's blood pressure should be monitored during coadministration, and the dosage adjusted as necessary.",
+  "References": "[1] Radack KL, Deck CC, Bloomfield SS \"Ibuprofen interferes with the efficacy of antihypertensive drugs: a randomized, double-blind, placebo-controlled trial of ibuprofen compared with acetaminophen.\" Ann Intern Med 107 (1987): 628-35 | [2] Rubin P, Jackson G, Blaschke T \"Studies on the clinical pharmacology of prazosin. II: The influence of indomethacin and of propranolol on the action and disposition of prazosin.\" Br J Clin Pharmacol 10 (1980): 33-9"
+}

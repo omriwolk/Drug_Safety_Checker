@@ -1,0 +1,12 @@
+{
+  "name": "Salsalate<->Prasugrel",
+  "Drug_A": "Salsalate",
+  "Drug_B": "Prasugrel",
+  "Level": "Moderate",
+  "Interaction_ID": "156456",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of prasugrel with other agents that affect hemostasis including aspirin may increase the risk of bleeding. The safety of prasugrel during coadministration with other salicylates has not been established, but potentiation of gastrointestinal bleeding should be considered.",
+  "Management": "Although prasugrel may be used with aspirin, caution is advised during coadministration with any salicylate, especially in patients at risk for gastrointestinal ulceration or bleeding. Close clinical and laboratory observation for hemorrhagic complications is recommended. Patients should be advised to contact their physician if they develop potential signs and symptoms of gastrointestinal injury such as abdominal pain, bloating, dizziness, lightheadedness, hematemesis, anorexia, and/or black, tarry stools.",
+  "References": "[1] \"Product Information. Effient (prasugrel).\" Lilly, Eli and Company, Indianapolis, IN."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Levothyroxine<->Raloxifene",
+  "Drug_A": "Levothyroxine",
+  "Drug_B": "Raloxifene",
+  "Level": "Moderate",
+  "Interaction_ID": "100167",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "An isolated case report suggests that concurrent administration of raloxifene may interfere with the gastrointestinal absorption of levothyroxine. The mechanism of interaction is unknown.",
+  "Management": "Pharmacologic response and serum TSH level should be monitored more closely following the addition of raloxifene to a stable levothyroxine regimen. Patients should consider separating the times of administration as much as possible if an interaction is suspected.",
+  "References": "[1] Siraj ES, Gupta MK, Reddy SS \"Raloxifene causing malabsorption of levothyroxine.\" Arch Intern Med 163 (2003): 1367-70 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [4] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

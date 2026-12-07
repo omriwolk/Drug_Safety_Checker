@@ -1,0 +1,12 @@
+{
+  "name": "Liotrix<->Iron sucrose",
+  "Drug_A": "Liotrix",
+  "Drug_B": "Iron sucrose",
+  "Level": "Moderate",
+  "Interaction_ID": "100678",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with sucroferric oxyhydroxide may reduce the oral bioavailability of levothyroxine. The proposed mechanism involves nonspecific adsorption of levothyroxine to the ferric ion component of sucroferric oxyhydroxide, resulting in an insoluble complex that is poorly absorbed from the gastrointestinal tract. It is not known whether this interaction occurs with other thyroid hormone preparations.",
+  "Management": "Oral formulations of levothyroxine should not be prescribed with sucroferric oxyhydroxide.",
+  "References": "[1] Campbell NR, Hasinoff BB, Stalts H, Rao B, Wong NC \"Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism.\" Ann Intern Med 117 (1992): 1010-3 | [2] \"Product Information. Velphoro (sucroferric oxyhydroxide).\" Fresenius Medical Care North America, Lexington, MA. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [5] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

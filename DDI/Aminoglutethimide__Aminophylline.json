@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Aminophylline",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "188965",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Aminoglutethimide may significantly reduce theophylline serum concentrations by increasing theophylline clearance. The mechanism is induction of CYP450 3A4 hepatic microsomal enzymes.",
+  "Management": "The patient should be monitored for clinical and laboratory evidence of altered theophylline response when aminoglutethimide is added, discontinued, or the dosage is changed. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms during concurrent therapy.",
+  "References": "[1] Lonning PE, Kvinnsland S, Bakke OM \"Effect of aminoglutethimide on antipyrine, theophylline, and digitoxin disposition in breast cancer.\" Clin Pharmacol Ther 36 (1984): 796-802"
+}

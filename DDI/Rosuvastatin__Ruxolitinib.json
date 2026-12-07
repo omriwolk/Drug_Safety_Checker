@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Ruxolitinib",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Ruxolitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "162978",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with ruxolitinib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein efflux transporter and/or the breast cancer resistance protein (BRCP) in the intestine. The mechanism is decreased clearance via these routes due to inhibition by ruxolitinib.",
+  "Management": "Caution is advised if ruxolitinib must be used concurrently with medications that are substrates of the P-glycoprotein efflux transporter and/or the breast cancer resistance protein (BRCP) , particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ruxolitinib is added to or withdrawn from therapy. The interaction may possibly be avoided or minimized if the doses of the affected medications are separated for as long as possible.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE."
+}

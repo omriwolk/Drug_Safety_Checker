@@ -1,0 +1,12 @@
+{
+  "name": "Zinc gluconate<->Omadacycline",
+  "Drug_A": "Zinc gluconate",
+  "Drug_B": "Omadacycline",
+  "Level": "Moderate",
+  "Interaction_ID": "105413",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The bioavailability of oral tetracyclines may be significantly decreased during concurrent administration with zinc-containing products. Therapeutic failure may result. The proposed mechanism is chelation of tetracyclines by the zinc cation, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Patients receiving an oral tetracycline in combination with zinc-containing products should be advised to separate the times of administration by at least three to four hours. Doxycycline may be an appropriate alternative, since its absorption may not be significantly affected by zinc coadministration.",
+  "References": "[1] Neuvonen PJ \"Interactions with the absorption of tetracyclines.\" Drugs 11 (1976): 45-54 | [2] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [3] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [4] Gothoni G, Neuvonen PJ, Mattila M, Hackman R \"Iron-tetracycline interaction: effect of time interval between the drugs.\" Acta Med Scand 191 (1972): 409-11 | [5] Penttila O, Hurme H, Neuvonen PJ \"Effect of zinc sulphate on the absorption of tetracycline and doxycycline in man.\" Eur J Clin Pharmacol 9 (1975): 131-4 | [6] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [7] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

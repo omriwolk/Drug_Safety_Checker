@@ -1,0 +1,12 @@
+{
+  "name": "Desogestrel<->Deferasirox",
+  "Drug_A": "Desogestrel",
+  "Drug_B": "Deferasirox",
+  "Level": "Moderate",
+  "Interaction_ID": "292957",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with deferasirox may decrease the plasma concentrations of contraceptive hormones. The proposed mechanism is deferasirox induction of CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of sex hormones.",
+  "Management": "Hormonal contraceptives agents may not be reliable when used with deferasirox. Female patients of reproductive potential receiving hormonal contraceptives should be counseled to use alternative or additional methods of birth control during treatment with deferasirox.",
+  "References": "[1] \"Product Information. Desferal (deferoxamine).\" Novartis Pharmaceuticals (2001):"
+}

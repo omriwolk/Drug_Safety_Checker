@@ -1,0 +1,12 @@
+{
+  "name": "Trospium<->Arbutamine",
+  "Drug_A": "Trospium",
+  "Drug_B": "Arbutamine",
+  "Level": "Moderate",
+  "Interaction_ID": "111135",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Atropine and other agents with significant anticholinergic activity (e.g., clozapine) may enhance the chronotropic response to arbutamine due to their blockade of normal vagal inhibition of the sinoatrial node, resulting in increased sinoatrial node automaticity.",
+  "Management": "As the dosing of arbutamine is based on the heart rate response of the patient, the concomitant use of atropine or other anticholinergic agents should be avoided.",
+  "References": "[1] \"Product Information. GenESA (arbutamine).\" Gensia Inc, San Diego, CA."
+}

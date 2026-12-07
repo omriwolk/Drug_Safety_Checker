@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Afatinib",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Afatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "10599",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inducers of P-glycoprotein (P-gp) may decrease the plasma concentrations of afatinib, which is a substrate of the efflux transporter.",
+  "Management": "For patients who require chronic therapy with a P-gp inducer, it may be necessary to increase the daily dose of afatinib by 10 mg as tolerated. The previous dose may be resumed 2 to 3 days after discontinuation of the P-gp inducer.",
+  "References": "[1] \"Product Information. Gilotrif (afatinib).\" Boehringer Ingelheim, Ridgefield, CT. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Gilotrif (afatinib).\" Boehringer Ingelheim, Ridgefield, CT."
+}

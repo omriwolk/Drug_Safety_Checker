@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Sonidegib",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Sonidegib",
+  "Level": "Major",
+  "Interaction_ID": "56652",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of sonidegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of sonidegib with potent and moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

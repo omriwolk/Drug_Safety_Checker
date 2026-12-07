@@ -1,0 +1,12 @@
+{
+  "name": "Voriconazole<->Enzalutamide",
+  "Drug_A": "Voriconazole",
+  "Drug_B": "Enzalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "176350",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 isoenzymes may decrease the plasma concentrations of voriconazole, which is metabolized by CYP450 2C19, 2C9, and/or 3A4.",
+  "Management": "The potential for diminished pharmacologic effects of voriconazole should be considered during coadministration with CYP450 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [2] \"Product Information. Diabinese (chlorpropamide).\" Pfizer US Pharmaceuticals, New York, NY. | [3] Skillman TG, Feldman JM \"The pharmacology of sulfonylureas.\" Am J Med 70 (1981): 361-72 | [4] Jerntorp P, Almer LO \"Chlorpropamide-alcohol flushing in relation to macroangiopathy and peripheral neuropathy in non-insulin dependent diabetes.\" Acta Med Scand 656 (1981): 33-6 | [5] \"Product Information. Glucotrol (glipizide).\" Pfizer US Pharmaceuticals, New York, NY. | [6] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [7] Hartling SG, Faber OK, Wegmann ML, Wahlin-Boll E, Melander A \"Interaction of ethanol and glipizide in humans.\" Diabetes Care 10 (1987): 683-6 | [8] Barnett AH, Spiliopoulos AJ, Pyke DA, et al \"Metabolic studies in chlorpropamide-alcohol flush positive and negative type 2 (non-insulin dependent) diabetic patients with and without retinopathy.\" Diabetologia 24 (1983): 213-5 | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] \"Product Information. Diabeta (glyburide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [11] Jerntorp P, Almer LO, Holin H, et al \"Plasma chlorpropamide: a critical factor in chlorpropamide-alcohol flush.\" Eur J Clin Pharmacol 24 (1983): 237-42 | [12] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [13] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

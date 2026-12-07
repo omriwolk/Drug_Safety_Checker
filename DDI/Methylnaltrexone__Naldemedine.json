@@ -1,0 +1,12 @@
+{
+  "name": "Methylnaltrexone<->Naldemedine",
+  "Drug_A": "Methylnaltrexone",
+  "Drug_B": "Naldemedine",
+  "Level": "Moderate",
+  "Interaction_ID": "102387",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of methylnaltrexone with other opioid antagonists may result in additive pharmacologic effects and increased risk of opioid withdrawal. Symptoms consistent with opioid withdrawal including hyperhidrosis, chills, diarrhea, abdominal pain, anxiety, and yawning have occurred in patients treated with methylnaltrexone.",
+  "Management": "Concomitant use of methylnaltrexone with other opioid antagonists should generally be avoided.",
+  "References": "[1] \"Product Information. Relistor (methylnaltrexone).\" Wyeth Laboratories, Philadelphia, PA. | [2] \"Product Information. Relistor (methylnaltrexone).\" Wyeth Laboratories, Philadelphia, PA."
+}

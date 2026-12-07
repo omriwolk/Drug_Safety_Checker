@@ -1,0 +1,12 @@
+{
+  "name": "Dextrose, unspecified form<->Fludeoxyglucose (18F)",
+  "Drug_A": "Dextrose, unspecified form",
+  "Drug_B": "Fludeoxyglucose (18F)",
+  "Level": "Moderate",
+  "Interaction_ID": "85225",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Certain medications may interfere with the results of diagnostic studies using fludeoxyglucose F18 by increasing or decreasing uptake of the agent into tissues.",
+  "Management": "Clinicians should be aware of possible diagnostic interference associated with the following medications: colony-stimulating factors may increase uptake in spleen and bone marrow; glucose-induced hyperglycemia may interfere with uptake; dopamine and insulin may decrease myocardial and tumor cell uptake; laxative-induced intestinal muscle activity and/or irritation may increase intestinal uptake.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Metamucil (psyllium).\" Procter and Gamble Pharmaceutic, Cincinnati, OH."
+}

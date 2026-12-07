@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Riluzole",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Riluzole",
+  "Level": "Minor",
+  "Interaction_ID": "4921",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Caffeine may increase the serum concentration of riluzole. Riluzole is metabolized by the CYP450 1A2 isoenzyme. Caffeine inhibits this particular isoenzyme. The clinical significance of this interaction is not known. The patient should be closely monitored for altered clinical effect.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Rilutek (riluzole).\" Rhone-Poulenc Rorer, Collegeville, PA. | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

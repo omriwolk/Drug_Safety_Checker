@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin Immune Fab (Ovine)<->Pimozide",
+  "Drug_A": "Digoxin Immune Fab (Ovine)",
+  "Drug_B": "Pimozide",
+  "Level": "Major",
+  "Interaction_ID": "86611",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Pimozide can cause dose-related prolongation of the QT interval. While clinical data are lacking, the coadministration of pimozide and agents that can produce hypokalemia and/or hypomagnesemia (e.g., potassium-wasting diuretics, amphotericin B, cation exchange resins) may result in elevated risk of ventricular arrhythmias, including ventricular tachycardia and torsade de pointes, because of additive arrhythmogenic potential.",
+  "Management": "Caution is advised when pimozide must be used concomitantly with medications that can cause potassium and/or magnesium disturbances. Serum electrolytes should be monitored and any abnormalities corrected prior to initiating therapy with pimozide.",
+  "References": "[1] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA. | [2] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [3] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA."
+}

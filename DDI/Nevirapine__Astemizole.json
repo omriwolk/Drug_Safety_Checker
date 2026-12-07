@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Astemizole",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Astemizole",
+  "Level": "Moderate",
+  "Interaction_ID": "143645",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with nevirapine may decrease the plasma concentrations and therapeutic efficacy of drugs that are substrates of CYP450 3A4. The proposed mechanism is increased clearance due to nevirapine-mediated induction of CYP450 3A4.",
+  "Management": "Caution is advised if nevirapine is used concomitantly with drugs that are CYP450 3A4 substrates. Dosage adjustments as well as clinical and laboratory monitoring of coadministered drugs should be considered whenever nevirapine is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Viramune (nevirapine).\" Boehringer-Ingelheim, Ridgefield, CT. | [3] \"Product Information. Viramune XR (nevirapine).\" Boehringer Ingelheim, Ridgefield, CT. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

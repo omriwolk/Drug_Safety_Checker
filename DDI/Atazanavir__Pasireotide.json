@@ -1,0 +1,12 @@
+{
+  "name": "Atazanavir<->Pasireotide",
+  "Drug_A": "Atazanavir",
+  "Drug_B": "Pasireotide",
+  "Level": "Moderate",
+  "Interaction_ID": "34654",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of significant bradycardia and atrioventricular (AV) block may be increased during concomitant treatment of pasireotide with other drugs that slow heart rate or AV conduction such as beta-blockers, calcium channel blockers, atazanavir, digitalis, flecainide, lacosamide, mefloquine, moricizine, and propafenone.",
+  "Management": "Pasireotide has not been studied in patients receiving other bradycardic drugs. Because bradycardia and AV block are recognized risk factors for torsade de pointes arrhythmia, electrocardiographic monitoring is recommended prior to initiation of pasireotide and during treatment. Dose adjustments of beta blockers and calcium channel blockers or correction of electrolyte disturbances may be necessary.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] \"Product Information. Exelon (rivastigmine)\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Signifor (pasireotide).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

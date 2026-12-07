@@ -1,0 +1,12 @@
+{
+  "name": "Thiopental<->Sulfasalazine",
+  "Drug_A": "Thiopental",
+  "Drug_B": "Sulfasalazine",
+  "Level": "Minor",
+  "Interaction_ID": "167670",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Some sulfonamides may enhance the effects of thiopental. Mental depression and anesthesia may be increased. Data are available for sulfisoxazole only. Management consists of monitoring respiratory and clinical status during therapy.",
+  "Management": "-",
+  "References": "[1] Csogor SI, Kerek SF \"Enhancement of thiopentone anaesthesia by sulphafurazole.\" Br J Anaesth 42 (1970): 988-90"
+}

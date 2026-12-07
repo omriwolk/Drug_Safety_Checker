@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Betaxolol",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Betaxolol",
+  "Level": "Moderate",
+  "Interaction_ID": "12896",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of hypotensive agents may potentiate the hypotensive effects of aldesleukin. Life-threatening (grade 4) hypotension has been reported with aldesleukin alone.",
+  "Management": "Blood pressure should be monitored during concomitant administration. Aldesleukin doses should be held if systolic blood pressure falls to less than 90 mmHg.",
+  "References": "[1] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA."
+}

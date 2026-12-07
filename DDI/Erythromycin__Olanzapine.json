@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Olanzapine",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Olanzapine",
+  "Level": "Moderate",
+  "Interaction_ID": "95680",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "It is uncertain whether olanzapine causes clinically significant prolongation of the QT interval.",
+  "Management": "Some authorities recommend caution when olanzapine is used with drugs that are known to cause QT prolongation.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Zyprexa (olanzapine).\" Lilly, Eli and Company, Indianapolis, IN. | [4] \"Product Information. Qbrexza (glycopyrrolate topical).\" Dermira, Inc., Menlo Park, CA. | [5] \"Product Information. Anoro Ellipta (umeclidinium-vilanterol).\" GlaxoSmithKline, Research Triangle Park, NC. | [6] \"Product Information. Combivent (albuterol-ipratropium).\" Boehringer-Ingelheim, Ridgefield, CT. | [7] \"Product Information. Atrovent (ipratropium).\" Boehringer-Ingelheim, Ridgefield, CT. | [8] \"Product Information. Yupelri (revefenacin).\" Mylan Specialty, Morgantown, WV. | [9] \"Product Information. Tudorza Pressair (aclidinium).\" Forest Pharmaceuticals, St. Louis, MO. | [10] \"Product Information. Spiriva (tiotropium).\" Boehringer Ingelheim, Ridgefield, CT. | [11] Cole JM, Sheehan AH, Jordan JK \"Concomitant use of ipratropium and tiotropium in chronic obstructive plmonary disease.\" Ann Pharmacother 46 (2012): 1717-21 | [12] \"Product Information. Foradil (formoterol)\" Novartis Pharmaceuticals, East Hanover, NJ. | [13] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [14] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [15] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [16] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [17] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [18] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [19] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

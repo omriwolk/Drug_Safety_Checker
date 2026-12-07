@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Nilotinib",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Nilotinib",
+  "Level": "Major",
+  "Interaction_ID": "39921",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of nilotinib, which is primarily metabolized by the isoenzyme. In healthy subjects receiving the potent inducer rifampin (600 mg once daily for 12 days), nilotinib systemic exposure (AUC) was decreased approximately 80%.",
+  "Management": "Concomitant use of nilotinib with potent CYP450 3A4 inducers should generally be avoided due to the potential for reduced efficacy. If coadministration is required, a dosage increase for nilotinib may be necessary depending on patient tolerability. The dosage should be reduced to the indicated dosage following discontinuation of the potent CYP450 3A4 inducer.",
+  "References": "[1] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

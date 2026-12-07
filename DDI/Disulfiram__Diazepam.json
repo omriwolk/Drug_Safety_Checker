@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Diazepam",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Diazepam",
+  "Level": "Moderate",
+  "Interaction_ID": "85257",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The combination of disulfiram and benzodiazepines may increase CNS depression. The mechanism may relate to the inhibition of hepatic oxidation of benzodiazepines by disulfiram. Diazepam and chlordiazepoxide may interact with disulfiram to a greater extent than other benzodiazepines.",
+  "Management": "The benzodiazepine dosage may require reduction. Patients should be monitored for excessive and prolonged sedation.",
+  "References": "[1] Sellers EM, Giles HG, Greenblatt DJ, Naranjo CA \"Differential effects on benzodiazepine disposition by disulfiram and ethanol.\" Arzneimittelforschung 30 (1980): 882-6 | [2] Hardman M, Biniwale A, Clarke CE \"Temazepam toxicity precipitated by disulfiram.\" Lancet 344 (1994): 1231-2 | [3] MacLeod SM, Sellers EM, Giles HG, et al \"Interaction of disulfiram with benzodiazepines.\" Clin Pharmacol Ther 24 (1978): 583-9 | [4] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [5] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [6] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [7] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [8] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [9] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [10] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

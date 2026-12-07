@@ -1,0 +1,12 @@
+{
+  "name": "Palbociclib<->Avapritinib",
+  "Drug_A": "Palbociclib",
+  "Drug_B": "Avapritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "36678",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of avapritinib, which has been shown in vitro to be primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C9.",
+  "Management": "Caution is advised when avapritinib is used concomitantly with CYP450 3A4 inhibitors. Patients should be closely monitored for development of serious adverse effects such as intracranial hemorrhage, cognitive impairment, mood disorders, hallucinations, edema, and decreases in hemoglobin, leukocytes, neutrophils and platelets, and the dosing of avapritinib adjusted or withheld as necessary in accordance with the product labeling.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [3] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [4] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

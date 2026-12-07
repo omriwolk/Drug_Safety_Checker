@@ -1,0 +1,12 @@
+{
+  "name": "Vandetanib<->Tipiracil",
+  "Drug_A": "Vandetanib",
+  "Drug_B": "Tipiracil",
+  "Level": "Moderate",
+  "Interaction_ID": "301604",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with vandetanib may increase the plasma concentrations of drugs that are substrates of organic cation transporter 2 (OCT2). The mechanism is inhibition of OCT2-mediated renal tubular secretion by vandetanib.",
+  "Management": "Caution is advised when vandetanib is used with drugs that are substrates of OCT2, particularly those with a narrow therapeutic range such as metformin. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever vandetanib is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid\" (2007): | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Vandetanib (vandetanib).\" Astra-Zeneca Pharmaceuticals (2011):"
+}

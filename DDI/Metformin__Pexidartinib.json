@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Pexidartinib",
+  "Drug_A": "Metformin",
+  "Drug_B": "Pexidartinib",
+  "Level": "Moderate",
+  "Interaction_ID": "18155",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with pexidartinib may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of multidrug and toxin extrusion protein 1 (MATE1) and 2K (MATE2K) and organic anion transporting polypeptide (OATP) 1B1, 1B3, and 2B1. The proposed mechanism, based on in vitro data, is decreased clearance due to pexidartinib-mediated inhibition of these transport proteins.",
+  "Management": "Caution is advised if pexidartinib is used concomitantly with drugs that are substrates of MATE1, MATE2K, OATP1B1, OATP1B3, and OATP2B1, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever pexidartinib is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [3] \"Product Information. Olysio (simeprevir).\" Janssen Pharmaceuticals, Titusville, NJ."
+}

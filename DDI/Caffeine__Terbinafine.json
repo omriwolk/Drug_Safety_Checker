@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Terbinafine",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Terbinafine",
+  "Level": "Minor",
+  "Interaction_ID": "53375",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Terbinafine may decrease the clearance of intravenously administered caffeine by 19% to 21%. The mechanism of the interaction has not been delineated. Although this interaction is unlikely to be of clinical significance, it may be appropriate to monitor the patient for increased caffeine effects.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lamisil (terbinafine).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Lamisil (terbinafine).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [5] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [6] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

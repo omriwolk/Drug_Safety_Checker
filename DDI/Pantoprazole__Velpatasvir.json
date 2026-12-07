@@ -1,0 +1,12 @@
+{
+  "name": "Pantoprazole<->Velpatasvir",
+  "Drug_A": "Pantoprazole",
+  "Drug_B": "Velpatasvir",
+  "Level": "Major",
+  "Interaction_ID": "299520",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of velpatasvir with proton pump inhibitors may reduce its gastrointestinal absorption. Velpatasvir exhibits pH-dependent solubility, with increased solubility at lower pH.",
+  "Management": "Concomitant use of sofosbuvir-velpatasvir with proton-pump inhibitors should generally be avoided. If coadministration is required, sofosbuvir-velpatasvir should be administered with food and taken 4 hours before the proton-pump inhibitor at a maximum daily dose equivalent to omeprazole 20 mg. Use with other proton-pump inhibitors has not been studied.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Epclusa (sofosbuvir-velpatasvir).\" Gilead Sciences (2016):"
+}

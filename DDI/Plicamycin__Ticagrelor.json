@@ -1,0 +1,12 @@
+{
+  "name": "Plicamycin<->Ticagrelor",
+  "Drug_A": "Plicamycin",
+  "Drug_B": "Ticagrelor",
+  "Level": "Moderate",
+  "Interaction_ID": "171401",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of ticagrelor with other platelet inhibitors, anticoagulants, thrombolytic agents, or nonsteroidal anti-inflammatory drugs may increase the risk of bleeding.",
+  "Management": "Caution is recommended when these drugs are used concomitantly with ticagrelor or within 24 hours of ticagrelor dosing. Patients should be advised to promptly report any signs of bleeding to their doctor, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

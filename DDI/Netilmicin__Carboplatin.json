@@ -1,0 +1,12 @@
+{
+  "name": "Netilmicin<->Carboplatin",
+  "Drug_A": "Netilmicin",
+  "Drug_B": "Carboplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "57568",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Combining carboplatin and aminoglycosides may increase the risk of nephro- and ototoxicity. The exact mechanism of the interaction is unknown.",
+  "Management": "In patients currently receiving carboplatin therapy, the use of less toxic antimicrobials is preferable. If carboplatin and an aminoglycoside must be used together, renal function, auditory and vestibular function, and serum magnesium should be monitored carefully.",
+  "References": "[1] \"Product Information. Paraplatin (carboplatin).\" Bristol-Myers Squibb, Princeton, NJ."
+}

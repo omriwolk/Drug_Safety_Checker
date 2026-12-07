@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Lesinurad",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Lesinurad",
+  "Level": "Moderate",
+  "Interaction_ID": "77041",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lesinurad may decrease the plasma concentrations of drugs that are sensitive CYP450 3A4 substrates. Lesinurad is a weak CYP450 3A4 inducer.",
+  "Management": "Patients receiving concomitant drugs that are sensitive CYP450 3A4 substrates or substrates with narrow therapeutic ranges should be monitored for potentially diminished therapeutic response to those drugs during treatment with lesinurad. Alternative treatments or dosage adjustments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Zurampic (lesinurad).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [3] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [6] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [7] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [8] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ."
+}

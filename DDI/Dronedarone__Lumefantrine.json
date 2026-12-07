@@ -1,0 +1,12 @@
+{
+  "name": "Dronedarone<->Lumefantrine",
+  "Drug_A": "Dronedarone",
+  "Drug_B": "Lumefantrine",
+  "Level": "Major",
+  "Interaction_ID": "293224",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Dronedarone may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of dronedarone with other drugs that can prolong the QT interval is considered contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Multaq (dronedarone).\" sanofi-aventis (2009):"
+}

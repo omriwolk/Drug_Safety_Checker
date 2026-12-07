@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Cobicistat",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "3334",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cobicistat may increase the plasma concentrations of lidocaine. The proposed mechanism involves cobicistat inhibition of CYP450 3A4-mediated metabolism of lidocaine. The interaction has not been specifically studied, but could conceivably lead to serious and/or life-threatening reactions including cardiac arrhythmias and other toxicities if levels are significantly increased.",
+  "Management": "Caution is advised if cobicistat must be used concomitantly with lidocaine. Pharmacologic response and plasma lidocaine levels should be monitored more closely whenever cobicistat is added to or withdrawn from therapy, and the lidocaine dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Evotaz (atazanavir-cobicistat).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

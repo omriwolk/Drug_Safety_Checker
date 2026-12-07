@@ -1,0 +1,12 @@
+{
+  "name": "Belinostat<->Regorafenib",
+  "Drug_A": "Belinostat",
+  "Drug_B": "Regorafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "160296",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of UGT1A1 may increase the plasma concentrations of belinostat, which is primarily (80% to 90%) metabolized by UGT1A1-mediated glucuronidation.",
+  "Management": "Concomitant use of belinostat with potent UGT1A1 inhibitors such as atazanavir should generally be avoided. Caution is advised when used with other agents that may also inhibit UGT1A1 such as nilotinib, pazopanib, regorafenib and sorafenib. Patients should be monitored closely for potentially increased adverse effects such as nausea, vomiting, diarrhea, thrombocytopenia, leukopenia (neutropenia and lymphopenia), anemia, infection, and hepatotoxicity.",
+  "References": "[1] \"Product Information. Beleodaq (belinostat).\" Spectrum Pharmaceuticals Inc, Irvine, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Chloroquine",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Chloroquine",
+  "Level": "Minor",
+  "Interaction_ID": "63114",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "small, single dose pharmacokinetic study has indicated that coadministration of methotrexate and chloroquine may lead to a reduced bioavailability of methotrexate. Clinical evidence of this effect has not been established. Consider monitoring the patient more closely for reduced efficacy and adjust the dose of methotrexate if needed.",
+  "Management": "-",
+  "References": "[1] Seideman P, Albertioni F, Beck O, Eksborg S, Peterson C \"Chloroquine reduces the bioavailability of methotrexate in patients with rheumatoid arthritis - a possible mechanism of reduced hepatotoxicity.\" Arthritis Rheum 37 (1994): 830-3 | [2] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

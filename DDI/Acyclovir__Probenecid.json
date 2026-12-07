@@ -1,0 +1,12 @@
+{
+  "name": "Acyclovir<->Probenecid",
+  "Drug_A": "Acyclovir",
+  "Drug_B": "Probenecid",
+  "Level": "Minor",
+  "Interaction_ID": "8389",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "The coadministration of probenecid and acyclovir may result in elevated plasma concentrations of acyclovir. The mechanism is competitive inhibition of acyclovir renal tubular secretion by probenecid. Although this interaction is unlikely to be of clinical significance, caution may be advisable if acyclovir is used concomitantly with probenecid.",
+  "Management": "-",
+  "References": "[1] Laskin OL, de Miranda P, King DH, et al \"Effects of probenecid on the pharmacokinetics and elimination of acyclovir in humans.\" Antimicrob Agents Chemother 21 (1982): 804-7"
+}

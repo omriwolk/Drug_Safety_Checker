@@ -1,0 +1,12 @@
+{
+  "name": "Certolizumab pegol<->Pegvaliase",
+  "Drug_A": "Certolizumab pegol",
+  "Drug_B": "Pegvaliase",
+  "Level": "Moderate",
+  "Interaction_ID": "61715",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of pegvaliase with other PEGylated products may increase the risk of hypersensitivity reactions, including anaphylaxis.",
+  "Management": "Close monitoring for anaphylaxis and other hypersensitivity reactions is recommended during concomitant use of pegvaliase with other PEGylated products (e.g., certolizumab pegol; doxorubicin liposomal; epoetin beta-methoxy polyethylene glycol; medroxyprogesterone acetate suspension; naloxegol; pegademase bovine; pegaptanib; pegaspargase; pegfilgrastim; peginesatide; peginterferons; pegloticase; pegvisomant; certain formulations of recombinant antihemophilic factor and coagulation factor IX).",
+  "References": "[1] \"Product Information. Palynziq (pegvaliase).\" BioMarin Pharmaceutical Inc, Novato, CA."
+}

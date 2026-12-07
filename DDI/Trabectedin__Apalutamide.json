@@ -1,0 +1,12 @@
+{
+  "name": "Trabectedin<->Apalutamide",
+  "Drug_A": "Trabectedin",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27850",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of trabectedin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the potential for diminished pharmacologic effects of trabectedin in the presence of potent CYP450 3A4 inducers, concomitant use should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Machiels JP, Staddon A, Herremans C, et al. \"Impact of cytochrome P450 3A4 inducer and inhibitor on the pharmacokinetics of trabectedin in patients with advanced malignancies: open-label, multicenter studies.\" Cancer Chemother Pharmacol 74 (2014): 729-37 | [3] \"Product Information. Yondelis (trabectedin).\" Janssen Pharmaceuticals, Titusville, NJ. | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [5] \"Product Information. Yondelis (trabectedin).\" Janssen Pharmaceuticals, Titusville, NJ. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

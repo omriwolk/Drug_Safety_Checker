@@ -1,0 +1,12 @@
+{
+  "name": "Propantheline<->Echothiophate (ophthalmic)",
+  "Drug_A": "Propantheline",
+  "Drug_B": "Echothiophate (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "95194",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Theoretically, anticholinergic agents and other agents with significant anticholinergic activity (e.g., antihistamines, antispasmodics, neuroleptics, phenothiazines, skeletal muscle relaxants, tricyclic antidepressants, class IA antiarrhythmics especially disopyramide) may antagonize the effects of topically administered cholinergic agents such as acetylcholine, carbachol, demecarium, echothiophate, isoflurophate, physostigmine, and pilocarpine. The proposed mechanism involves opposing pharmacodynamic action on muscarinic receptor sites in ocular tissue. This interaction is sometimes desirable and is the basis for using atropine in the treatment of excessive muscarinic side effects and cholinergic crisis induced by cholinergic overdose.",
+  "Management": "Patients receiving long-term therapy with anticholinergic agents should be monitored for potentially diminished therapeutic (miotic) response to ophthalmic cholinergic therapy, and dosages adjusted as necessary.",
+  "References": "[1] \"Product Information. Pilopine HS (pilocarpine ophthalmic).\" Alcon Laboratories Inc, Fort Worth, TX. | [2] \"Multum Information Services, Inc. Expert Review Panel\""
+}

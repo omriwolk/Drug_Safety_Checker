@@ -1,0 +1,12 @@
+{
+  "name": "Famotidine<->Probenecid",
+  "Drug_A": "Famotidine",
+  "Drug_B": "Probenecid",
+  "Level": "Minor",
+  "Interaction_ID": "6712",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Probenecid may inhibit the tubular secretion of famotidine and thereby increase its pharmacologic effects. The clinical significance of this interaction is uncertain.",
+  "Management": "-",
+  "References": "[1] Inotsume N, Nishimura M, Nakano M, Fujiyama S, Sato T \"The inhibitory effect of probenecid on renal excretion of famotidine in young, healthy volunteers.\" J Clin Pharmacol 30 (1990): 50-6"
+}

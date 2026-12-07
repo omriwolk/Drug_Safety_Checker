@@ -1,0 +1,12 @@
+{
+  "name": "Bexarotene<->Gemfibrozil",
+  "Drug_A": "Bexarotene",
+  "Drug_B": "Gemfibrozil",
+  "Level": "Major",
+  "Interaction_ID": "15867",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with gemfibrozil may significantly increase the plasma concentrations of bexarotene. The exact mechanism of interaction is unknown.",
+  "Management": "The use of bexarotene in combination with gemfibrozil should generally be avoided.",
+  "References": "[1] Loewen GR, Cato III AE, Timony G, Ulm EH, Crowley CC, Yocum RC \"Concomitant gemfibrozil, but not atorvastatin, is associated with increased plasma bexarotene concentrations. Available from: URL: http://www.aapsj.org/abstracts/AM_2000/3256.htm.\" ([cited 2013]): | [2] Talpur R, Ward S, Apisarnthanarax N, Breuer-Mcham J, Duvic M \"Optimizing bexarotene therapy for cutaneous T-cell lymphoma.\" J Am Acad Dermatol 47 (2002): 672-84 | [3] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA. | [4] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

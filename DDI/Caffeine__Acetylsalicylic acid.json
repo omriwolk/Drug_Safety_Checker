@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Acetylsalicylic acid",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Minor",
+  "Interaction_ID": "4579",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "One study has reported that coadministration of caffeine and aspirin lead to a 25% increase in the rate of appearance and 17% increase in maximum concentration of salicylate in the plasma. A significantly higher area under the plasma concentration time curve of salicylate was also reported when both drugs were administered together. The exact mechanism of this interaction has not been specified. Physicians and patients should be aware that coadministration of aspirin and caffeine may lead to higher salicylate levels faster.",
+  "Management": "-",
+  "References": "[1] Yoovathaworn KC, Sriwatanakul K, Thithapandha A \"Influence of caffeine on aspirin pharmacokinetics.\" Eur J Drug Metab Pharmacokinet 11 (1986): 71-6 | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

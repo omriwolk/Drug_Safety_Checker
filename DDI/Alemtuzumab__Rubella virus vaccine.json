@@ -1,0 +1,12 @@
+{
+  "name": "Alemtuzumab<->Rubella virus vaccine",
+  "Drug_A": "Alemtuzumab",
+  "Drug_B": "Rubella virus vaccine",
+  "Level": "Major",
+  "Interaction_ID": "13883",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live, attenuated virus or bacterial vaccines during immunosuppressant or intense antineoplastic therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence. Patients may be immunosuppressed if they have recently received or are receiving alkylating agents, antimetabolites, radiation, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, or long-term topical or inhaled corticosteroids. These patients may also have increased adverse reactions and decreased or suboptimal immunologic response to vaccines.",
+  "Management": "In general, live virus or bacterial vaccines should not be used in patients receiving immunosuppressive therapy or cancer chemotherapy. Vaccination should be deferred until after such therapy is discontinued for at least 3 months in most cases. In patients who have recently been vaccinated, such therapy should not be initiated for at least 2 weeks.",
+  "References": "[1] \"Product Information. Campath (alemtuzumab)\" Berlex, Richmond, CA. | [2] Fauci AS, Braunwald E, Isselbacher KJ, Wilson JD, Martin JB, Kasper DL, Hauser SL, Longo DL, eds. \"Harrison's Principles of Internal Medicine. 14th ed.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [3] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18"
+}

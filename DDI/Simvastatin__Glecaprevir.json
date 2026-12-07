@@ -1,0 +1,12 @@
+{
+  "name": "Simvastatin<->Glecaprevir",
+  "Drug_A": "Simvastatin",
+  "Drug_B": "Glecaprevir",
+  "Level": "Major",
+  "Interaction_ID": "300148",
+  "DDInter_Level": "Major",
+  "Mechanism": "Distribution; Metabolism",
+  "Interaction": "Coadministration with glecaprevir-pibrentasvir may significantly increase the plasma concentrations of atorvastatin, simvastatin, and their active acid metabolites. The proposed mechanism is inhibition of organic anion transporting polypeptide (OATP) 1B1-mediated hepatic uptake of the statins and their metabolites by glecaprevir and pibrentasvir. Inhibition of CYP450 3A4-mediated metabolism may also contribute, as glecaprevir and pibrentasvir are weak inhibitors of the isoenzyme.",
+  "Management": "Concomitant use of atorvastatin or simvastatin with glecaprevir-pibrentasvir is not recommended. Other statins may be used with glecaprevir-pibrentasvir, but a dosage reduction may be required.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

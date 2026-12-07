@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Mitotane",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Mitotane",
+  "Level": "Moderate",
+  "Interaction_ID": "123392",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of sorafenib, which is partially metabolized by the isoenzyme.",
+  "Management": "Concomitant use of sorafenib with potent CYP450 3A4 inducers should be avoided whenever possible.",
+  "References": "[1] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

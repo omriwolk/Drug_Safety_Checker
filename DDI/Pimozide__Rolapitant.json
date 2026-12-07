@@ -1,0 +1,12 @@
+{
+  "name": "Pimozide<->Rolapitant",
+  "Drug_A": "Pimozide",
+  "Drug_B": "Rolapitant",
+  "Level": "Major",
+  "Interaction_ID": "154417",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may increase the plasma concentrations of pimozide, which is partially metabolized by the isoenzyme. The use of pimozide has been associated with dose-related prolongation of the QT interval, thus elevated plasma levels of the drug may potentiate the risk of ventricular arrhythmias such as ventricular tachycardia and torsade de pointes as well as cardiac arrest and sudden death.",
+  "Management": "Due to the narrow therapeutic index of pimozide, concomitant use of pimozide in combination with moderate inhibitors of CYP450 2D6 should preferably be avoided if possible. Otherwise, close monitoring for the development of electrocardiographic abnormalities, extrapyramidal reactions (i.e., acute dystonic reactions, tardive dyskinesia, akathisia, Parkinson-like symptoms), and hypotension is recommended if concurrent use is required. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitations, irregular heartbeat, shortness of breath, or syncope. The manufacturers consider the use of pimozide with potent CYP450 2D6 inhibitors such as fluoxetine, paroxetine, and quinidine to be contraindicated.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA. | [6] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [7] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA."
+}

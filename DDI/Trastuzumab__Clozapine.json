@@ -1,0 +1,12 @@
+{
+  "name": "Trastuzumab<->Clozapine",
+  "Drug_A": "Trastuzumab",
+  "Drug_B": "Clozapine",
+  "Level": "Major",
+  "Interaction_ID": "72682",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of clozapine with other agents that can cause neutropenia or agranulocytosis may increase the risk and/or severity of hematologic toxicity.",
+  "Management": "Caution and close monitoring are advised when clozapine is used with other agents that have a well-known potential to cause agranulocytosis or otherwise suppress bone marrow function. Agents that may be significantly myelotoxic include antineoplastic drugs, some anticonvulsant and antirheumatic medications, albendazole, chloramphenicol, colchicine, dapsone, interferons, linezolid, pentamidine, procainamide, and zidovudine.",
+  "References": "[1] \"Product Information. Clozaril (clozapine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ. | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

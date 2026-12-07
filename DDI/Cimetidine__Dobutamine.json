@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Dobutamine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Dobutamine",
+  "Level": "Moderate",
+  "Interaction_ID": "65555",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that dobutamine, when used in combination with cimetidine, may lead to increased pressor effects resulting in hypertension. The mechanism is unknown and causality has not been definitely established. It is not known if this reaction would occur with other H-2 antagonists.",
+  "Management": "Monitor the patient's blood pressure more closely and adjust the dose of dobutamine if needed.",
+  "References": "[1] \"Product Information. Methotrexate (methotrexate).\" Lederle Laboratories, Wayne, NJ."
+}

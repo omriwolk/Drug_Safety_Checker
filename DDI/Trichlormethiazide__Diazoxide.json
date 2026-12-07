@@ -1,0 +1,12 @@
+{
+  "name": "Trichlormethiazide<->Diazoxide",
+  "Drug_A": "Trichlormethiazide",
+  "Drug_B": "Diazoxide",
+  "Level": "Moderate",
+  "Interaction_ID": "85683",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The combination of thiazide diuretics and diazoxide may result in profound and prolonged hyperglycemia. The mechanism may be related to additive hyperglycemic effects.",
+  "Management": "Blood glucose monitoring is recommended during coadministration.",
+  "References": "[1] Seltzer HS, Allen EW \"Hyperglycemia and inhibition of insulin secretion during administration of diazoxide and trichlormethiazide in man.\" Diabetes 18 (1969): 19-28"
+}

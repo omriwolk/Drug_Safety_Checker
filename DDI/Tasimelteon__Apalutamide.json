@@ -1,0 +1,12 @@
+{
+  "name": "Tasimelteon<->Apalutamide",
+  "Drug_A": "Tasimelteon",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27824",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 1A2 and 3A4 may significantly decrease the plasma concentrations of tasimelteon, which is primarily metabolized by these isoenzymes.",
+  "Management": "Concomitant use of tasimelteon with potent CYP450 3A4 inducers should generally be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Hetlioz (tasimelteon).\" Vanda Pharmaceuticals Inc, Rockville, MD. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Hetlioz (tasimelteon).\" Vanda Pharmaceuticals Inc, Rockville, MD."
+}

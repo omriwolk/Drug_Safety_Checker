@@ -1,0 +1,12 @@
+{
+  "name": "Cilostazol<->Dalfopristin",
+  "Drug_A": "Cilostazol",
+  "Drug_B": "Dalfopristin",
+  "Level": "Major",
+  "Interaction_ID": "297449",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or 2C19 may increase the plasma concentrations of cilostazol and or its pharmacologically active metabolites, which are substrates of these isoenzymes.",
+  "Management": "A 50% dosage reduction of cilostazol (i.e., 50 mg twice a day) should be considered when used with potent or moderate CYP450 3A4 and/or 2C19 inhibitors. Close clinical and laboratory monitoring is advised whenever the inhibitor is added to or withdrawn from therapy, and the cilostazol dosage adjusted as necessary. Patients should be advised to contact their physician if they experience adverse effects of cilostazol such as dizziness, nausea, diarrhea, bleeding, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Pletal (cilostazol).\" Otsuka American Pharmaceuticals Inc (2001): | [2] Suri A, Bramer SL \"Effect of omeprazole on the metabolism of cilostazol.\" Clin Pharmacokinet 37 (1999): 53-9 | [3] Suri A, Forbes WP, Bramer SL \"Effects of CYP3A inhibition on the metabolism of cilostazol.\" Clin Pharmacokinet 37 (1999): 61-8 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

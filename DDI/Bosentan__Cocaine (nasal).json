@@ -1,0 +1,12 @@
+{
+  "name": "Bosentan<->Cocaine (nasal)",
+  "Drug_A": "Bosentan",
+  "Drug_B": "Cocaine (nasal)",
+  "Level": "Moderate",
+  "Interaction_ID": "46196",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with bosentan may decrease the plasma concentrations of drugs that are substrates of the CYP450 2C9 and/or 3A4 isoenzymes. The mechanism is accelerated clearance due to induction of those isoenzymes by bosentan.",
+  "Management": "When drugs that are known substrates of CYP450 2C9 and/or 3A4 are coadministered with bosentan, the possibility of a diminished therapeutic response to those drugs should be considered. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs, particularly those with a narrow therapeutic range, whenever bosentan is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Tracleer (bosentan).\" Acetelion Pharmaceuticals US, Inc, South San Francisco, CA. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

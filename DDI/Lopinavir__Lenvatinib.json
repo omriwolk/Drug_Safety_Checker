@@ -1,0 +1,12 @@
+{
+  "name": "Lopinavir<->Lenvatinib",
+  "Drug_A": "Lopinavir",
+  "Drug_B": "Lenvatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "288384",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Lopinavir in combination with ritonavir may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of lopinavir-ritonavir with other drugs that can prolong the QT interval should generally be avoided. Patients treated with any medication that can cause QT prolongation should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Kaletra (lopinavir-ritonavir).\" Abbott Pharmaceutical (2001): | [2] Anson BD, Weaver JG, Ackerman MJ, et al. \"Blockade of HERG channels by HIV protease inhibitors.\" Lancet 365 (2005): 682-686 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

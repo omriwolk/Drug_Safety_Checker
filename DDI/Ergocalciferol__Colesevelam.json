@@ -1,0 +1,12 @@
+{
+  "name": "Ergocalciferol<->Colesevelam",
+  "Drug_A": "Ergocalciferol",
+  "Drug_B": "Colesevelam",
+  "Level": "Moderate",
+  "Interaction_ID": "73558",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Bile acid sequestrants and the phosphate binder, sevelamer, can decrease the absorption of fat-soluble vitamins A, D, E, and K. In non-clinical safety studies, rats administered colesevelam at doses greater than 30-fold the projected human clinical dose developed hemorrhage in association with vitamin K deficiency. In a crossover study involving healthy subjects, coadministration of sevelamer with calcitriol resulted in a significant reduction in bioavailability for calcitriol (calcitriol with sevelamer vs calcitriol alone: AUC 137 pg*h/mL vs 318 pg*h/mL and Cmax 40.1 pg/mL vs 49.7 pg/mL, respectively).",
+  "Management": "Oral vitamin supplements should be administered at least 4 hours before colesevelam and either 1 hour before or 4 to 6 hours after other bile acid sequestrants and sevelamer.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Welchol (colesevelam)\" Daiichi Sankyo, Inc., Parsippany, NJ. | [4] Peirce D, Hossack S, Poole L, et.al \"The effect of sevelamer carbonate and lanthanum carbonate on the pharmacokinetics of oral calcitriol.\" Nephrol Dial Transplant 26 (2011): 1615-21 | [5] \"Product Information. Rocaltrol (calcitriol).\" Roche Laboratories, Nutley, NJ. | [6] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [7] \"Product Information. Renagel (sevelamer).\" Genzyme Corporation, Cambridge, MA."
+}

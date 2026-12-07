@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Capmatinib",
+  "Drug_A": "Metformin",
+  "Drug_B": "Capmatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "17987",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with capmatinib may increase the plasma concentrations and risk of adverse effects of drugs that are substrates of multidrug and toxin extrusion 1 and 2K (MATE1 and MATE2K) proteins, such as methylnaltrexone and tipiracil. The proposed mechanism is decreased clearance due to capmatinib-mediated inhibition of MATE1 and/or MATE2K.",
+  "Management": "Coadministration of capmatinib with drugs that are substrates of MATE1 and/or MATE2K should generally be avoided. However, if concomitant use is unavoidable, caution is advised, particularly with drugs that have a narrow therapeutic range. Clinical and laboratory monitoring should be considered whenever capmatinib is added to or withdrawn from therapy with these drugs, and the dosages adjusted as necessary. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Tabrecta (capmatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

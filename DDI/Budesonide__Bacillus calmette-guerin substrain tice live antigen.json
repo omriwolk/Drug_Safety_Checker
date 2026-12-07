@@ -1,0 +1,12 @@
+{
+  "name": "Budesonide<->Bacillus calmette-guerin substrain tice live antigen",
+  "Drug_A": "Budesonide",
+  "Drug_B": "Bacillus calmette-guerin substrain tice live antigen",
+  "Level": "Moderate",
+  "Interaction_ID": "260596",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The administration of live, attenuated virus or bacterial vaccines during corticosteroid therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence.",
+  "Management": "In general, live attenuated vaccines should not be used in patients receiving immunosuppressive corticosteroid therapy. Vaccination should be deferred until after such therapy is discontinued and immune function has been restored. The interval depends on the dosage and duration of corticosteroid therapy administered, but may be at least 3 months in most cases. Current local immunization guidelines should be consulted for recommendations. In patients who have recently been vaccinated, high-dose corticosteroid therapy should not be initiated for at least 2 weeks. Vaccines may generally be administered to patients receiving corticosteroids as replacement therapy (e.g., for Addison's disease).",
+  "References": "[1] \"Product Information. Mumpsvax (mumps virus vaccine).\" Merck & Co., Inc (2022): | [2] \"Product Information. Meruvax II (rubella virus vaccine).\" Merck & Co., Inc (2022): | [3] \"Product Information. Attenuvax (measles virus vaccine).\" Merck & Co., Inc (2022): | [4] \"Product Information. Orimune (poliovirus vaccine, live, trivalent).\" Lederle Laboratories (2022): | [5] \"Product Information. Tice BCG Vaccine (BCG).\" Organon | [6] Braunwald E, Hauser SL, Kasper DL, Fauci AS, Isselbacher KJ, Longo DL, Martin JB, eds., Wilson JD \"Harrison's Principles of Internal Medicine.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [7] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18 | [8] \"Product Information. Biothrax (anthrax vaccine adsorbed).\" Emergent BioSolutions Inc. (2003): | [9] CDC Centers for Disease Control and Prevention \"General Best Practice Guidelines for Immunization: Altered Immunocompetence. https://www.cdc.gov/vaccines/hcp/acip-recs/general-recs/immunocompetence.pdf\" (2019):"
+}

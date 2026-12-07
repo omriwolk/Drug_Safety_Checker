@@ -1,0 +1,12 @@
+{
+  "name": "Dihydrocodeine<->Ivacaftor",
+  "Drug_A": "Dihydrocodeine",
+  "Drug_B": "Ivacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "289794",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ivacaftor may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme and/or P-glycoprotein (P-gp) efflux transporter. The mechanism is decreased clearance via these pathways due to inhibition by ivacaftor and its pharmacologically active M1 metabolite. The interaction has been studied with midazolam and digoxin, probe substrates for CYP450 3A4 ad P-gp, respectively.",
+  "Management": "Caution is advised when ivacaftor is used with drugs that are substrates of CYP450 3A4 and/or P-gp, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ivacaftor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals (2012):"
+}

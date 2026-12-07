@@ -1,0 +1,12 @@
+{
+  "name": "Methylnaltrexone<->Risdiplam",
+  "Drug_A": "Methylnaltrexone",
+  "Drug_B": "Risdiplam",
+  "Level": "Moderate",
+  "Interaction_ID": "102392",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with risdiplam may increase the plasma concentrations and risk of adverse effects of drugs that are substrates of multidrug and toxin extrusion 1 and 2K (MATE1 and MATE2K) proteins. Based on in vitro data, risdiplam and its metabolite are MATE1 and MATE2K transport inhibitors. The proposed mechanism is decreased clearance due to risdiplam-mediated inhibition of MATE1 and/or MATE2K.",
+  "Management": "Coadministration of risdiplam with drugs that are substrates of MATE1 and/or MATE2K should generally be avoided. However, if concomitant use is unavoidable, monitor for drug-related toxicities and consider dosage reduction of the MATE1 or MATE2K substrate (based in the labeling of that drug) as needed.",
+  "References": "[1] \"Product Information. Evrysdi (risdiplam).\" Genentech, South San Francisco, CA. | [2] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

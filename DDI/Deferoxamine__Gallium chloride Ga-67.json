@@ -1,0 +1,12 @@
+{
+  "name": "Deferoxamine<->Gallium chloride Ga-67",
+  "Drug_A": "Deferoxamine",
+  "Drug_B": "Gallium chloride Ga-67",
+  "Level": "Moderate",
+  "Interaction_ID": "81973",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Deferoxamine may interfere with the gallium citrate Ga-67 imaging results.",
+  "Management": "Deferoxamine should be discontinued 48 hours before scintigraphy with gallium citrate Ga-67.",
+  "References": "[1] \"Product Information. Gallium Citrate Ga-67 (gallium citrate 67 Ga (gallium citrate 67Ga)).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Desferal (deferoxamine).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

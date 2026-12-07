@@ -1,0 +1,12 @@
+{
+  "name": "Bosutinib<->Netupitant",
+  "Drug_A": "Bosutinib",
+  "Drug_B": "Netupitant",
+  "Level": "Major",
+  "Interaction_ID": "290511",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of bosutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of bosutinib with potent or moderate CYP450 3A4 inhibitors should generally be avoided. Some authorities recommend avoiding concomitant use of bosutinib during and for 2 weeks after treatment with itraconazole. If use of a potent or moderate CYP450 3A4 inhibitor is required, an interruption or a dosage reduction of bosutinib therapy should be considered.",
+  "References": "[1] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceuticals (2002): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group (2012):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Nicotinamide",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Nicotinamide",
+  "Level": "Minor",
+  "Interaction_ID": "56501",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Case reports suggest that nicotinamide may increase carbamazepine levels. The mechanism may be related to nicotinamide-induced inhibition of carbamazepine metabolism. Close observation for clinical and laboratory evidence of carbamazepine toxicity is recommended if these drugs must be used together. Patients should be advised to report signs of carbamazepine toxicity (nausea, visual disturbances, dizziness, or ataxia) to their physicians.",
+  "Management": "-",
+  "References": "[1] Bourgeois BF, Dodson WE, Ferrendellis JA \"Interactions between primidone, carbamazepine, and nicotinamide.\" Neurology 32 (1982): 1122-6 | [2] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [3] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

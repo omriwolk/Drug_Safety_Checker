@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Dolutegravir",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Dolutegravir",
+  "Level": "Minor",
+  "Interaction_ID": "44",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with inhibitors of UGT1A or CYP450 3A4 isoenzymes may increase the plasma concentrations of dolutegravir, which is primarily metabolized by UGT1A1 with some contribution from CYP450 3A4. Because safety data regarding increased dolutegravir exposures are limited, caution may be advisable if dolutegravir is used in combination with both a UGT1A1 inhibitor and a CYP450 3A4 inhibitor.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC. | [2] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

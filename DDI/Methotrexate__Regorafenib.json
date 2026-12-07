@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Regorafenib",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Regorafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "106274",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion; Synergistic effect",
+  "Interaction": "Coadministration of methotrexate with other agents known to induce hepatotoxicity may potentiate the risk of liver injury. Methotrexate, especially at higher doses or with prolonged treatment, has been associated with hepatotoxicity including acute hepatitis, chronic fibrosis, necrosis, cirrhosis, and liver enzyme elevations. Coadministration with regorafenib may increase the plasma concentrations of drugs that are substrates of the breast cancer resistance protein (BCRP) transporter. The proposed mechanism is decreased clearance due to BCRP-inhibition by regorafenib and its active metabolites, M-2 and M-5.",
+  "Management": "The use of methotrexate with other potentially hepatotoxic agents should be avoided whenever possible. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, right upper quadrant pain, dark urine, pale stools, and jaundice. Baseline and regular monitoring of hepatic function is recommended. Caution is recommended when regorafenib is used in combination with BCRP inhibitors such as methotrexate. Monitoring for signs and symptoms of increased exposure to the BCRP substrate should be considered whenever regorafenib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Methotrexate (methotrexate).\" Lederle Laboratories, Wayne, NJ. | [2] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [3] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572 | [7] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

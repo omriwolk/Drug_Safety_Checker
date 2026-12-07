@@ -1,0 +1,12 @@
+{
+  "name": "Miconazole<->Armodafinil",
+  "Drug_A": "Miconazole",
+  "Drug_B": "Armodafinil",
+  "Level": "Minor",
+  "Interaction_ID": "31390",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of modafinil (the racemate) and armodafinil (the R-enantiomer), which are both partially metabolized by the isoenzyme. Conversely, the plasma levels of some of these inhibitors may decrease, since many of them are also substrates of CYP450 3A4, and modafinil and armodafinil have been found to be modest inducers of CYP450 3A4. The clinical significance of this potential interaction is unknown. Clinical monitoring for altered effects of modafinil and armodafinil as well as the CYP450 3A4 inhibitor may be appropriate following addition or withdrawal of one or the other drug.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA. | [3] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [4] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [5] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA."
+}

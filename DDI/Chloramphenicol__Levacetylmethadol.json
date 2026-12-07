@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Levacetylmethadol",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Levacetylmethadol",
+  "Level": "Major",
+  "Interaction_ID": "62353",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations and duration of action of levomethadyl acetate, which is a substrate of the isoenzyme. High plasma levels of levomethadyl acetate may increase the risk of QT interval prolongation, which is thought to be associated with serious cardiac events such as ventricular arrhythmias (e.g., torsade de pointes, ventricular tachycardia), cardiac arrest, and sudden death. Cases of QT prolongation and torsade de pointes have been reported with levomethadyl acetate alone during postmarketing use.",
+  "Management": "Concomitant use of levomethadyl acetate with CYP450 3A4 inhibitors is considered contraindicated.",
+  "References": "[1] \"Product Information. Orlaam (levomethadyl acetate)\" Roxanne Laboratories Inc, Columbus, OH. | [2] \"Product Information. Orlaam (levomethadyl acetate)\" Roxanne Laboratories Inc, Columbus, OH. | [3] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

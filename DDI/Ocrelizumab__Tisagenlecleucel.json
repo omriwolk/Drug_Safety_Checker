@@ -1,0 +1,12 @@
+{
+  "name": "Ocrelizumab<->Tisagenlecleucel",
+  "Drug_A": "Ocrelizumab",
+  "Drug_B": "Tisagenlecleucel",
+  "Level": "Moderate",
+  "Interaction_ID": "146128",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of the CD20-directed cytolytic antibody ocrelizumab with other immune-modulating or immunosuppressive therapy, including immunosuppressant doses of corticosteroids may increase the risk of infections.",
+  "Management": "The increased risk of additive immunosuppression should be considered if coadministering ocrelizumab with other immunosuppressive therapy. In addition, the prolonged immunosuppressant effects and mode of action of other immunosuppressant drugs such as daclizumab, fingolimod, natalizumab, teriflunomide, or mitoxantrone should be considered prior to starting ocrelizumab therapy. Patients should be advised to notify their doctor if they develop signs or symptoms of infection, including upper or lower respiratory tract infection, skin infection, herpes related infection, or PML.",
+  "References": "[1] \"Product Information. Ocrevus (ocrelizumab).\" Genentech, South San Francisco, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Procainamide",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Procainamide",
+  "Level": "Moderate",
+  "Interaction_ID": "3451",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that the combination of lidocaine and procainamide may result in an increased risk of conduction abnormalities, including complete AV heart block, and increased risk of nervous system side effects such as restlessness and hallucinations. Patients with preexisting conduction abnormalities are at higher risk for conduction abnormalities with the combination.",
+  "Management": "Close monitoring of the patient's hemodynamics, ECG, and mental status is recommended, especially in high-risk patients.",
+  "References": "[1] Ilyas M, Owens D, Kvasnicka G \"Delirium induced by a combination of anti-arrhythmic drugs.\" Lancet 2 (1969): 1368-9 | [2] Cote P, Harrison DC, Basile J, Schroder JS \"Hemodynamic interaction of procainamide and lidocaine after experimental myocardial infarction.\" Am J Cardiol 32 (1973): 937-42"
+}

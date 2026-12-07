@@ -1,0 +1,12 @@
+{
+  "name": "Terbinafine<->Methdilazine",
+  "Drug_A": "Terbinafine",
+  "Drug_B": "Methdilazine",
+  "Level": "Moderate",
+  "Interaction_ID": "170207",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with terbinafine may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 2D6 activity by terbinafine, which is expected to occur in patients who are CYP450 2D6 extensive metabolizers (approximately 93% of Caucasians and more than 98% of Asians and individuals of African descent).",
+  "Management": "Caution is advised if terbinafine must be used concurrently with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever terbinafine is added to or withdrawn from therapy. Due to the long elimination half-life of terbinafine, especially following prolonged use, such interactions may be observed for several months after discontinuation of terbinafine therapy.",
+  "References": "[1] Van der Kuy PH, Hooymans PM, Verkaaik AJ \"Nortriptyline intoxication induced by terbinafine.\" BMJ 316 (1998): 441 | [2] \"Product Information. Lamisil (terbinafine).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [3] AbdelRahman SM, Gotschall RR, Kauffman RE, Leeder JS, Kearns GL \"Investigation of terbinafine as a CYP2D6 inhibitor in vivo.\" Clin Pharmacol Ther 65 (1999): 465-72 | [4] Gupta AK, Katz HI, Shear NH \"Terbinafine and potential drug interactions - Reply.\" J Am Acad Dermatol 43 (2000): 883-4 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

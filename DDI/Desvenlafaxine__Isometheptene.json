@@ -1,0 +1,12 @@
+{
+  "name": "Desvenlafaxine<->Isometheptene",
+  "Drug_A": "Desvenlafaxine",
+  "Drug_B": "Isometheptene",
+  "Level": "Moderate",
+  "Interaction_ID": "300741",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive or synergistic effects on blood pressure and heart rate may occur when serotonin-norepinephrine reuptake inhibitors (SNRIs) are combined with sympathomimetic agents such as nasal decongestants, adrenergic bronchodilators, ophthalmic vasoconstrictors, and systemic vasopressors.",
+  "Management": "Caution is advised if SNRIs are used with other drugs that can increase blood pressure and/or heart rate. Blood pressure and pulse should be measured prior to initiating SNRI therapy and monitored at regular intervals thereafter. Dose reduction or discontinuation of the SNRI should be considered in patients who experience a sustained increase in blood pressure or pulse rate.",
+  "References": "[1] \"Product Information. Effexor (venlafaxine).\" Wyeth-Ayerst Laboratories (2001): | [2] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company (2004): | [3] \"Product Information. Pristiq (desvenlafaxine).\" Wyeth Laboratories (2008): | [4] \"Product Information. Savella (milnacipran).\" Forest Pharmaceuticals (2009): | [5] \"Product Information. Nucynta (tapentadol).\" PriCara Pharmaceuticals (2009): | [6] \"Product Information. Fetzima (levomilnacipran).\" Forest Pharmaceuticals (2013):"
+}

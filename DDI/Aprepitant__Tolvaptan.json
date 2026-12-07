@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Tolvaptan",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Tolvaptan",
+  "Level": "Moderate",
+  "Interaction_ID": "29678",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of tolvaptan, which is almost exclusively metabolized by the isoenzyme.",
+  "Management": "Concomitant use of tolvaptan with moderate CYP450 3A4 inhibitors should generally be avoided unless no alternatives exist and benefits outweigh potential risks. A lower dosage of tolvaptan should be considered. Serum sodium concentration and neurologic status should be closely monitored during coadministration. Too rapid correction of hyponatremia increases the risk of osmotic demyelination syndrome, which is associated with dysarthria, mutism, dysphagia, lethargy, affective changes, spastic quadriparesis, seizures, coma, and death. Discontinuation or interruption of tolvaptan therapy should be considered in patients who develop too rapid a rise in serum sodium.",
+  "References": "[1] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [2] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sofosbuvir<->Apalutamide",
+  "Drug_A": "Sofosbuvir",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27809",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inducers of P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of sofosbuvir and other direct-acting antiviral agents that may be given with sofosbuvir in fixed-dose combination products such as ledipasvir and velpatasvir. Induction of P-gp-mediated efflux in the intestine decreases the oral bioavailability of these antiviral agents, which are substrates of the transporter. The interaction has been studied with rifampin, a potent inducer of P-gp and CYP450 isoenzymes.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiviral drug levels, concomitant use of P-gp inducers should generally be avoided during treatment with sofosbuvir, given either as a single-ingredient product or as a fixed-dose combination product with ledipasvir or velpatasvir.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Epclusa (sofosbuvir-velpatasvir).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Harvoni (ledipasvir-sofosbuvir).\" Gilead Sciences, Foster City, CA. | [5] \"Product Information. Sovaldi (sofosbuvir).\" Gilead Sciences, Foster City, CA. | [6] \"Product Information. Harvoni (ledipasvir-sofosbuvir).\" Gilead Sciences, Foster City, CA. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [9] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [10] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [11] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

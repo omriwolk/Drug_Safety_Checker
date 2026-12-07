@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->St. John's Wort",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "St. John's Wort",
+  "Level": "Moderate",
+  "Interaction_ID": "291963",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with St. John's wort (Hypericum perforatum) may reduce the plasma concentrations and antimicrobial efficacy of clarithromycin. The mechanism is induction of CYP450 3A metabolism by St. John's wort.",
+  "Management": "If concomitant use is medically necessary, it is recommended to monitor for altered efficacy and safety of clarithromycin.",
+  "References": "[1] \"Product Information. Biaxin (clarithromycin).\" Abbott Pharmaceutical (2002): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

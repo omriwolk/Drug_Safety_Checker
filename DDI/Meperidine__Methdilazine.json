@@ -1,0 +1,12 @@
+{
+  "name": "Meperidine<->Methdilazine",
+  "Drug_A": "Meperidine",
+  "Drug_B": "Methdilazine",
+  "Level": "Moderate",
+  "Interaction_ID": "137104",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The central nervous system and respiratory depressant effects of meperidine may be potentiated by concomitant use of other agents with CNS depressant effects. An increased risk of serious adverse reactions such as respiratory depression, hypotension, profound sedation, syncope, coma, and even death should be considered, particularly in elderly or debilitated patients.",
+  "Management": "Caution and dosage adjustments are advisable when meperidine is used in combination with other narcotic analgesics, general anesthetics, phenothiazines, sedative-hypnotics, tranquilizers, tricyclic antidepressants, or other CNS depressants such as alcohol. A lower dosage of meperidine should be considered initially, then titrated carefully according to pain level and clinical response. Meperidine dosage reductions of 25% to 50% have been recommended for patients receiving phenothiazines and other tranquilizers.",
+  "References": "[1] Lambertsen CJ, Wendel H, Longenhagen JB \"The separate and combined respiratory effects of chlorpromazine and meperidine in normal men controlled at 46 mm Hg alveolar pCO2.\" J Pharmacol Exp Ther 131 (1961): 381-93 | [2] Hoffman JC, Smith TC \"The respiratory effects of meperidine and propiomazine in man.\" Anesthesiology 32 (1970): 325-31 | [3] \"Product Information. Demerol (meperidine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [4] Stambaugh JE, Wainer IW \"Drug interaction: meperidine and chlorpromazine, a toxic combination.\" J Clin Pharmacol 21 (1981): 140-6 | [5] \"Product Information. Meperidine Hydrochloride Injection, USP (meperidine)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Rifampicin",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "67604",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Cladribine exposure may be decreased by potent inducers of breast cancer resistance protein (BCRP) or P-glycoprotein (P-gp). The mechanism involves induction of BCRP and/or P-gp as cladribine is a substrate of each of these transporter systems. The clinical relevance remains unknown.",
+  "Management": "Possible decreases in cladribine exposure and efficacy should be considered if potent inducers of BCRP or P-gp are coadministered.",
+  "References": "[1] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [5] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Enfortumab vedotin",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Enfortumab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "99557",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of unconjugated monomethyl auristatin E (MMAE), the anti-mitotic and cytotoxic component of enfortumab vedotin. Enfortumab vedotin is an antibody-drug conjugate (ADC) that releases MMAE via proteolytic cleavage, and MMAE has been shown in vitro to be primarily metabolized by CYP450 3A4.",
+  "Management": "Caution is advised when enfortumab vedotin is used concomitantly with CYP450 3A4 inhibitors. Patients should be closely monitored for development or exacerbation of toxicities such as peripheral neuropathy, hyperglycaemia, dermatologic reactions (maculopapular rash, pruritus, symmetrical drug-related intertriginous and flexural exanthema (SDRIFE), bullous dermatitis, exfoliative dermatitis, palmar-plantar erythrodysesthesia), and ocular disorders (dry eyes, keratitis, blurred vision, limbal stem cell deficiency), and the dosing of enfortumab vedotin adjusted or withheld as necessary in accordance with the product labeling.",
+  "References": "[1] Han TH, Gopal AK, Ramchandren R, et al. \"CYP3A-mediated drug-drug interaction potential and excretion of brentuximab vedotin, an antibody-drug conjugate, in patients with CD30-positive hematologic malignancies.\" J Clin Pharmacol 53 (2013): 866-77 | [2] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc, Bothell, WA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Padcev (enfortumab vedotin).\" Seattle Genetics Inc, Bothell, WA."
+}

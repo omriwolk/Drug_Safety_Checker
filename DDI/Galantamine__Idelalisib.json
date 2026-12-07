@@ -1,0 +1,12 @@
+{
+  "name": "Galantamine<->Idelalisib",
+  "Drug_A": "Galantamine",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "184936",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of galantamine, which is partially metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to galantamine should be monitored more closely whenever a potent CYP450 3A4 inhibitor (e.g., clarithromycin, telithromycin, itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, nefazodone, cobicistat, delavirdine, protease inhibitors) is added to or withdrawn from therapy, and the galantamine dosage adjusted as necessary. Patients should be advised to notify their physician if they experience excessive cholinergic symptoms such as severe nausea, vomiting, GI cramping, salivation, lacrimation, sweating, dizziness, or syncope.",
+  "References": "[1] \"Product Information. Reminyl (galantamine)\" Janssen Pharmaceuticals, Titusville, NJ."
+}

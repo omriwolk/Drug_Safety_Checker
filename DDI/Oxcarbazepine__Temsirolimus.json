@@ -1,0 +1,12 @@
+{
+  "name": "Oxcarbazepine<->Temsirolimus",
+  "Drug_A": "Oxcarbazepine",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "149242",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of temsirolimus with inducers of CYP450 3A4 may decrease the plasma concentrations of sirolimus, a major active metabolite of temsirolimus and known substrate of CYP450 3A4.",
+  "Management": "In the setting of mantle cell lymphoma, concomitant use of temsirolimus with inducers of CYP450 3A4 should generally be avoided. When used for the treatment of renal cell carcinoma, some authorities advise a dose increase from the recommended 25 mg IV once weekly to 50 mg IV once weekly depending on patient tolerability. The dosage should be reduced to the normally recommended dose following discontinuation of the potent CYP450 3A4 inducer.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

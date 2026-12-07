@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Trimethoprim",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Trimethoprim",
+  "Level": "Moderate",
+  "Interaction_ID": "113065",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Serum levels of both trimethoprim and dapsone may be increased during coadministration. The mechanism is unknown. Steady state levels are reached within approximately one week.",
+  "Management": "When these agents are coadministered, monitoring for methemoglobinemia may be important, especially in patients with respiratory insufficiency, anemia, or cardiovascular disease.",
+  "References": "[1] Lee B, Medina I, Benowitz N, et al \"Dapsone, trimethoprim, and sulfamethoxazole plasma levels during treatment of pneumocystis pneumonia in patients with the acquired immunodeficiency syndrome (AIDS).\" Ann Intern Med 110 (1989): 606-11 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] McKinsey D, Durfee D, Kurtin P \"Megaloblastic pancytopenia associated with dapsone and trimethorprim treatment of pneumocystis carinii pneumonia in the acquired immunodeficiency syndrome.\" Arch Intern Med 149 (1989): 965 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

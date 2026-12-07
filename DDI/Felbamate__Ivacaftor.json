@@ -1,0 +1,12 @@
+{
+  "name": "Felbamate<->Ivacaftor",
+  "Drug_A": "Felbamate",
+  "Drug_B": "Ivacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "97042",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of ivacaftor, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of ivacaftor-containing medications should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Salmeterol<->Levonordefrin",
+  "Drug_A": "Salmeterol",
+  "Drug_B": "Levonordefrin",
+  "Level": "Moderate",
+  "Interaction_ID": "296281",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of beta-2 adrenergic agonists with other adrenergic agents may potentiate the risk of cardiovascular side effects.",
+  "Management": "Caution is advised if beta-2 adrenergic agonists are used concomitantly with other adrenergic agents, particularly in patients with cardiovascular disorders such as coronary insufficiency, cardiac arrhythmias, hypertrophic obstructive cardiomyopathy, or hypertension. Blood pressure and heart rate should be closely monitored.",
+  "References": "[1] Wong CS, Pavord ID, Williams J, Britton JR, Tattersfield AE \"Bronchodilator, cardiovascular, and hypokalaemic effects of fenoterol, salbutamol, and terbutaline in asthma.\" Lancet 336 (1990): 1396-9 | [2] \"Product Information. Proventil (albuterol).\" Schering Corporation (2002): | [3] \"Product Information. Serevent (salmeterol).\" Glaxo Wellcome | [4] \"Product Information. Maxair (pirbuterol).\" 3M Pharmaceuticals (2001): | [5] \"Product Information. Xopenex (levalbuterol).\" Sepracor Inc (2001): | [6] \"Product Information. Foradil (formoterol).\" Novartis Pharmaceuticals (2001): | [7] \"Product Information. Brovana (arformoterol).\" Sepracor Inc (2006): | [8] Lowe MD, Rowland E, Brown MJ, Grace AA \"Beta(2) adrenergic receptors mediate important electrophysiological effects in human ventricular myocardium.\" Heart 86 (2001): 45-51 | [9] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals (2011): | [10] \"Product Information. Breo Ellipta (fluticasone-vilanterol).\" GlaxoSmithKline (2013): | [11] \"Product Information. Striverdi Respimat (olodaterol).\" Boehringer Ingelheim (2014):"
+}

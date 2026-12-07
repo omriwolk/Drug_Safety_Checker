@@ -1,0 +1,12 @@
+{
+  "name": "Orlistat<->Triheptanoin",
+  "Drug_A": "Orlistat",
+  "Drug_B": "Triheptanoin",
+  "Level": "Major",
+  "Interaction_ID": "114218",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of triheptanoin, a medium-chain triglyceride, with a pancreatic lipase inhibitor, such as orlistat, may reduce the systemic exposure of heptanoate, the active metabolite of triheptanoin, and diminish the therapeutic effects of triheptanoin. The primary function of pancreatic lipase inhibitors is to decrease gastrointestinal absorption of fats. Lipase inhibitors bind to lipase enzymes in the intestine and prevent the hydrolysis of dietary triglycerides into monoglycerides and fatty acids which results in a reduction in the absorption of dietary fat.",
+  "Management": "Coadministration of triheptanoin with a pancreatic lipase inhibitor, such as orlistat, should be avoided.",
+  "References": "[1] \"Product Information. Dojolvi (triheptanoin).\" Ultragenyx Pharmaceutical, Novato, CA."
+}

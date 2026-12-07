@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Digitoxin",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Digitoxin",
+  "Level": "Moderate",
+  "Interaction_ID": "100460",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The clearance of or sensitivity to digitalis glycosides may be increased in previously hypothyroid patients when a euthyroid state is achieved after the addition of thyroid hormones.",
+  "Management": "Monitor the patient closely for altered efficacy and safety while achieving a euthyroid state or when thyroid hormones are added, discontinued, or dosing changes are made. Digitalis dose increases may be required.",
+  "References": "[1] Lawrence JR, Sumner DJ, Kalk WJ, et al \"Digoxin kinetics in patients with thyroid dysfunction.\" Clin Pharmacol Ther 22 (1977): 7-13 | [2] Huffman DH, Klaassen CD, Hartman CR \"Digoxin in hyperthyroidism.\" Clin Pharmacol Ther 22 (1977): 533-8 | [3] Frye RL, Braunwald E \"Studies on digitalis. III: The influence of triiodothyronine on digitalis requirements.\" Circulation 23 (1961): 376-82 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [6] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

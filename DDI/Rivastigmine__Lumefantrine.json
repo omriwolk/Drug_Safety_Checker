@@ -1,0 +1,12 @@
+{
+  "name": "Rivastigmine<->Lumefantrine",
+  "Drug_A": "Rivastigmine",
+  "Drug_B": "Lumefantrine",
+  "Level": "Moderate",
+  "Interaction_ID": "293458",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Acetylcholinesterase inhibitors may have vagotonic effects on the sinoatrial and atrioventricular nodes, which occasionally manifest as bradycardia or heart block (<2%).",
+  "Management": "Caution is advised when acetylcholinesterase inhibitors are used with drugs that can prolong the QT interval. Patients should be monitored for bradycardia, atrioventricular block and syncope, and advised to seek medical attention if they experience dizziness, lightheadedness, fainting, shortness of breath, or slow or irregular heartbeat.",
+  "References": "[1] \"Product Information. Aricept (donepezil).\" Pfizer U.S. Pharmaceuticals (2001): | [2] \"Product Information. Exelon (rivastigmine).\" Novartis Pharmaceuticals (2001): | [3] \"Product Information. Razadyne (galantamine).\" Johnson and Johnson Medical Inc (2005): | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

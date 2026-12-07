@@ -1,0 +1,12 @@
+{
+  "name": "Iron Dextran<->Iron",
+  "Drug_A": "Iron Dextran",
+  "Drug_B": "Iron",
+  "Level": "Moderate",
+  "Interaction_ID": "119339",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Parenteral iron therapy may reduce the absorption of concomitantly administered oral iron preparations.",
+  "Management": "Parenteral iron preparations should not be administered concomitantly with oral iron preparations. Patients should wait at least 5 days after stopping parenteral iron therapy before taking oral iron supplements.",
+  "References": "[1] \"Product Information. INFeD (iron dextran).\" Schein Pharmaceuticals Inc, Florham Park, NJ. | [2] \"Product Information. Feraheme (ferumoxytol).\" Alza Pharmaceuticals, Mountain View, CA. | [3] \"Product Information. Venofer (iron sucrose)\" American Regent Laboratories Inc, Shirley, NY. | [4] \"Product Information. Ferrlecit (sodium ferric gluconate complex).\" sanofi-aventis, Bridgewater, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Carmustine<->Phenobarbital",
+  "Drug_A": "Carmustine",
+  "Drug_B": "Phenobarbital",
+  "Level": "Moderate",
+  "Interaction_ID": "59156",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of carmustine with phenobarbital can increase the metabolism of carmustine, which may weaken its antitumor activity. The mechanism of interaction has not been established; however, it appears to involve induction of hepatic enzymes.",
+  "Management": "Pharmacologic response to carmustine should be monitored more closely whenever phenobarbital is added to or withdrawn from therapy, and the dosages adjusted as necessary.",
+  "References": "[1] \"Product Information. BiCNU (carmustine).\" Bristol-Myers Squibb, Princeton, NJ."
+}

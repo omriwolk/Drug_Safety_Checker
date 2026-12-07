@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Magnesium hydroxide",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "63105",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concomitant administration of antacids or kaolin may reduce the oral bioavailability of chloroquine. The proposed mechanism is adsorption of chloroquine by polyvalent cations present in these agents. Delayed dissolution of chloroquine tablets in the presence of antacids may also be a contributing factor.",
+  "Management": "Chloroquine product labeling suggests separating the doses by at least 4 hours if concomitant therapy with antacids or kaolin is required. The same precaution may be applicable to hydroxychloroquine, although no data are available to support this recommendation. Some authorities recommend separating the dose of hydroxychloroquine from antacids and kaolin by at least 2 hours (AU).",
+  "References": "[1] McElnay JC, Mukhtar HA, Arcy PF, Temple DJ \"In vitro experiments on chloroquine and pyrimethamine absorption in the presence of antacid constituents or kaolin.\" J Trop Med Hyg 85 (1982): 153-8 | [2] D'Arcy PF, McElnay JC \"Drug-antacid interactions: assessment of clinical importance.\" Drug Intell Clin Pharm 21 (1987): 607-17 | [3] Iwuagwu MA, Aloko KS \"Adsorption of paracetamol and chloroquine phosphate by some antacids.\" J Pharm Pharmacol 44 (1992): 655-8 | [4] McElnay JC, Mukhtar HA, D'Arcy PF, Temple DJ, Collier PS \"The effect of magnesium trisilicate and kaolin on the in vivo absorption of chloroquine.\" J Trop Med Hyg 85 (1982): 159-63 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Aralen (chloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [7] Wallace AW, Amsden GW \"Is it really OK to take this with food? Old interactions with a new twist.\" J Clin Pharmacol 42 (2002): 437-43 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

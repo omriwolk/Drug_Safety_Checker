@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Flecainide",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Flecainide",
+  "Level": "Moderate",
+  "Interaction_ID": "65598",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Cimetidine may decrease the hepatic biotransformation or increase the bioavailability of flecainide. The time during which maximum plasma flecainide concentrations occur may be prolonged. No special precautions appear to be necessary in patients with normal renal function.",
+  "Management": "Clinical monitoring for altered response and dosage reductions may be required in patients with renal impairment. Famotidine, nizatidine and ranitidine are not expected to interact and may be considered as alternatives.",
+  "References": "[1] Tjandra-Maga TB, Van Hecken A, Van Melle P, Verbesselt R, de Schepper PJ \"Altered pharmacokinetics of oral flecainide by cimetidine.\" Br J Clin Pharmacol 22 (1986): 108-10"
+}

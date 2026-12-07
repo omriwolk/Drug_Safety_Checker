@@ -1,0 +1,12 @@
+{
+  "name": "Prucalopride<->Ledipasvir",
+  "Drug_A": "Prucalopride",
+  "Drug_B": "Ledipasvir",
+  "Level": "Minor",
+  "Interaction_ID": "300301",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of prucalopride, which is thought to be a weak substrate of the efflux transporter.",
+  "Management": "This effect is unlikely to be clinically significant.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid\" (2007): | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Resotran (prucalopride).\" Janssen Pharmaceuticals (2012):"
+}

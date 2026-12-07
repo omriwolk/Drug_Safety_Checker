@@ -1,0 +1,12 @@
+{
+  "name": "Fosphenytoin<->Hydroxychloroquine",
+  "Drug_A": "Fosphenytoin",
+  "Drug_B": "Hydroxychloroquine",
+  "Level": "Moderate",
+  "Interaction_ID": "184456",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Antagonistic effect",
+  "Interaction": "Coadministration with strong inducers of CYP450 2C8 or CYP450 3A4 may decrease the plasma concentrations and therapeutic effects of hydroxychloroquine. When rifampin, a CYP450 2C8 and CYP450 3A4 strong inducer, was administered concomitantly with hydroxychloroquine, a lack of efficacy of hydroxychloroquine was reported. Because hydroxychloroquine and chloroquine and have similar structures and metabolic elimination pathways, a similar interaction could be observed for chloroquine.Chloroquine or hydroxychloroquine may lower the convulsive threshold, which may antagonize the action of antiepileptic medications. Seizures have been rarely reported in patients on chloroquine or hydroxychloroquine therapy. The mechanism is unknown.",
+  "Management": "Caution and close monitoring is recommended whenever hydroxychloroquine or chloroquine is used concomitantly with a strong CYP450 3A4 or 2C8 inducer. Clinical and laboratory monitoring should be considered whenever a strong CYP450 3A4 or 2C8 inducer is added to or withdrawn from therapy with hydroxychloroquine or chloroquine, and the dosage adjusted as necessary. The potential risks and benefits should be evaluated prior to initiating chloroquine or hydroxychloroquine in patients on anticonvulsant therapy. In addition, patients with a history of epilepsy should be advised about the risk of chloroquine/hydroxychloroquine-induced seizures. Alternative anti-malarial agents may be required. Local treatment guidelines should be consulted.",
+  "References": "[1] \"Product Information. Aralen (chloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] \"Product Information. Hydroxychloroquine Sulfate (hydroxychloroquine).\" Prasco Laboratories, Cincinnati, OH. | [3] \"Product Information. Plaquenil (R). (hydroxychloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

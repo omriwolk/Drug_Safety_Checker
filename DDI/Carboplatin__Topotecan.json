@@ -1,0 +1,12 @@
+{
+  "name": "Carboplatin<->Topotecan",
+  "Drug_A": "Carboplatin",
+  "Drug_B": "Topotecan",
+  "Level": "Major",
+  "Interaction_ID": "57629",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topotecan combined with a platinum agent may produce synergistic cytotoxicity against some germ cell cancers. However, myelosuppression may also be more severe.",
+  "Management": "There are currently insufficient data to recommend a safe and effective regimen for topotecan in combination with a platinum agent. Clinicians should recognize the potential risk for severe neutropenia if these agents are used together, and bone marrow function must be closely monitored. Lower dosages of each agent may be required.",
+  "References": "[1] Chou TC, Motzer RJ, Tong Y, Bosl GJ \"Computerized quantitation of synergism and antagonism of taxol, topotecan, and cisplatin against human teratocarcinoma cell growth: a rational approach to clinical protocol design.\" J Natl Cancer Inst 86 (1994): 1517-24 | [2] \"Product Information. Hycamtin (topotecan).\" SmithKline Beecham, Philadelphia, PA. | [3] Rowinsky E, Grochow L, Kaufmann S, Bowling K, Sartorius S, Chen T, Lubejko B, Ettinger D, Peereboom D, Donehower R \"Sequence-dependent effects of topotecan (T) and cisplatin (C) in a Phase I and pharmacokinetic (PK) study (Meeting abstract).\" Proc Annu Meet Am Soc Clin Oncol 13 (1994): a3611994"
+}

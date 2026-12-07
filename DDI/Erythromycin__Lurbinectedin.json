@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Lurbinectedin",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Lurbinectedin",
+  "Level": "Major",
+  "Interaction_ID": "95626",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a moderate CYP450 3A4 inhibitor is predicted to increase lurbinectedin systemic exposure, which may increase the incidence and severity of adverse reactions to lurbinectedin, such as myelosuppression and hepatotoxicity. Concomitant use of lurbinectedin and moderate CYP450 3A4 inhibitors should generally be avoided. If the coadministration of lurbinectedin with a moderate CYP450 3A4 inhibitor cannot be avoided, a dose reduction for lurbinectedin may be considered.",
+  "Management": "Close clinical and laboratory monitoring is advised whenever a moderate inhibitor is added to or withdrawn from therapy. Patients should be advised to contact their physician if they experience symptoms suggestive of myelosuppression or hepatotoxicity, such as fever or any other signs of infection, unusual bruising or bleeding; nausea or vomiting, or pain on the right side of the abdomen.",
+  "References": "[1] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

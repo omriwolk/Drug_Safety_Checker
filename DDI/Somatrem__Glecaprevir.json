@@ -1,0 +1,12 @@
+{
+  "name": "Somatrem<->Glecaprevir",
+  "Drug_A": "Somatrem",
+  "Drug_B": "Glecaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "300153",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of P-glycoprotein (P-gp) or CYP450 3A4 may decrease the plasma concentrations of glecaprevir and pibrentasvir. Both antiviral agents are substrates of the P-gp efflux transporter, and glecaprevir is additionally a substrate of the CYP450 3A4 isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of glecaprevir and pibrentasvir should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

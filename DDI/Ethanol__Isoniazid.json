@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Isoniazid",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Isoniazid",
+  "Level": "Moderate",
+  "Interaction_ID": "12625",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Alcoholic patients have been shown to have a higher incidence of isoniazid-induced hepatotoxicity. The mechanism has not been established.",
+  "Management": "Patients should be counseled to avoid the combination of alcohol and isoniazid and clinicians should be aware of the risk for increased hepatotoxicity in these patients.",
+  "References": "[1] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [2] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [5] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [6] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [7] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1"
+}

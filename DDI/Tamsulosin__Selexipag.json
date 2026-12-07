@@ -1,0 +1,12 @@
+{
+  "name": "Tamsulosin<->Selexipag",
+  "Drug_A": "Tamsulosin",
+  "Drug_B": "Selexipag",
+  "Level": "Moderate",
+  "Interaction_ID": "94331",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of medicines targeting the prostacyclin pathway (e.g., prostacyclin (PGI2), PGI2 analogs, or selective non-prostanoid prostacyclin IP receptor agonists) with diuretics, antihypertensive agents, or other vasodilators may potentiate the hypotensive effects of these agents. The mechanism involves the additive reduction in blood pressure due to the vasodilatory effects of PGI2, PGI2 analogs or selective non-prostanoid prostacyclin IP receptor agonists on the prostacyclin pathway.",
+  "Management": "While therapies that target the prostacyclin pathway have been used in combination with diuretics, antihypertensives, or other vasodilators in the management of pulmonary arterial hypertension, caution is recommended if they must be administered concurrently. If these drugs are used together, it is generally recommended that blood pressure be measured more frequently until a stable blood pressure pattern is observed. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their doctor if they experience dizziness, lightheadedness, syncope, orthostatic hypotension, or tachycardia.",
+  "References": "[1] \"Product Information. Flolan (epoprostenol).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] \"Product Information. Remodulin (treprostinil).\" United Therapeutics Corp, Silver Spring, MD. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Buchdahl RM, Taylor P, Warner JD \"Nebulised ribavirin for adenovirus pneumonia.\" Lancet 2 (1985): 1070-1 | [5] \"Product Information. Ventavis (iloprost).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA. | [6] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

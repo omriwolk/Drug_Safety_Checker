@@ -1,0 +1,12 @@
+{
+  "name": "Cefdinir<->Aluminum hydroxide",
+  "Drug_A": "Cefdinir",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "60080",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Aluminum- or magnesium-containing antacids may interfere with the rate and extent of absorption of cefdinir. The mechanism has not been described but is most likely due to a chelation effect by the antacid or a change in intragastric pH.",
+  "Management": "If an antacid must be administered during cefdinir therapy, separate the times of administration by at least two hours.",
+  "References": "[1] \"Product Information. Omnicef (cefdinir).\" Parke-Davis, Morris Plains, NJ."
+}

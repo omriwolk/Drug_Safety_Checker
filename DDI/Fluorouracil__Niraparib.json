@@ -1,0 +1,12 @@
+{
+  "name": "Fluorouracil<->Niraparib",
+  "Drug_A": "Fluorouracil",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "144809",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other myelosuppressive agents may potentiate and prolong the bone marrow toxicity associated with niraparib. Myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) have been reported in patients treated with niraparib.",
+  "Management": "Caution is advised if niraparib is prescribed with other myelosuppressive agents.",
+  "References": "[1] \"Product Information. Zejula (niraparib).\" Tesaro Inc., Waltham, MA."
+}

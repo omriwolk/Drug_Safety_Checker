@@ -1,0 +1,12 @@
+{
+  "name": "Allopurinol<->Oxtriphylline",
+  "Drug_A": "Allopurinol",
+  "Drug_B": "Oxtriphylline",
+  "Level": "Minor",
+  "Interaction_ID": "17619",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Allopurinol may inhibit the metabolism of the xanthines, possibly increasing serum concentrations and the risk of toxicity. This interaction may be more likely to occur with daily allopurinol doses of 600 mg or more. The mechanism is unknown and data from controlled studies have been conflicting. Patients receiving this combination should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physician.",
+  "Management": "-",
+  "References": "[1] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [2] Manfredi RL, Vesell ES \"Inhibition of theophylline metabolism by long-term allopurinol administration.\" Clin Pharmacol Ther 29 (1981): 224 | [3] Barry M, Feely J \"Allopurinol influences aminophenazone elimination.\" Clin Pharmacokinet 19 (1990): 167 | [4] Sato J, Nakata H, Owada E, Kikuta T, Umetsu M, Ito K \"Influence of usual intake of dietary caffeine on single-dose kinetics of theophylline in healthy human subjects.\" Eur J Clin Pharmacol 44 (1993): 295-8 | [5] Jonkman JH, Sollie FA, Sauter R, Steinijans VW \"The influence of caffeine on the steady-state pharmacokinetics of theophylline.\" Clin Pharmacol Ther 49 (1991): 248-55 | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ixabepilone<->Fosnetupitant",
+  "Drug_A": "Ixabepilone",
+  "Drug_B": "Fosnetupitant",
+  "Level": "Moderate",
+  "Interaction_ID": "291006",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ixabepilone, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when ixabepilone is prescribed with CYP450 3A4 inhibitors. Pharmacologic response to ixabepilone should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the ixabepilone dosage adjusted as necessary. Frequent monitoring of peripheral blood counts between treatment cycles is recommended, and patients should be advised to contact their physician if they experience signs and symptoms of ixabepilone toxicities such as infection or burning, tingling, or numbness in the hands and feet.",
+  "References": "[1] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb (2007):"
+}

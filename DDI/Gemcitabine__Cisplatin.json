@@ -1,0 +1,12 @@
+{
+  "name": "Gemcitabine<->Cisplatin",
+  "Drug_A": "Gemcitabine",
+  "Drug_B": "Cisplatin",
+  "Level": "Minor",
+  "Interaction_ID": "15847",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion; Synergistic effect",
+  "Interaction": "In vitro and clinical studies have shown concurrent use of gemcitabine and cisplatin to have a synergistic effect. The precise mechanism of the interaction is unknown. The clearance of cisplatin is reduced during combination use. The clinical implications of these findings are unknown. Caution for increases in toxicity may be appropriate.",
+  "Management": "-",
+  "References": "[1] Peters GJ, Bergman AM, Ruiz van Haperen VW, Veerman G, Kuiper CM, Braakhuis BJ \"Interaction between cisplatin and gemcitabine in vitro and in vivo.\" Semin Oncol 22 (4 supp (1995): 72-9 | [2] \"Product Information. Gemzar (gemcitabine).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Nakamura H, Yamaji Y, Fujita T, Fujita J, Takahara J \"Synergistic growth inhibition of gemcitabine/cisplatin, and gemcitabine/etoposide on a human lung cancer cell line, RERF-LC-OK (Meeting abstract).\" Proc Annu Meet Am Assoc Cancer Res 36 (1995): a24251995"
+}

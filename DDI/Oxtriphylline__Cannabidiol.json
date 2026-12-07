@@ -1,0 +1,12 @@
+{
+  "name": "Oxtriphylline<->Cannabidiol",
+  "Drug_A": "Oxtriphylline",
+  "Drug_B": "Cannabidiol",
+  "Level": "Moderate",
+  "Interaction_ID": "55096",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of cannabis (marijuana) may decrease the plasma concentrations of theophylline. Smoking marijuana has been reported to increase theophylline clearance, with effect similar to that of smoking tobacco. The mechanism of interaction has not been established, but may involve induction of CYP450 1A2-mediated metabolism by the cannabinoids in marijuana. In vitro data suggest that delta-9-tetrahydrocannabinol may induce CYP450 1A2, while cannabidiol may induce or inhibit CYP450 1A2 at clinically relevant concentrations.",
+  "Management": "Theophylline levels should be monitored closely in patients who use marijuana or its cannabinoids. Dosage adjustments may be required following initiation, discontinuation, or change of cannabis/cannabinoid use.",
+  "References": "[1] \"Product Information. Dronabinol (dronabinol).\" Watson Pharmaceuticals, Parsippany, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Jusko WJ, Schentag JJ, Clark JH, Gardner M, Yurchak AM \"Enhanced biotransformation of theophylline in marijuana and tobacco smokers.\" Clin Pharmacol Ther 24 (1978): 405-10 | [5] Sato J, Nakata H, Owada E, Kikuta T, Umetsu M, Ito K \"Influence of usual intake of dietary caffeine on single-dose kinetics of theophylline in healthy human subjects.\" Eur J Clin Pharmacol 44 (1993): 295-8 | [6] Jonkman JH, Sollie FA, Sauter R, Steinijans VW \"The influence of caffeine on the steady-state pharmacokinetics of theophylline.\" Clin Pharmacol Ther 49 (1991): 248-55 | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [8] \"Product Information. Epidiolex (cannabidiol).\" Greenwich Biosciences Inc, Carlsbad, CA."
+}

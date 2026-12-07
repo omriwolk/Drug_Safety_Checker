@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Digitoxin",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Digitoxin",
+  "Level": "Moderate",
+  "Interaction_ID": "167543",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Sucralfate may reduce the therapeutic effect of digitalis glycosides by interfering with their absorption.",
+  "Management": "Digitalis should be administered at least two hours before or 6 hours after sucralfate. Patients should be advised to notify their doctor if they experience worsening of their heart symptoms.",
+  "References": "[1] McCarthy DM \"Sucralfate.\" N Engl J Med 325 (1991): 1017-25 | [2] \"Product Information. Carafate (sucralfate).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] Rey AM, Gums JG \"Altered absorption of digoxin, sustained-release quinidine, and warfarin with sucralfate administration.\" DICP 25 (1991): 745-6 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

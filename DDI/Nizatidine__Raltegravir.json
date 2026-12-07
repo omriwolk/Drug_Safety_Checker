@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Raltegravir",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Raltegravir",
+  "Level": "Minor",
+  "Interaction_ID": "145338",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Since raltegravir solubility is increased at higher pH, coadministration with agents that elevate gastric pH may theoretically increase the plasma concentrations of raltegravir. However, concurrent use of proton pump inhibitors or H2-receptor antagonists in clinical trials did not result in meaningful differences in the safety of raltegravir. Based on these data, no dosage adjustment of raltegravir is necessary when used together with proton pump inhibitors or H2-receptor antagonists.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Isentress (raltegravir).\" Merck & Company Inc, West Point, PA."
+}

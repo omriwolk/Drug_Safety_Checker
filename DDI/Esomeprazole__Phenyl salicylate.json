@@ -1,0 +1,12 @@
+{
+  "name": "Esomeprazole<->Phenyl salicylate",
+  "Drug_A": "Esomeprazole",
+  "Drug_B": "Phenyl salicylate",
+  "Level": "Minor",
+  "Interaction_ID": "293941",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors may decrease the oral bioavailability of aspirin and other salicylates.",
+  "Management": "In clinical practice, proton pump inhibitors are frequently used to attenuate gastric mucosal damage caused by salicylates. It is only necessary to pay attention to the dosing interval.",
+  "References": "[1] Nefesoglu FZ, Ayanoglu-Dulger G, Ulusoy NB, Imeryuz N \"Interaction of omeprazole with enteric-coated salicylate tablets.\" Int J Clin Pharmacol Ther 36 (1998): 549-53 | [2] Anand BS, Sanduja SK, Lichetenberger LM \"Effect of omeprazole on the bioavailability of aspirin: a randomized controlled study on healthy volunteers.\" Gastroenterology 116 (1999): A371 | [3] Inarrea P, Esteva F, Cornudella R, Lanas A \"Omeprazole does not interfere with the antiplatelet effect of low-dose aspirin in man.\" Scand J Gastroenterol 35 (2000): 242-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Norgestimate<->Encorafenib",
+  "Drug_A": "Norgestimate",
+  "Drug_B": "Encorafenib",
+  "Level": "Major",
+  "Interaction_ID": "292733",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with encorafenib may decrease the plasma concentrations and efficacy of contraceptive hormones. The proposed mechanism is induction of CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of sex hormones.",
+  "Management": "Hormonal contraceptives, including oral, injectable, transdermal, and implantable forms, may not be reliable during concomitant therapy with encorafenib. Because encorafenib can cause fetal harm, it is particularly important that patients not become pregnant during treatment. Therefore, females of reproductive potential should use an effective, nonhormonal method of contraception during treatment and for 2 weeks after the final dose of encorafenib. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed. Intrauterine systems are unlikely to be significantly affected because of their local action.",
+  "References": "[1] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc. (2018):"
+}

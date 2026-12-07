@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Metformin",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Metformin",
+  "Level": "Moderate",
+  "Interaction_ID": "18175",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Ranolazine may reduce the renal clearance of drugs that are substrates of the organic cation transporter 2 (OCT2). The mechanism is inhibition of OCT2-mediated elimination by ranolazine.",
+  "Management": "It may be advisable to monitor patients for altered efficacy and safety if ranolazine must be used with an OCT2 substrate.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [3] FDA. U.S. Food and Drug Administration \"Drug Safety Communications: FDA updates label for stop smoking drug Chantix (varenicline) to include potential alcohol interaction, rare risk of seizures, and studies of side effects on mood, behavior, and thinking. Safety announcement. Available from: UR\" ([2015 Mar 9]): | [4] \"Product Information. Chantix (varenicline).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

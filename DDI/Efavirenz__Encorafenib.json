@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Encorafenib",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Encorafenib",
+  "Level": "Major",
+  "Interaction_ID": "95904",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may decrease the plasma concentrations of encorafenib, which is primarily metabolized by the isoenzyme. The extent to which CYP450 3A4 inducers may affect encorafenib exposure has not been studied.",
+  "Management": "Concomitant use of encorafenib with potent and moderate CYP450 3A4 inducers should generally be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [2] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [3] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [4] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

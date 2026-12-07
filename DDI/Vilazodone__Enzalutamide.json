@@ -1,0 +1,12 @@
+{
+  "name": "Vilazodone<->Enzalutamide",
+  "Drug_A": "Vilazodone",
+  "Drug_B": "Enzalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "176029",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations and pharmacologic effects of vilazodone, which is primarily metabolized by the isoenzyme.",
+  "Management": "The possibility of diminished therapeutic response to vilazodone should be considered during coadministration with potent CYP450 3A4 inducers such as carbamazepine, enzalutamide, phenobarbital, phenytoin, and rifampin. When concomitant use is prescribed for greater than 14 days, an increase in the vilazodone dosage up to 2-fold may be considered depending on clinical response, up to a maximum of 80 mg daily. Following discontinuation of the CYP450 3A4 inducer, the dosage of vilazodone should be returned to the original level in 14 days.",
+  "References": "[1] \"Product Information. Viibryd (vilazodone).\" Trovis Pharmaceuticals LLC, New Haven, CT. | [2] \"Product Information. Viibryd (vilazodone).\" Trovis Pharmaceuticals LLC, New Haven, CT."
+}

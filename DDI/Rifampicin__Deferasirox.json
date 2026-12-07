@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Deferasirox",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Deferasirox",
+  "Level": "Moderate",
+  "Interaction_ID": "81678",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of uridine diphosphate glucuronosyltransferase (UGT) may decrease the plasma concentrations of deferasirox, which is primarily metabolized by UGT1A1- and UGT1A3-mediated glucuronidation.",
+  "Management": "The concomitant use of deferasirox with potent UGT inducers such as rifampin, phenytoin, phenobarbital, carbamazepine, and ritonavir should generally be avoided. Otherwise, consideration may be given to increasing the initial dosage of deferasirox by 50% during coadministration with potent UGT inducers, with subsequent adjustments made according to serum ferritin levels and clinical response.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

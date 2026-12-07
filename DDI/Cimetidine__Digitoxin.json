@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Digitoxin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Digitoxin",
+  "Level": "Minor",
+  "Interaction_ID": "65550",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Both increases and decreases in serum digoxin concentrations have been reported following the administration of cimetidine. Other studies have failed to document any changes in digoxin pharmacokinetics during concomitant therapy. The clinical significance of this interaction has yet to be elucidated. Cimetidine may interact with digitoxin in a similar manner.",
+  "Management": "-",
+  "References": "[1] Crome P, Curl B, Holt D, Volans GN, Bennett PN, Cole DS \"Digoxin and cimetidine: investigation of the potential for a drug interaction.\" Hum Toxicol 4 (1985): 391-9 | [2] Garty M, Perry G, Shmueli H, et al \"Effect of cimetidine on digoxin disposition in peptic ulcer patients.\" Eur J Clin Pharmacol 30 (1986): 489-91 | [3] Mouser B, Nykamp D, Murphy JE, Krissman PH \"Effect of cimetidine on oral digoxin absorption.\" DICP 24 (1990): 286-8 | [4] Baciewicz AM, Baciewicz FA \"Effect of cimetidine and ranitidine on cardiovascular drugs.\" Am Heart J 118 (1989): 144-54 | [5] Fraley DS, Britton HL, Schwinghammer TL, Kalla R \"Effect of cimetidine on steady-state serum digoxin concentrations.\" Clin Pharm 2 (1983): 163-5 | [6] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [7] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

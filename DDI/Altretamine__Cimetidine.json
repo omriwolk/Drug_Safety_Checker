@@ -1,0 +1,12 @@
+{
+  "name": "Altretamine<->Cimetidine",
+  "Drug_A": "Altretamine",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "19758",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "According to a rat model, the coadministration with cimetidine may increase the half-life and toxicity of altretamine. The likely mechanism is cimetidine inhibition of altretamine metabolism via CYP450 isoenzymes.",
+  "Management": "Based on animal data as well as human case reports of increased toxicity when other antineoplastic agents have been administered with cimetidine, the concomitant use of altretamine and cimetidine should generally be avoided if possible. Ranitidine may be a safer alternative if H2-antagonist therapy is necessary. Famotidine and nizatidine may also be considered, since they have not been shown to interfere with CYP450 metabolism.",
+  "References": "[1] \"Product Information. Hexalen Capsules (altretamine).\" US Bioscience, West Conshohoken, PA. | [2] Hande K, Combs G, Swingle R, Combs GL, Anthony L \"Effect of cimetidine and ranitidine on the metabolism and toxicity of hexamethylmelamine.\" Cancer Treat Rep 70 (1986): 1443-5"
+}

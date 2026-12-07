@@ -1,0 +1,12 @@
+{
+  "name": "Denileukin diftitox<->Alefacept",
+  "Drug_A": "Denileukin diftitox",
+  "Drug_B": "Alefacept",
+  "Level": "Moderate",
+  "Interaction_ID": "13458",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The use of alefacept with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids.",
+  "Management": "Patients receiving other immunosuppressive or myelosuppressive agents or phototherapy should not be treated with alefacept because of the possibility of excessive immunosuppression.",
+  "References": "[1] \"Product Information. Amevive (alefacept).\" Biogen, Cambridge, MA. | [2] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18 | [3] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

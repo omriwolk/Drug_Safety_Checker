@@ -1,0 +1,12 @@
+{
+  "name": "Esomeprazole<->Paritaprevir",
+  "Drug_A": "Esomeprazole",
+  "Drug_B": "Paritaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "297855",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ombitasvir/paritaprevir/ritonavir plus dasabuvir may decrease the plasma concentrations of omeprazole. The proposed mechanism of interaction is CYP450 2C19 induction by ritonavir.",
+  "Management": "Patients should be monitored for potentially diminished efficacy of omeprazole during coadministration with ombitasvir/paritaprevir/ritonavir plus dasabuvir. The dosage of omeprazole may be increased in patients whose symptoms are not well controlled; however, some authorities suggest that the dosage of omeprazole should be limited to 40 mg/day.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Viekira Pak (dasabuvir/ombitasvir/paritaprev/ritonav).\" AbbVie US LLC (2022): | [4] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015):"
+}

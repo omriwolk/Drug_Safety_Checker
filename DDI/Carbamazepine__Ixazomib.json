@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Ixazomib",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Ixazomib",
+  "Level": "Major",
+  "Interaction_ID": "56408",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ixazomib, which is a substrate of the isoenzyme. When ixazomib was administered with the potent CYP450 3A4 inducer rifampin, ixazomib peak plasma concentration (Cmax) and systemic exposure (AUC) decreased by 54% and 74%, respectively.",
+  "Management": "Concomitant use of ixazomib with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Ninlaro (ixazomib).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Ninlaro (ixazomib).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

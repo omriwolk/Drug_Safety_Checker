@@ -1,0 +1,12 @@
+{
+  "name": "Fosphenytoin<->Niraparib",
+  "Drug_A": "Fosphenytoin",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "144812",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with potent inducers of P-glycoprotein (P-gp) may decrease the bioavailability of niraparib, a substrate of the efflux transporter, which may lead to decreased therapeutic efficacy of niraparib.",
+  "Management": "Pharmacologic response to niraparib should be monitored more closely whenever a potent P-gp inducer is added to or withdrawn from therapy, and the niraparib dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Zejula (niraparib).\" Tesaro Inc., Waltham, MA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Bupropion",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Bupropion",
+  "Level": "Moderate",
+  "Interaction_ID": "28259",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Limited clinical data suggest that bupropion may reduce digoxin serum levels. The proposed mechanism may involve an increase in digoxin renal clearance via bupropion-mediated activation of digoxin tubular secretion.",
+  "Management": "Caution is advised if digoxin is used with bupropion. Clinical and laboratory monitoring including digoxin serum levels may be appropriate whenever bupropion is added to or withdrawn from therapy. A digoxin dosage adjustment may be considered if an interaction is suspected. The clinician should be aware that the risk of digoxin toxicity may be increased when bupropion is discontinued; patients should be monitored for the development of digoxin toxicity and advised to notify their doctor if they experience nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeats.",
+  "References": "[1] He J, Yu Y, Prasad B, Chen X, Unadkat JD \"Mechanism of an unusual, but clinically significant, digoxin-bupropion drug interaction.\" Biopharm Drug Dispos 35 (2014): 253-63 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [6] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [7] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6 | [8] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [9] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

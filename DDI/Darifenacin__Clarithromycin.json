@@ -1,0 +1,12 @@
+{
+  "name": "Darifenacin<->Clarithromycin",
+  "Drug_A": "Darifenacin",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "67723",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of darifenacin, which is partially metabolized by the isoenzyme. Darifenacin is also metabolized by CYP450 2D6, but 3A4 is the major pathway of metabolism in so-called poor metabolizers of 2D6 (approximately 7% of Caucasians and 2% of Asians and those of African descent).",
+  "Management": "The dosage of darifenacin should not exceed 7.5 mg/day when used with CYP450 3A4 inhibitors such as ketolide and certain macrolide antibiotics.",
+  "References": "[1] \"Product Information. Enablex (darifenacin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

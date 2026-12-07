@@ -1,0 +1,12 @@
+{
+  "name": "Carmustine<->Cyclophosphamide",
+  "Drug_A": "Carmustine",
+  "Drug_B": "Cyclophosphamide",
+  "Level": "Moderate",
+  "Interaction_ID": "59076",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited animal data and limited observations of humans suggest that cyclophosphamide and/or cisplatin may increase plasma carmustine (BCNU) levels. It is suspected that cisplatin can decrease the metabolism of BCNU. Blood BCNU levels are positively correlated with a steroid-responsive pulmonary injury seen in patients treated with BCNU, and pretreatment or concomitant therapy with cyclophosphamide and/or cisplatin may increase the risk.",
+  "Management": "Close monitoring for signs of pulmonary toxicity is recommended during treatment.",
+  "References": "[1] Fassas A, Gojo I, Rapoport A, et al. \"Pulmonary toxicity syndrome following CDEP (cyclophosphamide, dexamethasone, etoposide, cisplatin) chemotherapy.\" Bone Marrow Transplant 28 (2001): 399-403 | [2] Jones RB, Matthes S, Dufton C, et al \"Pharmacokinetic/pharmacodynamic interactions of intensive cyclophosphamide, cisplatin, and BCNU in patients with breast cancer.\" Breast Cancer Res Treat 26 (1993): S11-7"
+}

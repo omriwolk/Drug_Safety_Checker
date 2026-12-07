@@ -1,0 +1,12 @@
+{
+  "name": "Picosulfuric acid<->Eravacycline",
+  "Drug_A": "Picosulfuric acid",
+  "Drug_B": "Eravacycline",
+  "Level": "Moderate",
+  "Interaction_ID": "296551",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Theoretically, use of sodium picosulfate during or following antibiotic treatment may result in a reduced laxative effect of sodium picosulfate. The proposed mechanism involves antibiotic-induced reduction of colonic bacteria that hydrolyze sodium picosulfate, a prodrug, to its active metabolite bis-(p-hydroxyphenyl)-pyridyl-2-methane (BHPM), a compound that stimulates colonic peristalsis.",
+  "Management": "Consider use of an alternate laxative in patients who have recently taken or are currently taking an antibiotic. If concomitant use is required, additional bowel cleansing and colonoscopy may be required.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Prepopik (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc (2022): | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Clenpiq (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc (2022): | [5] \"MHRA. Medicines & Healthcare products Regulatory Agency (general site Reference) http://www.mhra.gov.uk/spc-pil/index.htm\" (2018):"
+}

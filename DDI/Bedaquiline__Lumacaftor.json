@@ -1,0 +1,12 @@
+{
+  "name": "Bedaquiline<->Lumacaftor",
+  "Drug_A": "Bedaquiline",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301072",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may decrease the plasma concentrations of bedaquiline, which is primarily metabolized by CYP450 3A4 to the major N-monodesmethyl metabolite, M2.",
+  "Management": "The concomitant use of bedaquiline with potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Sirturo (bedaquiline).\" Janssen Pharmaceuticals (2013):"
+}

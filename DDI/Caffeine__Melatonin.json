@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Melatonin",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Melatonin",
+  "Level": "Minor",
+  "Interaction_ID": "4797",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Oral caffeine may significantly increase the bioavailability of melatonin. The proposed mechanism is inhibition of CYP450 1A2 first-pass metabolism.",
+  "Management": "-",
+  "References": "[1] Hartter S, Nordmark A, Rose DM, Bertilsson L, Tybring G, Laine K \"Effects of caffeine intake on the pharmacokinetics of melatonin, a probe drug for CYP1A2 activity.\" Br J Clin Pharmacol 56 (2003): 679-682 | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52 | [4] Hartter S, Nordmark A, Rose DM, Bertilsson L, Tybring G, Laine K \"Effects of caffeine intake on the pharmacokinetics of melatonin, a probe drug for CYP1A2 activity.\" Br J Clin Pharmacol 56 (2003): 679-682"
+}

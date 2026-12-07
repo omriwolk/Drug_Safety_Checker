@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Tobramycin",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Tobramycin",
+  "Level": "Minor",
+  "Interaction_ID": "3498",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited in vitro data suggest that some aminoglycosides may enhance the neuromuscular blocking properties of lidocaine. Data are available for neomycin only. No special precautions are necessary.",
+  "Management": "-",
+  "References": "[1] Bruckner J, Thomas KC, Bikhazi GB, Foldes FF \"Neuromuscular drug interactions of clinical importance.\" Anesth Analg 59 (1980): 678-82"
+}

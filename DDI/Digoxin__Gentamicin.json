@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Gentamicin",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Gentamicin",
+  "Level": "Minor",
+  "Interaction_ID": "86690",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Animal data show that serum digoxin levels increase after administration of nontoxic doses of gentamicin. The digoxin doses were five times that usually recommended for healthy human adults with normal renal function (on a per kg basis). Signs of digoxin toxicity were not apparent until toxic doses of gentamicin were given. These data may not apply to humans, and the clinical relevance is not clear. At this time, no significant clinical interaction is suspected in humans.",
+  "Management": "-",
+  "References": "[1] Staneva-Stoytcheva D, Kristeva E, Prodanova K \"Some pharmacokinetic and pharmacodynamic interactions between digoxin and gentamicin.\" Eur J Drug Metab Pharmacokinet 17 (1992): 1-8 | [2] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [3] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

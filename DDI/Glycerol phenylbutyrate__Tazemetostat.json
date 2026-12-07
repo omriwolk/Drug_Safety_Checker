@@ -1,0 +1,12 @@
+{
+  "name": "Glycerol phenylbutyrate<->Tazemetostat",
+  "Drug_A": "Glycerol phenylbutyrate",
+  "Drug_B": "Tazemetostat",
+  "Level": "Moderate",
+  "Interaction_ID": "169042",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of tazemetostat, which is primarily metabolized by the isoenzyme. This may lead to reduced efficacy of tazemetostat.",
+  "Management": "Caution and clinical monitoring is recommended if tazemetostat is to be used concomitantly with CYP450 3A4 inducers.",
+  "References": "[1] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc, Cambridge, MA. | [2] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc, Cambridge, MA."
+}

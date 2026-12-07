@@ -1,0 +1,12 @@
+{
+  "name": "Lapatinib<->Boceprevir",
+  "Drug_A": "Lapatinib",
+  "Drug_B": "Boceprevir",
+  "Level": "Major",
+  "Interaction_ID": "127286",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of lapatinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of lapatinib with potent CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends reducing the lapatinib dosage to 500 mg once a day. Based on pharmacokinetic studies, this dosage is predicted to adjust the lapatinib systemic exposure (AUC) to the range observed without inhibitors. However, clinical data are lacking. Following discontinuation of the potent CYP450 3A4 inhibitor, a washout period of approximately one week should be allowed before the lapatinib dosage is adjusted upward to the indicated dosage (i.e., 1250 mg once a day).",
+  "References": "[1] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ."
+}

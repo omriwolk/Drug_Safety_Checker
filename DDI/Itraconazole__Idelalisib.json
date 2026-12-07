@@ -1,0 +1,12 @@
+{
+  "name": "Itraconazole<->Idelalisib",
+  "Drug_A": "Itraconazole",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "121021",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration of idelalisib with other agents known to induce hepatotoxicity may potentiate the risk of liver injury. The use of idelalisib has been associated with elevations in alanine aminotransferase (ALT) and aspartate aminotransferase (AST) greater than 5 times the upper limit of normal. Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein (P-gp) may increase the plasma concentrations of idelalisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "The use of idelalisib with other potentially hepatotoxic agents such as azole antifungal agents, macrolide antibiotics, nefazodone, ritonavir, and telithromycin should be avoided whenever possible. In addition, these agents are potent CYP450 3A4/P-gp inhibitors and may increase the toxicity of idelalisib. Caution is advised if coadministration is required. Patients should be closely monitored for hepatotoxicity and other toxicities of idelalisib such as diarrhea, colitis, intestinal perforation, pneumonitis, neutropenia and thrombocytopenia, and the dosing adjusted or interrupted as necessary. Patients should have serum ALT, AST, and bilirubin measured prior to initiation of treatment and regularly during treatment in accordance with the product labeling. Permanent discontinuation of idelalisib is recommended in those who experience recurrent hepatotoxicity following dosage reduction. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice.",
+  "References": "[1] \"Product Information. Zydelig (idelalisib).\" Gilead Sciences, Foster City, CA."
+}

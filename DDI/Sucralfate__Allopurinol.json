@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Allopurinol",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Allopurinol",
+  "Level": "Moderate",
+  "Interaction_ID": "17630",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Aluminum-containing oral medications may decrease the absorption of allopurinol and reduce its therapeutic effect.",
+  "Management": "Allopurinol should be administered at least one hour before or two hours after aluminum-containing medications.",
+  "References": "[1] Weissman I, Krivoy N \"Interaction of aluminum hydroxide and allopurinol in patients on chronic hemodialysis.\" Ann Intern Med 107 (1987): 787 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

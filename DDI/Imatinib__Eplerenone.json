@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Eplerenone",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Eplerenone",
+  "Level": "Major",
+  "Interaction_ID": "178484",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of eplerenone, which is primarily metabolized by the isoenzyme.",
+  "Management": "When used with moderate CYP450 3A4 inhibitors, the initial dosage of eplerenone should be reduced to 25 mg once daily for the treatment of hypertension. Patients already on eplerenone who start treatment with a moderate CYP450 3A4 inhibitor should have serum potassium and creatinine checked in 3 to 7 days.",
+  "References": "[1] \"Product Information. Inspra (eplerenone).\" Searle, Chicago, IL."
+}

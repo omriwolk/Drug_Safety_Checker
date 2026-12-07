@@ -1,0 +1,12 @@
+{
+  "name": "Cabozantinib<->Idelalisib",
+  "Drug_A": "Cabozantinib",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "53124",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk and/or severity of diarrhea may be increased when idelalisib is used with other agents that cause diarrhea.",
+  "Management": "Concomitant use of idelalisib with other drugs that cause diarrhea should be avoided whenever possible. Patients treated with idelalisib should be monitored for development of severe diarrhea or colitis during treatment in accordance with the product labeling, and the dosing adjusted or interrupted as necessary. Permanent discontinuation of idelalisib is recommended in those who experience life-threatening diarrhea or intestinal perforation.",
+  "References": "[1] \"Product Information. Zydelig (idelalisib).\" Gilead Sciences, Foster City, CA."
+}

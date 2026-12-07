@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Propranolol",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Propranolol",
+  "Level": "Minor",
+  "Interaction_ID": "32599",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data suggest that ascorbic acid may decrease the oral bioavailability of propranolol by possibly interfering with its absorption from the gastrointestinal tract.",
+  "Management": "-",
+  "References": "[1] Gonzalez JP, Valdivieso A, Calvo R, Rodriquezsasiain JM, Jimenez R, Aguirre C, Dusouich P \"Influence of vitamin c on the absorption and first pass metabolism of propranolol.\" Eur J Clin Pharmacol 48 (1995): 295-7 | [2] Byrne AJ, McNeil JJ, Harrison PM, Louis W, Tonkin AM, McLean AJ \"Stable oral availability of sustained release propranolol when co-administered with hydralazine or food: evidence implicating substrate delivery rate as a determinant of presystemic drug interactions.\" Br J Clin Pharmacol 17 (1984): s45-50 | [3] Olanoff LS, Walle T, Cowart TD, et al \"Food effects on propranolol systemic and oral clearance: support for a blood flow hypothesis.\" Clin Pharmacol Ther 40 (1986): 408-14"
+}

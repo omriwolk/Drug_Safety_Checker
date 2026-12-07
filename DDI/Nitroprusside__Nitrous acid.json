@@ -1,0 +1,12 @@
+{
+  "name": "Nitroprusside<->Nitrous acid",
+  "Drug_A": "Nitroprusside",
+  "Drug_B": "Nitrous acid",
+  "Level": "Major",
+  "Interaction_ID": "301904",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sodium nitrite can cause methemoglobin formation, which diminishes oxygen-carrying capacity of the blood. Coadministration with other agents that are also associated with methemoglobinemia including local anesthetics (e.g., benzocaine, lidocaine, prilocaine), antimalarials (e.g., chloroquine, primaquine, quinine, tafenoquine), nitrates and nitrites, sulfonamides, aminosalicylic acid, dapsone, dimethyl sulfoxide, flutamide, metoclopramide (primarily in infants), nitrofurantoin (primarily in infants), phenazopyridine, phenobarbital, phenytoin, and rasburicase may increase the risk.",
+  "Management": "Sodium nitrite should be used with caution in the presence of other methemoglobin-inducing drugs. Patients should be closely monitored to ensure adequate perfusion and oxygenation during treatment with sodium nitrite. Methemoglobin levels should be monitored and oxygen administered whenever possible. Signs and symptoms of methemoglobinemia may be delayed some hours after drug exposure. Patients or their caregivers should be advised to seek medical attention if they notice signs and symptoms of methemoglobinemia such as slate-grey cyanosis in buccal mucous membranes, lips, and nail beds; nausea; headache; dizziness; lightheadedness; lethargy; fatigue; dyspnea; tachypnea; tachycardia; anxiety; and confusion. In severe cases, patients may progress to central nervous system depression, stupor, seizures, acidosis, cardiac arrhythmias, syncope, and shock. Methemoglobinemia should be considered if central cyanosis is unresponsive to oxygen. Calculated oxygen saturation and pulse oximetry are generally not accurate in the setting of methemoglobinemia. The diagnosis can be confirmed by an elevated methemoglobin level of at least 10%. If patient does not respond to administration of oxygen, clinically significant methemoglobinemia should be treated with methylene blue 1 to 2 mg/kg by slow intravenous injection over 5 minutes.",
+  "References": "[1] Coleman MD, Coleman NA \"Drug-induced methaemoglobinaemia: treatment issues.\" Drug Saf 14 (1996): 394-405 | [2] \"Product Information. Sodium Nitrite (sodium nitrite).\" Hope Pharmaceuticals (2012): | [3] Rehman HU \"Methemoglobinemia.\" West J Med 175 (2001): 193-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium hydroxide<->Neratinib",
+  "Drug_A": "Magnesium hydroxide",
+  "Drug_B": "Neratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "143560",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with drugs that increase gastric pH may significantly decrease the oral bioavailability of neratinib. The solubility of neratinib is pH-dependent and increases as neratinib becomes protonated at acidic pH, thus an increase in pH may interfere with its absorption.",
+  "Management": "Concomitant use of neratinib with drugs that increase gastric pH should generally be avoided. If acid-suppression therapy is required, short-acting antacids should be considered, with neratinib dosing separated by at least three hours after antacid administration.",
+  "References": "[1] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [4] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA."
+}

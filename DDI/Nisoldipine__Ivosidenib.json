@@ -1,0 +1,12 @@
+{
+  "name": "Nisoldipine<->Ivosidenib",
+  "Drug_A": "Nisoldipine",
+  "Drug_B": "Ivosidenib",
+  "Level": "Moderate",
+  "Interaction_ID": "121638",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ivosidenib may decrease the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. Ivosidenib induces its own metabolism via CYP450 3A4.",
+  "Management": "Concomitant use of ivosidenib and sensitive CYP450 3A4 substrates or substrates with narrow therapeutic ranges should generally be avoided. If coadministration is required, patients should be monitored carefully for potential loss of therapeutic effects.",
+  "References": "[1] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Rimegepant",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Rimegepant",
+  "Level": "Major",
+  "Interaction_ID": "161912",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong or moderate inducers of CYP450 3A4 may significantly reduce the plasma concentrations and therapeutic effects of rimegepant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Coadministration of rimegepant with strong or moderate inducers of CYP450 3A4 should be avoided.",
+  "References": "[1] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT. | [2] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX. | [3] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT."
+}

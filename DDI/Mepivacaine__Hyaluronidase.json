@@ -1,0 +1,12 @@
+{
+  "name": "Mepivacaine<->Hyaluronidase",
+  "Drug_A": "Mepivacaine",
+  "Drug_B": "Hyaluronidase",
+  "Level": "Minor",
+  "Interaction_ID": "57354",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "When hyaluronidase is added to a local anesthetic, the local anesthetic solution undergoes increased absorption, resulting in a shorter duration of action and possible increased frequency of systemic reactions. It may be advisable to monitor the patient for altered anesthetic efficacy and side effects.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Vitrase (hyaluronidase).\" Bausch and Lomb, Rochester, NY."
+}

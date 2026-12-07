@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Tazemetostat",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Tazemetostat",
+  "Level": "Major",
+  "Interaction_ID": "301370",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate or potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of tazemetostat, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of tazemetostat with moderate or potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered whenever possible.",
+  "References": "[1] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc (2020):"
+}

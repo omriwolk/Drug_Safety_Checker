@@ -1,0 +1,12 @@
+{
+  "name": "Trabectedin<->Suvorexant",
+  "Drug_A": "Trabectedin",
+  "Drug_B": "Suvorexant",
+  "Level": "Moderate",
+  "Interaction_ID": "168088",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of trabectedin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when trabectedin is prescribed with CYP450 3A4 inhibitors. Patients should be monitored for toxicities such as myelosuppression, rhabdomyolysis, hepatotoxicity, and cardiomyopathy, and the trabectedin dosage adjusted accordingly or treatment discontinued as necessary.",
+  "References": "[1] \"Product Information. Yondelis (trabectedin).\" Janssen Pharmaceuticals, Titusville, NJ. | [2] Machiels JP, Staddon A, Herremans C, et al. \"Impact of cytochrome P450 3A4 inducer and inhibitor on the pharmacokinetics of trabectedin in patients with advanced malignancies: open-label, multicenter studies.\" Cancer Chemother Pharmacol 74 (2014): 729-37 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Yondelis (trabectedin).\" Janssen Pharmaceuticals, Titusville, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

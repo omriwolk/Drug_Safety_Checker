@@ -1,0 +1,12 @@
+{
+  "name": "Entrectinib<->Lorlatinib",
+  "Drug_A": "Entrectinib",
+  "Drug_B": "Lorlatinib",
+  "Level": "Major",
+  "Interaction_ID": "132730",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of entrectinib, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of entrectinib with potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

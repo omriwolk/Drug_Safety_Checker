@@ -1,0 +1,12 @@
+{
+  "name": "Gemfibrozil<->Selexipag",
+  "Drug_A": "Gemfibrozil",
+  "Drug_B": "Selexipag",
+  "Level": "Major",
+  "Interaction_ID": "165048",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 2C8 may significantly increase the plasma concentrations of selexipag and its active metabolite.",
+  "Management": "Concomitant use of selexipag with potent CYP450 2C8 inhibitors is contraindicated by the manufacturer.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA. | [3] Bruderer S, Petersen-Sylla M, Boehler M, Remenova T, Halabi A, Dingemanse J \"Effect of gemfibrozil or rifampicin on the pharmacokinetics of selexipag and its active metabolite in healthy subjects.\" Br J Clin Pharmacol 0 (2017): epub | [4] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA."
+}

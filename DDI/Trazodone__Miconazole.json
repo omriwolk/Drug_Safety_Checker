@@ -1,0 +1,12 @@
+{
+  "name": "Trazodone<->Miconazole",
+  "Drug_A": "Trazodone",
+  "Drug_B": "Miconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "105140",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with miconazole may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by miconazole. Other drugs metabolized by CYP450 3A4 may also be affected.",
+  "Management": "Caution is advised if miconazole must be used concurrently with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever miconazole is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Multum Information Services, Inc. Expert Review Panel\" | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Kupferschmidt HHT, Fattinger KE, Ha HR, Follath F, Krahenbuhl S \"Grapefruit juice enhances the bioavailability of the HIV protease inhibitor saquinavir in man.\" Br J Clin Pharmacol 45 (1998): 355-9 | [7] Eagling VA, Profit L, Back DJ \"Inhibition of the CYP3A4-mediated metabolism and P-glycoprotein-mediated transport of the HIV-I protease inhibitor saquinavir by grapefruit juice components.\" Br J Clin Pharmacol 48 (1999): 543-52 | [8] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ."
+}

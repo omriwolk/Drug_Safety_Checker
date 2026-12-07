@@ -1,0 +1,12 @@
+{
+  "name": "Bromocriptine<->Isometheptene",
+  "Drug_A": "Bromocriptine",
+  "Drug_B": "Isometheptene",
+  "Level": "Major",
+  "Interaction_ID": "300738",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Several case reports suggest that some sympathomimetics, including phenylpropanolamine and isometheptene, may worsen the side effects of bromocriptine. The mechanism is unknown, but may be due to additive pharmacodynamic effects.",
+  "Management": "Until more information is available, the concurrent use of these agents should be avoided.",
+  "References": "[1] Kulig K, Moore LL, Kirk M, Smith D, Stallworth J, Rumack B \"Bromocriptine-associated headache: possible life-threatening sympathomimetic interaction.\" Obstet Gynecol 78 (1991): 941-3 | [2] Gittelman DK \"Bromocriptine associated with postpartum hypertension, seizures, and pituitary hemorrhage.\" Gen Hosp Psychiatry 13 (1991): 278-80"
+}

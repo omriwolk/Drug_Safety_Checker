@@ -1,0 +1,12 @@
+{
+  "name": "Cholecalciferol<->Colestipol",
+  "Drug_A": "Cholecalciferol",
+  "Drug_B": "Colestipol",
+  "Level": "Moderate",
+  "Interaction_ID": "14046",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Bile acid sequestrants can decrease the oral absorption of vitamin D.",
+  "Management": "Oral vitamin supplements should be administered at least 1 hour before or 4 to 6 hours after bile acid sequestrants.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Fosamax Plus D (alendronate-cholecalciferol).\" Merck & Company Inc, West Point, PA. | [3] \"Product Information. Fosamax (alendronate).\" Merck & Co, Inc, West Point, PA."
+}

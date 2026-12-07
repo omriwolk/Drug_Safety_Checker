@@ -1,0 +1,12 @@
+{
+  "name": "Bupropion<->Lumacaftor",
+  "Drug_A": "Bupropion",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301087",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 2B6 may decrease the plasma concentrations of bupropion. In vitro findings suggest that CYP450 2B6 is the principal isoenzyme involved in the formation of hydroxybupropion, one of three active metabolites of bupropion.",
+  "Management": "Pharmacologic response to bupropion should be monitored more closely whenever a CYP450 2B6 inducer is added to or withdrawn from therapy, and the bupropion dosage adjusted as necessary. Concomitant use of potent and moderate CYP450 2B6 inducers such as carbamazepine, efavirenz, rifampin, ritonavir, and lopinavir-ritonavir should be avoided with fixed-dose combination products such as bupropion-naltrexone or bupropion-dextromethorphan. For other bupropion products, increases in bupropion dosage should be guided by clinical response; however, the maximum recommended dosage should not be exceeded.",
+  "References": "[1] James WA, Lippmann S \"Bupropion: overview and prescribing guidelines in depression.\" South Med J 84 (1991): 222-4 | [2] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome (2001): | [3] Ketter TA, Jenkins JB, Schroeder DH, Pazzaglia PJ, Marangell LB, George MS, Callahan AM, Hinton ML, Chao J, Post RM \"Carbamazepine but not valproate induces bupropion metabolism.\" J Clin Psychopharmacol 15 (1995): 327-33 | [4] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals (2001): | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Forfivo XL (buPROPion).\" Almatica Pharma Inc (2022): | [8] \"Product Information. Zyban (bupropion).\" GlaxoSmithKline UK Ltd (2022): | [9] \"Product Information. Auvelity (bupropion-dextromethorphan).\" Axsome Therapeutics, Inc. (2022): | [10] \"Product Information. Wellbutrin XL (bupropion).\" Bausch Health, Canada Inc. (2022): | [11] \"Product Information. Contrave (bupropion-naltrexone).\" Currax Pharmaceuticals LLC (2021):"
+}

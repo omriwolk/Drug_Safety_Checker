@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Iodide I-131",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Iodide I-131",
+  "Level": "Moderate",
+  "Interaction_ID": "100556",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Thyroid preparations may interfere with the uptake, effects, and/or diagnostic results of radioiodides.",
+  "Management": "Liothyronine (triiodothyronine) should be withheld for at least 10 days and levothyroxine (thyroxine) for 6 weeks before administering sodium iodide I-131 or I-123, and for 2 weeks after treatment.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Lampe WT \"Hypoglycemia due to acetohexamide.\" Arch Intern Med 120 (1967): 239-41 | [4] AFSSAPS. Agence Francaise de Securite Sanitaire des Produits de Sante \"Thesaurus des interactions medicamenteuses. Available from: URL: http://agmed.sante.gouv.fr/htm/10/iam/triam.htm.\" ([2006]): | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

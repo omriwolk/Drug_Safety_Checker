@@ -1,0 +1,12 @@
+{
+  "name": "Cevimeline<->Enzalutamide",
+  "Drug_A": "Cevimeline",
+  "Drug_B": "Enzalutamide",
+  "Level": "Minor",
+  "Interaction_ID": "61877",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may theoretically decrease the plasma concentrations of cevimeline, which is a substrate of the isoenzyme. However, the clinical relevance has not been established, since cevimeline is also metabolized by CYP450 2D6, which is not inducible to any significant extent.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Evoxac (cevimeline)\" Daiichi Pharmaceuticals, Fort lee, NJ."
+}

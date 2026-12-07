@@ -1,0 +1,12 @@
+{
+  "name": "Phylloquinone<->Cholestyramine",
+  "Drug_A": "Phylloquinone",
+  "Drug_B": "Cholestyramine",
+  "Level": "Moderate",
+  "Interaction_ID": "64802",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Cholestyramine may impair the absorption of oral vitamin K.",
+  "Management": "If oral vitamin K is given concurrently, it should be taken at least 1 hour before or 4 to 6 hours after cholestyramine.",
+  "References": "[1] Acuna R, Gonzalez Ceron M \"Hypoprothrombinemia and bleeding associated to treatment with cholestyramine (author's transl).\" Rev Med Chil 105 (1977): 27-8 | [2] Gross L, Brotman M \"Hypoprothrombinemia and hemorrhage associated with cholestyramine therapy.\" Ann Intern Med 72 (1970): 95-6 | [3] Longstreth GF, Newcomer AD \"Drug-induced malabsorption.\" Mayo Clin Proc 50 (1975): 284-93 | [4] Shojania AM, Grewar D \"Hypoprothrombinemic hemorrhage due to cholestyramine therapy.\" Can Med Assoc J 134 (1986): 609-10"
+}

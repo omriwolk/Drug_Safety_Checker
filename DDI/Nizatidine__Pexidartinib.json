@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Pexidartinib",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Pexidartinib",
+  "Level": "Moderate",
+  "Interaction_ID": "145333",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with acid-reducing agents may significantly decrease the bioavailability and therapeutic effects of pexidartinib. The proposed mechanism is a pH-dependent reduction in drug dissolution and/or absorption.",
+  "Management": "If acid-suppression therapy is required, pexidartinib should be administered at least 2 hours before or 10 hours after taking an H2-receptor antagonist or 2 hours before or 2 hours after taking a locally-acting antacid. Concomitant use of pexidartinib with proton pump inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ."
+}

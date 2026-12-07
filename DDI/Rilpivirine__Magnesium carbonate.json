@@ -1,0 +1,12 @@
+{
+  "name": "Rilpivirine<->Magnesium carbonate",
+  "Drug_A": "Rilpivirine",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "98451",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with antacids may decrease the oral bioavailability of rilpivirine. The proposed mechanism involves a pH-dependent reduction in dissolution and absorption of rilpivirine, which is poorly soluble over a wide pH range.",
+  "Management": "To minimize the risk of reduced viral susceptibility and resistance development associated with subtherapeutic levels of rilpivirine, antacids or other medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution) should be administered at least 2 hours before or 4 hours after the rilpivirine dose.",
+  "References": "[1] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Viread (tenofovir).\" Gilead Sciences, Foster City, CA."
+}

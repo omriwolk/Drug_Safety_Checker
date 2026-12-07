@@ -1,0 +1,12 @@
+{
+  "name": "Triamcinolone (ophthalmic)<->Rubella virus vaccine",
+  "Drug_A": "Triamcinolone (ophthalmic)",
+  "Drug_B": "Rubella virus vaccine",
+  "Level": "Moderate",
+  "Interaction_ID": "173783",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live, attenuated virus or bacterial vaccines during corticosteroid therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence.",
+  "Management": "In general, live attenuated vaccines should not be used in patients receiving immunosuppressive corticosteroid therapy. Vaccination should be deferred until after such therapy is discontinued and immune function has been restored. The interval depends on the dosage and duration of corticosteroid therapy administered, but may be at least 3 months in most cases. Current local immunization guidelines should be consulted for recommendations. In patients who have recently been vaccinated, high-dose corticosteroid therapy should not be initiated for at least 2 weeks. Vaccines may generally be administered to patients receiving corticosteroids as replacement therapy (e.g., for Addison's disease).",
+  "References": "[1] \"Product Information. Orimune (poliovirus vaccine, live, oral, trivalent).\" Lederle Laboratories, Philadelphia, PA. | [2] \"Product Information. Attenuvax (measles virus vaccine, live, attenuated).\" Merck & Co, Inc, West Point, PA. | [3] Fauci AS, Braunwald E, Isselbacher KJ, Wilson JD, Martin JB, Kasper DL, Hauser SL, Longo DL, eds. \"Harrison's Principles of Internal Medicine. 14th ed.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [4] \"Product Information. Mumpsvax (mumps virus vaccine (live).).\" Merck & Co, Inc, West Point, PA. | [5] \"Product Information. Tice BCG Vaccine (BCG vaccine).\" Organon, West Orange, NJ. | [6] \"Product Information. Meruvax II (rubella virus vaccine, live).\" Merck & Co, Inc, West Point, PA. | [7] \"Product Information. Biothrax (anthrax vaccine adsorbed).\" Emergent BioSolutions Inc., Lansing, MI. | [8] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18"
+}

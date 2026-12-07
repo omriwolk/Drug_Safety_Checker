@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Magnesium oxide",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Magnesium oxide",
+  "Level": "Moderate",
+  "Interaction_ID": "68863",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with antacids or agents with acid-neutralizing effects may reduce the oral bioavailability of rosuvastatin. The mechanism of interaction has not been established but may involve a pH-dependent reduction in drug dissolution and absorption.",
+  "Management": "Until further data are available, patients treated with rosuvastatin should probably avoid taking antacids or oral medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution) for at least two hours before and after administration of rosuvastatin.",
+  "References": "[1] \"Product Information. Crestor (rosuvastatin).\" AstraZeneca Pharma Inc, Mississauga, ON."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Metipranolol (ophthalmic)",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Metipranolol (ophthalmic)",
+  "Level": "Minor",
+  "Interaction_ID": "100518",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Thyroid hormone therapy may reverse decreased hepatic blood flow associated with hypothyroidism. Increased hepatic metabolism and decreased serum levels of some beta-blockers may result. Data are available for propranolol only. No special precautions are necessary. When hypothyroidism is converted to a euthyroid state, a decrease in beta-blocking effectiveness is possible.",
+  "Management": "-",
+  "References": "[1] Aro A, Antila M, Korhonen T, Sundquist H \"Pharmacokinetics of propranolol and sotalol in hyperthyroidism.\" Eur J Clin Pharmacol 21 (1982): 373-7 | [2] Wells PG, Feely J, Wilkinson GR, Wood AJ \"Effect of thyrotoxicosis on liver blood flow and propranolol disposition after long-term dosing.\" Clin Pharmacol Ther 33 (1983): 603-8 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [5] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

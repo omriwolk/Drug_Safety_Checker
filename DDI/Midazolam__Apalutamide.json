@@ -1,0 +1,12 @@
+{
+  "name": "Midazolam<->Apalutamide",
+  "Drug_A": "Midazolam",
+  "Drug_B": "Apalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "27675",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Apalutamide and enzalutamide may reduce the effects of oral midazolam. The mechanism may be due to enhanced gut and liver metabolism of midazolam (via CYP450 3A4 enzyme induction).",
+  "Management": "Patients receiving this combination should be monitored for clinical response. Alternative oral sedative hypnotics may be preferable in patients receiving enzalutamide.",
+  "References": "[1] \"Product Information. Xtandi (enzalutamide).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Erleada (apalutamide).\" Janssen Biotech, Inc., Horsham, PA, PA. | [5] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [6] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [7] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [8] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [9] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [10] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [11] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

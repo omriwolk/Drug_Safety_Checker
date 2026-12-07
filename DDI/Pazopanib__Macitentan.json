@@ -1,0 +1,12 @@
+{
+  "name": "Pazopanib<->Macitentan",
+  "Drug_A": "Pazopanib",
+  "Drug_B": "Macitentan",
+  "Level": "Moderate",
+  "Interaction_ID": "134581",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of macitentan, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advisable if macitentan is used with inhibitors of CYP450 3A4. The product labeling recommends avoiding concomitant use with potent inhibitors (e.g., protease inhibitors, clarithromycin, cobicistat, conivaptan, delavirdine, itraconazole, ketoconazole, nefazodone, posaconazole, voriconazole), but no suggestions are given regarding use with less potent inhibitors. It may be reasonable to monitor therapeutic response to macitentan more closely.",
+  "References": "[1] \"Product Information. Opsumit (macitentan).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA."
+}

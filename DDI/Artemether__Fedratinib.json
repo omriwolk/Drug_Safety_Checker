@@ -1,0 +1,12 @@
+{
+  "name": "Artemether<->Fedratinib",
+  "Drug_A": "Artemether",
+  "Drug_B": "Fedratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "293250",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fedratinib may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4, 2C19, and/or 2D6 isoenzymes.",
+  "Management": "Caution is recommended when fedratinib is used concomitantly with substrates of CYP450 3A4, 2C19, and/or 2D6. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever fedratinib is added to or withdrawn from therapy, particularly those with a narrow therapeutic index.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Inrebic (fedratinib).\" Celgene Corporation (2019):"
+}

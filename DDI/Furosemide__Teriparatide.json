@@ -1,0 +1,12 @@
+{
+  "name": "Furosemide<->Teriparatide",
+  "Drug_A": "Furosemide",
+  "Drug_B": "Teriparatide",
+  "Level": "Minor",
+  "Interaction_ID": "170423",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant administration of intravenous furosemide 20 mg to 100 mg and teriparatide did not significantly affect calcium response in normal subjects or patients with mild to severe renal insufficiency. Serum calcium increased by 2% and urinary excretion of calcium by 37% (clinically insignificant). No action is necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Forteo (teriparatide).\" Lilly, Eli and Company, Indianapolis, IN."
+}

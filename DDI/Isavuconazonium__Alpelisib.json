@@ -1,0 +1,12 @@
+{
+  "name": "Isavuconazonium<->Alpelisib",
+  "Drug_A": "Isavuconazonium",
+  "Drug_B": "Alpelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "18881",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of inhibitors of the breast cancer resistance protein (BCRP) transporter with alpelisib may increase the plasma concentrations and risk of adverse effects of alpelisib, which is a substrate of this efflux transporter. Alpelisib has been identified as a substrate of BCRP in in vitro studies. However, clinical data are not available.",
+  "Management": "If coadministration with BCRP inhibitors is required, patients should be closely monitored for alpelisib-related adverse reactions, including hyperglycaemia, diarrhea, rash, acute kidney injury, abdominal pain, and anemia. Some authorities recommend coadministration of alpelisib with BCRP inhibitors be avoided whenever possible (US).",
+  "References": "[1] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Encorafenib",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Encorafenib",
+  "Level": "Major",
+  "Interaction_ID": "95503",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of encorafenib, which is primarily metabolized by the isoenzyme. Increased exposure to encorafenib may increase the risk of serious and life-threatening adverse effects such as hemorrhage, uveitis, QT prolongation, hepatotoxicity, dermatologic reactions, and new malignancies.",
+  "Management": "Concomitant use of encorafenib with moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends reducing the encorafenib dose to one-half of the dose used prior to addition of the moderate CYP450 3A4 inhibitor. After the inhibitor has been discontinued for 3 to 5 elimination half-lives, the encorafenib dose that was taken prior to initiating the inhibitor may be resumed.",
+  "References": "[1] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [2] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [3] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO."
+}

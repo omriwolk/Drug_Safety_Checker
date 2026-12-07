@@ -1,0 +1,12 @@
+{
+  "name": "Celecoxib<->Ivacaftor",
+  "Drug_A": "Celecoxib",
+  "Drug_B": "Ivacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "60555",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ivacaftor may increase the plasma concentrations of drugs that are substrates of the CYP450 2C9 isoenzyme. The proposed mechanism, based on in vitro data, involves decreased metabolic clearance due to inhibition of CYP450 2C9 by ivacaftor.",
+  "Management": "Caution is advised when ivacaftor is used concurrently with drugs that are known CYP450 2C9 substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ivacaftor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [6] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84 | [7] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [10] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dihydrocodeine<->Idelalisib",
+  "Drug_A": "Dihydrocodeine",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "289777",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with idelalisib may increase the plasma concentrations of drugs that are substrates of CYP450 3A4. Idelalisib has been shown to be a potent inhibitor of this isoenzyme.",
+  "Management": "Use of idelalisib should generally be avoided with drugs that are primarily metabolized by CYP450 3A4, particularly those with a narrow therapeutic range (e.g., antiarrhythmics, anticonvulsants, antineoplastics, immunosuppressants) or those that are considered sensitive substrates (e.g., ergot derivatives, statins, oral midazolam, triazolam). Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever idelalisib is added to or withdrawn from therapy, if coadministration is required.",
+  "References": "[1] \"Product Information. Zydelig (idelalisib).\" Gilead Sciences (2014):"
+}

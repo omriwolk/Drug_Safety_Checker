@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Saxagliptin",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Saxagliptin",
+  "Level": "Moderate",
+  "Interaction_ID": "297724",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of saxagliptin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Dosage adjustment of saxagliptin is not necessary during coadministration with rifampin or other CYP450 3A4 inducers. However, glycemic control should be closely monitored, and the physician notified if an interaction is suspected.",
+  "References": "[1] \"Product Information. Onglyza (saxagliptin).\" Bristol-Myers Squibb (2009):"
+}

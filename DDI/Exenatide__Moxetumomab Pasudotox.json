@@ -1,0 +1,12 @@
+{
+  "name": "Exenatide<->Moxetumomab Pasudotox",
+  "Drug_A": "Exenatide",
+  "Drug_B": "Moxetumomab Pasudotox",
+  "Level": "Moderate",
+  "Interaction_ID": "260970",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Drugs that affect renal function and/or hydration status may potentiate the adverse renal effects of exenatide.",
+  "Management": "Clinicians should be aware of the potential for increased adverse renal effects of exenatide during coadministration with drugs that are known to affect renal function or hydration status.",
+  "References": "[1] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc (2005):"
+}

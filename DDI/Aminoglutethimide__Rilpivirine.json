@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Rilpivirine",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Rilpivirine",
+  "Level": "Moderate",
+  "Interaction_ID": "98363",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of rilpivirine, which is primarily metabolized by the isoenzyme.",
+  "Management": "To minimize the risk of reduced viral susceptibility and resistance development associated with subtherapeutic levels of rilpivirine, caution and clinical monitoring may be advisable if CYP450 3A4 inducers are coadministered with rilpivirine.",
+  "References": "[1] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [2] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [6] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ."
+}

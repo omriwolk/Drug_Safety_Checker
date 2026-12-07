@@ -1,0 +1,12 @@
+{
+  "name": "Amifostine<->Azilsartan medoxomil",
+  "Drug_A": "Amifostine",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "294119",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use with antihypertensive agents or drugs with hypotensive effects may increase the risk and severity of hypotension associated with amifostine.",
+  "Management": "If medically feasible, antihypertensive medications should be interrupted 24 hours prior to amifostine administration. Blood pressure should be closely monitored during and after treatment. In addition to hypotension, transient hypertension or exacerbation of preexisting hypertension may occur from intravenous hydration, discontinuation of antihypertensive medications, or other causes. Patients who continue their hypotensive medication(s) during amifostine therapy should be carefully monitored for the development of hypotension. Clinical symptoms of hypotension are usually quickly reversed by fluid infusion and postural management.",
+  "References": "[1] \"Product Information. Ethyol (amifostine).\" Alza (2001): | [2] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc (2002):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Ezogabine",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Ezogabine",
+  "Level": "Moderate",
+  "Interaction_ID": "12569",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with ethanol may increase the plasma concentrations of ezogabine.",
+  "Management": "In general, alcohol consumption should be avoided or limited during treatment with CNS-depressant agents. Patients should be advised of the potential for increased dose-related adverse reactions of ezogabine (e.g., dizziness, somnolence, nausea, constipation, urinary retention, blurred vision, memory impairment, tremor) when taken with alcohol, and to avoid hazardous activities that require mental alertness and motor coordination until they know how the medication affects them. Ezogabine can be taken with or without food.",
+  "References": "[1] \"Product Information. Potiga (ezogabine).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Potiga (ezogabine).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

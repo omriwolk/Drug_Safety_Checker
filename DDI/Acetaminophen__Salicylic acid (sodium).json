@@ -1,0 +1,12 @@
+{
+  "name": "Acetaminophen<->Salicylic acid (sodium)",
+  "Drug_A": "Acetaminophen",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Minor",
+  "Interaction_ID": "4540",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Animal studies have suggested that pretreatment with sodium salicylate may decrease the potential hepatotoxicity of acetaminophen. The clinical implications for humans are unknown.",
+  "Management": "-",
+  "References": "[1] Douidar SM, Boor PJ, Ahmed AE \"Potentiation of the hepatotoxic effect of acetaminophen by prior administration of salicylate.\" J Pharmacol Exp Ther 233 (1985): 242-8"
+}

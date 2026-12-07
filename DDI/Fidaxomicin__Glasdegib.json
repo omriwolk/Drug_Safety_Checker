@@ -1,0 +1,12 @@
+{
+  "name": "Fidaxomicin<->Glasdegib",
+  "Drug_A": "Fidaxomicin",
+  "Drug_B": "Glasdegib",
+  "Level": "Minor",
+  "Interaction_ID": "182330",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of fidaxomicin and its main metabolite, OP-1118, both of which are substrates of the intestinal efflux transporter. Theoretically, concentrations of fidaxomicin and OP-1118 may also be decreased at the site of action (i.e., gastrointestinal tract) due to P-gp inhibition.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Dificid (fidaxomicin).\" Optimer Pharmaceuticals, San Diego, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Dificid (fidaxomicin).\" Optimer Pharmaceuticals, San Diego, CA. | [7] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

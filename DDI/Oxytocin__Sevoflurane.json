@@ -1,0 +1,12 @@
+{
+  "name": "Oxytocin<->Sevoflurane",
+  "Drug_A": "Oxytocin",
+  "Drug_B": "Sevoflurane",
+  "Level": "Moderate",
+  "Interaction_ID": "149740",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sevoflurane may cause prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is recommended if sevoflurane is used in combination with other drugs that can prolong the QT interval. The patient's cardiovascular status and serum electrolytes should be closely monitored.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Ultane (sevoflurane).\" Abbott Pharmaceutical, Abbott Park, IL. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

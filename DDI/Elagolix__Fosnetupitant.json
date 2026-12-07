@@ -1,0 +1,12 @@
+{
+  "name": "Elagolix<->Fosnetupitant",
+  "Drug_A": "Elagolix",
+  "Drug_B": "Fosnetupitant",
+  "Level": "Moderate",
+  "Interaction_ID": "290935",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of the OATP 1B1 hepatic uptake transporter, CYP450 3A4 metabolic isoenzyme, and/or P-glycoprotein (P-gp) efflux transporter may increase the plasma concentrations of elagolix.",
+  "Management": "Caution is advised when elagolix is used with OATP 1B1, CYP450 3A4, and/or P-gp inhibitors. Patients should be monitored for potentially altered effects of elagolix following the initiation or discontinuation of these inhibitors, and the elagolix dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Orilissa (elagolix).\" AbbVie US LLC (2018):"
+}

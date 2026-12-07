@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Daclatasvir",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Daclatasvir",
+  "Level": "Major",
+  "Interaction_ID": "77958",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentration of daclatasvir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiviral drug levels, concomitant use of daclatasvir with potent CYP450 3A4 inducers is considered contraindicated.",
+  "References": "[1] \"Product Information. Daklinza (daclatasvir).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tolmetin<->Fondaparinux",
+  "Drug_A": "Tolmetin",
+  "Drug_B": "Fondaparinux",
+  "Level": "Major",
+  "Interaction_ID": "184085",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "In patients receiving neuraxial anesthesia or spinal puncture, the risk of developing an epidural or spinal hematoma during LMWH, heparinoid, or fondaparinux therapy may be increased by the concomitant use of other drugs that affect coagulation, including nonsteroidal anti-inflammatory drugs (NSAIDs). The development of epidural and spinal hematoma can lead to long-term or permanent paralysis. Theoretically, NSAIDs may potentiate the risk of bleeding complications associated with the use of fondaparinux. NSAIDs interfere with platelet adhesion and aggregation and may prolong bleeding time in healthy individuals.",
+  "Management": "Products containing NSAIDs, especially if given chronically or in high dosages, should preferably be discontinued prior to initiation of fondaparinux therapy. Close clinical and laboratory observation for bleeding complications is recommended if concurrent therapy is necessary. In patients undergoing neuraxial intervention, coadministration of these agents should be approached with caution and only after thorough assessment of risks and benefits. Besides bleeding complications, patients should also be monitored frequently for signs and symptoms of neurologic impairment such as midline back pain, sensory and motor deficits (numbness or weakness in lower limbs), and bowel or bladder dysfunction.",
+  "References": "[1] \"Product Information. Arixtra (fondaparinux).\" Organon, West Orange, NJ."
+}

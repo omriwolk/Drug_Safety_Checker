@@ -1,0 +1,12 @@
+{
+  "name": "Sunitinib<->Stiripentol",
+  "Drug_A": "Sunitinib",
+  "Drug_B": "Stiripentol",
+  "Level": "Moderate",
+  "Interaction_ID": "167325",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of sunitinib and its pharmacologically active metabolite, both of which are substrates of the isoenzyme. Because sunitinib is associated with concentration-dependent prolongation of the QT interval, increased levels may potentiate the risk of ventricular arrhythmias such as torsade de pointes and sudden death.",
+  "Management": "Alternative agents with no or minimal CYP450 3A4-inhibiting activity are recommended in patients treated with sunitinib. Some authorities recommend avoiding concomitant use of sunitinib during and for 2 weeks after treatment with itraconazole. A dose reduction for sunitinib to a minimum of 37.5 mg daily for gastrointestinal stromal tumor (GIST) and metastatic renal cell carcinoma (mRCC) or 25 mg daily for pancreatic neuroendocrine tumors (pNET) should be considered if it must be coadministered with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, voriconazole, nefazodone, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics.",
+  "References": "[1] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [6] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

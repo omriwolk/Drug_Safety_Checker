@@ -1,0 +1,12 @@
+{
+  "name": "Bexarotene<->Maraviroc",
+  "Drug_A": "Bexarotene",
+  "Drug_B": "Maraviroc",
+  "Level": "Moderate",
+  "Interaction_ID": "43207",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of the CYP450 3A4 isoenzyme and/or P-glycoprotein efflux transporter may decrease the plasma concentrations of maraviroc, which is a substrate of both.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, caution is advised if maraviroc is used with CYP450 3A4 and/or P-glycoprotein inducers. A dosage adjustment for maraviroc may be necessary if an interaction is suspected.",
+  "References": "[1] \"Product Information. Selzentry (maraviroc).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Selzentry (maraviroc).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

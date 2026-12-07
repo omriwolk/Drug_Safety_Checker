@@ -1,0 +1,12 @@
+{
+  "name": "Rufinamide<->Cobicistat",
+  "Drug_A": "Rufinamide",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "34891",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate or weak inducers of CYP450 3A4 may reduce the plasma concentrations of cobicistat, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of antiretroviral regimens containing cobicistat with these inducers should be avoided. Alternative treatment combinations that do not include metabolic inducers should be considered whenever possible. If concomitant use is required, close clinical and laboratory monitoring of antiretroviral response is recommended.",
+  "References": "[1] \"Product Information. Genvoya (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Tybost (cobicistat).\" Gilead Sciences, Foster City, CA. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Smith DS, Fujimoto JM \"Alterations produced by novobiocin during biliary excretion of morphine, morphine-3-glucuronide and other compounds.\" J Pharmacol Exp Ther 188 (1974): 504-15"
+}

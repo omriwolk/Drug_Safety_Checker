@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Vandetanib",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Vandetanib",
+  "Level": "Moderate",
+  "Interaction_ID": "56728",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of vandetanib, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of vandetanib with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Martin P, Oliver S, Robertson J, Kennedy SJ, Read J, Duvauchelle T \"Pharmacokinetic drug interactions with vandetanib during cadministration with rifampicin or itraconazole.\" Drugs R D 11 (2011): 37-51 | [2] \"Product Information. Vandetanib (vandetanib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

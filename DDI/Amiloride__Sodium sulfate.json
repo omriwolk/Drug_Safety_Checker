@@ -1,0 +1,12 @@
+{
+  "name": "Amiloride<->Sodium sulfate",
+  "Drug_A": "Amiloride",
+  "Drug_B": "Sodium sulfate",
+  "Level": "Moderate",
+  "Interaction_ID": "296969",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with agents that affect renal function or perfusion such as diuretics, ACE inhibitors, angiotensin receptor blockers, and nonsteroidal anti-inflammatory drugs (NSAIDs) may increase the risk and/or severity of fluid and electrolyte disturbances associated with the use of bowel cleansing preparations.",
+  "Management": "Caution is advised when bowel cleansing preparations are used in patients treated with agents that affect renal function or perfusion, particularly if they are frail or elderly or have preexisting renal impairment. Baseline and postprocedure labs including serum electrolytes, BUN, and creatinine should be considered. Patients should be advised to drink sufficient quantities of clear fluids before, during, and after bowel cleansing. Hospitalization and intravenous fluid hydration may be appropriate for frail or elderly patients who may be unable to drink an adequate volume of fluid.",
+  "References": "[1] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories (2010): | [2] \"Product Information. Suclear (polyethylene glycol 3350 with electrolytes).\" Braintree Laboratories (2013):"
+}

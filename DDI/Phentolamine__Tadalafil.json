@@ -1,0 +1,12 @@
+{
+  "name": "Phentolamine<->Tadalafil",
+  "Drug_A": "Phentolamine",
+  "Drug_B": "Tadalafil",
+  "Level": "Moderate",
+  "Interaction_ID": "107859",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Tadalafil may potentiate the hypotensive effect of alpha blockers, resulting in symptomatic hypotension in some patients. Tadalafil inhibits phosphodiesterase-5-mediated degradation of cyclic guanosine monophosphate (cGMP), which in vascular smooth muscles can cause peripheral vasodilation that may be additive with that induced by alpha blockers.",
+  "Management": "Caution is advised if tadalafil is used in combination with alpha blockers. Patients who demonstrate hemodynamic instability on alpha blocker therapy alone are at increased risk of symptomatic hypotension with concomitant use of tadalafil. Therefore, patients should be stable on alpha blocker therapy prior to initiating tadalafil, and tadalafil should be initiated at the lowest recommended dosage. In those patients already on an optimized dosage of tadalafil, alpha blocker therapy should be initiated at the lowest dosage. Clinicians should bear in mind that the safety of tadalafil in combination with alpha blockers may also be affected by other variables such as intravascular volume depletion and use of other antihypertensive medications. The combination of tadalafil and alpha blockers is not recommended for the treatment of benign prostatic hyperplasia (BPH) due to the lack of safety and efficacy data. Patients on alpha blocker therapy for BPH should discontinue the alpha blocker at least one day prior to starting tadalafil for once-daily use in the treatment of BPH.",
+  "References": "[1] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [2] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [5] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [6] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD."
+}

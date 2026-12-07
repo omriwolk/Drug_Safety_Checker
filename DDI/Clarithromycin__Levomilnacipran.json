@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Levomilnacipran",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Levomilnacipran",
+  "Level": "Major",
+  "Interaction_ID": "67892",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of levomilnacipran, which is primarily metabolized by the isoenzyme.",
+  "Management": "The dosage of levomilnacipran should not exceed 80 mg once daily when used with potent CYP450 3A4 inhibitors.",
+  "References": "[1] \"Product Information. Fetzima (levomilnacipran).\" Forest Pharmaceuticals, St. Louis, MO. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ."
+}

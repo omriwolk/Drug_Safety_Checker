@@ -1,0 +1,12 @@
+{
+  "name": "Hydroxyurea<->Probenecid",
+  "Drug_A": "Hydroxyurea",
+  "Drug_B": "Probenecid",
+  "Level": "Moderate",
+  "Interaction_ID": "187124",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Hydroxyurea may increase serum uric acid levels and antagonize the effects of uricosuric medications.",
+  "Management": "Monitoring for altered uricosuric efficacy is advisable and dose adjustments of the uricosuric medication may be required.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Hydrea (hydroxyurea).\" Bristol-Myers Squibb, Princeton, NJ."
+}

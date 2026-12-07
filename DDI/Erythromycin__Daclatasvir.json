@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Daclatasvir",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Daclatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "77925",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of daclatasvir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when daclatasvir is used with moderate CYP450 3A4 inhibitors; however, according to the manufacturer, dose adjustments are not required. Patients should be monitored for adverse effects such as headache, fatigue, nausea, diarrhea, and serum lipase elevations.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Daklinza (daclatasvir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

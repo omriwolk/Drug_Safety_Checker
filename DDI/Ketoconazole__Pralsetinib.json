@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Pralsetinib",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Pralsetinib",
+  "Level": "Major",
+  "Interaction_ID": "123235",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a combined P-glycoprotein (P-gp) and potent CYP450 3A inhibitor may significantly increase the plasma concentrations of pralsetinib, which is primarily metabolized by the CYP450 3A isoenzyme. In vitro studies have shown pralsetinib is a time-dependent inhibitor of CYP450 3A4/5 isoenzymes and a P-gp inhibitor at clinically relevant concentrations.",
+  "Management": "Concomitant use of pralsetinib with a combined P-gp and potent CYP450 3A inhibitor should be avoided when possible. Following discontinuation of the combined P-gp and potent CYP450 3A inhibitor, and after an appropriate washout period (3 to 5 elimination half-lives), the pralsetinib dose taken prior to initiating the combined P-gp and potent CYP450 3A4 inhibitor may be resumed.",
+  "References": "[1] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [2] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [3] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

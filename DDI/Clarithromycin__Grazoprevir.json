@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Grazoprevir",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Grazoprevir",
+  "Level": "Major",
+  "Interaction_ID": "298996",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of grazoprevir, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of elbasvir-grazoprevir with potent CYP450 3A4 inhibitors should generally be avoided.",
+  "References": "[1] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Co., Inc (2016):"
+}

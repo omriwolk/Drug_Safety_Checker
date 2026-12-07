@@ -1,0 +1,12 @@
+{
+  "name": "Lactulose<->Neomycin",
+  "Drug_A": "Lactulose",
+  "Drug_B": "Neomycin",
+  "Level": "Minor",
+  "Interaction_ID": "142172",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "On theoretical grounds and based on limited experimental data in rats, coadministration with neomycin may presumably reduce the effectiveness of lactulose in the treatment of portal-systemic encephalopathy by eliminating certain colonic bacteria necessary for the degradation of lactulose to organic acids. However, the relevance of this interaction has not been fully elucidated. Clinical data do not appear to support a significant effect of neomycin on lactulose-induced reduction of colonic pH, and concomitant use has resulted in positive effects on various therapeutic markers of portal-systemic encephalopathy.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Chronulac (lactulose).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] \"Product Information. Cephulac (lactulose).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] \"Product Information. Enulose (lactulose).\" United Research Laboratories/Mutual Pharmaceutical Company, Philadelphia, PA. | [4] Conn HO \"Interactions of lactulose and neomycin.\" Drugs 4 (1972): 4-6"
+}

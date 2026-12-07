@@ -1,0 +1,12 @@
+{
+  "name": "Trospium<->Carvedilol",
+  "Drug_A": "Trospium",
+  "Drug_B": "Carvedilol",
+  "Level": "Moderate",
+  "Interaction_ID": "60006",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Synergistic effect",
+  "Interaction": "Anticholinergic agents frequently cause drowsiness and other central nervous system-depressant effects that may be additive with those induced by beta blockers. In addition, these agents may increase heart rate and theoretically may counteract the bradycardic effects of beta blockers. Pharmacokinetically, anticholinergic agents may delay the gastrointestinal absorption of beta blockers and other drugs that are administered orally. The proposed mechanism involves increased gastrointestinal transit time due to reduction of stomach and intestinal motility by anticholinergic agents.",
+  "Management": "Patients should be monitored for potentially excessive CNS adverse effects (e.g., drowsiness, dizziness, lightheadedness, confusion, blurred vision) if anticholinergic agents are used in combination with beta blockers. Patients should be counseled to avoid activities requiring mental alertness until they know how these agents affect them.",
+  "References": "[1] Regardh CG, Lundborg P, Persson BA \"The effect of antacid, metoclopramide, and propantheline on the bioavailability of metoprolol and atenolol.\" Biopharm Drug Dispos 2 (1981): 79-87 | [2] Briant RH, Dorrington RE, Ferry DG, Paxton JW \"Bioavailability of metoprolol in young adults and the elderly, with additional studies on the effects of metoclopramide and probanthine.\" Eur J Clin Pharmacol 25 (1983): 353-6 | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Clark JM, Seager SJ \"Gastric emptying following premedication with glycopyrrolate or atropine.\" Br J Anaesth 55 (1983): 1195-9"
+}

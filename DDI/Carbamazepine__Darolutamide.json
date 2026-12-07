@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Darolutamide",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Darolutamide",
+  "Level": "Major",
+  "Interaction_ID": "56276",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 that also induce P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of darolutamide, which is a substrate of both the isoenzyme and the efflux transporter. Reduced efficacy of darolutamide may occur.",
+  "Management": "Concomitant use of darolutamide with dual P-gp and potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ. | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ."
+}

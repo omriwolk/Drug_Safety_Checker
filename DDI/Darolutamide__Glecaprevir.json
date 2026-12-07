@@ -1,0 +1,12 @@
+{
+  "name": "Darolutamide<->Glecaprevir",
+  "Drug_A": "Darolutamide",
+  "Drug_B": "Glecaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "299984",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution; Metabolism",
+  "Interaction": "Coadministration with darolutamide may increase the plasma concentrations of drugs that are substrates of the organic anion transporting polypeptides (OATP) 1B1 and 1B3. The proposed mechanism, based on in vitro data, involves decreased metabolic clearance due to inhibition of OATP 1B1- and 1B3-mediated hepatic uptake by darolutamide.",
+  "Management": "Caution is advised when darolutamide is used concurrently with drugs that are known OATP 1B1 and 1B3 substrates. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever darolutamide is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc. (2019):"
+}

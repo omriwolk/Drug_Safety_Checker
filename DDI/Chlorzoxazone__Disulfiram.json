@@ -1,0 +1,12 @@
+{
+  "name": "Chlorzoxazone<->Disulfiram",
+  "Drug_A": "Chlorzoxazone",
+  "Drug_B": "Disulfiram",
+  "Level": "Moderate",
+  "Interaction_ID": "64291",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Disulfiram may increase the depressant effects that chlorzoxazone has on the central nervous system. The mechanism is inhibition of the CYP450 2E1 hepatic metabolism of chlorzoxazone, resulting in increased serum levels and half-life.",
+  "Management": "Patients should be monitored for excessive CNS depressant effects. If these effects increase during concomitant administration, the clinician should consider decreasing chlorzoxazone dosage. Patients should be advised to report excessive sedation, headache or nausea to their physician.",
+  "References": "[1] Kharasch ED, Thummel KE, Mhyre J, Lillibridge JH \"Single-dose disulfiram inhibition of chlorzoxazone metabolism: a clinical probe for P450 2E1.\" Clin Pharmacol Ther 53 (1993): 643-50 | [2] Leclercq I, Desager JP, Horsmans Y \"Inhibition of chlorzoxazone metabolism, a clinical probe for CYP2E1, by a single ingestion of watercress.\" Clin Pharmacol Ther 64 (1998): 144-9"
+}

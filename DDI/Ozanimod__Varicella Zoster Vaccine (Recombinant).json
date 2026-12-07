@@ -1,0 +1,12 @@
+{
+  "name": "Ozanimod<->Varicella Zoster Vaccine (Recombinant)",
+  "Drug_A": "Ozanimod",
+  "Drug_B": "Varicella Zoster Vaccine (Recombinant)",
+  "Level": "Major",
+  "Interaction_ID": "246605",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The administration of inactivated, killed, or otherwise noninfectious vaccines during ozanimod therapy is generally safe but may be associated with a diminished or suboptimal immunologic response.",
+  "Management": "Immune response to vaccines may be reduced during and for up to three months after discontinuation of ozanimod therapy. In patients who have recently been vaccinated, ozanimod therapy should preferably be postponed for one month to allow the full effect of vaccination to occur.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation (2020):"
+}

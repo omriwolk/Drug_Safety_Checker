@@ -1,0 +1,12 @@
+{
+  "name": "Buspirone<->Lumacaftor",
+  "Drug_A": "Buspirone",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301088",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations and pharmacologic effects of buspirone, which is primarily metabolized by the isoenzyme. Conversely, discontinuation of an inducer may increase buspirone plasma concentrations and increase the risk of central nervous system depression and other adverse effects.",
+  "Management": "The potential for diminished pharmacologic effects of buspirone should be considered during coadministration with potent CYP450 3A4 inducers. Pharmacologic response to buspirone should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the buspirone dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Buspar (buspirone).\" Bristol-Myers Squibb (2002): | [2] Lamberg TS, Kivisto KT, Neuvonen PJ \"Concentrations and effects of buspirone are considerably reduced by rifampicin.\" Br J Clin Pharmacol 45 (1998): 381-5 | [3] Kivisto KT, Lamberg TS, Neuvonen PJ \"Interactions of buspirone with itraconazole and rifampicin: Effects on the pharmacokinetics of the active 1-(2-pyrimidinyl)-piperazine metabolite of buspirone.\" Pharmacol Toxicol 84 (1999): 94-7"
+}

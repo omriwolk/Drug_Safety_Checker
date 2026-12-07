@@ -1,0 +1,12 @@
+{
+  "name": "Artesunate<->Voxilaprevir",
+  "Drug_A": "Artesunate",
+  "Drug_B": "Voxilaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "112063",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of organic anion transporting polypeptides (OATP) 1B1 and/or 1B3 may increase the plasma concentrations of voxilaprevir, which is a substrate of the hepatic uptake transporters.",
+  "Management": "Caution and monitoring are advised when voxilaprevir is used with OATP 1B1 or 1B3 inhibitors.",
+  "References": "[1] \"Product Information. Vosevi (sofosbuvir/velpatasvir/voxilaprevir).\" Gilead Sciences, Foster City, CA. | [2] \"Product Information. Vosevi (sofosbuvir/velpatasvir/voxilaprevir).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Vosevi (sofosbuvir/velpatasvir/voxilaprevir).\" Gilead Sciences, Foster City, CA."
+}

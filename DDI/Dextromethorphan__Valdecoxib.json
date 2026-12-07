@@ -1,0 +1,12 @@
+{
+  "name": "Dextromethorphan<->Valdecoxib",
+  "Drug_A": "Dextromethorphan",
+  "Drug_B": "Valdecoxib",
+  "Level": "Minor",
+  "Interaction_ID": "44220",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "According to the manufacturer, the coadministration with valdecoxib 40 mg twice a day for 7 days has been shown to significantly increase the plasma concentrations of dextromethorphan. The proposed mechanism is decreased clearance of dextromethorphan due to inhibition of the CYP450 2D6 enzymatic pathway by valdecoxib at high dosages. No particular intervention should be necessary when valdecoxib is administered under normal circumstances with dextromethorphan. At unusually high dosages of valdecoxib, there may be a theoretical risk of increased adverse effects of dextromethorphan such as drowsiness, dizziness, excitation, mental confusion, and respiratory depression. Parecoxib, a prodrug of valdecoxib, may also interact.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Bextra (valdecoxib).\" Pharmacia Corporation, Peapack, NJ."
+}

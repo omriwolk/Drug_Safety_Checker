@@ -1,0 +1,12 @@
+{
+  "name": "Tioguanine<->Busulfan",
+  "Drug_A": "Tioguanine",
+  "Drug_B": "Busulfan",
+  "Level": "Moderate",
+  "Interaction_ID": "51969",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "In one study, 12 of approximately 330 patients who received continuous busulfan and thioguanine therapy for 6 to 45 months were found to have esophageal varices associated with abnormal liver function tests. Liver biopsies performed in four of these patients showed evidence of nodular regenerative hyperplasia. Nine patients also had gastrointestinal bleeding. The mechanism of this interaction is not known.",
+  "Management": "Long-term continuous therapy with thioguanine and busulfan may be administered, but caution should be exercised and patients should be closely monitored for clinical and laboratory evidence of toxicity.",
+  "References": "[1] \"Product Information. Myleran (busulfan).\" Prasco Laboratories, Cincinnati, OH. | [2] American Medical Association, Division of Toxicology. \"Drug Evaluation Annual 1995.\" Chicago, IL: American Medical Association (1995):"
+}

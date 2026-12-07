@@ -1,0 +1,12 @@
+{
+  "name": "Deferasirox<->Asenapine",
+  "Drug_A": "Deferasirox",
+  "Drug_B": "Asenapine",
+  "Level": "Moderate",
+  "Interaction_ID": "32697",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 may increase the plasma concentrations of asenapine, which is partially metabolized by the isoenzyme.",
+  "Management": "Caution is advised if asenapine is prescribed in combination with CYP450 1A2 inhibitors. Pharmacologic response to asenapine should be monitored more closely whenever a CYP450 1A2 inhibitor is added to or withdrawn from therapy, and the asenapine dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Saphris (asenapine).\" Schering-Plough Corporation, Kenilworth, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

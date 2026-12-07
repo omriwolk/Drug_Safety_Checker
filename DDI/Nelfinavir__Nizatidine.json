@@ -1,0 +1,12 @@
+{
+  "name": "Nelfinavir<->Nizatidine",
+  "Drug_A": "Nelfinavir",
+  "Drug_B": "Nizatidine",
+  "Level": "Minor",
+  "Interaction_ID": "143241",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "There is currently no information in the medical literature regarding a potential interaction between nelfinavir and H2-receptor antagonists. Nelfinavir peak plasma concentration (Cmax), systemic exposure (AUC) and trough plasma concentration (Cmin) decreased by 37%, 36% and 39%, respectively.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Viracept (nelfinavir).\" Agouron Pharma Inc, La Jolla, CA."
+}

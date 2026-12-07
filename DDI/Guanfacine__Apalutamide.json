@@ -1,0 +1,12 @@
+{
+  "name": "Guanfacine<->Apalutamide",
+  "Drug_A": "Guanfacine",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27586",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may significantly decrease the plasma concentrations of guanfacine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Close monitoring and dosage adjustment should be considered when guanfacine is administered with potent and moderate CYP450 3A4 inducers. For extended-release guanfacine, some manufacturers recommend increasing the dosage up to double the recommended level when initiating therapy in patients who are already receiving a CYP450 3A4 inducer. Further dosage adjustments may be required based on patient tolerance and response. If a CYP450 3A4 inducer is added to existing guanfacine therapy, the guanfacine dosage may be increased up to double the recommended level over 1 to 2 weeks. The dosage should be decreased to the recommended level over 1 to 2 weeks following discontinuation of the CYP450 3A4 inducer.",
+  "References": "[1] Kiechel JR, Lavene D, Guerret M, Comoy E, Godin M, Fillastre JP \"Pharmacokinetic aspects of guanfacine withdrawal syndrome in a hypertensive patient with chronic renal failure.\" Eur J Clin Pharmacol 25 (1983): 463-6 | [2] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Tenex (guanfacine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY. | [7] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

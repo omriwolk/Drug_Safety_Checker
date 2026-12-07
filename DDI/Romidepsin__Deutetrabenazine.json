@@ -1,0 +1,12 @@
+{
+  "name": "Romidepsin<->Deutetrabenazine",
+  "Drug_A": "Romidepsin",
+  "Drug_B": "Deutetrabenazine",
+  "Level": "Moderate",
+  "Interaction_ID": "84520",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Deutetrabenazine has been associated with modest QT interval prolongation. In addition, central nervous system (CNS)-depressant effects may be additively or synergistically increased in patients taking deutetrabenazine with certain other drugs that cause these effects, especially in elderly or debilitated patients.",
+  "Management": "Coadministration of deutetrabenazine with other drugs that can prolong the QT interval should generally be avoided. Deutetrabenazine is not recommended for use in patients with congenital long QT syndrome or with arrhythmias associated with a prolonged QT interval. If concomitant use is required, assessment of baseline QT interval and periodic monitoring during therapy may be considered. In addition, dosage reduction may be considered in patients on concurrent therapy with a strong CYP450 2D6 inhibitor, or in patients who are poor metabolizers of CYP450 2D6.",
+  "References": "[1] \"Product Information. Austedo (deutetrabenazine).\" Teva Pharmaceuticals USA, North Wales, PA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

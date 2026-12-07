@@ -1,0 +1,12 @@
+{
+  "name": "Anistreplase<->Clove",
+  "Drug_A": "Anistreplase",
+  "Drug_B": "Clove",
+  "Level": "Minor",
+  "Interaction_ID": "190158",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Clove and clove oil may potentiate the effects of anticoagulants and other drugs that may affect hemostasis such as platelet inhibitors, thrombolytic agents, and nonsteroidal anti-inflammatory drugs, possibly increasing the risk of bleeding. Eugenol, the active constituent of clove and clove oil, has been shown to be an inhibitor of platelet activity.",
+  "Management": "Patients should consult a healthcare provider before taking any herbal or alternative medicine. In patients who have used clove and clove oil extensively prior to receiving treatment with anticoagulants or other drugs that may affect hemostasis, the potential for an interaction should be considered. Close clinical and laboratory observation for hematologic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] Srivasta KC \"Antiplatelet principles from a food spice clove (Syzygium aromaticum L) [corrected]\" Prostaglandins Leukot Essent Fatty Acids 48 (1993): 363-72 | [2] Saeed SA, Gilani AH \"Antithrombotic activity of clove oil.\" J Pak Med Assoc 44 (1994): 112-5 | [3] Heck AM, DeWitt BA, Lukes AL \"Potential interactions between alternative therapies and warfarin.\" Am J Health Syst Pharm 57 (2000): 1221-7; quiz 1228-30 | [4] Srivstava KC, Malhotra N \"Acetyl eugenol, a component of oil of cloves (Syzygium aromaticum L.) inhibits aggregation and alters arachidonic acid metabolism in human blood platelets.\" Prostaglandins Leukot Essent Fatty Acids 42 (1991): 73-81"
+}

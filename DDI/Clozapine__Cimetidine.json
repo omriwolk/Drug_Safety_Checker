@@ -1,0 +1,12 @@
+{
+  "name": "Clozapine<->Cimetidine",
+  "Drug_A": "Clozapine",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "65530",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may significantly increase serum clozapine concentrations and risk of toxicity. The proposed mechanism involves inhibition of the CYP450 1A2 and/or 2C19 hepatic metabolism of clozapine.",
+  "Management": "Ranitidine, nizatidine and famotidine are not expected to alter clozapine levels and should be considered as alternatives. If cimetidine and clozapine must be combined, close observation for clinical and laboratory evidence of altered clozapine effect is recommended. Patients should be advised to notify their physician if they experience excess drowsiness, sedation, dizziness, syncope, headache, tremor, seizures, nausea, salivation, shortness of breath, or tachycardia.",
+  "References": "[1] Szymanski S, Lieberman JA, Picou D, Masiar S, Cooper T \"A case report of cimetidine-induced clozapine toxicity.\" J Clin Psychiatry 52 (1991): 21-2 | [2] \"Product Information. Clozaril (clozapine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

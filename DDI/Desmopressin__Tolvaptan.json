@@ -1,0 +1,12 @@
+{
+  "name": "Desmopressin<->Tolvaptan",
+  "Drug_A": "Desmopressin",
+  "Drug_B": "Tolvaptan",
+  "Level": "Moderate",
+  "Interaction_ID": "104249",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Tolvaptan may antagonize the pharmacologic effects of desmopressin in the prevention or control of bleeding in patients with hemophilia or von Willebrand's disease. The mechanism is interference with vascular vasopressin V2-receptors that are involved in coagulation factor release from endothelial cells, such as von Willebrand factor.",
+  "Management": "Concomitant use of tolvaptan with a V2-receptor agonist such as desmopressin is not recommended.",
+  "References": "[1] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. DDAVP (desmopressin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [7] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

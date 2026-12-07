@@ -1,0 +1,12 @@
+{
+  "name": "Dexlansoprazole<->Acalabrutinib",
+  "Drug_A": "Dexlansoprazole",
+  "Drug_B": "Acalabrutinib",
+  "Level": "Major",
+  "Interaction_ID": "2792",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors may significantly decrease the oral bioavailability of acalabrutinib and reduce its concentrations in plasma. The solubility of acalabrutinib is pH-dependent and decreases with increasing pH.",
+  "Management": "Concomitant use of acalabrutinib with proton pump inhibitors should generally be avoided. If acid suppression therapy is required, antacids and H2-receptor antagonists should be considered, with dosing separated by a couple hours from acalabrutinib dosing.",
+  "References": "[1] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

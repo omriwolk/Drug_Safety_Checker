@@ -1,0 +1,12 @@
+{
+  "name": "Fluphenazine<->Magnesium carbonate",
+  "Drug_A": "Fluphenazine",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "183583",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with aluminum- or magnesium-containing antacids may decrease the serum concentrations of orally administered phenothiazines. The proposed mechanism is antacid adsorption resulting in reduced phenothiazine bioavailability.",
+  "Management": "-",
+  "References": "[1] Fann WE \"Interactions of psychotropic drugs in the elderly.\" Postgrad Med 53 (1973): 182-6 | [2] Romankiewicz JA \"Effects of antacids on gastrointestinal absorption of drugs.\" Prim Care 3 (1976): 537-50 | [3] Covington TR, Lawson LC, Young LL, eds. \"Handbook of Nonprescription Drugs. 10th ed.\" Washington, DC: American Pharmaceutical Association (1993): | [4] Forrest FM, Forrest IS, Serra MT \"Modification of chlorpromazine metabolism by some other drugs frequently administered to psychiatric patients.\" Biol Psychiatry 2 (1970): 53-8 | [5] Fann WE, Davis JM, Janowsky DS, Sekerke HJ, Schmidt DM \"Chlorpromazine: effects of antacids on its gastrointestinal absorption.\" J Clin Pharmacol 13 (1973): 388-90"
+}

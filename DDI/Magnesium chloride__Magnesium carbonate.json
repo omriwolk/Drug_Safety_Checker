@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium chloride<->Magnesium carbonate",
+  "Drug_A": "Magnesium chloride",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "134633",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of magnesium salts with other magnesium-containing preparations such as antacids or laxatives may increase the risk of magnesium toxicity, particularly in the presence of renal insufficiency. Magnesium toxicity may result in respiratory depression, neuromuscular depression, and heart block.",
+  "Management": "Clinical and laboratory monitoring for signs of hypermagnesemia and magnesium toxicity is advisable, especially in high-risk patients (e.g., elderly or renally impaired patients).",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

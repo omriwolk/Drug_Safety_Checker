@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Ethanol",
+  "Drug_A": "Primidone",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "12756",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concurrent acute use of barbiturates and ethanol may result in additive CNS effects, including impaired coordination, sedation, and death. Tolerance of these agents may occur with chronic use. The mechanism is related to inhibition of microsomal enzymes acutely and induction of hepatic microsomal enzymes chronically.",
+  "Management": "The combination of ethanol and barbiturates should be avoided.",
+  "References": "[1] Gupta RC, Kofoed J \"Toxological statistics for barbiturates, other sedatives, and tranquilizers in Ontario: a 10-year survey.\" Can Med Assoc J 94 (1966): 863-5 | [2] Saario I, Linnoila M \"Effect of subacute treatment with hypnotics, alone or in combination with alcohol, on psychomotor skills related to driving.\" Acta Pharmacol Toxicol (Copenh) 38 (1976): 382-92 | [3] Misra PS, Lefevre A, Ishii H, Rubin E, Lieber CS \"Increase of ethanol, meprobamate and pentobarbital metabolism after chronic ethanol administration in man and in rats.\" Am J Med 51 (1971): 346-51 | [4] Stead AH, Moffat AC \"Quantification of the interaction between barbiturates and alcohol and interpretation of fatal blood concentrations.\" Hum Toxicol 2 (1983): 5-14 | [5] Seixas FA \"Drug/alcohol interactions: avert potential dangers.\" Geriatrics 34 (1979): 89-102"
+}

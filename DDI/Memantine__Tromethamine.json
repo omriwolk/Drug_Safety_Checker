@@ -1,0 +1,12 @@
+{
+  "name": "Memantine<->Tromethamine",
+  "Drug_A": "Memantine",
+  "Drug_B": "Tromethamine",
+  "Level": "Minor",
+  "Interaction_ID": "102231",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "The concomitant administration of memantine and drugs that alkalinize the urine may decrease the clearance of memantine, resulting in accumulation of memantine and possible increased adverse effects. Memantine clearance decreased by 80% at a urinary pH of 8. The clinical significance is unknown; however, the manufacturer recommends caution.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Namenda (memantine).\" Forest Pharmaceuticals, St. Louis, MO."
+}

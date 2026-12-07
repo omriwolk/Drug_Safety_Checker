@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Salbutamol",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Salbutamol",
+  "Level": "Moderate",
+  "Interaction_ID": "12080",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with albuterol decreases digoxin's serum concentration. The mechanism of action may involve an albuterol-induced increased distribution of digoxin to skeletal muscle.",
+  "Management": "Caution is advised if albuterol is used concomitantly with digoxin. Monitoring of serum digoxin and potassium concentrations may be required. Clinical monitoring for digoxin toxicity and/or hypokalemia, particularly in patients at risk of hypokalemia should also be considered. Dosage adjustments for either medication may also be required whenever digoxin and albuterol are used concurrently. Patients should be advised to seek immediate medical attention if they experience signs of arrhythmias, such as sudden dizziness, lightheadedness, fainting, shortness of breath, or irregular heartbeats.",
+  "References": "[1] \"Product Information. Proventil (albuterol).\" Schering Laboratories, Kenilworth, NJ. | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] \"Product Information. Ventolin (albuterol).\" Glaxo Wellcome, Research Triangle Park, NC. | [4] Edner M, Jogestrand T \"Oral salbutamol decreases serum digoxin concentration.\" Eur J Clin Pharmacol 38 (1990): 195-7 | [5] Edner M, Jogestrand T, Dahlqvist R \"Effect of salbutamol on digoxin pharmacokinetics.\" Eur J Clin Pharmacol 42 (1992): 197-201 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Xopenex (levalbuterol).\" Sepracor, Marlborough, MA. | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [10] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

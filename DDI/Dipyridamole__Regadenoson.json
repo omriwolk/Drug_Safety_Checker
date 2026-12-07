@@ -1,0 +1,12 @@
+{
+  "name": "Dipyridamole<->Regadenoson",
+  "Drug_A": "Dipyridamole",
+  "Drug_B": "Regadenoson",
+  "Level": "Moderate",
+  "Interaction_ID": "33995",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "INTERVAL: Dipyridamole may potentiate the vasodilating effect of regadenoson. Both agents are adenosine receptor agonists, thus a pharmacodynamic interaction may occur during concomitant use. Additive effects are theoretically possible, including hypotension, bradycardia, heart block, arrhythmia, and other cardiovascular effects.",
+  "Management": "If possible, dipyridamole should be withheld for at least two days prior to administration of regadenoson for myocardial perfusion imaging.",
+  "References": "[1] \"Product Information. Lexiscan (regadenoson).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [3] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6 | [5] \"Product Information. Lexiscan (regadenoson).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

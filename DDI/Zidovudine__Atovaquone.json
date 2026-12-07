@@ -1,0 +1,12 @@
+{
+  "name": "Zidovudine<->Atovaquone",
+  "Drug_A": "Zidovudine",
+  "Drug_B": "Atovaquone",
+  "Level": "Minor",
+  "Interaction_ID": "219",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with atovaquone has been shown to increase the plasma concentrations of zidovudine. The mechanism appears to be inhibition of zidovudine glucuronidation by atovaquone. Additionally, the formation of the zidovudine glucuronide metabolite was reduced in the presence of atovaquone. These changes are unlikely to be of clinical significance, although the magnitude of interaction may be increased with atovaquone suspension due to its greater bioavailability over the tablets.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] Taburet AM, Singlas E \"Drug interactions with antiviral drugs.\" Clin Pharmacokinet 30 (1996): 385-401 | [3] Lee BL, Tauber MG, Sadler B, Goldstein D, Chambers HF \"Atovaquone inhibits the glucuronidation and increases the plasma concentrations of zidovudine.\" Clin Pharmacol Ther 59 (1996): 14-21 | [4] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC. | [7] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [8] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [9] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [10] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60"
+}

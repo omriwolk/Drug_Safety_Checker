@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Lurbinectedin",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Lurbinectedin",
+  "Level": "Major",
+  "Interaction_ID": "123311",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a strong or moderate CYP450 3A4 inducer is predicted to decrease lurbinectedin systemic exposure, which may reduce its efficacy.",
+  "Management": "Concomitant use of lurbinectedin and strong or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX. | [3] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

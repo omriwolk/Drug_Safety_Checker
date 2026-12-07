@@ -1,0 +1,12 @@
+{
+  "name": "Sibutramine<->Levonordefrin",
+  "Drug_A": "Sibutramine",
+  "Drug_B": "Levonordefrin",
+  "Level": "Moderate",
+  "Interaction_ID": "296283",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive or synergistic effects on blood pressure and heart rate may occur when sibutramine is combined with sympathomimetic agents such as nasal decongestants, adrenergic bronchodilators, ophthalmic vasoconstrictors, and systemic vasopressors.",
+  "Management": "Caution is advised if sibutramine is coadministered with other drugs that can increase blood pressure and/or heart rate. Blood pressure and pulse should be measured prior to initiating therapy with sibutramine and monitored at regular intervals thereafter. Dose reduction or discontinuation of sibutramine should be considered in patients who experience a sustained increase in blood pressure or pulse rate.",
+  "References": "[1] \"Product Information. Meridia (sibutramine).\" Knoll Pharmaceutical Company (2001):"
+}

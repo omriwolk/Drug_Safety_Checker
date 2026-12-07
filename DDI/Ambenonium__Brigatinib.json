@@ -1,0 +1,12 @@
+{
+  "name": "Ambenonium<->Brigatinib",
+  "Drug_A": "Ambenonium",
+  "Drug_B": "Brigatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "47974",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of brigatinib with other agents that can also slow the heart rate may potentiate the risk of severe bradycardia.",
+  "Management": "Caution is advised if brigatinib is used concomitantly with beta-blockers, calcium channel blockers, digitalis, or other drugs that can slow the heart rate or atrioventricular conduction such as alectinib, atazanavir, fingolimod, flecainide, ivabradine, lacosamide, lithium, mefloquine, moricizine, propafenone, succinylcholine, thalidomide, H2-receptor antagonists, tricyclic antidepressants, and anticholinesterase or cholinergic agents. Heart rate and blood pressure should be monitored frequently, and patients should be advised to seek medical attention if they experience dizziness, lightheadedness, fainting, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

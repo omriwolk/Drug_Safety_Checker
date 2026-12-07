@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Valbenazine",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Valbenazine",
+  "Level": "Major",
+  "Interaction_ID": "27862",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of valbenazine with strong CYP450 3A4 inducers may decrease the plasma concentrations and therapeutic effects of valbenazine and its active metabolite, which are substrates of the isoenzyme. The proposed mechanism is induction of CYP450 3A4-mediated metabolism of valbenazine.",
+  "Management": "The use of valbenazine with strong CYP450 3A4 inducers should generally be avoided. If concomitant use is required, caution and close clinical and laboratory monitoring are recommended. Dosage adjustments may be required whenever a strong CYP450 3A4 inducer is added to or withdrawn from therapy. Alternative treatment may be considered if an interaction is suspected.",
+  "References": "[1] \"Product Information. Ingrezza (valbenazine).\" Neurocrine Biosciences, Inc., San Diego, CA. | [2] \"Product Information. Ingrezza (valbenazine).\" Neurocrine Biosciences, Inc., San Diego, CA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

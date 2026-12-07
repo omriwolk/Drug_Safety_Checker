@@ -1,0 +1,12 @@
+{
+  "name": "Clotrimazole<->Alfuzosin",
+  "Drug_A": "Clotrimazole",
+  "Drug_B": "Alfuzosin",
+  "Level": "Moderate",
+  "Interaction_ID": "16141",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of alfuzosin, which is primarily metabolized by the isoenzyme. Hypotension, syncope, QT prolongation, and priapism may occur.",
+  "Management": "Caution is advised if alfuzosin is prescribed in combination with moderate CYP450 3A4 inhibitors. Pharmacologic response to alfuzosin should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the alfuzosin dosage adjusted as necessary. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their physician if they experience dizziness, lightheadedness, orthostasis, syncope, or tachycardia. Taking alfuzosin at bedtime may minimize the occurrence of orthostatic effects. Patients should also avoid driving or operating hazardous machinery until they know how the medication affects them.",
+  "References": "[1] \"Product Information. Uroxatral (alfuzosin).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Uroxatral (alfuzosin).\" sanofi-aventis , Bridgewater, NJ."
+}

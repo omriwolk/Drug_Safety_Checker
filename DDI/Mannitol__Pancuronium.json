@@ -1,0 +1,12 @@
+{
+  "name": "Mannitol<->Pancuronium",
+  "Drug_A": "Mannitol",
+  "Drug_B": "Pancuronium",
+  "Level": "Moderate",
+  "Interaction_ID": "134691",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Diuretics may induce hypokalemia and prolong the neuromuscular blocking effects of nondepolarizing muscle relaxants.",
+  "Management": "Close monitoring for prolonged neuromuscular blockade, potassium replacement when indicated, and neuromuscular blocker dose adjustment is recommended.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] \"Product Information. HydroDIURIL (hydrochlorothiazide).\" Merck & Co, Inc, West Point, PA. | [3] Miller RD, Roderick LL \"Diuretic-induced hypokalemia, pancuronium neuromuscular blockade and its antagonism by neostigmine.\" Br J Anaesth 50 (1978): 541-4 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

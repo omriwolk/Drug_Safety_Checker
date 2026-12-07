@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Istradefylline",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Istradefylline",
+  "Level": "Major",
+  "Interaction_ID": "301219",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of istradefylline, which is primarily metabolized by CYP450 3A4 and 1A1.",
+  "Management": "The use of istradefylline in combination with potent CYP450 3A4 inducers is not recommended. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible.",
+  "References": "[1] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc (2019):"
+}

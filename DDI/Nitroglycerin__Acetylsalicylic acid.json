@@ -1,0 +1,12 @@
+{
+  "name": "Nitroglycerin<->Acetylsalicylic acid",
+  "Drug_A": "Nitroglycerin",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Minor",
+  "Interaction_ID": "33957",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Aspirin may enhance the antihypertensive effect of nitroglycerin. The mechanism is unknown but may be mediated though the prostaglandin system. Management consists of monitoring blood pressure during coadministration.",
+  "Management": "-",
+  "References": "[1] Weber S, Rey E, Pipeau C, et al \"Influence of aspirin on the hemodynamic effects of sublingual nitroglycerin.\" J Cardiovasc Pharmacol 5 (1983): 874-7 | [2] Rey E, El-Assaf HD, Richard MO, Weber S, Bourdon A, Picard G, Olive G \"Pharmacological interaction between nitroglycerin and aspirin after acute and chronic aspirin treatment of healthy subjects.\" Eur J Clin Pharmacol 25 (1983): 779-82 | [3] Karlberg KE, Ahlner J, Henriksson P, Torfgard K, Sylven C \"Effects of nitroglycerin on platelet aggregation beyond the effects of actylsalicylic acid in healthy subjects.\" Am J Cardiol 71 (1993): 361-4 | [4] Morcillio E, Reid PR, Dubin N, Ghodgaonkar R, Pitt B \"Myocardial prostaglandin E release by nitroglycerin and modification by indomethacin.\" Am J Cardiol 45 (1980): 53-7 | [5] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [6] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [7] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6"
+}

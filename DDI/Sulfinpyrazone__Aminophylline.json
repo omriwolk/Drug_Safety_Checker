@@ -1,0 +1,12 @@
+{
+  "name": "Sulfinpyrazone<->Aminophylline",
+  "Drug_A": "Sulfinpyrazone",
+  "Drug_B": "Aminophylline",
+  "Level": "Minor",
+  "Interaction_ID": "189004",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "In one study, concomitant administration of sulfinpyrazone resulted in a 22% increase in total theophylline clearance. Changes noted in the elimination of theophylline included an increase in metabolism and a decrease in renal excretion. The clinical significance of this interaction is unknown. If sulfinpyrazone and theophylline are given together, clinical monitoring of patient response and serum theophylline levels is recommended. Patients should be advised to report worsening of their respiratory symptoms to their physician.",
+  "Management": "-",
+  "References": "[1] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Birkett DJ, Miners JO, Attwood J \"Evidence for a dual action of sulphinpyrazone on drug metabolism in man: theophylline-sulphinpyrazone interactions.\" Br J Clin Pharmacol 15 (1983): 567-9"
+}

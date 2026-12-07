@@ -1,0 +1,12 @@
+{
+  "name": "Flurbiprofen (ophthalmic)<->Dexamethasone (ophthalmic)",
+  "Drug_A": "Flurbiprofen (ophthalmic)",
+  "Drug_B": "Dexamethasone (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "84605",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of ophthalmic nonsteroidal anti-inflammatory drugs (NSAIDs) and ophthalmic steroids may increase the potential for healing problems, as both can slow or delay healing.",
+  "Management": "The use of ophthalmic NSAIDs in combination with ophthalmic corticosteroids should be avoided unless benefits outweigh the potential risks.",
+  "References": "[1] \"Product Information. Xibrom (bromfenac ophthalmic).\" ISTA Pharmaceuticals, Irvine, CA. | [2] \"Product Information. Acular (ketorolac).\" Allergan Inc, Irvine, CA. | [3] \"Product Information. Nevanac (nepafenac ophthalmic).\" Alcon Laboratories Inc, Fort Worth, TX."
+}

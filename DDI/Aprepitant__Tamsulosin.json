@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Tamsulosin",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Tamsulosin",
+  "Level": "Moderate",
+  "Interaction_ID": "29663",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or 2D6 may increase the plasma concentrations of tamsulosin, which is primarily metabolized in the liver by these isoenzymes.",
+  "Management": "Caution is advised if tamsulosin is used concomitantly with moderate CYP450 3A4 inhibitors (e.g., amiodarone, aprepitant, diltiazem, dronedarone, erythromycin, fluconazole, fluvoxamine, fusidic acid, imatinib, isavuconazonium, verapamil) and/or moderate to potent CYP450 2D6 inhibitors (e.g., abiraterone, bupropion, celecoxib, cinacalcet, darifenacin, dronedarone, duloxetine, fluoxetine, lorcaserin, paroxetine, propafenone, quinidine, ranolazine, rolapitant, terbinafine), particularly at a dosage higher than 0.4 mg/day. The potential for increased risk of adverse effects such as postural hypotension, syncope, and priapism should be considered.",
+  "References": "[1] Kamimura H, Oishi S, Matsushima H, et al. \"Identification of cytochrome P450 isozymes involved in metabolism of the alpha1-adrenoceptor blocker tamsulosin in human liver microsomes.\" Xenobiotica 28 (1998): 909-22 | [2] Franco-Salinas G, de la Rosette JJ, Michel MC \"Pharmacokinetics and pharmacodynamics of tamsulosin in its modified-release and oral controlled absorption system formulations.\" Clin Pharmacokinet 49 (2010): 177-88 | [3] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

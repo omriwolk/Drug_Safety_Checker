@@ -1,0 +1,12 @@
+{
+  "name": "Botulinum Toxin Type B<->Acrivastine",
+  "Drug_A": "Botulinum Toxin Type B",
+  "Drug_B": "Acrivastine",
+  "Level": "Moderate",
+  "Interaction_ID": "287168",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of anticholinergic drugs after administration of botulinum toxin may potentiate systemic anticholinergic effects such as dry mouth, blurred vision, and urinary disorders. Botulinum toxin inhibits the release of acetylcholine from peripheral cholinergic nerve endings, thus additive or synergistic anticholinergic effects may occur when these agents are used together.",
+  "Management": "Patients should be advised that systemic anticholinergic side effects such as dry mouth, blurred vision, and urinary disorders may increase if agents with anticholinergic properties (e.g., sedating antihistamines; antispasmodics; neuroleptics; phenothiazines; skeletal muscle relaxants; tricyclic antidepressants; disopyramide) are used after administration of botulinum toxin.",
+  "References": "[1] \"Product Information. Myobloc (rimabotulinumtoxinB).\" Elan Pharmaceuticals | [2] \"Product Information. Dysport (abobotulinumtoxinA).\" Tercica Inc | [3] \"Product Information. Botox (onabotulinumtoxinA).\" Allergan Inc | [4] \"Product Information. Xeomin (incobotulinumtoxinA).\" Merz Pharmaceuticals (2022): | [5] \"Product Information. Jeuveau (prabotulinumtoxinA).\" Evolus, Inc. (2022): | [6] \"Product Information. Daxxify (daxibotulinumtoxinA).\" Revance Therapeutics, Inc. (2022):"
+}

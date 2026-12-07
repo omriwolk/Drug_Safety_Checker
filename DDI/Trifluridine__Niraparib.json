@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Niraparib",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "301527",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other myelosuppressive agents may potentiate and prolong the bone marrow toxicity associated with niraparib.",
+  "Management": "Caution is advised if niraparib is prescribed with other myelosuppressive agents. Complete blood counts should be performed weekly for the first month, monthly for the next 11 months, and periodically thereafter. Do not start niraparib until patients have recovered from hematological toxicity caused by previous chemotherapy (Grade 1 or less). If hematological toxicities have not resolved within 4 weeks after interruption, discontinue niraparib and refer the patient to a hematologist for further investigations, including bone marrow analysis and blood sample for cytogenetics. If MDS/AML is confirmed, discontinue niraparib. Patients should be advised to contact their physician if they experience weakness, fatigue, fever, weight loss, infections, shortness of breath, unusual bleeding or bruising, or blood in urine or stool.",
+  "References": "[1] \"Product Information. Zejula (niraparib).\" Tesaro Inc. (2017):"
+}

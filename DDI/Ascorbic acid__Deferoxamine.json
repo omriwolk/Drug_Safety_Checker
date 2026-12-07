@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Deferoxamine",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Deferoxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "32586",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Although ascorbic acid is commonly given during deferoxamine treatment, cardiac disorders (left ventricular dysfunction) and cataracts have been reported with high doses (more than 200 mg/day) or long-term use. Higher doses of vitamin C do not provide any additional benefit.",
+  "Management": "Ascorbic acid should not be initiated until after the first month of treatment with deferoxamine. Doses should be given on the same days that deferoxamine is administered. Doses should not exceed 200 mg per day (in divided doses) for adults, 50 mg per day for children younger than 10 years, and 100 mg per day for children over 10 years. Cardiac function should be monitored during concomitant use.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Multum Information Services, Inc. Expert Review Panel\""
+}

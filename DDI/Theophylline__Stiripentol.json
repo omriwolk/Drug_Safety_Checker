@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Stiripentol",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Stiripentol",
+  "Level": "Moderate",
+  "Interaction_ID": "97601",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of stiripentol may increase plasma concentrations and toxic effects of theophylline and caffeine. The mechanism is inhibition of CYP450 1A2 metabolism by stiripentol.",
+  "Management": "The manufacturer recommends that concomitant use should be avoided.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR."
+}

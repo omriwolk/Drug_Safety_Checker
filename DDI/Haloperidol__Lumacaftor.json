@@ -1,0 +1,12 @@
+{
+  "name": "Haloperidol<->Lumacaftor",
+  "Drug_A": "Haloperidol",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301200",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin and other strong CYP450 3A4 inducers may significantly decrease serum concentrations of haloperidol. The mechanism may be related to induction of the CYP450 3A4 metabolism of haloperidol.",
+  "Management": "Close observation for reduced clinical effects is recommended if these drugs must be used together. It may be necessary to adjust haloperidol dosage and/or dosage interval whenever a strong CYP450 3A4 inducer is added to or discontinued from therapy.",
+  "References": "[1] Takeda M, Nishinuma K, Yamashita S, et al. \"Serum haloperidol levels of schizophrenics receiving treatment for tuberculosis.\" Clin Neuropharmacol 9 (1986): 386-97 | [2] Borcherding SM, Baciewicz AM, Self TH \"Update on rifampin drug interactions.\" Arch Intern Med 152 (1992): 711-6 | [3] \"Product Information. Haldol (haloperidol).\" McNeil Pharmaceutical (2002): | [4] \"Product Information. Rifadin (rifampin).\" Hoechst Marion Roussel (2001): | [5] \"Product Information. Lysodren (mitotane).\" Bristol-Myers Squibb (2001): | [6] Kim YH, Cha IJ, Shim JC, Shin JG, Yoon YR, Kim YK, Kim JI, Park GH, Jang IJ, Woo JI, Shin SG \"Effect of rifampin on the plasma concentration and the clinical effect of haloperidol concomitantly administered to schizophrenic patients.\" J Clin Psychopharmacol 16 (1996): 247-52 | [7] Strayhorn VA, Baciewicz AM, Self TH \"Update on rifampin drug interactions, III.\" Arch Intern Med 157 (1997): 2453-8 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [10] Agencia Espa帽ola de Medicamentos y Productos Sanitarios Healthcare \"Centro de informaci贸n online de medicamentos de la AEMPS - CIMA. https://cima.aemps.es/cima/publico/home.html\" (2008): | [11] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals (2015): | [12] Cerner Multum, Inc \"ANVISA Bul谩rio Eletr么nico.\" O 0 (2015): | [13] Hesslinger B, Normann C, Langosch J, Klose P, Berger M, Walden J \"Effects of carbamazepine and valproate on haloperidol plasma levels and on psychopathologic outcome in schizophrenic patients.\" J Clin Psychopharmacol 19 (1999): 310-5"
+}

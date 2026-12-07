@@ -1,0 +1,12 @@
+{
+  "name": "Ethinylestradiol<->Saw palmetto",
+  "Drug_A": "Ethinylestradiol",
+  "Drug_B": "Saw palmetto",
+  "Level": "Minor",
+  "Interaction_ID": "10971",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Theoretically, coadministration with saw palmetto may interfere with the pharmacologic effects of estrogen-containing drugs including oral contraceptives. Saw palmetto has been observed in one study to possess antiestrogenic effects.",
+  "Management": "-",
+  "References": "[1] Miller LG \"Herbal medicinals: selected clinical considerations focusing on known or potential drug-herb interactions.\" Arch Intern Med 158 (1998): 2200-11 | [2] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [3] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

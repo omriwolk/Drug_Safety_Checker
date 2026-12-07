@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Ferrous gluconate",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Ferrous gluconate",
+  "Level": "Moderate",
+  "Interaction_ID": "44734",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The bioavailability of oral tetracyclines and iron salts may be significantly decreased during concurrent administration. Therapeutic failure may result. The proposed mechanism is chelation of tetracyclines by the iron cation, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Coadministration of a tetracycline with any iron-containing product should be avoided if possible. Otherwise, patients should be advised to stagger the times of administration by at least three to four hours, although separating the doses may not prevent the interaction with doxycycline.",
+  "References": "[1] Gothoni G, Neuvonen PJ, Mattila M, Hackman R \"Iron-tetracycline interaction: effect of time interval between the drugs.\" Acta Med Scand 191 (1972): 409-11 | [2] Campbell NR, Hasinoff BB \"Iron supplements: a common cause of drug interactions.\" Br J Clin Pharmacol 31 (1991): 251-5 | [3] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [4] Neuvonen PJ \"Interactions with the absorption of tetracyclines.\" Drugs 11 (1976): 45-54 | [5] Venho VM, Salonen RO, Mattila MJ \"Modification of the pharmacokinetics of doxycycline in man by ferrous sulphate or charcoal.\" Eur J Clin Pharmacol 14 (1978): 277-80 | [6] Neuvonen PJ, Gothoni G, Hackman R, Bjorksten K \"Interference of iron with the absorption of tetracyclines in man.\" Br Med J 4 (1970): 532-4 | [7] \"Product Information. Minocin (minocycline).\" Lederle Laboratories, Wayne, NJ. | [8] Greenberger NJ \"Absorption of tetracyclines: interference by iron.\" Ann Intern Med 74 (1971): 792-3 | [9] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [10] Neuvonen PJ, Penttila O \"Effect of oral ferrous sulphate on the half-life of doxycycline in man.\" Eur J Clin Pharmacol 7 (1974): 361-3 | [11] Bateman FJ \"Effects of tetracyclines.\" Br Med J 4 (1970): 802 | [12] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [13] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [14] \"Product Information. Feosol Tablets (ferrous sulfate).\" SmithKline Beecham, Philadelphia, PA."
+}

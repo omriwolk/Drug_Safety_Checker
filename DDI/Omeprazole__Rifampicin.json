@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Rifampicin",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "34189",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 2C19 and/or 3A4 may significantly decrease the plasma concentrations of omeprazole, which is primarily metabolized by these isoenzymes.",
+  "Management": "The concomitant use of omeprazole or esomeprazole with St. John's wort or rifampin should generally be avoided.",
+  "References": "[1] \"Product Information. Prilosec (omeprazole).\" Merck & Co, Inc, West Point, PA. | [2] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

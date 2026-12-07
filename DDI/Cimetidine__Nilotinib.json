@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Nilotinib",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Nilotinib",
+  "Level": "Moderate",
+  "Interaction_ID": "65686",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration of H2 antagonists may significantly decrease the oral bioavailability of nilotinib. The mechanism is decreased solubility of nilotinib due to increased gastric pH. Nilotinib's solubility is pH dependent and it is insoluble at a pH of 4.5 or higher.",
+  "Management": "During concomitant use, it is recommended to administer the H2 antagonist 10 hours before and 2 hours after the dose of nilotinib.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

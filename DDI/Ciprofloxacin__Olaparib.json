@@ -1,0 +1,12 @@
+{
+  "name": "Ciprofloxacin<->Olaparib",
+  "Drug_A": "Ciprofloxacin",
+  "Drug_B": "Olaparib",
+  "Level": "Major",
+  "Interaction_ID": "66200",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of olaparib, which is primarily metabolized by the isoenzyme. Increased exposure to olaparib may increase the risk of adverse effects such as hematologic toxicity, nausea, vomiting, diarrhea, anorexia, dyspepsia, and abdominal pain or discomfort.",
+  "Management": "Concomitant use of olaparib with moderate CYP450 3A4 inhibitors should be avoided whenever possible. If coadministration is required, dose reductions are recommended as follows: the olaparib tablet dosage should be reduced to 150 mg twice a day; the olaparib capsule dosage should be reduced to 200 mg twice a day. Specific dose recommendations for each formulation should be followed as the tablet and capsule formulations are not interchangeable due to differences in bioavailability. Once the CYP450 3A4 inhibitor has been discontinued for 3 to 5 elimination half-lives, the usual olaparib dose should be resumed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Secobarbital<->Sonidegib",
+  "Drug_A": "Secobarbital",
+  "Drug_B": "Sonidegib",
+  "Level": "Moderate",
+  "Interaction_ID": "164762",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of sonidegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of sonidegib should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

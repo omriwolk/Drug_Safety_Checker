@@ -1,0 +1,12 @@
+{
+  "name": "Cocaine (nasal)<->Posaconazole",
+  "Drug_A": "Cocaine (nasal)",
+  "Drug_B": "Posaconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "104536",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with posaconazole may significantly increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by posaconazole.",
+  "Management": "Caution is advised if posaconazole must be used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever posaconazole is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Sonata (zaleplon)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Sansone-Parsons A, Krishna G, Calzetta A, et al. \"Effect of a nutritional supplement on posaconazole pharmacokinetics following oral administration to healthy volunteers.\" Antimicrob Agents Chemother 50 (2006): 1881-3 | [4] Walravens J, Brouwers J, Spriet I, Tack J, Annaert P, Augustijns P \"Effect of pH and Comedication on Gastrointestinal Absorption of Posaconazole: Monitoring of Intraluminal and Plasma Drug Concentrations.\" Clin Pharmacokinet 50 (2011): 725-34 | [5] \"Product Information. Noxafil (posaconazole).\" Schering-Plough Corporation, Kenilworth, NJ. | [6] Krishna G, Moton A, Ma L, Malavade D, Medlock M, McLeod J \"Effect of gastric pH, dosing regimen and prandial state, food and meal timing relative to dose, and gastro-intestinal motility on absorption and pharmacokinetics of the antifungal posaconazole.\" 18th European Congress of Clinical Microbiology and Infectious Diseases April (2008): 20"
+}

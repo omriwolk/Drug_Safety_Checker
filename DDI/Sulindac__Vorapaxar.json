@@ -1,0 +1,12 @@
+{
+  "name": "Sulindac<->Vorapaxar",
+  "Drug_A": "Sulindac",
+  "Drug_B": "Vorapaxar",
+  "Level": "Major",
+  "Interaction_ID": "167804",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of vorapaxar with other agents that affect hemostasis such as anticoagulants, platelet inhibitors, thrombin inhibitors, thrombolytic agents, dextran, nonsteroidal anti-inflammatory agents (chronic), or agents that commonly cause thrombocytopenia may increase the risk of bleeding.",
+  "Management": "Caution is advised if vorapaxar is used in combination with other drugs that affect hemostasis. Close clinical and laboratory observation for hemorrhagic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their doctor, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] \"Product Information. Zontivity (vorapaxar).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

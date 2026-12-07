@@ -1,0 +1,12 @@
+{
+  "name": "Procyclidine<->Nabilone",
+  "Drug_A": "Procyclidine",
+  "Drug_B": "Nabilone",
+  "Level": "Moderate",
+  "Interaction_ID": "125274",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Central anticholinergic agents may have additive central nervous system (CNS) effects with cannabinoids, barbiturates, opiates, and alcohol. These agents individually can cause cognitive and psychomotor impairment, drowsiness, and dizziness, thus concomitant use may result in more potent effects. In addition, the potential for abuse may be increased when central anticholinergic agents are combined with these drugs.",
+  "Management": "Patients taking central anticholinergic agents in combination with other CNS depressants should be monitored for potentially excessive or prolonged CNS depression, especially if they are elderly or debilitated. Ambulatory patients should be made aware of the possibility of additive CNS effects (e.g., drowsiness, dizziness, lightheadedness, confusion) and counseled to avoid activities requiring mental alertness.",
+  "References": "[1] \"Product Information. Artane (trihexyphenidyl).\" Lederle Laboratories, Wayne, NJ."
+}

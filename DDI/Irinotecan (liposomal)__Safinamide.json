@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan (liposomal)<->Safinamide",
+  "Drug_A": "Irinotecan (liposomal)",
+  "Drug_B": "Safinamide",
+  "Level": "Moderate",
+  "Interaction_ID": "163845",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with safinamide may increase the plasma concentrations of drugs that are substrates of the breast cancer resistance protein (BCRP) transporter. The proposed mechanism is decreased clearance due to intestinal BCRP-inhibition by safinamide.",
+  "Management": "Caution is advised when safinamide is prescribed with drugs that are BCRP substrates, particularly those with a narrow therapeutic range such as methotrexate, topotecan, and irinotecan. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever safinamide is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Xadago (safinamide).\" US WorldMeds LLC, Louisville , KY. | [2] \"Product Information. Xadago (safinamide).\" US WorldMeds LLC, Louisville , KY."
+}

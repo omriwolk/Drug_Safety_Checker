@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Lumacaftor",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301136",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Based on in vitro data demonstrating both inhibition and induction of P-glycoprotein (P-gp) efflux transporter, lumacaftor has the potential to alter the serum concentrations of digoxin, a sensitive P-gp substrate. Additionally, a clinical study with ivacaftor monotherapy showed that ivacaftor is a weak inhibitor of P-gp.",
+  "Management": "Caution is advised when digoxin is used with lumacaftor/ivacaftor. Serum digoxin levels and pharmacologic effects should be closely monitored and the dosage adjusted accordingly, particularly following initiation or discontinuation of lumacaftor/ivacaftor. Patients should be advised to notify their physician if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeats.",
+  "References": "[1] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals (2015):"
+}

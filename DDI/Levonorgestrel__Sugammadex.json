@@ -1,0 +1,12 @@
+{
+  "name": "Levonorgestrel<->Sugammadex",
+  "Drug_A": "Levonorgestrel",
+  "Drug_B": "Sugammadex",
+  "Level": "Major",
+  "Interaction_ID": "10988",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "RECOMMENDED: Sugammadex may decrease the free plasma concentrations and therapeutic efficacy of hormonal contraceptives.",
+  "Management": "Female patients of reproductive potential receiving hormonal contraceptives (whether oral or non-oral) should use an additional, nonhormonal contraceptive method or backup method of contraception (e.g., condoms and spermicides) for 7 days after sugammadex administration.",
+  "References": "[1] \"Product Information. Bridion (sugammadex).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [4] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

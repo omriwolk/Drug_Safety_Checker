@@ -1,0 +1,12 @@
+{
+  "name": "Balsalazide<->Moxetumomab Pasudotox",
+  "Drug_A": "Balsalazide",
+  "Drug_B": "Moxetumomab Pasudotox",
+  "Level": "Moderate",
+  "Interaction_ID": "256277",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of 5-aminosalicylate with other nephrotoxic agents may increase the risk and severity of renal impairment due to additive effects on the kidney.",
+  "Management": "Caution is advised when 5-aminosalicylate preparations are prescribed to patients who have recently received or are receiving treatment with other potentially nephrotoxic agents (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; foscarnet; cisplatin; deferasirox; gallium nitrate; lithium; certain immunosuppressants; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents). Renal function should be evaluated prior to and during 5-aminosalicylate therapy.",
+  "References": "[1] Novis BH, Korzets Z, Chen P, Bernheim J \"Nephrotic syndrome after treatment with 5-aminosalicylic acid.\" Br Med J (Clin Res Ed) 296 (1988): 1442 | [2] \"Product Information. Canasa (mesalamine).\" Axcan Pharma US Inc | [3] \"Product Information. Lialda (mesalamine).\" Shire US Inc (2022): | [4] Schreiber S. Hamling J, Zehnter E, et al. \"Renal tubular dysfunction in patients with inflammatory bowel disease treated with aminosalicylate.\" Gut 40 (1997): 761-6"
+}

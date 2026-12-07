@@ -1,0 +1,12 @@
+{
+  "name": "Valaciclovir<->Carboplatin",
+  "Drug_A": "Valaciclovir",
+  "Drug_B": "Carboplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "57639",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concurrent use of valaciclovir with other nephrotoxic drugs may increase the risk of renal toxicity. Patients who are elderly, debilitated, dehydrated, or who have preexisting renal dysfunction may have a higher risk of developing adverse reactions. Cases of acute renal failure have been reported.",
+  "Management": "Close clinical and laboratory monitoring of renal function and drug serum concentrations (if clinically appropriate) is recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Valtrex (valacyclovir).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

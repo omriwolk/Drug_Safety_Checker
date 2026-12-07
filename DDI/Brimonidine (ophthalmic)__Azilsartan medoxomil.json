@@ -1,0 +1,12 @@
+{
+  "name": "Brimonidine (ophthalmic)<->Azilsartan medoxomil",
+  "Drug_A": "Brimonidine (ophthalmic)",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "294132",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topically administered alpha-2 adrenergic receptor agonists such as apraclonidine and brimonidine are systemically absorbed, with the potential for producing rare but clinically significant systemic effects such as hypotension and bradycardia. The possibility for an additive or potentiating effect on blood pressure and heart rate should be considered when used with other medications that affect these parameters, such as ophthalmic and systemic beta blockers, vasodilators, cardiac glycosides, and antihypertensive agents.",
+  "Management": "Blood pressure and pulse rate should be monitored regularly when topical alpha-2 adrenergic receptor agonists are prescribed in combination with cardiovascular drugs. Patients should be advised to notify their physician if they experience slow pulse, irregular heartbeat, dizziness, lightheadedness, or syncope.",
+  "References": "[1] King MH, Richards DW \"Near syncope and chest tightness after administration of apraclonidine before argon laser iridotomy.\" Am J Ophthalmol 110 (1990): 308-9 | [2] \"Product Information. Iopidine (apraclonidine ophthalmic).\" Alcon Laboratories Inc | [3] Nordlund JR, Pasquale LR, Robin AL, Rudikoff MT, Ordman J, Chen KS, Walt J \"The cardiovascular, pulmonary, and ocular hypotensive effects of 0.2% brimonidine.\" Arch Ophthalmol 113 (1995): 77-83 | [4] \"Product Information. Alphagan (brimonidine ophthalmic).\" Allergan Inc (2001): | [5] Walters TR \"Development and use of brimonidine in treating acute and chronic elevations of intraocular pressure: a review of safety, efficacy, dose response, and dosing studies.\" Surv Ophthalmol 41 ( Suppl (1996): s19-26 | [6] Pekdemir M, Yanturali S, Karakus G \"More than just an ocular solution.\" Emerg Med J 22 (2005): 753-4 | [7] \"Product Information. Mirvaso (brimonidine topical).\" Galderma Laboratories Inc (2013):"
+}

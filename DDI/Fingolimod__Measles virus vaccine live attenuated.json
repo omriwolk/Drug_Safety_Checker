@@ -1,0 +1,12 @@
+{
+  "name": "Fingolimod<->Measles virus vaccine live attenuated",
+  "Drug_A": "Fingolimod",
+  "Drug_B": "Measles virus vaccine live attenuated",
+  "Level": "Major",
+  "Interaction_ID": "182471",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live, attenuated viral or bacterial vaccines during fingolimod therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence. Fingolimod causes reversible sequestration of lymphocytes in lymphoid tissues.",
+  "Management": "The use of live attenuated vaccines should be avoided during and for two months after treatment with fingolimod. In patients who have recently been vaccinated, fingolimod therapy should be postponed for one month to allow the full effect of vaccination to occur.",
+  "References": "[1] \"Product Information. Meruvax II (rubella virus vaccine, live).\" Merck & Co, Inc, West Point, PA. | [2] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18 | [4] Fauci AS, Braunwald E, Isselbacher KJ, Wilson JD, Martin JB, Kasper DL, Hauser SL, Longo DL, eds. \"Harrison's Principles of Internal Medicine. 14th ed.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [5] \"Product Information. Attenuvax (measles virus vaccine, live, attenuated).\" Merck & Co, Inc, West Point, PA."
+}

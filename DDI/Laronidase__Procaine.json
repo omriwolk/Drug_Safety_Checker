@@ -1,0 +1,12 @@
+{
+  "name": "Laronidase<->Procaine",
+  "Drug_A": "Laronidase",
+  "Drug_B": "Procaine",
+  "Level": "Minor",
+  "Interaction_ID": "99691",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "The concomitant administration of chloroquine or procaine may theoretically reduce the therapeutic efficacy of laronidase. These lysosomotropic amines may interfere with the intracellular uptake of laronidase by lysosomes. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\""
+}

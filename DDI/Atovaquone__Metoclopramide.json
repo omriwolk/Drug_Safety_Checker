@@ -1,0 +1,12 @@
+{
+  "name": "Atovaquone<->Metoclopramide",
+  "Drug_A": "Atovaquone",
+  "Drug_B": "Metoclopramide",
+  "Level": "Moderate",
+  "Interaction_ID": "35963",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant treatment with metoclopramide has been shown to reduce the bioavailability of atovaquone. The mechanism of interaction is unknown.",
+  "Management": "Patients on atovaquone requiring an antiemetic should only be prescribed metoclopramide if other antiemetics are unavailable. Clinical response to atovaquone and parasitemia should be closely monitored if metoclopramide is used.",
+  "References": "[1] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [7] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [8] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

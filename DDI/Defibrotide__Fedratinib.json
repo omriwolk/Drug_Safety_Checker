@@ -1,0 +1,12 @@
+{
+  "name": "Defibrotide<->Fedratinib",
+  "Drug_A": "Defibrotide",
+  "Drug_B": "Fedratinib",
+  "Level": "Major",
+  "Interaction_ID": "82008",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of defibrotide with antiplatelet agents or other agents that affect coagulation may increase the risk of bleeding. In vitro, defibrotide increased the activity of fibrinolytic enzymes. In a mouse model of thromboembolism, recombinant tissue plasminogen activator (t-PA) potentiated the antithrombotic effect of defibrotide when given intravenously.",
+  "Management": "Concomitant use of medications that interfere with platelet function or coagulation should be considered cautiously in patients treated with defibrotide. Close clinical and laboratory observation for bleeding complications is recommended during therapy. If bleeding develops, defibrotide should be discontinued and treatment/supportive care provided until the bleeding stops.",
+  "References": "[1] \"Product Information. Defitelio (defibrotide).\" Jazz Pharmaceuticals, Palo Alto, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

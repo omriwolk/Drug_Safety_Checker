@@ -1,0 +1,12 @@
+{
+  "name": "Enoxacin<->Ranitidine",
+  "Drug_A": "Enoxacin",
+  "Drug_B": "Ranitidine",
+  "Level": "Minor",
+  "Interaction_ID": "6814",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption; Excretion",
+  "Interaction": "Depending on the route of administration, enoxacin effects may be altered by certain histamine-2 (H2) receptor antagonists. Oral enoxacin effects may be decreased due to reduced gastrointestinal solubility and absorption as a result of H2 antagonist-induced reductions in gastric pH. Reports of this interaction exist for parenteral ranitidine. On the other hand, pharmacologic effects of parenteral enoxacin may be increased by cimetidine. The mechanism is speculated to be competition for active renal secretion. Reports of enoxacin interactivity with other H2 antagonists do not exist, although theoretically, all H2 antagonists may produce a similar effect on oral enoxacin. Close clinical monitoring for altered enoxacin effect is recommended in patients receiving concomitant enoxacin and an H2 antagonist.",
+  "Management": "-",
+  "References": "[1] Misiak PM, Eldon MA, Toothaker RD, Sedman AJ \"Effects of oral cimetidine or ranitidine on the pharmacokinetics of intravenous enoxacin.\" J Clin Pharmacol 33 (1993): 53-6 | [2] Lebsack ME, Nix D, Ryerson B, et al \"Effect of gastric acidity on enoxacin absorption.\" Clin Pharmacol Ther 52 (1992): 252-6"
+}

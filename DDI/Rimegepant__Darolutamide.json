@@ -1,0 +1,12 @@
+{
+  "name": "Rimegepant<->Darolutamide",
+  "Drug_A": "Rimegepant",
+  "Drug_B": "Darolutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "79693",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) may significantly increase the plasma concentrations of rimegepant. The proposed mechanism is decreased clearance due to inhibition of P-gp- and/or BCRP-mediated metabolism of rimegepant.",
+  "Management": "Coadministration of rimegepant with P-gp and/or BCRP inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT. | [2] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [3] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT."
+}

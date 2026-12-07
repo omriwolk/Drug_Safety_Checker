@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Binimetinib",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Binimetinib",
+  "Level": "Moderate",
+  "Interaction_ID": "43968",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 1A2, P-glycoprotein (P-gp), and/or uridine diphosphate glucuronosyltransferase (UGT) 1A1 or 2B7 may decrease the plasma levels and therapeutic efficacy of binimetinib. The proposed mechanism involves enhanced metabolic clearance of binimetinib through induction of CYP450 1A2, P-gp, and/or UGT 1A1 or 2B7.",
+  "Management": "Until further information is available, caution is recommended if binimetinib must be used concomitantly with CYP450 1A2, P-gp, and/or UGT 1A1 or 2B7 inducers. Pharmacologic response to binimetinib should be monitored more closely whenever a CYP450 1A2, P-gp, and/or UGT 1A1 or 2B7 inducer is added to or withdrawn from therapy, and the binimetinib dosage adjusted as necessary.",
+  "References": "[1] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [2] \"Product Information. Mektovi (binimetinib).\" Array BioPharma Inc., Boulder, CO. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

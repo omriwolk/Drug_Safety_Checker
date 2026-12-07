@@ -1,0 +1,12 @@
+{
+  "name": "Troglitazone<->Brigatinib",
+  "Drug_A": "Troglitazone",
+  "Drug_B": "Brigatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "48364",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of brigatinib, which is partially metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of brigatinib should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [4] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

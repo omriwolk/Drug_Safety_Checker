@@ -1,0 +1,12 @@
+{
+  "name": "Cobimetinib<->Encorafenib",
+  "Drug_A": "Cobimetinib",
+  "Drug_B": "Encorafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "72976",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with encorafenib may theoretically increase the plasma concentrations of drugs that are substrates of P-glycoprotein (P-gp), breast cancer resistance protein (BCRP), organic cation transporter (OCT2), organic anion transporter (OAT1, OAT3), or organic anion transporting polypeptide (OATP1B1, OATP1B3). The proposed mechanism is decreased clearance due to inhibition of the corresponding transporter by encorafenib.",
+  "Management": "Caution is advised if encorafenib must be used concomitantly with drugs that are substrates of the affected transporters, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever encorafenib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Braftovi (encorafenib).\" Array BioPharma Inc., Boulder, CO. | [4] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

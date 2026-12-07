@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Fluorouracil",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Fluorouracil",
+  "Level": "Minor",
+  "Interaction_ID": "65600",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Chronic administration of cimetidine may increase 5-fluorouracil serum concentrations and antineoplastic effectiveness. The mechanism is unknown. The results of some studies have suggested that this interaction may have beneficial effects in certain patients with colorectal cancer.",
+  "Management": "-",
+  "References": "[1] Matsumoto S, Imaeda Y, Umemoto S, Kobayashi K, Suzuki H, Okamoto T \"Cimentidine increases survival of colorectal cancer patients with high levels of sialyl Lewis-X and sialyl Lewis-A epitope expression on tumour cells.\" Br J Cancer 86 (2002): 161-7 | [2] Harvey VJ, Slevin ML, Dilloway MR, Clark PI, Johnston A, Lant AF \"The influence of cimetidine on the pharmacokinetics of 5-fluorouracil.\" Br J Clin Pharmacol 18 (1984): 421-30 | [3] Eaton D, Hawkins RE \"Cimetidine in colorectal cancer--are the effects immunological or adhesion-mediated?\" Br J Cancer 86 (2002): 159-60"
+}

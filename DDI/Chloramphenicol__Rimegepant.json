@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Rimegepant",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Rimegepant",
+  "Level": "Moderate",
+  "Interaction_ID": "62448",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "INTERVAL: Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of rimegepant, which is primarily metabolized by the isoenzyme. Coadministration with a weak CYP450 3A4 inhibitor is not expected to have a clinically significant effect on rimegepant exposures.",
+  "Management": "Following concomitant administration with a moderate CYP450 3A4 inhibitor, the manufacturer recommends avoiding another dose of rimegepant within 48 hours.",
+  "References": "[1] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT. | [2] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT."
+}

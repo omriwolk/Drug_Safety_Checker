@@ -1,0 +1,12 @@
+{
+  "name": "Pazopanib<->Lurbinectedin",
+  "Drug_A": "Pazopanib",
+  "Drug_B": "Lurbinectedin",
+  "Level": "Moderate",
+  "Interaction_ID": "134123",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a CYP450 3A4 inhibitor may increase lurbinectedin systemic exposure, which may increase the incidence and severity of adverse reactions to lurbinectedin, such as myelosuppression and hepatotoxicity.",
+  "Management": "Clinical and laboratory monitoring is advised whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy with lurbinectedin. Patients should be advised to contact their physician if they experience symptoms suggestive of myelosuppression or hepatotoxicity, such as fever or any other signs of infection, unusual bruising or bleeding; or nausea or vomiting, or pain on the right side of the abdomen.",
+  "References": "[1] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

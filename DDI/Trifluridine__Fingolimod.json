@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Fingolimod",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Fingolimod",
+  "Level": "Major",
+  "Interaction_ID": "301489",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The safety and efficacy of fingolimod in combination with antineoplastic, immunosuppressive, or immune-modulating agents have not been evaluated.",
+  "Management": "The safety and efficacy of fingolimod in combination with antineoplastic, immunosuppressive, or immune-modulating agents have not been evaluated. Caution is advised during coadministration. A complete blood count is recommended prior to starting fingolimod if a recent one (i.e., within last 6 months) is not available. Treatment suspension should be considered in patients who develop a serious infection, and the benefits and risks reassessed prior to restarting treatment. Because fingolimod remains in the blood for up to two months after the last dose, continued monitoring is recommended throughout this period, and initiating other drugs during this period warrants the same considerations needed for concomitant administration. Likewise, caution should be applied when switching patients from long-acting therapies with immune effects such as natalizumab or mitoxantrone.",
+  "References": "[1] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals (2010):"
+}

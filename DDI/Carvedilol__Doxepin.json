@@ -1,0 +1,12 @@
+{
+  "name": "Carvedilol<->Doxepin",
+  "Drug_A": "Carvedilol",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "59699",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited data suggest that labetalol can increase the plasma concentrations of tricyclic antidepressants. The proposed mechanism is competition for the same metabolic pathway. The manufacturers of labetalol indicate that concomitant use with tricyclic antidepressants may increase the incidence of tremors and hypotensive events. Carvedilol may also interact similarly.",
+  "Management": "Close monitoring for clinical response and tolerance is recommended whenever labetalol is added to or discontinued from an antidepressant regimen. Patients should be advised to notify their physician if they experience excessive antidepressant effects such as tremor, dry mouth, blurry vision, irregular or fast heartbeat, constipation, urinary retention, dizziness, or hypotension. Dose adjustments may be necessary.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] \"Product Information. Trandate (labetalol).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Product Information. Labetalol Hydrochloride (labetalol).\" Watson Pharmaceuticals, Parsippany, NJ. | [4] Hermann DJ, Krol TF, Dukes GE, et al \"Comparison of verapamil, diltiazem, and labetalol on the bioavailability and metabolism of imipramine.\" J Clin Pharmacol 32 (1992): 176-83 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

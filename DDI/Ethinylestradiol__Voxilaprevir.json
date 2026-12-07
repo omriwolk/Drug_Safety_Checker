@@ -1,0 +1,12 @@
+{
+  "name": "Ethinylestradiol<->Voxilaprevir",
+  "Drug_A": "Ethinylestradiol",
+  "Drug_B": "Voxilaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "301812",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of ethinylestradiol-containing products with sofosbuvir/velpatasvir/voxilaprevir may increase the risk of alanine aminotransferase (ALT) elevations. The mechanism for this interaction has not been delineated.",
+  "Management": "Caution and close clinical and laboratory monitoring are recommended if ethinylestradiol-containing products are used in combination with sofosbuvir/velpatasvir/voxilaprevir. Alternative methods of contraception, such as progestin only contraception or nonhormonal methods, should be considered.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

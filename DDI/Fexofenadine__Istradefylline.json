@@ -1,0 +1,12 @@
+{
+  "name": "Fexofenadine<->Istradefylline",
+  "Drug_A": "Fexofenadine",
+  "Drug_B": "Istradefylline",
+  "Level": "Moderate",
+  "Interaction_ID": "120866",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with istradefylline may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is inhibition of P-glycoprotein-mediated drug efflux by istradefylline.",
+  "Management": "Caution is advised when istradefylline is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever istradefylline is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc, Bedminster, NJ. | [2] \"Product Information. Nourianz (istradefylline).\" Kyowa Kirin, Inc, Bedminster, NJ."
+}

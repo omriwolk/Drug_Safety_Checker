@@ -1,0 +1,12 @@
+{
+  "name": "Icosapent<->Pentoxifylline",
+  "Drug_A": "Icosapent",
+  "Drug_B": "Pentoxifylline",
+  "Level": "Moderate",
+  "Interaction_ID": "152568",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Omega-3 fatty acids (e.g., fish oil) may potentiate the pharmacologic effects of anticoagulants and other drugs that affect hemostasis such as platelet inhibitors, thrombin inhibitors, thrombolytic agents, dextran, and nonsteroidal anti-inflammatory drugs (NSAIDs). The exact mechanism of interaction is unknown. Omega-3 fatty acids may possess mild antiplatelet and hypocoagulant activities.",
+  "Management": "In general, patients should consult a healthcare provider before taking any herbal or nutritional supplements. Patients using omega-3 fatty acids in combination with anticoagulants or other drugs that affect hemostasis should be advised of the potential for increased risk of bleeding complications.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Li XL, Steiner M \"Fish oil: a potent inhibitor of platelet adhesiveness.\" Blood 76 (1990): 938-45 | [3] \"Product Information. Vascepa (icosapent).\" Amarin Pharmaceuticals Inc, Warren, NJ. | [4] Vanschoonbeek K, Feijge MA, Paquay J, et al \"Variable hypocoagulant effect of fish oil intake in humans: modulation of fibrinogen level and thrombin generation.\" Arterioscler Thromb Vasc Biol 24 (2004): 1734-40 | [5] \"Product Information. Omacor (omega-3 polyunsaturated fatty acids).\" Abbott Pharmaceutical, Abbott Park, IL. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Buckley MS, Goff AD, Knapp WE \"Fish oil interaction with warfarin.\" Ann Pharmacother 38 (2004): 50-3"
+}

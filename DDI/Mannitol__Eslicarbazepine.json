@@ -1,0 +1,12 @@
+{
+  "name": "Mannitol<->Eslicarbazepine",
+  "Drug_A": "Mannitol",
+  "Drug_B": "Eslicarbazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "134660",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other medications that can lower serum sodium levels such as diuretics, selective serotonin reuptake inhibitors (SSRIs), and serotonin-noradrenaline reuptake inhibitors (SNRIs) may potentiate the risk of hyponatremia associated with eslicarbazepine.",
+  "Management": "Routine monitoring of serum sodium and chloride levels should be considered during maintenance treatment with eslicarbazepine acetate and concomitant use of other medications known to decrease serum sodium levels. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hyponatremia such as nausea, vomiting, headache, malaise, lethargy, irritability, difficulty concentrating, memory impairment, confusion, weakness, muscle spasm, and unsteadiness (which may lead to falls). More severe and/or acute cases may include hallucination, syncope, seizure, coma, respiratory arrest, and death. Depending on the severity of hyponatremia, dosage reduction or discontinuation of eslicarbazepine acetate and other medications may be required, and appropriate medical intervention instituted as necessary.",
+  "References": "[1] \"Product Information. Aptiom (eslicarbazepine).\" Sunovion Pharmaceuticals Inc, Marlborough, MA."
+}

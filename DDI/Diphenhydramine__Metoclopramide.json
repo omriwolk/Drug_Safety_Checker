@@ -1,0 +1,12 @@
+{
+  "name": "Diphenhydramine<->Metoclopramide",
+  "Drug_A": "Diphenhydramine",
+  "Drug_B": "Metoclopramide",
+  "Level": "Moderate",
+  "Interaction_ID": "87568",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Anticholinergic agents and other agents with significant anticholinergic activity (e.g., clozapine, class IA antiarrhythmics especially disopyramide) may antagonize the pharmacologic effects of gastrointestinal prokinetic agents. Gastrokinetic drugs such as domperidone and metoclopramide increase gastrointestinal motility by blocking peripheral dopamine receptors. Anticholinergic agents could negate this action.",
+  "Management": "Concomitant use of gastrointestinal prokinetic agents with anticholinergic agents should be avoided, if possible.",
+  "References": "[1] \"Product Information. Reglan (metoclopramide).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Motilium (domperidone).\" Janssen-Ortho Inc, Toronto, ON. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

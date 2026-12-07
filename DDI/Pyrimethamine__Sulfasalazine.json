@@ -1,0 +1,12 @@
+{
+  "name": "Pyrimethamine<->Sulfasalazine",
+  "Drug_A": "Pyrimethamine",
+  "Drug_B": "Sulfasalazine",
+  "Level": "Moderate",
+  "Interaction_ID": "158498",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of pyrimethamine in doses exceeding 25 mg per week with trimethoprim or sulfonamides may increase the risk of megaloblastic anemia and pancytopenia. The proposed mechanism is additive antifolate effects.",
+  "Management": "Periodic clinical and laboratory monitoring for signs of folic acid deficiency and hematologic changes is advisable.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Multum Information Services, Inc. Expert Review Panel\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bleomycin<->Oxygen",
+  "Drug_A": "Bleomycin",
+  "Drug_B": "Oxygen",
+  "Level": "Major",
+  "Interaction_ID": "45437",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The use of oxygen in patients undergoing bleomycin treatment may increase the severity of bleomycin-associated pulmonary toxicity. Severe and fatal respiratory distress syndrome, pneumonitis, and pulmonary fibrosis have been reported. The interaction may be dose-dependent.",
+  "Management": "The manufacturer considers the use of pulmonary function tests with 100% oxygen to be contraindicated in bleomycin-treated patients, and recommends the use of pulmonary function tests with less than 21% oxygen. During general anesthesia, it is recommended that bleomycin-treated patients receive oxygen concentrations less than 30%.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

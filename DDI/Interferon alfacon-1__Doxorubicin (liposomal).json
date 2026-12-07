@@ -1,0 +1,12 @@
+{
+  "name": "Interferon alfacon-1<->Doxorubicin (liposomal)",
+  "Drug_A": "Interferon alfacon-1",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Minor",
+  "Interaction_ID": "191828",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Human lymphoblastoid interferon has been shown to enhance the antitumor activity of doxorubicin and cyclophosphamide in animal models by delaying the G2 cell division phase and increasing the number of cells in the S phase. The clinical significance of this finding is unknown.",
+  "Management": "-",
+  "References": "[1] Balkwill FR, Mowshowitz S, Seilman SS, et al. \"Positive interactions between interferon and chemotherapy due to direct tumor action rather than effects on host drug-metabolizing enzymes.\" Cancer Res 44 (1984): 5249-55 | [2] Kang Y, Perry RR \"Modulatory effects of tamoxifen and recombinant human alpha- interferon on doxorubicin resistance.\" Cancer Res 53 (1993): 3040-5"
+}

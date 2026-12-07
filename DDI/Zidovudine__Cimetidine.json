@@ -1,0 +1,12 @@
+{
+  "name": "Zidovudine<->Cimetidine",
+  "Drug_A": "Zidovudine",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "254",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Cimetidine has been shown to significantly decrease (by 56%) the renal clearance of zidovudine, most likely by competition for active tubular secretion. However, serum levels of zidovudine and its primary metabolite were not affected. Since zidovudine is mostly metabolized by the liver this interaction is unlikely to be of clinical significance except in patients with hepatic impairment.",
+  "Management": "-",
+  "References": "[1] Fletcher CV, Henry WK, Noormohamed SE, Rhame FS, Balfour HH \"The effect of cimetidine and ranitidine administration with zidovudine.\" Pharmacotherapy 15 (1995): 701-8 | [2] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [3] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [4] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60"
+}

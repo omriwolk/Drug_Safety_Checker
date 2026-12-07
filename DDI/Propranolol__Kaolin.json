@@ -1,0 +1,12 @@
+{
+  "name": "Propranolol<->Kaolin",
+  "Drug_A": "Propranolol",
+  "Drug_B": "Kaolin",
+  "Level": "Minor",
+  "Interaction_ID": "158056",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent administration with aluminum and magnesium antacids has been shown to decrease the oral bioavailability of certain beta-blockers, although data are conflicting. The exact mechanism of interaction is unknown but may involve cation binding of beta-blockers or a reduction in the dissolution rate due to increased gastric pH. Based on available data, the clinical significance of this potential interaction is difficult to determine. As a precaution, patients may want to consider separating the administration times of beta-blockers and antacids or other aluminum- or magnesium-containing products by at least 2 hours.",
+  "Management": "-",
+  "References": "[1] D'Arcy PF, McElnay JC \"Drug-antacid interactions: assessment of clinical importance.\" Drug Intell Clin Pharm 21 (1987): 607-17 | [2] Regardh CG, Lundborg P, Persson BA \"The effect of antacid, metoclopramide, and propantheline on the bioavailability of metoprolol and atenolol.\" Biopharm Drug Dispos 2 (1981): 79-87 | [3] Hong CY, Hu SC, Lin SJ, Chiang BN \"Lack of influence of aluminum hydroxide on the bioavailability and beta-adrenoceptor blocking activity of propranolol.\" Int J Clin Pharmacol Ther Toxicol 23 (1985): 244-6 | [4] Kirch W, Schafer-Korting M, Axthelm T, Kohler H, Mutschler E \"Interaction of atenolol with furosemide and calcium and aluminum salts.\" Clin Pharmacol Ther 30 (1981): 429-35 | [5] Laer S, Neumann J, Scholz H \"Interaction between sotalol and an antacid preparation.\" Br J Clin Pharmacol 43 (1997): 269-72 | [6] Gugler R, Allgayer H \"Effects of antacids on the clinical pharmacokinetics of drugs. An update.\" Clin Pharmacokinet 18 (1990): 210-9 | [7] Dobbs JH, Skoutakis VA, Acchiardo SR, Dobbs BR \"Effects of aluminum hydroxide on the absorption of propranolol.\" Curr Ther Res Clin Exp 21 (1977): 887-92"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mumps virus strain B level jeryl lynn live antigen<->Ocrelizumab",
+  "Drug_A": "Mumps virus strain B level jeryl lynn live antigen",
+  "Drug_B": "Ocrelizumab",
+  "Level": "Major",
+  "Interaction_ID": "146068",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live, attenuated virus or bacterial vaccines during immunosuppressant therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence. Additionally, there is a lack of data on the safety of immunization following discontinuation of ocrelizumab. Ocrelizumab use causes a depletion of B-cells and can be expected to similarly increase the risk of a decreased or suboptimal immunologic vaccine response if immunization occurs before B-cells counts have recovered.",
+  "Management": "Live virus or bacterial vaccines should not be administered to patients during therapy or after discontinuing ocrelizumab therapy until recovery from B-cell repletion occurs. Immunization status should be assessed prior to initiating ocrelizumab and recommended immunization with live or attenuated live vaccines should be completed at least 4 weeks prior to ocrelizumab initiation (some authorities have recommended at least 6 weeks). For infants of mothers exposed to ocrelizumab during pregnancy, live or live-attenuated vaccines should be delayed until B-cell levels have recovered; therefore, measuring CD19 positive B-cell levels prior to vaccination in these infants is recommended.",
+  "References": "[1] Fauci AS, Braunwald E, Isselbacher KJ, Wilson JD, Martin JB, Kasper DL, Hauser SL, Longo DL, eds. \"Harrison's Principles of Internal Medicine. 14th ed.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [2] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Ocrevus (ocrelizumab).\" Genentech, South San Francisco, CA."
+}

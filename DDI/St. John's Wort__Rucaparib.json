@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Rucaparib",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Rucaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "163259",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong CYP450 3A4 inducers may decrease the plasma concentrations and therapeutic effects of rucaparib, which has been shown in vitro to be a substrate of the isoenzyme.",
+  "Management": "Caution is advised if rucaparib is used concomitantly with potent CYP450 3A4 inducers. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever a potent CYP450 3A4 inducer is added to or withdrawn from therapy with rucaparib.",
+  "References": "[1] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

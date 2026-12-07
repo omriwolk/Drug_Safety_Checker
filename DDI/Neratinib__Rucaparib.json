@@ -1,0 +1,12 @@
+{
+  "name": "Neratinib<->Rucaparib",
+  "Drug_A": "Neratinib",
+  "Drug_B": "Rucaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "143585",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with neratinib may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of the breast cancer resistance protein (BCRP) transporter, such as dabigatran, rosuvastatin, sulfasazine, and topotecan. The proposed mechanisms, based on in vitro data, is decreased clearance due to neratinib-mediated inhibition of BCRP transport protein. There are no clinical data regarding the use of neratinib with BCRP substrates.",
+  "Management": "Caution is advised if neratinib is used concomitantly with drugs that are substrates of BCRP transport protein, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever neratinib is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [4] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA."
+}

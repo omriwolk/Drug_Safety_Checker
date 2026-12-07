@@ -1,0 +1,12 @@
+{
+  "name": "Anakinra<->Rilonacept",
+  "Drug_A": "Anakinra",
+  "Drug_B": "Rilonacept",
+  "Level": "Moderate",
+  "Interaction_ID": "25206",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of agents that block interleukin-1 has not been studied, but may result in increased risk of neutropenia and serious infections due to additive pharmacologic effects.",
+  "Management": "Simultaneous use of agents that block interleukin-1 or its receptors is not recommended.",
+  "References": "[1] \"Product Information. Arcalyst (rilonacept).\" Regeneron Pharmaceuticals Inc, Tarrytown, NY. | [2] \"Product Information. Ilaris (canakinumab).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

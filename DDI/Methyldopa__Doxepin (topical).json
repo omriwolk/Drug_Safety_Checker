@@ -1,0 +1,12 @@
+{
+  "name": "Methyldopa<->Doxepin (topical)",
+  "Drug_A": "Methyldopa",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Minor",
+  "Interaction_ID": "91606",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Isolated reports have suggested that tricyclic antidepressants may decrease the antihypertensive effect of methyldopa. These reports have not been confirmed by other small studies.",
+  "Management": "-",
+  "References": "[1] White AG \"Methyldopa and amitriptyline.\" Lancet 2 (1965): 441 | [2] Reid JL, Porsius AJ, Zamboulis C, Polak G, Hamilton CA, Dean CR \"The effects of desmethylimipramine on the pharmacological actions of alpha methyldopa in man.\" Eur J Clin Pharmacol 16 (1979): 75-80"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Prazosin<->Pseudoephedrine",
+  "Drug_A": "Prazosin",
+  "Drug_B": "Pseudoephedrine",
+  "Level": "Moderate",
+  "Interaction_ID": "7733",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Sympathomimetic agents, such as pseudoephedrine, may antagonize the effects of antihypertensives that interfere with sympathetic activity, such as alpha- and beta-adrenergic blocking agents. In contrast, alpha- and beta-blockers may diminish the vasoconstrictive effects of sympathomimetics. The mechanism of this interaction has not been reported, but may involve competitive inhibition at the adrenergic receptor. Severe hypertension may occur in patients receiving beta-blockers.",
+  "Management": "Caution and close monitoring of blood pressure is recommended if pseudoephedrine is administered with these antihypertensives. Discontinuation of the sympathomimetic may be necessary if hypertension develops.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Allegra-D (fexofenadine-pseudoephedrine).\" Chattem Consumer Products, Chattanooga, TN."
+}

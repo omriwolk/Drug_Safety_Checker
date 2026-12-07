@@ -1,0 +1,12 @@
+{
+  "name": "Vincristine<->Rifapentine",
+  "Drug_A": "Vincristine",
+  "Drug_B": "Rifapentine",
+  "Level": "Moderate",
+  "Interaction_ID": "135318",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein may significantly decrease the plasma concentrations of vinca alkaloids, which are substrates of both the hepatic microsomal isoenzyme and intracellular efflux transporter.",
+  "Management": "The use of vinca alkaloids in combination with potent CYP450 3A4 and/or P-glycoprotein inducers such as carbamazepine, dexamethasone, phenobarbital, phenytoin, rifabutin, rifampin, rifapentine, and St. John's wort should generally be avoided.",
+  "References": "[1] \"Product Information. Marqibo (vinCRIStine liposome).\" Talon Therapeutics Inc, South San Francisco,, CA."
+}

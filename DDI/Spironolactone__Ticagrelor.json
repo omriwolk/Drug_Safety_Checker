@@ -1,0 +1,12 @@
+{
+  "name": "Spironolactone<->Ticagrelor",
+  "Drug_A": "Spironolactone",
+  "Drug_B": "Ticagrelor",
+  "Level": "Moderate",
+  "Interaction_ID": "59430",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with potent P-glycoprotein inhibitors may theoretically increase the plasma concentrations of ticagrelor, which is a substrate of the efflux transporter. However, the interaction has not been studied.",
+  "Management": "Until more data are available, caution is recommended if ticagrelor must be used with potent P-glycoprotein inhibitors. It may be advisable to monitor pharmacologic response to ticagrelor more closely following the addition and withdrawal of these agents. Discontinuation of the concomitant medication may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [3] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

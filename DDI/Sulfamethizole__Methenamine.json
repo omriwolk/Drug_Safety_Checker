@@ -1,0 +1,12 @@
+{
+  "name": "Sulfamethizole<->Methenamine",
+  "Drug_A": "Sulfamethizole",
+  "Drug_B": "Methenamine",
+  "Level": "Major",
+  "Interaction_ID": "38074",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Some sulfonamides can form an insoluble precipitate with formaldehyde, which is generated from the hydrolysis of methenamine in acidic urine maintained by the presence of hippuric acid.",
+  "Management": "Methenamine preparations should not be given to patients taking sulfonamides due to the risk of crystalluria. An alkalinizing agent should not be added because this may render methenamine less effective.",
+  "References": "[1] \"Product Information. Urised (methenamine).\" Polymedica Pharmaceuticals USA Inc, Woburn, MA. | [2] \"Product Information. Hiprex (methenamine).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

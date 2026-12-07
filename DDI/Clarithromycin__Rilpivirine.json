@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Rilpivirine",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Rilpivirine",
+  "Level": "Moderate",
+  "Interaction_ID": "68047",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with macrolide antibiotics that are inhibitors of CYP450 3A4 may increase the blood concentrations of rilpivirine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if rilpivirine is used with macrolide antibiotics that are inhibitors of CYP450 3A4. Alternative antibiotics that do not interfere with rilpivirine metabolism, such as azithromycin, should be considered whenever possible.",
+  "References": "[1] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Viread (tenofovir).\" Gilead Sciences, Foster City, CA."
+}

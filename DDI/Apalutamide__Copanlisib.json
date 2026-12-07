@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Copanlisib",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Copanlisib",
+  "Level": "Major",
+  "Interaction_ID": "27487",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of copanlisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Concomitant use of copanlisib with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

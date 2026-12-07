@@ -1,0 +1,12 @@
+{
+  "name": "Clobazam<->Cimetidine",
+  "Drug_A": "Clobazam",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "65525",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "INTERVAL: Coadministration with cimetidine may increase the plasma concentrations of clobazam as well as its active metabolite, N-desmethylclobazam.",
+  "Management": "Caution is advised if clobazam is prescribed in combination with cimetidine. Available data seem to suggest that the magnitude of interaction may be minimized by separating the times of administration of cimetidine and clobazam by as much as possible.",
+  "References": "[1] Grigoleit HG, Hajdu P, Hundt HK, et al. \"Pharmacokinetic aspects of the interaction between clobazam and cimetidine.\" Eur J Clin Pharmacol 25 (1983): 139-42 | [2] Pullar T, Edwards D, Haigh JR, Peaker S, Feely MP \"The effect of cimetidine on the single dose pharmacokinetics of oral clobazam and N-desmethylclobazam.\" Br J Clin Pharmacol 23 (1987): 317-21 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

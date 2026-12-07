@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Ubrogepant",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Ubrogepant",
+  "Level": "Major",
+  "Interaction_ID": "27860",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ubrogepant, which is primarily metabolized by the isoenzyme. When ubrogepant was administered with the potent CYP450 3A4 inducer rifampin during in vivo studies, ubrogepant systemic exposure (AUC) decreased by 80%. Reduced efficacy of ubrogepant may occur.",
+  "Management": "Concomitant use of ubrogepant with potent CYP450 3A4 inducers should be avoided.",
+  "References": "[1] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA."
+}

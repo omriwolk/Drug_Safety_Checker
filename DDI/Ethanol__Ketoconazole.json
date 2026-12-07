@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Ketoconazole",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "12629",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concurrent use of ketoconazole and ethanol may result in a disulfiram-like reaction (sweating, nausea, flushing, headache). The mechanism is not established. Patients taking ketoconazole should be advised to minimize their alcohol consumption.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Nizoral (ketoconazole).\" Janssen Pharmaceutica, Titusville, NJ."
+}

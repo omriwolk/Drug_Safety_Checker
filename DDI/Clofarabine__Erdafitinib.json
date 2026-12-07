@@ -1,0 +1,12 @@
+{
+  "name": "Clofarabine<->Erdafitinib",
+  "Drug_A": "Clofarabine",
+  "Drug_B": "Erdafitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "69991",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with erdafitinib may increase the plasma concentrations of drugs that are substrates of organic cation transporter 2 (OCT2), resulting in increased toxicity of these drugs. In vitro, erdafitinib has been shown to be an inhibitor of OCT2. However, no pharmacokinetic data are available from drug interaction studies.",
+  "Management": "Concomitant use of erdafitinib and OCT2 substrates should generally be avoided or the dose of the OCT2 substrates should be reduced based on tolerability.",
+  "References": "[1] \"Product Information. Balversa (erdafitinib).\" Janssen Products, LP, Horsham, PA. | [2] \"Product Information. Tenex (guanfacine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY."
+}

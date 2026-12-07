@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Ruxolitinib",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Ruxolitinib",
+  "Level": "Major",
+  "Interaction_ID": "163555",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fluconazole with ruxolitinib may significantly increase the plasma concentrations of ruxolitinib and the risk of cytopenias. The proposed mechanism is decreased clearance due to fluconazole-mediated inhibition of CYP450 3A4 and 2C9, the isoenzymes responsible for the metabolic clearance of ruxolitinib.",
+  "Management": "Coadministration of ruxolitinib with fluconazole doses greater than 200 mg per day should be avoided except in patients with acute graft versus host disease (GVHD). For patients with myelofibrosis (MF) coadministered fluconazole 200 mg per day or less, ruxolitinib should be started at 10 mg twice a day when the platelet count is at least 100 X 10(9)/L or greater and 5 mg once a day when the platelet counts is at least 50 X 10(9)/L. and less than 100 x 10(9)/L. The recommended starting dose for patients with Polycythemia vera (PV) coadministered fluconazole 200 mg per day or less is ruxolitinib 5 mg twice a day. For patients with MF or PV who are stabilized on ruxolitinib 10 mg twice a day or greater and starting fluconazole (at a dose of 200 mg per day or less), the ruxolitinib dose should be reduced by 50% (rounded up to the closest available tablet strength). For patients with MF or PV stabilized on ruxolitinib 5 mg twice a day and starting fluconazole (at a dose of 200 mg per day or less), the ruxolitinib dose should be reduced to 5 mg once a day. For patients with MF or PV stabilized on ruxolitinib 5 mg once a day, avoid starting fluconazole or interrupt ruxolitinib therapy for the duration of fluconazole use. Additional dosage modifications should be made with careful monitoring of safety and efficacy.",
+  "References": "[1] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE."
+}

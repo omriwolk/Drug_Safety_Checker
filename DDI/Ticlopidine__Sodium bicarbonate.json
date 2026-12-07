@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Sodium bicarbonate",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Sodium bicarbonate",
+  "Level": "Minor",
+  "Interaction_ID": "105759",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of oral medications that contain magnesium, aluminum, calcium, or sodium (i.e., antacids) has decreased ticlopidine serum concentrations by 18%. Administration of these drugs should be separated by at least three hours.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

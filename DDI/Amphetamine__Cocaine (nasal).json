@@ -1,0 +1,12 @@
+{
+  "name": "Amphetamine<->Cocaine (nasal)",
+  "Drug_A": "Amphetamine",
+  "Drug_B": "Cocaine (nasal)",
+  "Level": "Major",
+  "Interaction_ID": "24338",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of cocaine with sympathomimetic agents such as epinephrine and phenylephrine may lead to additive cardiovascular effects. The proposed mechanism involves increased circulating catecholamines and increased activity of the sympathetic nervous system.",
+  "Management": "Concomitant use of cocaine with sympathomimetic agents should be avoided. If coadministration is required, prolonged vital sign and ECG monitoring may be necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Cocaine Hydrochloride (cocaine topical).\" Mallinckrodt Medical Inc, St. Louis, MO. | [3] Thevasagyam M, Jindal M, Allsop P, Oates J \"Does epinephrine infiltration in septoplasty make any difference?\" Eur Arch Otorhinolaryngol 264 (2007): 1175-8 | [4] \"Product Information. Cocaine Hydrochloride Nasal (cocaine nasal).\" Genus Lifesciences Inc., Allentown, PA. | [5] Kara CO, Kaftan A, Atalay H, Pinar HS, Ogmen G \"Cardiovascular safety of cocaine anaesthesia in the presence of adrenaline during septal surger.\" J Otolaryngol 30 (2001): 145-8 | [6] \"Product Information. Adrenalin Chloride Solution (epinephrine).\" Parke-Davis, Morris Plains, NJ. | [7] Nicholson K, Rogers J \"Cocaine and adrenaline paste: a fatal combination?\" Br Med J 311 (1995): 250-1"
+}

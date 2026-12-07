@@ -1,0 +1,12 @@
+{
+  "name": "Levocetirizine<->Brexanolone",
+  "Drug_A": "Levocetirizine",
+  "Drug_B": "Brexanolone",
+  "Level": "Moderate",
+  "Interaction_ID": "47406",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with central nervous system (CNS) depressants (e.g., alcohol, benzodiazepines, opioids) or antidepressants may enhance the sedative effects of brexanolone and increase the likelihood or severity of sedation-related adverse reactions. Patients treated with brexanolone are at risk of excessive sedation or sudden loss of consciousness during administration.",
+  "Management": "Caution is advised during concomitant use of brexanolone with CNS depressants, antidepressants, or other agents that cause sedation. Patients should be closely monitored for excessive sedation and sudden loss of consciousness and have continuous pulse oximetry monitoring. During the brexanolone infusion, monitor for sedative effects every 2 hours during planned, non-sleep periods, and immediately stop the infusion if there are signs or symptoms of excessive sedation. After symptoms resolve, the infusion may be resumed at the same or lower dose as clinically appropriate. If pulse oximetry reveals hypoxia, immediately stop the infusion and do not resume infusion following resolution of the hypoxia. Patients should be cautioned against driving, operating machinery, or engaging in potentially hazardous activities requiring mental alertness and motor coordination until sedative effects of brexanolone and other concomitant medications have dissipated.",
+  "References": "[1] \"Product Information. Zulresso (brexanolone).\" Sage Therapeutics, Inc., Cambridge, MA. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

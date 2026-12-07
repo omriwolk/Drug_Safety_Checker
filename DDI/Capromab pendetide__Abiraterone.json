@@ -1,0 +1,12 @@
+{
+  "name": "Capromab pendetide<->Abiraterone",
+  "Drug_A": "Capromab pendetide",
+  "Drug_B": "Abiraterone",
+  "Level": "Moderate",
+  "Interaction_ID": "1330",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The effect of surgical and/or medical androgen ablation on the imaging performance of Indium In 111 capromab pendetide has not been evaluated. Preliminary data suggest that hormone ablation may increase expression of Prostate Specific Membrane Antigen (PSMA)--the target of capromab pendetide--and decrease tumor expression of prostate specific antigen (PSA).",
+  "Management": "Until more data are available, concomitant use of Indium In 111 capromab pendetide in patients treated with androgen ablation therapy is not recommended.",
+  "References": "[1] \"Product Information. ProstaScint (capromab pendetide).\" Aytu BioScience, Inc, Englewood, CO."
+}

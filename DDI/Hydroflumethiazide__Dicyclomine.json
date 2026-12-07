@@ -1,0 +1,12 @@
+{
+  "name": "Hydroflumethiazide<->Dicyclomine",
+  "Drug_A": "Hydroflumethiazide",
+  "Drug_B": "Dicyclomine",
+  "Level": "Minor",
+  "Interaction_ID": "86137",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Anticholinergic agents may increase the absorption and oral bioavailability of thiazide diuretics. The proposed mechanism involves increased gastrointestinal transit time due to reduction of stomach and intestinal motility by anticholinergic agents.",
+  "Management": "-",
+  "References": "[1] Osman MA, Welling PG \"Influence of propantheline and metoclopramide on the bioavailability of chlorothiazide.\" Curr Ther Res Clin Exp 34 (1983): 404-8 | [2] Beermann B, Groschinsky-Grind M \"Enhancement of the gastrointestinal absorption of hydrochlorothiazide by propantheline.\" Eur J Clin Pharmacol 13 (1978): 385-7"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pseudoephedrine<->Methyldopa",
+  "Drug_A": "Pseudoephedrine",
+  "Drug_B": "Methyldopa",
+  "Level": "Moderate",
+  "Interaction_ID": "7693",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that methyldopa and other sympatholytics may increase or prolong the pressor effect of sympathomimetics. Hypertension may result. Data exist for phenylpropanolamine and norepinephrine.",
+  "Management": "If these drugs must be coadministered, blood pressure should be closely monitored. Discontinuation of the sympathomimetic may be necessary if hypertension develops.",
+  "References": "[1] McLaren EH \"Severe hypertension produced by interaction of phenylpropanolamine with methyldopa and oxprenolol.\" Br Med J 2 (1976): 283-4 | [2] \"Product Information. Allegra-D (fexofenadine-pseudoephedrine).\" Chattem Consumer Products, Chattanooga, TN."
+}

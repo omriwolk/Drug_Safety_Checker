@@ -1,0 +1,12 @@
+{
+  "name": "Lapatinib<->Pazopanib",
+  "Drug_A": "Lapatinib",
+  "Drug_B": "Pazopanib",
+  "Level": "Major",
+  "Interaction_ID": "127463",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with potent inhibitors of P-glycoprotein (P-gp) or breast cancer resistance protein (BCRP) may significantly increase the plasma concentrations and risk of toxicity of pazopanib. The proposed mechanism involves inhibition of P-gp- or BCRP-mediated transporters of pazopanib metabolism. Although not studied, the interaction may increase the risk of QT interval prolongation and torsade de pointes arrhythmia as well as severe and fatal hepatotoxicity associated with the use of pazopanib.",
+  "Management": "Concomitant use of pazopanib with potent inhibitors of P-gp or BCRP should generally be avoided. Selection of an alternate concomitant medication with no or minimal potential to inhibit P-gp or BCRP should be considered. Patients should have liver function tests (ALT, AST, bilirubin), electrocardiograms, and serum electrolyte levels performed at baseline and regular intervals as recommended in the product labeling. Patients should be advised to notify their physician if they experience signs and symptoms of hepatotoxicity such as fever, rash, anorexia, nausea, vomiting, fatigue, right upper quadrant pain, dark urine, and jaundice. In addition, they should seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Tan AR, Gibbon DG, Stein MN, et al. \"Effects of ketoconazole and esomeprazole on the pharmacokinetics of pazopanib in patients with solid tumors.\" Cancer Chemother Pharmacol 71 (2013): 1635-43 | [3] \"Product Information. Votrient (pazopanib).\" GlaxoSmithKline, Research Triangle Park, NC. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Votrient (pazopanib).\" GlaxoSmithKline, Research Triangle Park, NC. | [6] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

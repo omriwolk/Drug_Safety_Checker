@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Dexmethylphenidate",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Dexmethylphenidate",
+  "Level": "Moderate",
+  "Interaction_ID": "85072",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with methylphenidate may increase the serum concentrations of tricyclic antidepressants (TCAs). Case reports involving primarily methylphenidate and imipramine have suggested favorable as well as unfavorable clinical effects from this combination. In vitro studies suggest that methylphenidate may inhibit the metabolism of imipramine and other TCAs, although the extent is probably subject to considerable interindividual variation.",
+  "Management": "Pharmacologic response to TCAs should be monitored more closely whenever methylphenidate (racemic) or dexmethylphenidate (the more pharmacologically active d-enantiomer) is added to or withdrawn from therapy, and the TCA dosage adjusted as necessary.",
+  "References": "[1] Gwirtsman HE, Szuba MP, Toren L, Feist M \"The antidepressant response to tricyclics in major depressives is accelerated with adjunctive use of methylphenidate.\" Psychopharmacol Bull 30 (1994): 157-64 | [2] Meyers B \"Treatment of imipramine-resistant depression and lithium-refractory mania through drug interactions.\" Am J Psychiatry 135 (1978): 1420-1 | [3] Wharton RN, Perel JM, Dayton PG, Malitz S \"A potential clinical use for methylphenidate with tricyclic antidepressants.\" Am J Psychiatry 127 (1971): 1619-25 | [4] Cooper TB, Simpson GM \"Concomitant imipramine and methylphenidate administration: a case report.\" Am J Psychiatry 130 (1973): 721 | [5] Burke MS, Josephson A, Lightsey A \"Combined methylphenidate and imipramine complication.\" J Am Acad Child Adolesc Psychiatry 34 (1995): 403-4 | [6] Grob CS, Coyle JT \"Suspected adverse methylphenidate-imipramine interactions in children.\" J Dev Behav Pediatr 7 (1986): 265-7 | [7] Zeidenberg P, Perel JM, Kanzler M, Wharton RN, Malitz S \"Clinical and metabolic studies with imipramine in man.\" Am J Psychiatry 127 (1971): 1321-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Deferasirox<->Elagolix",
+  "Drug_A": "Deferasirox",
+  "Drug_B": "Elagolix",
+  "Level": "Moderate",
+  "Interaction_ID": "81471",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may decrease the plasma concentrations of elagolix, which is a substrate of both the metabolic isoenzyme and efflux transporter.",
+  "Management": "The potential for diminished pharmacologic effects of elagolix should be considered during coadministration with CYP450 3A4 and/or P-gp inducers. Alternative treatments or a dose adjustment of elagolix may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Orilissa (elagolix).\" AbbVie US LLC, North Chicago, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ciprofloxacin<->Metoclopramide",
+  "Drug_A": "Ciprofloxacin",
+  "Drug_B": "Metoclopramide",
+  "Level": "Minor",
+  "Interaction_ID": "66174",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Metoclopramide increases the rate of absorption of oral ciprofloxacin, resulting in a shorter time to reach maximum plasma concentrations. The bioavailability is not affected. The probable mechanism is increased gastric motility by metoclopramide. The clinical significance are unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Cipro (ciprofloxacin).\" Bayer, West Haven, CT. | [2] Yuk JH, Nightingale CH, Sweeney KR, Quintiliani R, Lettieri JT, Forst RW \"Relative bioavailability in healthy volunteers of ciprofloxacin administered through a nasogastric tube with and without enteral feeding.\" Antimicrob Agents Chemother 33 (1989): 1118-20 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] Neuhofel AL, Wilton JH, Victory JM, Hejmanowsk LG, Amsden GW \"Lack of bioequivalence of ciprofloxacin when administered with calcium-fortified orange juice: a new twist on an old interaction.\" J Clin Pharmacol 42 (2002): 461-6 | [5] \"Product Information. Cipro (ciprofloxacin).\" Bayer, West Haven, CT. | [6] Yuk JH, Nightingale CH, Quintiliani R \"Absorption of ciprofloxacin administered through a nasogastric or a nasoduodenal tube in volunteers and patients receiving enteral nutrition.\" Diagn Microbiol Infect Dis 13 (1990): 99-102 | [7] Noer BL, Angaran DW \"The effect of enteral feedings on ciprofloxacin pharmacokinetics.\" Pharmacotherapy 10 (1990): 254 | [8] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [9] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [10] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [11] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

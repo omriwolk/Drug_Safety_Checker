@@ -1,0 +1,12 @@
+{
+  "name": "Sodium citrate<->Lithium carbonate",
+  "Drug_A": "Sodium citrate",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "26233",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Urinary alkalinizers may increase excretion of lithium. Plasma lithium levels and therapeutic effects may be decreased.",
+  "Management": "Monitoring of lithium concentrations and therapeutic effect is recommended during concurrent use.",
+  "References": "[1] Forrest JA \"Forced alkaline diuresis for lithium intoxication.\" Postgrad Med J 51 (1975): 189-91 | [2] Arthur RK \"Lithium levels and \"Soda Bic\".\" Med J Aust 2 (1975): 918 | [3] Thomsen K, Schou M \"Renal lithium excretion in man.\" Am J Psychol 215 (1968): 823-7 | [4] McSwiggan C \"Interaction of lithium and bicarbonate.\" Med J Aust 1 (1978): 38-9 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Ceftriaxone",
+  "Drug_A": "Heparin",
+  "Drug_B": "Ceftriaxone",
+  "Level": "Minor",
+  "Interaction_ID": "60465",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Ceftriaxone has been associated with an increase in prothrombin time and episodes of bleeding. These effects may potentiate the effects of heparin. Usually, no special management is necessary, but the patient should be monitored for bleeding if ceftriaxone and heparin must be given together. Vitamin K has been successfully used to treat cephalosporin-induced coagulopathies.",
+  "Management": "-",
+  "References": "[1] Haubenstock A, Schmidt P, Zazgornik J, et al \"Hypoprothrombinaemic bleeding associated with ceftriaxone.\" Lancet 1 (1983): 1215-6 | [2] Angaran DM, Dias VC, Arom KV, et al \"The comparative influence of prophylactic antibiotics on the prothrombin response to warfarin in the postoperative prosthetic cardiac valve patient.\" Ann Surg 206 (1987): 155-61"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Lasmiditan",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Lasmiditan",
+  "Level": "Moderate",
+  "Interaction_ID": "127990",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of lasmiditan and agents that lower heart rate may increase the risk of bradycardia.",
+  "Management": "Caution is advised during coadministration of lasmiditan and agents that lower heart rate if the estimated decrease in heart rate may present a clinical risk. Consider monitoring heart rate in patients for whom the estimated decrease in heart rate may not be tolerated.",
+  "References": "[1] \"Product Information. Reyvow (lasmiditan).\" Lilly, Eli and Company, Indianapolis, IN."
+}

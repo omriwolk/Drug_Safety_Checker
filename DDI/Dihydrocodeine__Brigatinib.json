@@ -1,0 +1,12 @@
+{
+  "name": "Dihydrocodeine<->Brigatinib",
+  "Drug_A": "Dihydrocodeine",
+  "Drug_B": "Brigatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "289620",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with brigatinib may decrease the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. Brigatinib has been shown in vitro to induce CYP450 3A4 at clinically relevant plasma concentrations.",
+  "Management": "Caution is advised when brigatinib is used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever brigatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc (2017):"
+}

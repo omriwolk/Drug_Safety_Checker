@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Docetaxel",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Docetaxel",
+  "Level": "Minor",
+  "Interaction_ID": "39118",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Although docetaxel is a substrate of CYP450 3A4, no significant interaction has been reported with dexamethasone or prednisone, both of which are inducers of the isoenzyme.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Taxotere (docetaxel).\" Rhone-Poulenc Rorer, Collegeville, PA. | [2] McInnes GT, Brodie MJ \"Drug interactions that matter: a critical reappraisal.\" Drugs 36 (1988): 83-110 | [3] Aronson JK, Grahame-Smith DG \"Clinical pharmacology: adverse drug interactions.\" Br Med J 282 (1981): 288-91 | [4] \"Product Information. Taxotere (docetaxel).\" Rhone-Poulenc Rorer, Collegeville, PA. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Engels FK, Mathot RA, Loos WJ, van Schaik RH, Verweij J \"Influence of high-dose ketoconazole on the pharmacokinetics of docetaxel.\" Cancer Biol Ther 5 (2006): 833-9 | [8] Valenzuela B, Rebollo J, Perez T, Brugarolas A, Perez-Ruixo JJ \"Effect of grapefruit juice on the pharmacokinetics of docetaxel in cancer patients: a case report.\" Br J Clin Pharmacol (2011): | [9] Aronson JK, Grahame-Smith DG \"Clinical pharmacology: adverse drug interactions.\" Br Med J 282 (1981): 288-91 | [10] McInnes GT, Brodie MJ \"Drug interactions that matter: a critical reappraisal.\" Drugs 36 (1988): 83-110 | [11] Starr SP, Hammann F, Gotta V, et al. \"Pharmacokinetic interaction between taxanes and amiodarone leading to severe toxicity.\" Br J Clin Pharmacol 450 (2016): 22-27 | [12] Yong WP, Wang LZ, Tham LS, et al. \"A phase I study of docetaxel with ketoconazole modulation in patients with advanced cancers.\" Cancer Chemother Pharmacol 62 (2008): 243-51"
+}

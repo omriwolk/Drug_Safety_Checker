@@ -1,0 +1,12 @@
+{
+  "name": "Lopinavir<->Selexipag",
+  "Drug_A": "Lopinavir",
+  "Drug_B": "Selexipag",
+  "Level": "Minor",
+  "Interaction_ID": "288528",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lopinavir-ritonavir may increase the plasma concentrations of selexipag and its active metabolite. The mechanism of interaction may involve inhibition by lopinavir-ritonavir of the hepatic uptake transporters OATP 1B1 and 1B3, efflux transporter P-glycoprotein (P-gp), and the hepatic microsomal enzyme CYP450 3A4, all of which contribute to the pharmacokinetic disposition of selexipag.",
+  "Management": "These changes are not considered clinically relevant, and no dosage adjustment of selexipag is recommended when coadministered with lopinavir-ritonavir.",
+  "References": "[1] Kaufmann P, Niglis S, Bruderer S, et al. \"Effect of lopinavir/ritonavir on the pharmacokinetics of selexipag an oral prostacyclin receptor agonist and its active metabolite in healthy subjects.\" Br J Clin Pharmacol (2015): | [2] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc (2016):"
+}

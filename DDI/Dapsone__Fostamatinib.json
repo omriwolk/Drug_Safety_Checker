@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Fostamatinib",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Fostamatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "184551",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fostamatinib may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme and/or P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine and/or liver due to inhibition of CYP450 3A4-mediated metabolism and P-gp-mediated efflux by fostamatinib.",
+  "Management": "Caution is advised when fostamatinib is used concurrently with drugs that are known substrates of CYP450 3A4 and/or P-gp, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever fostamatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Tavalisse (fostamatinib).\" Rigel Pharmaceuticals, South San Francisco, CA."
+}

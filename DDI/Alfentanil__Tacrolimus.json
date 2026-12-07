@@ -1,0 +1,12 @@
+{
+  "name": "Alfentanil<->Tacrolimus",
+  "Drug_A": "Alfentanil",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "14525",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of sirolimus or tacrolimus with other drugs that are also metabolized by CYP450 3A4 may result in elevated plasma concentrations of the macrolide immunosuppressant and/or the coadministered drug(s). The mechanism is decreased drug clearance due to competitive inhibition of CYP450 3A4 activity.",
+  "Management": "Pharmacologic responses and/or plasma drug levels should be monitored more closely whenever a macrolide immunosuppressant or another substrate of CYP450 3A4 is added to or withdrawn from therapy, and the dosage(s) adjusted as necessary.",
+  "References": "[1] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [2] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [7] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

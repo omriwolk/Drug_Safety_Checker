@@ -1,0 +1,12 @@
+{
+  "name": "Interferon alfa-n1<->Pimozide",
+  "Drug_A": "Interferon alfa-n1",
+  "Drug_B": "Pimozide",
+  "Level": "Moderate",
+  "Interaction_ID": "154352",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are inhibitors of CYP450 1A2 may increase the plasma concentrations of pimozide, which is partially metabolized by the isoenzyme. While clinical data are lacking, the possibility of prolonged and/or increased pharmacologic effects of pimozide, including serious adverse effects such as tardive dyskinesia, neuroleptic malignant syndrome and QT interval prolongation, should be considered in patients receiving concomitant CYP450 1A2 inhibitors.",
+  "Management": "Because excessive prolongation of the QT interval is associated with an increased risk of ventricular arrhythmias such as ventricular tachycardia and torsades de pointes, an ECG should be performed prior to initiating therapy with pimozide and periodically thereafter, especially during dosage adjustment or following the addition of a CYP450 1A2 inhibitor.",
+  "References": "[1] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA. | [2] Krahenbuhl S, Sauter B, Kupferschmidt H, Krause M, Wyss PA, Meier PJ \"Case report: reversible QT prolongation with torsades de pointes in a patient with pimozide intoxication.\" Am J Med Sci 309 (1995): 315-6 | [3] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [4] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA. | [5] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

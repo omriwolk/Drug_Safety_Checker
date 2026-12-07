@@ -1,0 +1,12 @@
+{
+  "name": "Tamoxifen<->Anastrozole",
+  "Drug_A": "Tamoxifen",
+  "Drug_B": "Anastrozole",
+  "Level": "Moderate",
+  "Interaction_ID": "25468",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with tamoxifen may decrease the plasma concentrations of anastrozole. The mechanism of interaction has not been described.",
+  "Management": "Concomitant use of tamoxifen and anastrozole should be avoided.",
+  "References": "[1] \"Product Information. Nolvadex (tamoxifen).\" Zeneca Pharmaceuticals, Wilmington, DE. | [2] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

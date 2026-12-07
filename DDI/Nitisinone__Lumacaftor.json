@@ -1,0 +1,12 @@
+{
+  "name": "Nitisinone<->Lumacaftor",
+  "Drug_A": "Nitisinone",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301279",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations and therapeutic effects of nitisinone. The proposed mechanism is induction of CYP450 3A4-mediated metabolism of nitisinone, which has been shown in vitro to be metabolized by this isoenzyme.",
+  "Management": "Until more information is available, caution is advised if nitisinone is used concomitantly with CYP450 3A4 inducers. Dosage adjustments as well as clinical and laboratory monitoring of nitisinone should be considered whenever a CYP450 3A4 inducer is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

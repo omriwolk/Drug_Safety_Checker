@@ -1,0 +1,12 @@
+{
+  "name": "Acetylsalicylic acid<->Ticagrelor",
+  "Drug_A": "Acetylsalicylic acid",
+  "Drug_B": "Ticagrelor",
+  "Level": "Moderate",
+  "Interaction_ID": "34210",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Use of high maintenance dosages of aspirin may decrease the effectiveness of ticagrelor in preventing thrombotic events in patients with acute coronary syndromes. The underlying biological mechanism has not been established.",
+  "Management": "Following the initial loading dose (usually 325 mg) of aspirin, a daily maintenance dose of 75 to 100 mg is recommended by the manufacturer to be used with ticagrelor.",
+  "References": "[1] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Nefesoglu FZ, Ayanoglu-Dulger G, Ulusoy NB, Imeryuz N \"Interaction of omeprazole with enteric-coated salicylate tablets.\" Int J Clin Pharmacol Ther 36 (1998): 549-53 | [3] Anand BS, Sanduja SK, Lichetenberger LM \"Effect of omeprazole on the bioavailability of aspirin: a randomized controlled study on healthy volunteers.\" Gastroenterology 116 (1999): A371 | [4] Inarrea P, Esteva F, Cornudella R, Lanas A \"Omeprazole does not interfere with the antiplatelet effect of low-dose aspirin in man.\" Scand J Gastroenterol 35 (2000): 242-6"
+}

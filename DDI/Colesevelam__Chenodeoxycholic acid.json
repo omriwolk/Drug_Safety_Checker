@@ -1,0 +1,12 @@
+{
+  "name": "Colesevelam<->Chenodeoxycholic acid",
+  "Drug_A": "Colesevelam",
+  "Drug_B": "Chenodeoxycholic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "62020",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Bile acid sequestering agents may bind to and decrease the gastrointestinal absorption of chenodeoxycholic acid, which is a naturally occurring human bile acid.",
+  "Management": "As with other drugs whose absorption may be reduced by bile acid sequestering agents, chenodeoxycholic acid should be administered at least 4 hours before the bile acid sequestering agent. However, adjusting the dosing interval may not completely prevent the interaction.",
+  "References": "[1] \"Product Information. Chenodal (chenodeoxycholic acid).\" Manchester Pharmaceutical, Fort Collins, CO. | [2] \"Product Information. Welchol (colesevelam)\" Daiichi Sankyo, Inc., Parsippany, NJ. | [3] \"Product Information. Questran (cholestyramine).\" Par Pharmaceutical Inc, Chestnut Ridge, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dyphylline<->Probenecid",
+  "Drug_A": "Dyphylline",
+  "Drug_B": "Probenecid",
+  "Level": "Minor",
+  "Interaction_ID": "95132",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Probenecid may inhibit the renal elimination of dyphylline. Dyphylline concentrations and risk of toxicity may be significantly increased. The clinical significance is unknown, as data are based on single-dose studies. Theophylline pharmacokinetics do not appear to be affected by probenecid and may be considered as an alternative.",
+  "Management": "-",
+  "References": "[1] May DC, Jarboe CH \"Effect of probenecid on dyphylline elimination.\" Clin Pharmacol Ther 33 (1983): 822-5 | [2] Acara M, Carr EA Jr, Terry EN \"Probenecid inhibition of the renal excretion of dyphyllin in chicken, rat and man.\" J Pharm Pharmacol 39 (1987): 526-30 | [3] Nadai M, Apichartpichean R, Hasegawa T, Nabeshima T \"Pharmacokinetics and the effect of probenecid on the renal excretion mechanism of diprophylline.\" J Pharm Sci 81 (1992): 1024-7"
+}

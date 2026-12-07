@@ -1,0 +1,12 @@
+{
+  "name": "Tolevamer<->Sorbitol",
+  "Drug_A": "Tolevamer",
+  "Drug_B": "Sorbitol",
+  "Level": "Major",
+  "Interaction_ID": "111557",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant oral or rectal use of sorbitol with polystyrene sulfonate exchange resins may result in colonic necrosis. Fatalities have occurred when uremic patients received sodium polystyrene sulfonate/sorbitol enemas. The mechanism is unknown and causality has not been clearly established. Sorbitol is also present in some oral suspensions (e.g., Mobic, brand of meloxicam).",
+  "Management": "Until more information is available, the concurrent use of sorbitol as a vehicle or otherwise should generally be avoided in patients receiving polystyrene sulfonate exchange resins.",
+  "References": "[1] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] Lillemoe KD, Romolo JL, Hamilton SR, Pennington LR, Burdick JF, Williams GM \"Intestinal necrosis due to sodium polystyrene (Kayexalate) in sorbitol enemas: clinical and experimental support for the hypothesis.\" Surgery 101 (1987): 267-72 | [3] \"Product Information. Mobic (meloxicam)\" Boehringer-Ingelheim, Ridgefield, CT. | [4] \"Product Information. Resonium Calcium (calcium polystyrene sulfonate).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [5] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

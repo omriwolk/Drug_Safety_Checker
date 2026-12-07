@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Talazoparib",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Talazoparib",
+  "Level": "Moderate",
+  "Interaction_ID": "168526",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of talazoparib, which has been shown in vitro to be a substrate of the efflux transporter.",
+  "Management": "No initial dosage adjustment is recommended by the manufacturer when talazoparib is coadministered with inhibitors of P-gp other than amiodarone, carvedilol, clarithromycin, itraconazole, or verapamil. However, patients should be closely monitored for adverse effects such as myelosuppression and myelodysplastic syndrome/acute myeloid leukemia, and dosage adjustments made or treatment withheld as needed in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Talzenna (talazoparib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

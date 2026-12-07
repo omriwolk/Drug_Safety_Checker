@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Cycloserine",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Cycloserine",
+  "Level": "Moderate",
+  "Interaction_ID": "4658",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with caffeine may potentiate the central nervous system adverse effects of cycloserine and its prodrug, terizidone. These effects may include insomnia, excitability, irritability, anxiety, tremor, psychoses, and convulsions.",
+  "Management": "Caution is advised when cycloserine or terizidone is used with caffeine. Consumption of certain beverages or stimulants with very high caffeine levels should be avoided as a precautionary measure.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Seromycin (cycloserine).\" Dura Pharmaceuticals, San Diego, CA. | [4] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [5] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

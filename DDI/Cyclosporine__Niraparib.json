@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Niraparib",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "77110",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with potent inhibitors of P-glycoprotein (P-gp) may increase the bioavailability of niraparib, which is a substrate of the efflux transporter. Increased levels of niraparib may lead to increased incidence of hematological toxicity (e.g., thrombocytopenia, anemia, neutropenia) and/or cardiovascular toxicity (e.g., hypertension, hypertensive crisis).",
+  "Management": "Pharmacologic response to niraparib should be monitored more closely whenever a potent P-gp inhibitor is added to or withdrawn from therapy, and the niraparib dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Zejula (niraparib).\" Tesaro Inc., Waltham, MA."
+}

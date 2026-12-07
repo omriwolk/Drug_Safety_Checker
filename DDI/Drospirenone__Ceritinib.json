@@ -1,0 +1,12 @@
+{
+  "name": "Drospirenone<->Ceritinib",
+  "Drug_A": "Drospirenone",
+  "Drug_B": "Ceritinib",
+  "Level": "Major",
+  "Interaction_ID": "61114",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of drospirenone which is primarily metabolized by the isoenzyme. High exposure to drospirenone may potentiate the risk hyperkalemia. Drospirenone has antimineralocorticoid activity and can induce hyperkalemia in susceptible patients.",
+  "Management": "Caution and close clinical monitoring are recommended, especially in patients requiring long-term use and those at increased risk for hyperkalemia (e.g., patients with renal impairment, those receiving potassium-sparing medications). Because of the risk for hyperkalemia, concomitant use with certain CYP450 3A4 inhibitors such as boceprevir or atazanavir boosted with cobicistat, is considered contraindicated by the manufacturers. Consider checking potassium levels during the first treatment cycle of concomitant drospirenone use and then periodically as indicated.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ. | [3] \"Product Information. Symtuza (cobicistat/darunavir/emtricitabine/tenof).\" Janssen Pharmaceuticals, Titusville, NJ. | [4] \"Product Information. Yasmin (drospirenone-ethinyl estradiol)\" Berlex Laboratories, Richmond, CA. | [5] \"Product Information. Slynd (drospirenone).\" Exeltis USA, Inc., Chatham, NJ. | [6] \"Product Information. Prezcobix (cobicistat-darunavir).\" Janssen Pharmaceuticals, Titusville, NJ. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [9] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

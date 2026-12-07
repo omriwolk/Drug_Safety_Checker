@@ -1,0 +1,12 @@
+{
+  "name": "Cisplatin<->Ifosfamide",
+  "Drug_A": "Cisplatin",
+  "Drug_B": "Ifosfamide",
+  "Level": "Moderate",
+  "Interaction_ID": "66597",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that ifosfamide can exacerbate ototoxicity caused by cisplatin. The mechanism is not known.",
+  "Management": "Some experts recommend serial audiograms for patients receiving both drugs.",
+  "References": "[1] Meyer WH, Ayers D, McHaney VA, Roberson P, Pratt CB \"Ifosfamide and exacerbation of cisplatin-induced hearing loss.\" Lancet 341 (1993): 754-5"
+}

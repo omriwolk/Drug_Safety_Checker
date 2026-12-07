@@ -1,0 +1,12 @@
+{
+  "name": "Abiraterone<->Elagolix",
+  "Drug_A": "Abiraterone",
+  "Drug_B": "Elagolix",
+  "Level": "Moderate",
+  "Interaction_ID": "1387",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of the OATP 1B1 hepatic uptake transporter, CYP450 3A4 metabolic isoenzyme, and/or P-glycoprotein (P-gp) efflux transporter may increase the plasma concentrations of elagolix. The effect of P-gp inhibitors on the pharmacokinetics of elagolix has not been studied, but some increases in elagolix exposure may occur, as it is a P-gp substrate. Increased exposure to elagolix may increase the risk of serious adverse effects such as bone loss, suicidal ideation and behavior, exacerbation of mood disorders, and hepatic transaminase elevations.",
+  "Management": "Caution is advised when elagolix is used with OATP 1B1, CYP450 3A4, and/or P-gp inhibitors. Patients should be monitored for potentially altered effects of elagolix following the initiation or discontinuation of these inhibitors, and the elagolix dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Orilissa (elagolix).\" AbbVie US LLC, North Chicago, IL."
+}

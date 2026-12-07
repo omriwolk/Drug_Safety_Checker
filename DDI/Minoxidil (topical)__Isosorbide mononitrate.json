@@ -1,0 +1,12 @@
+{
+  "name": "Minoxidil (topical)<->Isosorbide mononitrate",
+  "Drug_A": "Minoxidil (topical)",
+  "Drug_B": "Isosorbide mononitrate",
+  "Level": "Moderate",
+  "Interaction_ID": "120560",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretically, topical administration of minoxidil may potentiate the hypotensive effects of systemic minoxidil and other vasodilators. Increased systemic absorption may occur when topical minoxidil is used in excess of normally recommended dosages or applied to compromised skin.",
+  "Management": "Patients prescribed topical minoxidil in combination with systemic vasodilators or peripherally-acting antiadrenergic agents should be monitored for orthostatic signs and symptoms, including increase in heart rate, decrease in standing blood pressure, dizziness, and headache.",
+  "References": "[1] Leenen FH, Smith DL, Unger WP \"Topical minoxidil: cardiac effects in bald men.\" Br J Clin Pharmacol 26 (1988): 481-5 | [2] \"Product Information. Rogaine (minoxidil topical).\" Johnson and Johnson/McNeil Consumer, Fort Washington, PA."
+}

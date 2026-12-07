@@ -1,0 +1,12 @@
+{
+  "name": "Human immunoglobulin G (intravenous)<->Eculizumab",
+  "Drug_A": "Human immunoglobulin G (intravenous)",
+  "Drug_B": "Eculizumab",
+  "Level": "Minor",
+  "Interaction_ID": "32520",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "According to the prescribing information for eculizumab, intravenous immunoglobulin (IVIg) treatment may interfere with the endosomal neonatal Fc receptor (FcRn) recycling mechanism of monoclonal antibodies such as eculizumab, which may lead to decreased serum concentrations of eculizumab. The clinical significance is unknown. Drug interaction studies have not been conducted with eculizumab in patients treated with IVIg.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Soliris (eculizumab).\" Alexion Pharmaceuticals Inc, Cheshire, CT."
+}

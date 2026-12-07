@@ -1,0 +1,12 @@
+{
+  "name": "Duloxetine<->Ethanol",
+  "Drug_A": "Duloxetine",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12545",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of duloxetine in conjunction with chronic alcohol consumption may potentiate the risk of liver injury. Duloxetine alone can increase serum transaminase levels. When duloxetine and ethanol were administered several hours apart so that peak concentrations of each would coincide, duloxetine did not increase the impairment of mental and motor skills caused by alcohol.",
+  "Management": "Due to the risk of liver injury, duloxetine should generally not be prescribed to patients with substantial alcohol use.",
+  "References": "[1] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN."
+}

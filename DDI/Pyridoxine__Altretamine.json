@@ -1,0 +1,12 @@
+{
+  "name": "Pyridoxine<->Altretamine",
+  "Drug_A": "Pyridoxine",
+  "Drug_B": "Altretamine",
+  "Level": "Moderate",
+  "Interaction_ID": "19818",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Data from a randomized trial of altretamine and cisplatin in ovarian cancer indicated that pyridoxine significantly reduced neurotoxicity but also adversely affected response duration. The mechanism of interaction has not been established.",
+  "Management": "Until further data are available, it may be advisable to avoid using altretamine with pyridoxine.",
+  "References": "[1] Wiernik PH, Yeap B, Vogl SE, et al \"Hexamethylmelamine and low or moderate dose cisplatin with or without pyridoxine for treatment of advanced ovarian carcinoma: a study of the Eastern Cooperative Oncology Group.\" Cancer Invest 10 (1992): 1-9 | [2] \"Product Information. Hexalen Capsules (altretamine).\" US Bioscience, West Conshohoken, PA."
+}

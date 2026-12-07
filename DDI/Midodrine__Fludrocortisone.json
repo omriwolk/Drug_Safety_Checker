@@ -1,0 +1,12 @@
+{
+  "name": "Midodrine<->Fludrocortisone",
+  "Drug_A": "Midodrine",
+  "Drug_B": "Fludrocortisone",
+  "Level": "Moderate",
+  "Interaction_ID": "140303",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Although midodrine is often used with fludrocortisone (with or without salt supplementation) for the treatment of orthostatic hypotension, this combination may lead to excessive increases in blood pressure and intraocular pressure. Glaucoma may be aggravated in some patients.",
+  "Management": "Caution is advised, especially in patients with ocular diseases. Blood pressure and intraocular pressure should be monitored during concomitant use. Prior to initiating treatment with midodrine it may be prudent to decrease the dose of fludrocortisone or decrease the patient's salt intake.",
+  "References": "[1] \"Product Information. ProAmatine (midodrine).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

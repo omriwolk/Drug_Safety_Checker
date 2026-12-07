@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Delavirdine",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Delavirdine",
+  "Level": "Major",
+  "Interaction_ID": "82871",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of delavirdine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of delavirdine with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Burman WJ, Jones BE \"Treatment of HIV-related tuberculosis in the era of effective antiretroviral therapy.\" Am J Respir Crit Care Med 164 (2001): 7-12 | [2] Borin MT, Chambers JH, Carel BJ, Freimuth WW, Aksentijevich S, Piergies AA \"Pharmacokinetic study of the interaction between rifabutin and delavirdine mesylate in HIV-1 infected patients.\" Antiviral Res 35 (1997): 53-63 | [3] Borin MT, Chambers JH, Carel BJ, Gagnon S, Freimuth WW \"Pharmacokinetic study of the interaction between rifampin and delavirdine mesylate.\" Clin Pharmacol Ther 61 (1997): 544-53 | [4] \"Product Information. Rescriptor (delavirdine).\" Pharmacia and Upjohn, Kalamazoo, MI. | [5] Tran JQ, Gerber JG, Kerr BM \"Delavirdine: clinical pharmacokinetics and drug interactions.\" Clin Pharmacokinet 40 (2001): 207-26 | [6] \"Notice to readers: updated guidelines for the use of rifabutin or rifampin for the treatment and prevention of tuberculosis among HIV-infected patients taking protease inhibitors or nonnucleoside reverse transcriptase inhibiotrs.\" MMWR Morb Mortal Wkly Rep 49 (2000): 185-9"
+}

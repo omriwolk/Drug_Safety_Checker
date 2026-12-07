@@ -1,0 +1,12 @@
+{
+  "name": "Nicotine<->Caffeine",
+  "Drug_A": "Nicotine",
+  "Drug_B": "Caffeine",
+  "Level": "Minor",
+  "Interaction_ID": "4839",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "One study (n=12) has reported that there was a significant interactive effect of caffeine and nicotine on subjective arousal such that nicotine decreased arousal only in the presence of caffeine. The exact mechanism of this interaction has not been specified. Further research is needed to examine the subjective and physiological interactions between caffeine and nicotine.",
+  "Management": "-",
+  "References": "[1] Rose JE, Behm FM \"Psychophysiological interactions between caffeine and nicotine.\" Pharmacol Biochem Behav 38 (1991): 333-7 | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

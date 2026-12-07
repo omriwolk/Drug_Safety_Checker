@@ -1,0 +1,12 @@
+{
+  "name": "Dabrafenib<->Dienogest",
+  "Drug_A": "Dabrafenib",
+  "Drug_B": "Dienogest",
+  "Level": "Major",
+  "Interaction_ID": "298429",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with dabrafenib may decrease the plasma concentrations and efficacy of contraceptive hormones. The mechanism is dabrafenib induction of CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of sex hormones.",
+  "Management": "Hormonal contraceptives, including oral, injectable, transdermal, and implantable forms, may not be reliable during concomitant therapy with dabrafenib. Because use of dabrafenib may cause fetal harm, it is particularly important that patients not become pregnant during treatment. Female patients of reproductive potential should use a highly effective, non-hormonal method of contraception during treatment and for 4 weeks after treatment. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed. Intrauterine systems are unlikely to be significantly affected because of their local action.",
+  "References": "[1] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline (2013): | [2] Faculty of Sexual & Reproductive Healthcare \"FSRH Clinical Guidance: Drug Interactions with Hormonal Contraception. file:///C:/Users/df033684/Downloads/ceuguidancedruginteractionshormonal.pdf\" (2016):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fexofenadine<->St. John's Wort",
+  "Drug_A": "Fexofenadine",
+  "Drug_B": "St. John's Wort",
+  "Level": "Minor",
+  "Interaction_ID": "291357",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Acute administration of St. John's wort may increase the bioavailability of fexofenadine, while chronic administration reverses the effects and may actually reduce the bioavailability of fexofenadine. St. John's wort appears to initially inhibit and then gradually induce intestinal P-glycoprotein following multiple doses, resulting in altered secretion and absorption of fexofenadine. Alternatively, large single doses may inhibit P-glycoprotein, whereas smaller, multiple daily doses tend to induce P-glycoprotein.",
+  "Management": "The clinical significance of these pharmacokinetic changes is unknown.",
+  "References": "[1] Wang Z, Hamman MA, Huang SM, Lesko LJ, Hall SD \"Effect of St John's wort on the pharmacokinetics of fexofenadine.\" Clin Pharmacol Ther 71 (2002): 414-20 | [2] Dresser GK, Schwarz UI, Wilkinson GR, Kim RB \"Coordinate induction of both cytochrome P4503A and MDR1 by St John's wort in healthy subjects.\" Clin Pharmacol Ther 73 (2003): 41-50"
+}

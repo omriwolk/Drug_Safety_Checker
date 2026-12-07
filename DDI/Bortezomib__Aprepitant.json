@@ -1,0 +1,12 @@
+{
+  "name": "Bortezomib<->Aprepitant",
+  "Drug_A": "Bortezomib",
+  "Drug_B": "Aprepitant",
+  "Level": "Moderate",
+  "Interaction_ID": "29384",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with aprepitant or its prodrug, fosaprepitant, may increase the plasma concentrations of chemotherapeutic agents that are primarily metabolized by CYP450 3A4. The proposed mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by aprepitant. In general, the effect of aprepitant on the pharmacokinetics of CYP450 3A4 substrates is expected to be greater when the substrates are administered orally as opposed to intravenously and may be altered following prolonged administration.",
+  "Management": "Caution is advised if aprepitant or fosaprepitant is administered with chemotherapeutic agents that are primarily metabolized by CYP450 3A4, particularly those that were not studied extensively in premarketing trials. The potential for increased systemic toxicities of these agents should be considered. Chronic, continuous use of aprepitant for prevention of nausea and vomiting is not recommended because it has not been studied and because the drug interaction profile may change during long-term use.",
+  "References": "[1] Charasson V, Haaz MC, Robert J \"Determination of Drug Interactions Occurring with the Metabolic Pathways of Irinotecan.\" Drug Metab Dispos 30 (2002): 731-733 | [2] Zhou XJ, Zhou-Pan XR, Gauthier T, Placidi M, Maurel P, Rahmani R \"Human liver microsomal cytochrome P450 3A isozymes mediated vindesine biotransformation. Metabolic drug interactions.\" Biochem Pharmacol 45 (1993): 853-61 | [3] Clarke SJ, Rivory LP \"Clinical pharmacokinetics of docetaxel.\" Clin Pharmacokinet 36 (1999): 99-114 | [4] \"Product Information. Emend (aprepitant).\" Merck & Company Inc, West Point, PA. | [5] \"Product Information. Emend for Injection (fosaprepitant).\" Merck & Company Inc, West Point, PA. | [6] Kivisto KT, Kroemer HK, Eichelbaum M \"The role of human cytochrome p450 enzymes in the metabolism of anticancer agents: implications for drug interactions.\" Br J Clin Pharmacol 40 (1995): 523-30"
+}

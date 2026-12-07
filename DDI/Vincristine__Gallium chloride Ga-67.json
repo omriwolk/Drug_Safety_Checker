@@ -1,0 +1,12 @@
+{
+  "name": "Vincristine<->Gallium chloride Ga-67",
+  "Drug_A": "Vincristine",
+  "Drug_B": "Gallium chloride Ga-67",
+  "Level": "Moderate",
+  "Interaction_ID": "135235",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant use of vincristine or mechlorethamine may alter the pharmacokinetics and pharmacodynamics of gallium citrate Ga-67 and increase its deposition in bone.",
+  "Management": "Clinicians should be aware of the potential for an interaction.",
+  "References": "[1] \"Product Information. Gallium Citrate Ga-67 (gallium citrate 67 Ga (gallium citrate 67Ga)).\" Bristol-Myers Squibb, Princeton, NJ."
+}

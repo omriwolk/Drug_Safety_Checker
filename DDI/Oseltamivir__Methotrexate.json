@@ -1,0 +1,12 @@
+{
+  "name": "Oseltamivir<->Methotrexate",
+  "Drug_A": "Oseltamivir",
+  "Drug_B": "Methotrexate",
+  "Level": "Moderate",
+  "Interaction_ID": "106018",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Oseltamivir may inhibit the renal elimination of methotrexate. The pharmacologic effect and toxicity of methotrexate may be increased, especially in patients receiving high-dose methotrexate. The mechanism is competition for renal tubular secretion.",
+  "Management": "If this combination must be used, European drug product labeling recommends that patients should be monitored for signs and symptoms of methotrexate toxicity; e.g., bone marrow suppression, hepatotoxicity, and nephrotoxicity. Patients should be advised to promptly report symptoms including fever, chills, sore throat, bruising, bleeding, stomatitis, malaise, shortness of breath, lower extremity edema, jaundice, or change in stool or urine color to their physician.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

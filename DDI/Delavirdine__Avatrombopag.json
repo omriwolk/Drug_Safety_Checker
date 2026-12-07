@@ -1,0 +1,12 @@
+{
+  "name": "Delavirdine<->Avatrombopag",
+  "Drug_A": "Delavirdine",
+  "Drug_B": "Avatrombopag",
+  "Level": "Moderate",
+  "Interaction_ID": "36793",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of avatrombopag with strong CYP450 3A4/5 or CYP450 2C9 inhibitors may increase the systemic exposure (AUC) to avatrombopag. The increase in avatrombopag exposure is not expected to have a clinically important effect on platelet counts in patients with chronic liver disease scheduled to undergo a procedure due to the 5-day treatment duration.",
+  "Management": "No dose adjustment is recommended; however, it may be advisable to monitor platelet count for signs of decreased efficacy of avatrombopag.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC."
+}

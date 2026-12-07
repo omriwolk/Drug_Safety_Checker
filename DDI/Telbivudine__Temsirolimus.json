@@ -1,0 +1,12 @@
+{
+  "name": "Telbivudine<->Temsirolimus",
+  "Drug_A": "Telbivudine",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "169263",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Because telbivudine is primarily eliminated by renal excretion, coadministration with drugs that affect renal function may alter the plasma concentrations of telbivudine and/or the coadministered drug.",
+  "Management": "Caution is advised if telbivudine is prescribed in combination with potentially nephrotoxic drugs (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; tenofovir; foscarnet; cisplatin; deferasirox; gallium nitrate; lithium; mesalamine; certain immunosuppressants; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents). Renal function should be evaluated prior to and during therapy with telbivudine.",
+  "References": "[1] \"Product Information. Tyzeka (telbivudine).\" IDEC Pharmaceuticals Corporation, San Diego, CA."
+}

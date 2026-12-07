@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Cefuroxime",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Cefuroxime",
+  "Level": "Moderate",
+  "Interaction_ID": "60494",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "An isolated case report suggests that the disulfiram reaction can occur during coadministration of cefuroxime axetil. Because the axetil moiety is metabolized to acetaldehyde in vivo, the reaction was presumably caused by an accumulation of acetaldehyde in the presence of disulfiram, which blocks the conversion of acetaldehyde to acetate. High levels of acetaldehyde can produce an unpleasant physiologic response referred to as the 'disulfiram reaction'. Symptoms include flushing, throbbing in head and neck, throbbing headache, respiratory difficulty, nausea, vomiting, sweating, thirst, chest pain, palpitation, dyspnea, hyperventilation, tachycardia, hypotension, syncope, weakness, vertigo, blurred vision, and confusion.",
+  "Management": "Until more information is available, the possibility of a disulfiram reaction should be considered when prescribing cefuroxime axetil to patients treated with disulfiram.",
+  "References": "[1] Mattes JA \"Antabuse reaction with ceftin.\" Am J Psychiatry 163 (2006): 2019-20 | [2] \"Product Information. Ceftin (cefuroxime).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

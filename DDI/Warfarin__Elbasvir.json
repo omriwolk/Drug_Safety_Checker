@@ -1,0 +1,12 @@
+{
+  "name": "Warfarin<->Elbasvir",
+  "Drug_A": "Warfarin",
+  "Drug_B": "Elbasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "299264",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Liver function changes due to treatment with direct-acting HCV antiviral agents may affect the therapeutic efficacy of vitamin K antagonists. The mechanism may involve potential pharmacokinetic changes for some vitamin K antagonists due to altered metabolism, or patients may exhibit alterations in hepatic synthesis of vitamin K-dependent coagulation factors and clearance of activated factors that could impact response to vitamin K antagonists.",
+  "Management": "The INR should be monitored more closely following initiation or discontinuation of a direct-acting HCV antiviral agent, and the dosage of vitamin K antagonist adjusted if necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid\" (2007): | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Agencia Espa甯給la de Medicamentos y Productos Sanitarios Healthcare \"Centro de informaci璐竛 online de medicamentos de la AEMPS - CIMA. https://cima.aemps.es/cima/publico/home.html\" (2008): | [5] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation (2011): | [6] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals (2011): | [7] \"Product Information. Olysio (simeprevir).\" Janssen Pharmaceuticals (2013):"
+}

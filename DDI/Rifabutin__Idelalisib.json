@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Idelalisib",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "105531",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of idelalisib, which is a substrate of the isoenzyme.",
+  "Management": "Patients receiving idelalisib with CYP450 3A4 inducers should be monitored for potentially diminished pharmacologic response to idelalisib. Concomitant use should be avoided if an interaction is suspected.",
+  "References": "[1] \"Product Information. Zydelig (idelalisib).\" Gilead Sciences, Foster City, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Difenoxin<->Levocetirizine",
+  "Drug_A": "Difenoxin",
+  "Drug_B": "Levocetirizine",
+  "Level": "Moderate",
+  "Interaction_ID": "298638",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concurrent use of cetirizine or levocetirizine with alcohol or other agents that exhibit central nervous system (CNS) depressant effects may result in additive impairment of mental alertness and performance.",
+  "Management": "Concomitant use of cetirizine or levocetirizine with alcohol or other CNS depressants should generally be avoided if possible. In the event that they are used together, patients should be counseled against driving, operating machinery, or engaging in potentially hazardous activities requiring mental alertness and motor coordination until they know how these agents affect them, and to notify their physician if they experience excessive or prolonged CNS effects that interfere with their normal activities.",
+  "References": "[1] \"Product Information. Zyrtec (cetirizine).\" Pfizer U.S. Pharmaceuticals (2001): | [2] \"Product Information. Xyzal (levocetirizine).\" UCB Pharma Inc (2007):"
+}

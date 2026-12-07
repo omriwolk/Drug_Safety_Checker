@@ -1,0 +1,12 @@
+{
+  "name": "Artemether<->Voxelotor",
+  "Drug_A": "Artemether",
+  "Drug_B": "Voxelotor",
+  "Level": "Moderate",
+  "Interaction_ID": "293539",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with voxelotor may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 3A4 by voxelotor. The interaction may be significant for sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index.",
+  "Management": "Caution is advised when voxelotor is used concomitantly with drugs that undergo metabolism by CYP450 3A4. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever voxelotor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Oxbryta (voxelotor).\" Global Blood Therapeutics, Inc. (2019):"
+}

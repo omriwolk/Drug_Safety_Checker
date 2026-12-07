@@ -1,0 +1,12 @@
+{
+  "name": "Labetalol<->Lumefantrine",
+  "Drug_A": "Labetalol",
+  "Drug_B": "Lumefantrine",
+  "Level": "Moderate",
+  "Interaction_ID": "293304",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lumefantrine may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme.",
+  "Management": "Caution is advised if lumefantrine is used concurrently with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever lumefantrine is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Nitrous oxide",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Nitrous oxide",
+  "Level": "Major",
+  "Interaction_ID": "106212",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of nitrous oxide anesthesia may increase the risk of methotrexate-associated cytotoxicity. The proposed mechanism is that nitrous oxide increases the effects of methotrexate on tetrahydrofolate metabolism, resulting in greater toxicity.",
+  "Management": "The concomitant use of nitrous oxide anesthesia with methotrexate should be avoided. Some authorities consider the use of nitrous oxide with methotrexate to be contraindicated (CA). If concomitant use is unavoidable, patients should be closely monitored for toxicity during the postoperative period. Intravenous hydration and calcium folinate (leucovorin) are recommended to decrease the incidence of methotrexate toxicity.",
+  "References": "[1] Goldhirsch A, Gelber RD, Tattersall MN, Rudenstam CM \"Methotrexate/nitrous-oxide toxic interaction in perioperative chemotherapy for early breast cancer.\" Lancet ii (1987): 151 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Ermens AA, Schoester M, Spijkers LJ, Lindemans J, Abels J \"Toxicity of methotrexate in rats preexposed to nitrous oxide.\" Cancer Res 49 (1989): 6337-41 | [4] Ludwig Breast Cancer Study Group \"On the safety of perioperative adjuvant chemotherapy with cyclophosphamide, methotrexate and 5-fluorouracil in breast cancer.\" Eur J Cancer Clin Oncol 24 (1988): 1305-8 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

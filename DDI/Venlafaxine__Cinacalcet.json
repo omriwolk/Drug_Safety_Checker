@@ -1,0 +1,12 @@
+{
+  "name": "Venlafaxine<->Cinacalcet",
+  "Drug_A": "Venlafaxine",
+  "Drug_B": "Cinacalcet",
+  "Level": "Moderate",
+  "Interaction_ID": "65929",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cinacalcet may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 2D6 activity by cinacalcet, which is expected to occur in patients who are CYP450 2D6 extensive metabolizers (approximately 93% of Caucasians and more than 98% of Asians and individuals of African descent).",
+  "Management": "Caution is advised if cinacalcet must be used concurrently with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range (e.g., class IC antiarrhythmic agents, phenothiazines, certain beta blockers, and most tricyclic antidepressants). Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever cinacalcet is added to or withdrawn from therapy.",
+  "References": "[1] Pharmaceutical Society of Australia \"APPGuide online. Australian prescription products guide online. Available from: URL: http://www.appco.com.au/appguide/default.asp.\" ([2006]): | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Sensipar (cinacalcet).\" Amgen USA, Thousand Oaks, CA. | [4] \"Product Information. Sensipar (cinacalcet).\" Amgen USA, Thousand Oaks, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Tilmanocept",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Tilmanocept",
+  "Level": "Moderate",
+  "Interaction_ID": "3496",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Locally injected anesthetics have been reported to reduce lymphatic flow of Technetium Tc 99m tilmanocept in animal studies.",
+  "Management": "Co-injection (mixture) of local anesthetics with Technetium Tc 99m tilmanocept is not recommended due to potential impairment of lymph nodal mapping.",
+  "References": "[1] \"Product Information. Lymphoseek (tilmanocept).\" Navidea Biopharmaceuticals, Dublin, OH."
+}

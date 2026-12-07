@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Esomeprazole",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Esomeprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "103156",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluconazole may significantly increase the plasma concentrations of omeprazole and other proton pump inhibitors (PPIs). The proposed mechanism is fluconazole inhibition of PPI metabolism via CYP450 2C19 and 3A4.",
+  "Management": "According to the manufacturers, dosage adjustment of omeprazole is not normally required when used with dual inhibitors of CYP450 2C19 and 3A4 such as fluconazole. However, it may be necessary in patients receiving higher dosages, such as those with Zollinger-Ellison syndrome. Patients should be monitored for potentially increased adverse effects of PPIs during coadministration with fluconazole. The same precaution may be applicable to other PPIs.",
+  "References": "[1] \"Product Information. Aciphex (rabeprazole)\" Janssen Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Protonix (pantoprazole)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] \"Product Information. Dexilant (dexlansoprazole).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [4] Niwa T, Shiraga T, Takagi A \"Effect of antifungal drugs on cytochrome P450 (CYP) 2C9, CYP2C19, CYP3A4 activities in human liver microsomes.\" Biol Pharm Bull 28 (2005): 1805-8 | [5] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [6] Zimmermann T, Yeates RA, Riedel KD, Lach P, Laufen H \"The influence of gastric ph on the pharmacokinetics of fluconazole: the effect of omeprazole.\" Int J Clin Pharmacol Ther 32 (1994): 491-6 | [7] Lu C, Berg C, Prakash SR, Lee FW, Balani SK \"Prediction of pharmacokinetic drug-drug interactions using human hepatocyte suspension in plasma and cytochrome P450 phenotypic data. III. In vitro-in vivo correlation with fluconazole.\" Drug Metab Dispos 36 (2008): 1261-6 | [8] \"Product Information. Prilosec (omeprazole).\" Merck & Co, Inc, West Point, PA. | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL."
+}

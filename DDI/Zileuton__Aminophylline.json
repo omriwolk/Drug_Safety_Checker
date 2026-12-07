@@ -1,0 +1,12 @@
+{
+  "name": "Zileuton<->Aminophylline",
+  "Drug_A": "Zileuton",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "177089",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with zileuton may significantly increase the plasma concentrations of theophylline. The proposed mechanism is zileuton inhibition of theophylline metabolism via CYP450 1A2.",
+  "Management": "Caution is advised if theophylline is prescribed in combination with zileuton, particularly in the elderly and patients with chronic obstructive pulmonary disease, congestive heart failure or cirrhosis, as these patients generally have lower theophylline clearance rates and may be particularly vulnerable to theophylline toxicity. When zileuton is initiated in patients receiving theophylline, the theophylline dosage should be reduced by approximately one-half and theophylline levels closely monitored. Similarly, when initiating therapy with theophylline in patients receiving zileuton, the maintenance dosage and/or dosing interval of theophylline should be adjusted accordingly and guided by serum theophylline levels. Patients should be advised to notify their physician if they experience signs and symptoms suggestive of theophylline toxicity such as nausea, vomiting, diarrhea, headache, tremor, irritability, insomnia, seizures, palpitation, or arrhythmia.",
+  "References": "[1] \"Product Information. Zylo Filmtab (zileuton).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Lau R \"Drug interactions with zileuton.\" Lancet 349 (1997): 1479-80 | [3] Granneman GR, Braeckman RA, Locke CS, Cavanaugh JH, Dube LM, Awni WM \"Effect of zileuton on theophylline pharmacokinetics.\" Clin Pharmacokinet 29(suppl 2 (1995): 77-83"
+}

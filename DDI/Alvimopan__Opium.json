@@ -1,0 +1,12 @@
+{
+  "name": "Alvimopan<->Opium",
+  "Drug_A": "Alvimopan",
+  "Drug_B": "Opium",
+  "Level": "Major",
+  "Interaction_ID": "19868",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Recent exposure to opioids can increase the sensitivity to mu opioid receptor antagonists.",
+  "Management": "The use of alvimopan is contraindicated in patients who have received therapeutic doses of opioids for more than 7 consecutive days immediately prior to alvimopan administration. Caution is advised in patients who have received more than 3 doses of an opioid within the week prior to surgery, as these patients were not studied in the postoperative ileus clinical trials. Patients with recent exposure to opioids should be monitored for increased adverse effects such as abdominal pain, nausea and vomiting, and diarrhea.",
+  "References": "[1] \"Product Information. Entereg (alvimopan).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA. | [3] \"Product Information. Entereg (alvimopan).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

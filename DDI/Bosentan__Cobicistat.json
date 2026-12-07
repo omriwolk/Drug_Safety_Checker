@@ -1,0 +1,12 @@
+{
+  "name": "Bosentan<->Cobicistat",
+  "Drug_A": "Bosentan",
+  "Drug_B": "Cobicistat",
+  "Level": "Major",
+  "Interaction_ID": "34800",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with the pharmacokinetic boosters cobicistat and ritonavir may significantly increase the plasma concentrations of bosentan, particularly during the first few days of combined use. The proposed mechanism is inhibition of the OATP-mediated uptake of bosentan into hepatocytes.",
+  "Management": "The dosage of bosentan should be adjusted when used in combination with cobicistat or ritonavir. In patients who have been receiving cobicistat or ritonavir for at least 10 days when bosentan is prescribed, the latter should be initiated at 62.5 mg once daily or every other day depending on individual tolerability. Conversely, in patients who have been receiving bosentan when cobicistat or ritonavir is prescribed, the manufacturers recommend that use of bosentan be discontinued for at least 36 hours prior to initiating the pharmacokinetic booster. After at least 10 days following the initiation of cobicistat or ritonavir, bosentan may be resumed at 62.5 mg once daily or every other day based upon individual tolerability. There is limited experience with abrupt discontinuation of bosentan. Although no evidence for acute rebound has been observed, gradual dose reduction (62.5 mg twice daily for 3 to 7 days) should be considered to minimize the potential for clinical deterioration.",
+  "References": "[1] \"Product Information. Evotaz (atazanavir-cobicistat).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Tracleer (bosentan).\" Acetelion Pharmaceuticals US, Inc, South San Francisco, CA. | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

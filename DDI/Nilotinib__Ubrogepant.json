@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Ubrogepant",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Ubrogepant",
+  "Level": "Moderate",
+  "Interaction_ID": "144332",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate or weak inhibitors of CYP450 3A4 may increase the plasma concentrations of ubrogepant, which is primarily metabolized by the isoenzyme.",
+  "Management": "The manufacturer recommends an initial ubrogepant dose of 50 mg when coadministered with moderate or weak CYP450 3A4 inhibitors. If needed, a second ubrogepant dose should be avoided within 24 hours of the initial dose when used with moderate CYP450 3A4 inhibitors.",
+  "References": "[1] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA. | [2] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA."
+}

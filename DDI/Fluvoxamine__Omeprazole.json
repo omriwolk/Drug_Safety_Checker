@@ -1,0 +1,12 @@
+{
+  "name": "Fluvoxamine<->Omeprazole",
+  "Drug_A": "Fluvoxamine",
+  "Drug_B": "Omeprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "105512",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluvoxamine may increase the plasma concentrations of omeprazole and other proton pump inhibitors in a dose-dependent manner. The mechanism is fluvoxamine inhibition of the CYP450 2C19 metabolism of proton pump inhibitors.",
+  "Management": "Although proton pump inhibitors are generally well tolerated, caution is advised if they are prescribed with fluvoxamine. Dosage adjustment should be considered in patients who experience excessive adverse effects such as drowsiness, blurred vision, tachycardia, nausea, vomiting, diaphoresis, flushing, headache, and dry mouth.",
+  "References": "[1] \"Product Information. Aciphex (rabeprazole)\" Janssen Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Prilosec (omeprazole).\" Merck & Co, Inc, West Point, PA. | [3] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] Christensen M, Tybring G, Mihara K, et al. \"Low daily 10-mg and 20-mg doses of fluvoxamine inhibit the metabolism of both caffeine (cytochrome P4501A2) and omeprazole (cytochrome P4502C19).\" Clin Pharmacol Ther 71 (2002): 141-52 | [5] \"Product Information. Protonix (pantoprazole)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [6] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [7] Yasui-Furukori N, Takahata T, Nakagami T, et al. \"Different inhibitory effect of fluvoxamine on omeprazole metabolism between CYP2C19 genotypes.\" Br J Clin Pharmacol 57 (2004): 487-94 | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [10] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [11] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [12] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [13] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

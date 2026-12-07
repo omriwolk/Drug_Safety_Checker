@@ -1,0 +1,12 @@
+{
+  "name": "Alosetron<->Procainamide",
+  "Drug_A": "Alosetron",
+  "Drug_B": "Procainamide",
+  "Level": "Minor",
+  "Interaction_ID": "18758",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with alosetron may increase the plasma concentrations of drugs that undergo metabolism by N-acetyltransferase such as hydralazine, isoniazid, and procainamide. However, concomitant administration of alosetron with substrates of N-acetyltransferase has not been evaluated, and the clinical significance of such an interaction is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lotronex (alosetron).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

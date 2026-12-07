@@ -1,0 +1,12 @@
+{
+  "name": "Toremifene<->Indapamide",
+  "Drug_A": "Toremifene",
+  "Drug_B": "Indapamide",
+  "Level": "Moderate",
+  "Interaction_ID": "172952",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Drugs that decrease renal calcium excretion, such as the thiazide diuretics, may increase the risk of hypercalcemia in patients receiving toremifene.",
+  "Management": "Monitoring of calcium levels is recommended. Toremifene should be discontinued if severe hypercalcemia occurs. Patients should be advised to notify their physician if they experience potential symptoms of hypercalcemia such as lethargy, somnolence, confusion, headache, seizures, ataxia, weakness, muscle pain, irregular heartbeat, anorexia, thirst, or polyuria.",
+  "References": "[1] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [2] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [3] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

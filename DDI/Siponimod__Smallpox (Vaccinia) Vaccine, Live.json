@@ -1,0 +1,12 @@
+{
+  "name": "Siponimod<->Smallpox (Vaccinia) Vaccine, Live",
+  "Drug_A": "Siponimod",
+  "Drug_B": "Smallpox (Vaccinia) Vaccine, Live",
+  "Level": "Major",
+  "Interaction_ID": "166331",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live, attenuated viral or bacterial vaccines during siponimod therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence. Siponimod causes reversible sequestration of lymphocytes in lymphoid tissues.",
+  "Management": "The use of live attenuated vaccines should be avoided during and for up to 4 weeks after siponimod treatment, and siponimod should be paused 1 week prior to and until 4 weeks after a planned vaccination. Patients without a healthcare professional confirmed history of varicella or without documentation of a full course of vaccination against varicella-zoster virus (VZV) should be tested for antibodies to VZV before initiating treatment with siponimod. For antibody-negative patients, a full course of vaccination with varicella vaccine is recommended prior to treatment with siponimod. In patients who have recently been vaccinated, siponimod therapy should be postponed for 4 weeks to allow the full effect of vaccination to occur.",
+  "References": "[1] \"Product Information. Mayzent (siponimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Denileukin diftitox<->Niraparib",
+  "Drug_A": "Denileukin diftitox",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "83064",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other myelosuppressive agents may potentiate and prolong the bone marrow toxicity associated with niraparib. Myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) have been reported in patients treated with niraparib.",
+  "Management": "Caution is advised if niraparib is prescribed with other myelosuppressive agents.",
+  "References": "[1] \"Product Information. Zejula (niraparib).\" Tesaro Inc., Waltham, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Gabapentin<->Aluminum hydroxide",
+  "Drug_A": "Gabapentin",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "184813",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Aluminum hydroxide and magnesium hydroxide antacids may decrease the bioavailability of gabapentin by as much as 20%. A dose of aluminum or magnesium hydroxide should precede a dose of gabapentin by at least two hours. Other antacids that contain aluminum or magnesium may interact with gabapentin in a similar fashion.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Neurontin (gabapentin).\" Parke-Davis, Morris Plains, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

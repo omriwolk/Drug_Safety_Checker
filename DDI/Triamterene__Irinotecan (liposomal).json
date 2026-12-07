@@ -1,0 +1,12 @@
+{
+  "name": "Triamterene<->Irinotecan (liposomal)",
+  "Drug_A": "Triamterene",
+  "Drug_B": "Irinotecan (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "173853",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Irinotecan-induced vomiting or diarrhea may increase the risk and/or severity of dehydration produced by diuretics.",
+  "Management": "Concomitant use of diuretics during irinotecan administration or during periods of vomiting or diarrhea that may follow is not recommended.",
+  "References": "[1] \"Product Information. Camptosar (irinotecan).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

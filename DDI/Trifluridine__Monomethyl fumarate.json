@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Monomethyl fumarate",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Monomethyl fumarate",
+  "Level": "Moderate",
+  "Interaction_ID": "301524",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of monomethyl fumarate (MMF) or its prodrugs, dimethyl fumarate and diroximel fumarate, with other immunosuppressive or myelosuppressive agents may increase the risk of infections.",
+  "Management": "The safety and efficacy of monomethyl fumarate (MMF), dimethyl fumarate, or diroximel fumarate in combination with other immunosuppressive or myelosuppressive agents have not been evaluated. Until further information is available, concomitant use should be avoided if possible. Short courses of intravenous corticosteroids may be used in combination with MMF or its prodrugs for the treatment of multiple sclerosis relapses. When switching patients from one immunosuppressive or myelosuppressive agent to another, the half-life and mode of action of each therapy should be considered to avoid unintended additive effects on the immune system while simultaneously reducing the risk of reactivation of multiple sclerosis.",
+  "References": "[1] \"Product Information. Vumerity (diroximel fumarate).\" Biogen Australia Pty Ltd (2022): | [2] \"Product Information. Tecfidera (dimethyl fumarate).\" Biogen Idec Inc (2023): | [3] \"Product Information. Tecfidera (dimethyl fumarate).\" Biogen Idec Ltd (2022): | [4] \"Product Information. Skilarence (dimethyl fumarate).\" Almirall Ltd (2022): | [5] \"Product Information. Vumerity (diroximel fumarate).\" Biogen Idec Ltd (2022): | [6] \"Product Information. Vumerity (diroximel fumarate).\" Biogen Idec Inc (2023): | [7] \"Product Information. Furatec (dimethyl fumarate).\" Pharmacor Pty Ltd (2022):"
+}

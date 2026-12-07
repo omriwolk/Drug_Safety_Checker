@@ -1,0 +1,12 @@
+{
+  "name": "Topotecan<->Velpatasvir",
+  "Drug_A": "Topotecan",
+  "Drug_B": "Velpatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "299556",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with velpatasvir may increase the plasma concentrations of topotecan. Although not studied, a clinically significant pharmacokinetic interaction may be anticipated because topotecan is a substrate of P-glycoprotein (P-gp) and breast cancer resistance protein (BCRP), and velpatasvir inhibits both of these drug transporters acc",
+  "Management": "Concomitant use of topotecan with sofosbuvir-velpatasvir is not recommended.",
+  "References": "[1] \"Product Information. Epclusa (sofosbuvir-velpatasvir).\" Gilead Sciences (2016):"
+}

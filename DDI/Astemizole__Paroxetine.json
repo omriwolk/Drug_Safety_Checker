@@ -1,0 +1,12 @@
+{
+  "name": "Astemizole<->Paroxetine",
+  "Drug_A": "Astemizole",
+  "Drug_B": "Paroxetine",
+  "Level": "Major",
+  "Interaction_ID": "150778",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretical concerns and one case report have suggested that coadministration of fluoxetine and terfenadine or astemizole may be associated with cardiotoxic effects, including prolongation of the QT interval. The mechanism probably is related to the inhibition of terfenadine and astemizole metabolism by fluoxetine or norfluoxetine, which is a potent inhibitor of CYP450 3A4. Other selective serotonin reuptake inhibitors (SSRIs) may interact with terfenadine and astemizole in a similar manner.",
+  "Management": "If terfenadine or astemizole must be used with an SSRI, caution and close observation for evidence of cardiotoxicity are recommended.",
+  "References": "[1] Swims MP \"Potential terfenadine-fluoxetine interaction.\" Ann Pharmacother 27 (1993): 1404-5 | [2] Vonmoltke LL, Greenblatt DJ, Duan SX, Harmatz JS, Wright CE, Shader RI \"Inhibition of terfenadine metabolism in vitro by azole antifungal agents and by selective serotonin reuptake inhibitor antidepressants: relation to pharmacokinetic interactions in vivo.\" J Clin Psychopharmacol 16 (1996): 104-12 | [3] Marchiando RJ, Cook MD \"Probable terfenadine-fluoxetine-associated cardiac toxicity.\" Ann Pharmacother 29 (1995): 937-8 | [4] \"Product Information. Hismanal (astemizole).\" Janssen Pharmaceutica, Titusville, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Ueda N, Yoshimura R, Umene-Nakano W, et al. \"Grapefruit juice alters plasma sertraline levels after single ingestion of sertraline in healthy volunteers.\" World J Biol Psychiatry 10(4 Pt 3) (2009): 832-5 | [7] \"Product Information. Zoloft (sertraline).\" Roerig Division, New York, NY. | [8] Lee AJ, Chan WK, Harralson AF, Buffum J, Bui BCC \"The effects of grapefruit juice on sertraline metabolism: An in vitro and in vivo study.\" Clin Ther 21 (1999): 1890-9"
+}

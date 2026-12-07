@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Iron",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Iron",
+  "Level": "Minor",
+  "Interaction_ID": "125007",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data suggest that the oral bioavailability of mycophenolic acid (MPA) may be decreased by concomitant administration of iron preparations. The mechanism of interaction has not been established, and available data are conflicting.",
+  "Management": "-",
+  "References": "[1] Lorenz M, Wolzt M, Weigel G, et al. \"Ferrous sulfate does not affect mycophenolic acid pharmacokinetics in kidney transplant patients.\" Am J Kidney Dis 43 (2004): 1098-103 | [2] Ducray PS, Banken L, Gerber M, Boutouyrie B, Zandt H \"Absence of an interaction between iron and mycophenolate mofetil absorption.\" Br J Clin Pharmacol 62 (2006): 492-5 | [3] Mudge DW, Atcheson B, Taylor PJ, et al. \"The effect of oral iron administration on mycophenolate mofetil absorption in renal transplant recipients: a randomized, controlled trial.\" Transplantation 77 (2004): 206-9 | [4] Lidgate D, Brandl M, Holper M, Abubakari A, Wu X \"Influence of ferrous sulfate on the solubility, partition coefficient, and stability of mycophenolic acid and the ester mycophenolate mofetil.\" Drug Dev Ind Pharm 28 (2002): 1275-83 | [5] Gelone DK, Park JM, Lake KD \"Lack of an effect of oral iron administration on mycophenolic acid pharmacokinetics in stable renal transplant recipients.\" Pharmacotherapy 27 (2007): 1272-8 | [6] Morii M, Ueno K, Ogawa A, Kato R, Yoshimura H, Wada K, Hashimoto H, Takada M, Tanaka K, Nakatani T, Shibakawa M \"Impairment of mycophenolate mofetil absorption by iron ion.\" Clin Pharmacol Ther 68 (2000): 613-6 | [7] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [8] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [9] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

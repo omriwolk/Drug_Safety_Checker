@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Netupitant",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Netupitant",
+  "Level": "Moderate",
+  "Interaction_ID": "290557",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with netupitant or its prodrug, fosnetupitant, may significantly increase the plasma concentrations of dexamethasone. The proposed mechanism is netupitant inhibition of dexamethasone metabolism via CYP450 3A4.",
+  "Management": "Dexamethasone should be administered at a reduced dosage when used with netupitant or fosnetupitant. For the prevention of acute and delayed nausea and vomiting associated with initial and repeat courses of cancer chemotherapy, dexamethasone should be dosed according to the product labeling for netupitant-palonosetron or fosnetupitant-palonosetron.",
+  "References": "[1] \"Product Information. Akynzeo (netupitant-palonosetron).\" Eisai Inc (2014): | [2] \"Product Information. Akynzeo for Injection (fosnetupitant-palonosetron).\" Helsinn Therapeutics Inc (2018):"
+}

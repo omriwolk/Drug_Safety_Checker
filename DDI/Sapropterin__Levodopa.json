@@ -1,0 +1,12 @@
+{
+  "name": "Sapropterin<->Levodopa",
+  "Drug_A": "Sapropterin",
+  "Drug_B": "Levodopa",
+  "Level": "Moderate",
+  "Interaction_ID": "56954",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of sapropterin and levodopa has been associated with neurologic adverse effects. The mechanism of interaction has not been described.",
+  "Management": "Caution is advised if sapropterin is prescribed to patients receiving levodopa.",
+  "References": "[1] \"Product Information. Kuvan (sapropterin).\" BioMarin Pharmaceutical Inc, Novato, CA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Kuvan (sapropterin).\" BioMarin Pharmaceutical Inc, Novato, CA. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

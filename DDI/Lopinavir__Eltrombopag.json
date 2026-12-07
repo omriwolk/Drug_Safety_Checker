@@ -1,0 +1,12 @@
+{
+  "name": "Lopinavir<->Eltrombopag",
+  "Drug_A": "Lopinavir",
+  "Drug_B": "Eltrombopag",
+  "Level": "Moderate",
+  "Interaction_ID": "288287",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with lopinavir-ritonavir has been shown to modestly decrease the plasma concentrations of eltrombopag.",
+  "Management": "No specific dosage adjustment is recommended when eltrombopag is used with lopinavir-ritonavir. However, platelet count should be more closely monitored following initiation or discontinuation of lopinavir-ritonavir therapy, and the eltrombopag dosage adjusted as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline (2008):"
+}

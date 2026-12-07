@@ -1,0 +1,12 @@
+{
+  "name": "Pantoprazole<->Nelfinavir",
+  "Drug_A": "Pantoprazole",
+  "Drug_B": "Nelfinavir",
+  "Level": "Major",
+  "Interaction_ID": "143253",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent use of proton pump inhibitors may decrease the oral bioavailability of nelfinavir and reduce its concentrations in plasma. Nelfinavir solubility may decrease with increasing pH, thus inhibition of gastric acid secretion may interfere with dissolution of the drug.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, use of proton pump inhibitors is not recommended in patients treated with nelfinavir.",
+  "References": "[1] \"Product Information. Viracept (nelfinavir).\" Agouron Pharma Inc, La Jolla, CA. | [2] Durant J, Clevenbergh P, Garraffo R, Halfon P, Icard S, DelGiudice P, Montagne N, Schapiro JM, Dellamonica P \"Importance of protease inhibitor plasma levels in HIV-infected patients treated with genotypic-guided therapy: pharmacological data from the Viradapt Study.\" Aids 14 (2000): 1333-9"
+}

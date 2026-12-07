@@ -1,0 +1,12 @@
+{
+  "name": "Treprostinil<->Rifapentine",
+  "Drug_A": "Treprostinil",
+  "Drug_B": "Rifapentine",
+  "Level": "Moderate",
+  "Interaction_ID": "161713",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 2C8 may decrease the plasma concentrations of treprostinil, which is primarily metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to treprostinil should be monitored more closely whenever a CYP450 2C8 inducer is added to or withdrawn from therapy, and the treprostinil dosage adjusted as necessary. Patients should be advised to notify their physician if they experience worsening of their condition.",
+  "References": "[1] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] \"Product Information. Remodulin (treprostinil).\" United Therapeutics Corp, Silver Spring, MD. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

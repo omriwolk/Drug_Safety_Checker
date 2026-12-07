@@ -1,0 +1,12 @@
+{
+  "name": "Vinblastine<->Doxorubicin (liposomal)",
+  "Drug_A": "Vinblastine",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Minor",
+  "Interaction_ID": "194309",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "An in vitro test has shown doxorubicin to have inhibitory effects on the biotransformation of vinblastine. Both drugs are believed to be metabolized by the liver cytochrome P-450. The clinical significance of this interaction has not been established. If doxorubicin and vinblastine are used concomitantly, caution and close observation are advised.",
+  "Management": "-",
+  "References": "[1] Zhou-Pan XR, Seree E, Zhou XJ, et al \"Involvement of human liver cytochrome P450 3A in vinblastine metabolism: drug interactions.\" Cancer Res 53 (1993): 5121-6"
+}

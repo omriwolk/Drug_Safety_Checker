@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Osimertinib",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Osimertinib",
+  "Level": "Major",
+  "Interaction_ID": "105594",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of osimertinib, which has been shown in vitro to be primarily metabolized by the isoenzyme. Reduced therapeutic efficacy of osimertinib should be anticipated.",
+  "Management": "Concomitant use of osimertinib with potent CYP450 3A4 inducers should generally be avoided. However, if concomitant use is required, some authorities recommend increasing the dose of osimertinib to 160 mg daily during treatment with the potent 3A4 inducer and resumed at 80 mg daily, 3 weeks after discontinuation of the potent 3A4 inducer.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Tagrisso (osimertinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

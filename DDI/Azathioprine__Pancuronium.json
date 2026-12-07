@@ -1,0 +1,12 @@
+{
+  "name": "Azathioprine<->Pancuronium",
+  "Drug_A": "Azathioprine",
+  "Drug_B": "Pancuronium",
+  "Level": "Minor",
+  "Interaction_ID": "37345",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that azathioprine may variously enhance, reduce, or reverse the effects of neuromuscular blockers. The mechanism for enhancement of effects is unknown. The mechanism for reduction of effects may be related to inhibition of phosphodiesterase in motor nerve terminals. Routine dose titration and standard monitoring of the patient are recommended.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Gramstad L \"Atracurium, vecuronium and pancuronium in end-stage renal failure.\" Br J Anaesth 59 (1987): 995-1003 | [4] Dretchen KL, Norgenroth VH, Standaert FG, Walts LF \"Azathioprine: effects on neuromuscular transmission.\" Anesthesiology 45 (1976): 604-9 | [5] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]):"
+}

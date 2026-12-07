@@ -1,0 +1,12 @@
+{
+  "name": "Astemizole<->Bedaquiline",
+  "Drug_A": "Astemizole",
+  "Drug_B": "Bedaquiline",
+  "Level": "Major",
+  "Interaction_ID": "189323",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Bedaquiline can cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is recommended if bedaquiline is used in combination with other drugs that can prolong the QT interval. ECG and serum electrolytes, including potassium, magnesium and calcium, should be monitored before starting bedaquiline therapy and periodically during treatment in accordance with the product labeling. Hypokalemia, hypomagnesemia, and hypocalcemia must be corrected prior to bedaquiline administration.",
+  "References": "[1] \"Product Information. Sirturo (bedaquiline).\" Janssen Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Sirturo (bedaquiline).\" Janssen Pharmaceuticals, Titusville, NJ."
+}

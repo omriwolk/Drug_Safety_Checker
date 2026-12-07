@@ -1,0 +1,12 @@
+{
+  "name": "Benzoyl peroxide (topical)<->Trifarotene (topical)",
+  "Drug_A": "Benzoyl peroxide (topical)",
+  "Drug_B": "Trifarotene (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "40622",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of retinoids and keratolytic or astringent topicals may result in excessive irritation and/or drying.",
+  "Management": "Depending on circumstances (e.g., areas of application), concomitant use should preferably be avoided, and a rest period considered in between use of these products.",
+  "References": "[1] \"Product Information. Retin-A (tretinoin).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [2] \"Product Information. Tazorac (tazarotene topical).\" Allergan Inc, Irvine, CA."
+}

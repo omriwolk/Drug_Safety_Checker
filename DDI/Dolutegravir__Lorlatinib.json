@@ -1,0 +1,12 @@
+{
+  "name": "Dolutegravir<->Lorlatinib",
+  "Drug_A": "Dolutegravir",
+  "Drug_B": "Lorlatinib",
+  "Level": "Minor",
+  "Interaction_ID": "128",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of UGT1A and CYP450 3A4 isoenzymes may decrease the plasma concentrations of dolutegravir, which is primarily metabolized by UGT1A1 with some contribution from CYP450 3A4. Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, caution may be advisable if dolutegravir is used in combination with mild or moderate UGT1A/CYP450 3A4 inducers.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [3] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Voriconazole<->Fostamatinib",
+  "Drug_A": "Voriconazole",
+  "Drug_B": "Fostamatinib",
+  "Level": "Major",
+  "Interaction_ID": "176399",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fostamatinib with potent inhibitors of CYP450 3A4 may significantly increase exposure to the active metabolite known as R406, the predominant moiety in the systemic circulation following fostamatinib administration. Fostamatinib is metabolized in the gut by alkaline phosphatase to R406, which then undergoes oxidation via CYP450 3A4 and glucuronidation via UGT1A9. Increased exposure to R406 may result in increased risk of adverse effects such as diarrhea, hepatotoxicity, hypertension, and neutropenia.",
+  "Management": "Patients should be monitored for toxicities of fostamatinib during concomitant use of potent CYP450 3A4 inhibitors, and the fostamatinib dosage adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Tavalisse (fostamatinib).\" Rigel Pharmaceuticals, South San Francisco, CA."
+}

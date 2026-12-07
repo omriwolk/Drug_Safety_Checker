@@ -1,0 +1,12 @@
+{
+  "name": "Allopurinol<->Tamoxifen",
+  "Drug_A": "Allopurinol",
+  "Drug_B": "Tamoxifen",
+  "Level": "Minor",
+  "Interaction_ID": "17631",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Limited data suggest that tamoxifen may decrease the hepatic metabolism of allopurinol. In addition, the risk of hepatotoxicity may be higher with concomitant use than with either agent alone. The clinical significance is unknown. Patients receiving both agents should be monitored for hepatotoxicity.",
+  "Management": "-",
+  "References": "[1] Shah KA, Levin J, Rosen N, Greenwald E, Zumoff B \"Allopurinol hepatotoxicity potentiated by tamoxifen.\" N Y State J Med 82 (1982): 1745-6 | [2] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

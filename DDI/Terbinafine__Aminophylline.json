@@ -1,0 +1,12 @@
+{
+  "name": "Terbinafine<->Aminophylline",
+  "Drug_A": "Terbinafine",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "170183",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration of terbinafine and theophylline may result in elevated plasma concentrations of the latter. The exact mechanism is unknown but may involve inhibition of the CYP450 1A2 enzymatic pathway, which is responsible for the metabolism of theophylline and other methylxanthines such as caffeine, the clearance of which has also been found to be reduced (21%) by terbinafine.",
+  "Management": "Given the narrow therapeutic index of theophylline, patients should be monitored closely during concomitant therapy with terbinafine. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever terbinafine is added to or withdrawn from therapy. Due to the long elimination half-life of terbinafine, especially following prolonged use, potential drug interactions may be observed for several months after discontinuation of terbinafine therapy. Patients should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physicians.",
+  "References": "[1] Trepanier EF, Nafziger AN, Amsden GW \"Effect of terbinafine on theophylline pharmacokinetics in healthy volunteers.\" Antimicrob Agents Chemother 42 (1998): 695-7 | [2] Wahllander A, Paumgartner G \"Effect of ketoconazole and terbinafine on the pharmacokinetics of caffeine in healthy volunteers.\" Eur J Clin Pharmacol 37 (1989): 279-83"
+}

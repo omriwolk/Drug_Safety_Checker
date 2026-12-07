@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Doravirine",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Doravirine",
+  "Level": "Minor",
+  "Interaction_ID": "90726",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with doravirine may decrease the plasma concentrations and therapeutic effects of drugs that are metabolized by CYP450 3A4, particularly sensitive CYP450 3A4 substrates such as sirolimus and tacrolimus. Doravirine may be a weak inducer of CYP450 3A4. Until more information is available, caution is advised if doravirine is used concomitantly with drugs that are sensitive substrates of CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever doravirine is added to or withdrawn from therapy.",
+  "Management": "-",
+  "References": "[1] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11"
+}

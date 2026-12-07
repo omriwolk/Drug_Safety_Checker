@@ -1,0 +1,12 @@
+{
+  "name": "Olanzapine<->Vilanterol",
+  "Drug_A": "Olanzapine",
+  "Drug_B": "Vilanterol",
+  "Level": "Moderate",
+  "Interaction_ID": "292502",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "It is uncertain whether olanzapine causes clinically significant prolongation of the QT interval.",
+  "Management": "Some authorities recommend caution when olanzapine is used with drugs that are known to cause QT prolongation. ECG monitoring may be advisable in some cases, such as in patients with a history of cardiac arrhythmias or congenital or family history of long QT syndrome. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Zyprexa (olanzapine).\" Lilly, Eli and Company (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

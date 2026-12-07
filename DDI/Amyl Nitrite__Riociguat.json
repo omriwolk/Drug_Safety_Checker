@@ -1,0 +1,12 @@
+{
+  "name": "Amyl Nitrite<->Riociguat",
+  "Drug_A": "Amyl Nitrite",
+  "Drug_B": "Riociguat",
+  "Level": "Major",
+  "Interaction_ID": "188726",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of riociguat with organic nitrates or nitric oxide donors may cause significant hypotension, syncope, and myocardial ischemia. Riociguat stimulates soluble guanylate cyclase (sGC), an enzyme in the cardiopulmonary system that binds with nitric oxide (NO) to catalyze the synthesis of cyclic guanosine monophosphate (cGMP). The resultant accumulation of cGMP in vascular smooth muscle cells leads to peripheral vasodilation.",
+  "Management": "Concomitant use of riociguat with organic nitrates (e.g., nitroglycerin) or nitric oxide donors (e.g., amyl nitrite) in any form is considered contraindicated.",
+  "References": "[1] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

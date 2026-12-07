@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Rifampicin",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "161413",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin may decrease plasma concentrations of dapsone by inducing its CYP450 3A4 hepatic metabolism.",
+  "Management": "Patients on concomitant therapy should be monitored for inadequate response to dapsone. Dosages should be adjusted as necessary.",
+  "References": "[1] Horowitz HW, Jorde UP, Wormser GP \"Drug interactions in use of dapsone for pneumocystic carinii prophylaxis.\" Lancet 339 (1992): 747 | [2] Peters JH, Murray JF, Gordon GR, Gelber RH, Laing AB, Waters MF \"Effect of rifampin on the disposition of dapsone in malaysian leprosy patients.\" Fed Proc 36 (1977): 996 | [3] Borcherding SM, Baciewicz AM, Self TH \"Update on rifampin drug interactions.\" Arch Intern Med 152 (1992): 711-6 | [4] Gelber RH, Rees RJ \"Dapsone metabolism in patients with dapsone-resistant leprosy.\" Am J Trop Med Hyg 24 (1975): 963-7 | [5] Strayhorn VA, Baciewicz AM, Self TH \"Update on rifampin drug interactions, III.\" Arch Intern Med 157 (1997): 2453-8 | [6] Pieters F, Woonink F, Zuidema J \"Influence of once-monthly rifampicin and daily clofazimine on the pharmacokinetics of dapsone in leprosy patients in Nigeria.\" Eur J Clin Pharmacol 34 (1988): 73-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Doxorubicin",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Doxorubicin",
+  "Level": "Minor",
+  "Interaction_ID": "76700",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "single case report suggests that doxorubicin may enhance the risk of hemorrhagic cystitis associated with cyclophosphamide. Animal data have shown that cyclophosphamide can decrease the formation of inactive metabolites of doxorubicin. The clinical relevance of these data is unknown, and more data are needed.",
+  "Management": "-",
+  "References": "[1] Ershler WB, Gilchrist KW, Citrin DL \"Adriamycin enhancement of cyclophoshamide-induced bladder injury.\" J Urol 123 (1980): 121-2 | [2] Dodion P, Akman SR, Tamburini JM, Riggs CE Jr, Colvin OM, Bachur NR \"Interactions between cyclophosphamide and doxorubicin metabolism in rats. II. Effect of cyclophosphamide on the aldoketoreductase system.\" J Pharmacol Exp Ther 237 (1986): 271-4"
+}

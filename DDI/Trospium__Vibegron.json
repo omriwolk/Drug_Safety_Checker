@@ -1,0 +1,12 @@
+{
+  "name": "Trospium<->Vibegron",
+  "Drug_A": "Trospium",
+  "Drug_B": "Vibegron",
+  "Level": "Moderate",
+  "Interaction_ID": "111255",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of vibegron with antimuscarinic agents used in the treatment of overactive bladder (OAB) may increase the risk of urinary retention.",
+  "Management": "Caution is advised if vibegron is prescribed in combination with antimuscarinic medications used for the treatment of OAB. Vibegron should be discontinued in patients who develop urinary retention.",
+  "References": "[1] \"Product Information. Gemtesa (vibegron).\" Urovant Sciences, Inc, Irvine, CO. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

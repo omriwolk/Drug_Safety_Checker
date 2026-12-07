@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Ponatinib",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Ponatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "123358",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of ponatinib, which is a substrate of the isoenzyme.",
+  "Management": "Coadministration of ponatinib in combination with potent CYP450 3A4 inducers such as carbamazepine, dexamethasone, enzalutamide, phenobarbital, phenytoin, rifamycins, and St. John's wort should generally be avoided unless the benefit outweighs the potential risk of ponatinib underexposure. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible. If concomitant use is required, close monitoring for signs of reduced therapeutic efficacy is advised. Other known inducers include aminoglutethimide, barbiturates, bexarotene, bosentan, dabrafenib, efavirenz, etravirine, nafcillin, nevirapine, somatrem, somatropin, and various other anticonvulsants, although the extent to which they interact with ponatinib is unknown.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [4] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

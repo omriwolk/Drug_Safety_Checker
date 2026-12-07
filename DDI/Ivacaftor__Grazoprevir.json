@@ -1,0 +1,12 @@
+{
+  "name": "Ivacaftor<->Grazoprevir",
+  "Drug_A": "Ivacaftor",
+  "Drug_B": "Grazoprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "299102",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of grazoprevir, which is a substrate of the isoenzyme.",
+  "Management": "Caution is advised if elbasvir-grazoprevir is prescribed in combination with CYP450 3A4 inhibitors. Patients should be monitored for increased adverse effects such as nausea, vomiting, and ALT elevations.",
+  "References": "[1] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Co., Inc (2016):"
+}

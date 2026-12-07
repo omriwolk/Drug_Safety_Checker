@@ -1,0 +1,12 @@
+{
+  "name": "Cytarabine<->Fludarabine",
+  "Drug_A": "Cytarabine",
+  "Drug_B": "Fludarabine",
+  "Level": "Moderate",
+  "Interaction_ID": "183110",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "INTERVAL: Cytarabine can impair the metabolism of fludarabine. The mechanism is inhibition of phosphorylation of arabinosyl-2-fluoroadenine. As a result, plasma levels of the active fludarabine triphosphate, F-ara-ATP, are decreased. Also, F-ara-ATP can potentiate deoxycytidine kinase--that is, the phosphorylation of cytarabine. As a result, plasma levels of the active cytarabine triphosphate, ara-CTP, are increased.",
+  "Management": "It has been suggested that cytarabine be given as a relatively short-term infusion (two to four hours) following fludarabine to minimize metabolic interference with the subsequent fludarabine dose and to maximize ara-CTP synthesis.",
+  "References": "[1] Gandhi V, Estey E, Keating MJ, Plunkett W \"Fludarabine potentiates metabolism of cytarabine in patients with acute myelogenous leukemia during therapy.\" J Clin Oncol 11 (1993): 116-24 | [2] Kemena A, Gandhi V, Shewach DS, Keating M, Plunkett W \"Inhibition of fludarabine metabolism by arabinosylcytosine during therapy.\" Cancer Chemother Pharmacol 31 (1992): 193-9"
+}

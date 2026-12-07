@@ -1,0 +1,12 @@
+{
+  "name": "Elvitegravir<->Lumacaftor",
+  "Drug_A": "Elvitegravir",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301150",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of elvitegravir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic drug levels, concomitant use of elvitegravir with potent CYP450 3A4 inducers is generally not recommended. In addition, other antiretroviral agents that are typically combined with elvitegravir may be contraindicated for use with potent CYP450 3A4 inducers. Please refer to the manufacturer's labeling for the specific elvitegravir-containing product for more information.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences (2012): | [4] \"Product Information. Vitekta (elvitegravir).\" Gilead Sciences (2014): | [5] \"Product Information. Tybost (cobicistat).\" Gilead Sciences (2014): | [6] \"Product Information. Genvoya (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences (2015):"
+}

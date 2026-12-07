@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Carbamazepine",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Carbamazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "56689",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "A case has been reported in which elevated carbamazepine levels (approximately a 75% increase over 5 weeks) were reported when ticlopidine was added to the patients therapy. The mechanism of the interaction has not been reported.",
+  "Management": "Patients receiving carbamazepine should be monitored closely if ticlopidine is added to or removed from their drug therapy. Patients should be advised to report signs of carbamazepine toxicity (nausea, visual disturbances, dizziness, or ataxia) to their physicians. The carbamazepine dosage may require reduction.",
+  "References": "[1] Brown RIG, Cooper TG \"Ticlopidine-carbamazepine interaction in a coronary stent patient.\" Can J Cardiol 13 (1997): 853-4 | [2] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [3] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

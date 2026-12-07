@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Vemurafenib",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "86879",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with vemurafenib may increase the serum concentrations of digoxin. The proposed mechanism is vemurafenib inhibition of the P-glycoprotein-mediated renal tubular secretion of digoxin.",
+  "Management": "Concomitant use of digoxin with vemurafenib should generally be avoided. If coadministration is required, a dosage reduction of digoxin should be considered. Serum digoxin levels and pharmacologic effects should be closely monitored following the addition or withdrawal of vemurafenib, and the digoxin dosage adjusted as needed. Patients should be advised to seek medical attention if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA. | [2] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [3] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

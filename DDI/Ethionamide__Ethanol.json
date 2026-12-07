@@ -1,0 +1,12 @@
+{
+  "name": "Ethionamide<->Ethanol",
+  "Drug_A": "Ethionamide",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "12563",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of protionamide with alcohol may enhance the central nervous system exciting effect of protionamide. The mechanism is not known. Excessive use of alcohol with another thiocarbamide derivative ethionamide, has been reported to precipitate a psychotic reaction.",
+  "Management": "Consumption of alcohol during protionamide treatment should be avoided. The manufacturer of ethionamide also advises that excess alcohol consumption should be avoided during ethionamide therapy (US).",
+  "References": "[1] World Health Organization \"WHO Public Assessment Reports (WHOPARs) Available from: URL: https://extranet.who.int/prequal/key-resources/prequalification-reports/whopars.\" ([2020]): | [2] \"Product Information. Trecator-SC (ethionamide).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

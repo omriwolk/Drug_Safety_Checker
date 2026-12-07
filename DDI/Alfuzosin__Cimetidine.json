@@ -1,0 +1,12 @@
+{
+  "name": "Alfuzosin<->Cimetidine",
+  "Drug_A": "Alfuzosin",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "16131",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant administration of cimetidine may increase alfuzosin plasma concentrations. The mechanism and clinical significance are unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Uroxatral (alfuzosin).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Uroxatral (alfuzosin).\" sanofi-aventis , Bridgewater, NJ."
+}

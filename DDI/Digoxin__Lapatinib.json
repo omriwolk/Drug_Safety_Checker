@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Lapatinib",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Lapatinib",
+  "Level": "Major",
+  "Interaction_ID": "86717",
+  "DDInter_Level": "Major",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with lapatinib may significantly increase the plasma concentrations of digoxin. The proposed mechanism is lapatinib inhibition of the P-glycoprotein-mediated intestinal efflux and/or renal tubular secretion of digoxin.",
+  "Management": "Caution is advised if digoxin is used in combination with lapatinib. Serum digoxin levels and pharmacologic effects should be closely monitored during coadministration and following the discontinuation of lapatinib, and the digoxin dosage adjusted as necessary. If digoxin serum concentration is above 1.2 ng/mL, the digoxin dosage should be reduced by one-half. Patients should be advised to notify their physician if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Tykerb (lapatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

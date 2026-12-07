@@ -1,0 +1,12 @@
+{
+  "name": "Eplerenone<->Cobicistat",
+  "Drug_A": "Eplerenone",
+  "Drug_B": "Cobicistat",
+  "Level": "Major",
+  "Interaction_ID": "72771",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations and risk of adverse reactions of eplerenone, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of eplerenone with potent CYP450 3A4 inhibitors is considered contraindicated. Some authorities consider concomitant administration of eplerenone and itraconazole to be contraindicated during and for 2 weeks after treatment with itraconazole.",
+  "References": "[1] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [2] \"Product Information. Inspra (eplerenone).\" Searle, Chicago, IL. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

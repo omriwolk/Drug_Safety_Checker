@@ -1,0 +1,12 @@
+{
+  "name": "Felbamate<->Apalutamide",
+  "Drug_A": "Felbamate",
+  "Drug_B": "Apalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "27562",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent CYP450 3A4 inducers may decrease the plasma concentrations of felbamate, which may be a substrate of the isoenzyme. Pharmacokinetic data may not be available for all potent inducers with respect to their effect on felbamate. However, the potent CYP450 3A4 inducers carbamazepine, phenobarbital, and phenytoin have all been shown to decrease felbamate plasma concentrations.",
+  "Management": "Caution is advised if felbamate is used concomitantly with potent CYP450 3A4 inducers. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever a potent CYP450 3A4 inducer is added to or withdrawn from therapy with felbamate.",
+  "References": "[1] \"Product Information. Phenobarbital (phenobarbital).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Glue P, Banfield CR, Perhach JL, Mather GG, Racha JK, Levy RH \"Pharmacokinetic interactions with felbamate.In vitro-in vivo correlation.\" Clin Pharmacokinet 33 (1997): 214-24 | [3] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [5] \"Product Information. Dilantin (phenytoin).\" Parke-Davis, Morris Plains, NJ. | [6] \"Product Information. Carbatrol (carbamazepine).\" Athena Neurosciences Inc, South San Francisco, CA. | [7] \"Product Information. Felbatol (felbamate).\" Wallace Laboratories, Cranbury, NJ. | [8] \"Product Information. Rifamate (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [9] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [10] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [11] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [12] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [13] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Telithromycin<->Darolutamide",
+  "Drug_A": "Telithromycin",
+  "Drug_B": "Darolutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "79716",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 that can also inhibit P-glycoprotein (P-gp) may significantly increase the plasma concentrations of darolutamide, which is a substrate of both the isoenzyme and the efflux transporter.",
+  "Management": "Caution is advised when darolutamide is used with dual P-gp and potent CYP450 3A4 inhibitors. Patients should be monitored more frequently for adverse effects such as fatigue, hypertension, neutropenia and abnormal liver function tests, and the darolutamide dosage adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ. | [2] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ."
+}

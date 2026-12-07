@@ -1,0 +1,12 @@
+{
+  "name": "Alteplase<->Tranexamic acid",
+  "Drug_A": "Alteplase",
+  "Drug_B": "Tranexamic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "19721",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration of an antifibrinolytic agent (e.g., aminocaproic acid, tranexamic acid, aprotinin) in combination with a tissue plasminogen activator (t-PA) may reduce the therapeutic effects of both drugs due to opposing pharmacodynamic actions. Aminocaproic acid and tranexamic acid are competitive inhibitors of plasminogen activation. At high concentrations they can also directly inhibit plasmin, which is needed for the degradation of fibrin and thrombolysis. Aprotinin is a broad-spectrum protease inhibitor that inhibits plasmin. It is known to have antifibrinolytic activity and may interact with t-PAs in a similar fashion.",
+  "Management": "No specific intervention is warranted, but clinicians should be alert to the potential for diminished therapeutic efficacy if a tissue plasminogen activator is administered to a patient who has been treated with an antifibrinolytic agent, and vice versa.",
+  "References": "[1] \"Product Information. LYSTEDA (tranexamic acid).\" Xanodyne Pharmaceuticals Inc, Newport, KY. | [2] \"Product Information. Cyklokapron (tranexamic acid).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] \"Product Information. Trasylol (aprotinin).\" Bayer, West Haven, CT. | [4] \"Product Information. Amicar (aminocaproic acid).\" Immunex Corporation, Seattle, WA."
+}

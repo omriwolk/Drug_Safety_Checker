@@ -1,0 +1,12 @@
+{
+  "name": "Quinapril<->Lanthanum carbonate",
+  "Drug_A": "Quinapril",
+  "Drug_B": "Lanthanum carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "127266",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Theoretically, lanthanum carbonate may chelate with certain drugs in the gastrointestinal tract, resulting in reduced oral bioavailability of those drugs during coadministration.",
+  "Management": "To minimize the potential for interaction, drugs that are known to interact with antacids (e.g., ACE inhibitors, beta blockers, bisphosphonates, coumarin derivatives, digitalis glycosides, fluoroquinolones, iron, phenytoin, rifampin, tetracyclines, thyroid preparations, valproic acid) should not be taken within 2 hours of administration of lanthanum carbonate according to the product labeling.",
+  "References": "[1] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Fosrenol (lanthanum carbonate).\" Shire US Inc, Florence, KY. | [5] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

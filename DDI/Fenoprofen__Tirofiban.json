@@ -1,0 +1,12 @@
+{
+  "name": "Fenoprofen<->Tirofiban",
+  "Drug_A": "Fenoprofen",
+  "Drug_B": "Tirofiban",
+  "Level": "Moderate",
+  "Interaction_ID": "171962",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of bleeding associated with glycoprotein IIb/IIIa inhibitors is increased in the presence of nonsteroidal anti-inflammatory agents due to additive inhibitory effects on platelet function. Arterial puncture sites may be most problematic.",
+  "Management": "It is recommended that these drugs be used together only when indicated by skilled personnel who are qualified and equipped to detect and treat bleeding complications.",
+  "References": "[1] \"Product Information. ReoPro (abciximab).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Integrilin (eptifibatide).\" Schering Laboratories, Kenilworth, NJ."
+}

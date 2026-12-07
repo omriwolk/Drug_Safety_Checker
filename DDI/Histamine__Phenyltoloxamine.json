@@ -1,0 +1,12 @@
+{
+  "name": "Histamine<->Phenyltoloxamine",
+  "Drug_A": "Histamine",
+  "Drug_B": "Phenyltoloxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "289389",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Antihistamines may suppress the patient's response to histamine phosphate.",
+  "Management": "Clinicians should be aware of the potential for falsely insignificant or false-negative results when administering histamine phosphate to patients treated with antihistamines.",
+  "References": "[1] \"Product Information. Histatrol (histamine phosphate).\" Center Laboratories (2002):"
+}

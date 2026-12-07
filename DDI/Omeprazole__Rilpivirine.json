@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Rilpivirine",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Rilpivirine",
+  "Level": "Major",
+  "Interaction_ID": "34190",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors may significantly decrease the oral bioavailability of rilpivirine. The proposed mechanism involves a pH-dependent reduction in dissolution and absorption of rilpivirine, which is poorly soluble over a wide pH range.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of rilpivirine with proton pump inhibitors is considered contraindicated.",
+  "References": "[1] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Viread (tenofovir).\" Gilead Sciences, Foster City, CA."
+}

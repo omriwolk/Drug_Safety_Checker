@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Chloramphenicol (ophthalmic)",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Chloramphenicol (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "301460",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of chloramphenicol with other agents that can cause bone marrow depression or aplastic anemia may increase the risk and/or severity of chloramphenicol hematologic toxicity.",
+  "Management": "Concurrent use of chloramphenicol with other bone marrow depressing agents should be avoided.",
+  "References": "[1] Sim SM, Back DJ, Breckenridge AM \"The effect of various drugs on the glucuronidation of zidovudine (azidothymidine; AZT) by human liver microsomes.\" Br J Clin Pharmacol 32 (1991): 17-21 | [2] \"Product Information. Chloromycetin (chloramphenicol).\" Parke-Davis (2002): | [3] Burger DM, Meenhorst PL, Koks CH, Beijnen JH \"Drug interactions with zidovudine.\" AIDS 7 (1993): 445-60 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Agencia Espa甯給la de Medicamentos y Productos Sanitarios Healthcare \"Centro de informaci璐竛 online de medicamentos de la AEMPS - CIMA. https://cima.aemps.es/cima/publico/home.html\" (2008): | [7] Cerner Multum, Inc \"ANVISA Bul璋﹔io Eletr涔坣ico.\" O 0 (2015):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Melatonin<->Obeticholic acid",
+  "Drug_A": "Melatonin",
+  "Drug_B": "Obeticholic acid",
+  "Level": "Minor",
+  "Interaction_ID": "104571",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant administration of CYP450 1A1 or 1A2 inhibitors such as estrogens or quinolones may increase the serum concentration of melatonin. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [3] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7 | [4] Hartter S, Nordmark A, Rose DM, Bertilsson L, Tybring G, Laine K \"Effects of caffeine intake on the pharmacokinetics of melatonin, a probe drug for CYP1A2 activity.\" Br J Clin Pharmacol 56 (2003): 679-682"
+}

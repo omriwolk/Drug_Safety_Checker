@@ -1,0 +1,12 @@
+{
+  "name": "Vinorelbine<->Oxcarbazepine",
+  "Drug_A": "Vinorelbine",
+  "Drug_B": "Oxcarbazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "149291",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with oxcarbazepine may decrease the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is accelerated clearance due to induction of CYP450 3A4 activity by oxcarbazepine.",
+  "Management": "Caution is advised if oxcarbazepine must be used concurrently with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever oxcarbazepine is added to or withdrawn from therapy.",
+  "References": "[1] Rosche J, Froscher W, Abendroth D, Liebel J \"Possible oxcarbazepine interaction with cyclosporine serum levels: A single case study.\" Clin Neuropharmacol 24 (2001): 113-6 | [2] \"Product Information. Trileptal (oxcarbazepine)\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Zaccara G, Gangemi PF, Bendoni L, Menge GP, Schwabe S, Monza GC \"Influence of single and repeated doses of oxcarbazepine on the pharmacokinetic profile of felodipine.\" Ther Drug Monit 15 (1993): 39-42 | [4] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84 | [5] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

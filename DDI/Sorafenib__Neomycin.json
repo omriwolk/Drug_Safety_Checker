@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Neomycin",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Neomycin",
+  "Level": "Moderate",
+  "Interaction_ID": "143431",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with oral neomycin may decrease the bioavailability of sorafenib. The glucuronide conjugates of sorafenib are cleaved in the gastrointestinal tract by bacterial glucuronidase, which allows the unconjugated parent drug to be reabsorbed. Neomycin interferes with this enterohepatic recycling by suppressing bacteria with glucuronidase activity.",
+  "Management": "The possibility of a diminished therapeutic response to sorafenib should be considered during coadministration with oral neomycin.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [5] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

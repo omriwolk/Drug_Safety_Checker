@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Echinacea",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Echinacea",
+  "Level": "Moderate",
+  "Interaction_ID": "95498",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with echinacea may alter the plasma concentrations and therapeutic effects of drugs that are substrates of CYP450 3A4. Echinacea appears to inhibit intestinal CYP450 3A4, which would lead to an increase in oral midazolam (a sensitive 3A4 substrate) bioavailability; however, plasma levels of midazolam following oral administration do not appear to be affected by echinacea. In contrast, it appears that echinacea may also induce hepatic CYP450 3A4; thereby increasing the hepatic clearance of drugs that are substrates of CYP450 3A4.",
+  "Management": "In general, patients should be advised to consult their healthcare provider before using any herbal or alternative medicines. If echinacea is prescribed with a drug that is a CYP450 3A4 substrate, the possibility of an altered (increased or decreased) therapeutic response should be considered. Patients should be monitored more closely following the addition or withdrawal of echinacea and the dosage of the CYP450 3A4 substrate adjusted as necessary.",
+  "References": "[1] Gorski JC, Huang SM, Pinto A, et al. \"The effect of echinacea (Echinacea purpurea root) on cytochrome P450 activity in vivo.\" Clin Pharmacol Ther 75 (2004): 89-100 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

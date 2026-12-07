@@ -1,0 +1,12 @@
+{
+  "name": "Bisoprolol<->Epinephrine",
+  "Drug_A": "Bisoprolol",
+  "Drug_B": "Epinephrine",
+  "Level": "Moderate",
+  "Interaction_ID": "9967",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Beta-blockers may antagonize the cardiostimulatory effects of pressor agents by blocking beta-1 adrenergic receptors in the heart. Vasopressors may be less effective if the patient is receiving, or has recently received, a beta-blocking drug. In addition, peripheral vascular resistance may increase due to unopposed alpha-adrenergic effects of pressor agents in the presence of beta-blockade. Theoretically, the interaction may also occur with beta-blocker ophthalmic preparations, since they may be systemically absorbed and can produce clinically significant systemic effects even at low or undetectable plasma levels.",
+  "Management": "No specific intervention is necessary, but clinicians should be alert to the potential for diminished cardiac response when pressor agents are used in patients treated with beta-blockers, including ophthalmic formulations. A beta-blocker such as propranolol may be used to treat cardiac arrhythmias that occur during administration of pressor agents like mephentermine, metaraminol, norepinephrine, or phenylephrine.",
+  "References": "[1] \"Product Information. Dobutrex (dobutamine).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Intropin (dopamine).\" DuPont Pharmaceuticals, Wilmington, DE. | [3] Richards DA, Prichard BN, Hernandez R \"Circulatory effects of noradrenaline and adrenaline before and after labetalol.\" Br J Clin Pharmacol 7 (1979): 371-8"
+}

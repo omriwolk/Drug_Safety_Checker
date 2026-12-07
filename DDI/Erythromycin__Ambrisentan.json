@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Ambrisentan",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Ambrisentan",
+  "Level": "Minor",
+  "Interaction_ID": "20419",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Based on in vitro data, coadministration with potent inhibitors of CYP450 3A4 and/or 2C19 may be expected to increase the plasma concentrations of ambrisentan, which is a substrate of these isoenzymes.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Letairis (ambrisentan).\" Gilead Sciences, Foster City, CA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

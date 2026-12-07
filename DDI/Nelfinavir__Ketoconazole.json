@@ -1,0 +1,12 @@
+{
+  "name": "Nelfinavir<->Ketoconazole",
+  "Drug_A": "Nelfinavir",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "123178",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "One study has reported that when ketoconazole was administered concomitantly with nelfinavir, the half-life of nelfinavir increased from 2.92 hours to 5.09 hours, the clearance decreased from 28.5 L/hour to 20.0 L/hour, and the volume of distribution increased from 120 L to 147 L. The mechanism is believed to be the inhibition of CYP450 3A enzymes by ketoconazole. No specific action is recommended. However, the clinician should be aware of the potential for this interaction.",
+  "Management": "-",
+  "References": "[1] Kerr BM, Yuen GJ, Sandoval T, Wu E, Shetty BV, Anderson R \"The pharmacokinetics of nelfinavir administered alone and with ketoconazole in healthy volunteers.\" Clin Pharmacol Ther 61 (1997): 147(ab.no.pi-42)"
+}

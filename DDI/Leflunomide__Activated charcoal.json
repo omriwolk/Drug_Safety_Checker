@@ -1,0 +1,12 @@
+{
+  "name": "Leflunomide<->Activated charcoal",
+  "Drug_A": "Leflunomide",
+  "Drug_B": "Activated charcoal",
+  "Level": "Moderate",
+  "Interaction_ID": "128458",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "A significant decrease in M1, the active metabolite of leflunomide, has resulted when cholestyramine or activated charcoal is administered to patients receiving leflunomide.",
+  "Management": "Coadministration of these drugs is not recommended.",
+  "References": "[1] \"Product Information. Arava (leflunomide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Tacrine",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Tacrine",
+  "Level": "Moderate",
+  "Interaction_ID": "97605",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Tacrine may increase plasma theophylline levels twofold and increase the elimination half-life of theophylline. The mechanism is probably related to the fact that both agents are metabolized by CYP450 1A2. Other hepatically metabolized methylxanthines may also be affected.",
+  "Management": "If tacrine and a theophylline must be used concomitantly, dosage reductions are recommended, as is close observation for evidence of altered clinical and laboratory effects. Patients should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physicians.",
+  "References": "[1] \"Product Information. Cognex (tacrine).\" Parke-Davis, Morris Plains, NJ."
+}

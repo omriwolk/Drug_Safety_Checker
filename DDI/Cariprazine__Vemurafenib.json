@@ -1,0 +1,12 @@
+{
+  "name": "Cariprazine<->Vemurafenib",
+  "Drug_A": "Cariprazine",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "58787",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 is expected to alter the pharmacokinetics of cariprazine and its major active metabolites. Cariprazine is primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2D6 to desmethyl cariprazine (DCAR) and didesmethyl cariprazine (DDCAR). DCAR is further metabolized to DDCAR by CYP450 3A4 and 2D6, and DDCAR is then metabolized by CYP450 3A4 to a hydroxylated metabolite. Both DCAR and DDCAR have in vitro receptor binding profiles similar to the parent drug and are considered pharmacologically equipotent to cariprazine.",
+  "Management": "Concomitant use of cariprazine with CYP450 3A4 inducers has not been evaluated and is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Vraylar (cariprazine).\" Actavis Pharma, Inc., Parsippany, NJ. | [3] \"Product Information. Vraylar (cariprazine).\" Actavis Pharma, Inc., Parsippany, NJ. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

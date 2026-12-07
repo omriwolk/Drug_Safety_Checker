@@ -1,0 +1,12 @@
+{
+  "name": "Amoxicillin<->Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+  "Drug_A": "Amoxicillin",
+  "Drug_B": "Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+  "Level": "Major",
+  "Interaction_ID": "24279",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: The use of live, attenuated cholera vaccine with systemic antibiotics may result in a diminished immunologic response to the vaccine. Some antibiotics may be active against the vaccine strain of Vibrio cholerae, thereby preventing a sufficient degree of multiplication to occur in order to induce a protective immune response.",
+  "Management": "Live, attenuated cholera vaccine should not be administered during or for at least 14 days after treatment with systemic antibiotics.",
+  "References": "[1] \"Product Information. Vaxchora (cholera vaccine, live).\" PaxVax, Miami, FL. | [2] \"Product Information. Vaxchora (cholera vaccine, live).\" PaxVax, Miami, FL."
+}

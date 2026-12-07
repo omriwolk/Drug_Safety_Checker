@@ -1,0 +1,12 @@
+{
+  "name": "Terbinafine<->Rifampicin",
+  "Drug_A": "Terbinafine",
+  "Drug_B": "Rifampicin",
+  "Level": "Minor",
+  "Interaction_ID": "161543",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin increases the clearance of terbinafine by 100%. The mechanism probably is hepatic enzyme induction by rifampin. This interaction is unlikely to be of clinical importance; however, the dosage of terbinafine should be adjusted as necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lamisil (terbinafine).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ."
+}

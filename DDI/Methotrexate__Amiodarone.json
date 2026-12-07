@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Amiodarone",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Amiodarone",
+  "Level": "Moderate",
+  "Interaction_ID": "21640",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "A case report has suggested that amiodarone may increase the risk of methotrexate toxicity (particularly skin necrosis). The mechanism is unknown and causality could not be definitely determined.",
+  "Management": "Patients receiving this combination should be monitored for signs of dermatologic reactions (e.g., ulceration, necrosis).",
+  "References": "[1] Reynolds NJ, Jones SK, Crossley M, Harman RR \"Methotrexate induced skin necrosis: a drug interaction with amiodarone?\" BMJ 299 (1989): 980 | [2] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [3] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [4] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

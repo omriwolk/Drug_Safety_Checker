@@ -1,0 +1,12 @@
+{
+  "name": "Carfilzomib<->Avatrombopag",
+  "Drug_A": "Carfilzomib",
+  "Drug_B": "Avatrombopag",
+  "Level": "Major",
+  "Interaction_ID": "36788",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Venous thromboembolic events, including deep vein thrombosis (DVT) and pulmonary embolism (PE), have occurred during treatment with carfilzomib, and concurrent use of other agents also associated with this adverse effect can potentiate the risk.",
+  "Management": "Caution is advised when carfilzomib is used with other drugs that can increase the risk of thrombosis. Thromboprophylaxis should be considered according to local treatment protocols. Close monitoring for thromboembolic events is recommended in patients with known risk factors (e.g., prior thrombosis, hyperlipidemia, hypertension, smoking) for thromboembolism. Patients should be advised to seek immediate medical attention if they develop symptoms of thromboembolism, such as shortness of breath, chest pain, hemoptysis, or arm or leg swelling or pain.",
+  "References": "[1] \"Product Information. Kyprolis (carfilzomib).\" Onyx Pharmaceuticals Inc, South San Francisco, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

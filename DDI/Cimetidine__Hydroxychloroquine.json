@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Hydroxychloroquine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Hydroxychloroquine",
+  "Level": "Moderate",
+  "Interaction_ID": "65612",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the plasma concentrations of chloroquine. The proposed mechanism is cimetidine inhibition of chloroquine metabolism via hepatic microsomal enzymes.",
+  "Management": "Concomitant use of chloroquine and cimetidine should be avoided. Other H2-receptor antagonists such as famotidine, nizatidine, and ranitidine may be considered during chloroquine treatment, since they are not known to interfere with cytochrome P450 isoenzymes to any significant extent. The same precaution may be applicable to hydroxychloroquine, although no data are available to support this recommendation.",
+  "References": "[1] Ette EI, Brown-Awala EA, Essien EE \"Chloroquine elimination in humans: effect of low-dose cimetidine.\" J Clin Pharmacol 27 (1987): 813-6 | [2] \"Product Information. Aralen (chloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [3] Haagsma CJ \"Clinically important drug interactions with disease-modifying antirheumatic drugs.\" Drugs Aging 13 (1998): 281-9 | [4] Ette EI, Brown-Awala EA, Essien EE \"Effect of ranitidine on chloroquine disposition.\" Drug Intell Clin Pharm 21 (1987): 732-4 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

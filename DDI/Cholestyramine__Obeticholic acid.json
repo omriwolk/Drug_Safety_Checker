@@ -1,0 +1,12 @@
+{
+  "name": "Cholestyramine<->Obeticholic acid",
+  "Drug_A": "Cholestyramine",
+  "Drug_B": "Obeticholic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "64799",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Because bile acid sequestrants adsorb and reduce bile acid absorption, they may reduce the bioavailability and efficacy of obeticholic acid during concomitant administration.",
+  "Management": "When used with a bile acid sequestrant, obeticholic acid should be administered at least 4 hours before or 4 hours after dosing of the bile acid sequestrant, or at as great an interval as possible.",
+  "References": "[1] \"Product Information. Ocaliva (obeticholic acid).\" Intercept Pharmaceuticals, Inc., New York, NY."
+}

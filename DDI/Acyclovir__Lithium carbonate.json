@@ -1,0 +1,12 @@
+{
+  "name": "Acyclovir<->Lithium carbonate",
+  "Drug_A": "Acyclovir",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "8377",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Acyclovir may significantly increase the serum levels of lithium. Acyclovir may competitively inhibit the glomerular filtration of lithium, and this interaction may be dependent on the dose of acyclovir.",
+  "Management": "Frequent monitoring of lithium levels and close observation for signs of lithium toxicity are recommended during acyclovir therapy. Patients should be advised to notify their physician if they experience symptoms of possible lithium toxicity such as drowsiness, dizziness, weakness, ataxia, vomiting, diarrhea, thirst, blurry vision, tinnitus, tremor, or increased urination.",
+  "References": "[1] Sylvester RK, Leitch J, Granum C \"Does acyclovir increase serum lithium levels?\" Pharmacotherapy 16 (1996): 466-8 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

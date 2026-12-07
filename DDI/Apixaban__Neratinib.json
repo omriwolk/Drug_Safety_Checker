@@ -1,0 +1,12 @@
+{
+  "name": "Apixaban<->Neratinib",
+  "Drug_A": "Apixaban",
+  "Drug_B": "Neratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "28057",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein (P-gp) may increase the plasma concentrations of apixaban, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "No dosage adjustment for apixaban is required during concomitant therapy with lone inhibitors of CYP450 3A4 or P-gp, or moderate or weak dual inhibitors of both CYP450 3A4 and P-gp. However, caution may be advisable. Closer monitoring of the pharmacologic effects of apixaban may be appropriate whenever a CYP450 3A4 or P-gp inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Eliquis (apixaban).\" Bristol-Myers Squibb Canada Inc, Montreal, IN. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Iohexol",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Iohexol",
+  "Level": "Major",
+  "Interaction_ID": "13069",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Intrathecal administration of iodinated contrast media may induce seizures. There may be a theoretical risk of increased seizure potential when iodinated contrast agents are used with other substances that can reduce the seizure threshold such as aldesleukin.",
+  "Management": "Aldesleukin should preferably be withheld for at least 48 hours prior to and 24 hours following intrathecal administration of iodinated contrast media. Patients should be monitored for adverse reactions during and after the myelography, and symptomatic treatment initiated as clinically appropriate.",
+  "References": "[1] \"Product Information. Osmovist 240 (iotrolan).\" Berlex Canada Inc, Lachine, QC. | [2] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Flurbiprofen (ophthalmic)<->Acetylcholine",
+  "Drug_A": "Flurbiprofen (ophthalmic)",
+  "Drug_B": "Acetylcholine",
+  "Level": "Minor",
+  "Interaction_ID": "6450",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Limited data have shown that preoperative use of ophthalmic nonsteroidal anti-inflammatory drugs (NSAIDs) may reduce the miotic activity of acetylcholine because of opposing effects. No special interventions appear to be necessary.",
+  "Management": "-",
+  "References": "[1] Holmes JM, Jay WM \"The effect of preoperative flurbiprofen on miosis produced by acetylcholine during cataract surgery.\" Am J Ophthalmol 111 (1991): 735-8 | [2] \"Product Information. Nevanac (nepafenac ophthalmic).\" Alcon Laboratories Inc, Fort Worth, TX."
+}

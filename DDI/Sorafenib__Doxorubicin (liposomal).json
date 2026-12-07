@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Doxorubicin (liposomal)",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "166845",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with sorafenib may increase the plasma concentrations of doxorubicin. The mechanism of interaction has not been described, but may involve inhibition of P-glycoprotein efflux transporter by sorafenib.",
+  "Management": "Caution may be advisable when doxorubicin is used with sorafenib. Patients should be monitored closely for potential toxicities of doxorubicin such as mucositis, myelosuppression and cardiotoxicity, and the dosage adjusted accordingly.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Richly H, Henning BF, Kupsch P, et al \"Results of a Phase I trial of sorafenib (BAY 43-9006) in combination with doxorubicin in patinets with refractory solid tumors.\" Ann Oncol 17 (2006): 866-73 | [3] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [4] \"Product Information. Doxil (doxorubicin liposomal).\" Sequis Pharmaceuticals Inc, Menlo Park, CA. | [5] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

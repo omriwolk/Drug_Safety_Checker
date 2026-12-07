@@ -1,0 +1,12 @@
+{
+  "name": "Diethylpropion<->Ioflupane I-123",
+  "Drug_A": "Diethylpropion",
+  "Drug_B": "Ioflupane I-123",
+  "Level": "Moderate",
+  "Interaction_ID": "86435",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs that bind to the dopamine transporter with high affinity may interfere with the image obtained using ioflupane I-123, which also binds to the dopamine transporter. These drugs include amoxapine, amphetamine, benztropine, bupropion, buspirone, cocaine, diethylpropion, ketamine, mazindol, methamphetamine, methylphenidate, modafinil, pemoline, phencyclidine (PCP), phentermine, phenylpropanolamine, pipradrol, selegiline, sertraline, and trihexyphenidyl. Selective serotonin reuptake inhibitors (SSRIs) and serotonin-norepinephrine reuptake inhibitors (SNRIs) may increase or decrease ioflupane binding to the dopamine transporter. Whether discontinuation of these drugs prior to ioflupane I-123 administration may help to minimize potential interference is unknown.",
+  "Management": "Clinicians using ioflupane I-123 should be aware of possible diagnostic interference by drugs that can compete for binding to the dopamine transporter.",
+  "References": "[1] \"Product Information. DaTscan (ioflupane I-123).\" GE Healthcare, Princeton, NJ. | [2] \"Product Information. Viibryd (vilazodone).\" Trovis Pharmaceuticals LLC, New Haven, CT."
+}

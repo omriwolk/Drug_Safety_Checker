@@ -1,0 +1,12 @@
+{
+  "name": "Quinidine<->Acetylsalicylic acid",
+  "Drug_A": "Quinidine",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "33992",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "One study has suggested that the antiplatelet effects of quinidine and aspirin may be additive. The risk of bleeding could be increased.",
+  "Management": "Patients' bleeding times should be monitored and they should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools. Patients should also be counseled to avoid any other over-the-counter salicylate products.",
+  "References": "[1] Lawson D, Mehta J, Mehta P, Lipman BC, Imperi GA \"Cumulative effects of quinidine and aspirin on bleeding time and platelet alpha 2-adrenoceptors: potential mechanism of bleeding diathesis in patients receiving this combination.\" J Lab Clin Med 108 (1986): 581-6 | [2] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [3] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71 | [6] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [7] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [8] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6"
+}

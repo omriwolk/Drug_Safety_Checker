@@ -1,0 +1,12 @@
+{
+  "name": "Attapulgite<->Lincomycin",
+  "Drug_A": "Attapulgite",
+  "Drug_B": "Lincomycin",
+  "Level": "Moderate",
+  "Interaction_ID": "100425",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Adsorbent antidiarrheal agents may significantly reduce the gastrointestinal absorption of oral clindamycin and lincomycin, causing decreased serum levels and potential loss of antimicrobial effectiveness.",
+  "Management": "The use of adsorbent antidiarrheals should be avoided if possible. If used concurrently, the patient should be monitored closely for loss of antibiotic efficacy.",
+  "References": "[1] McGehee RF Jr, Smith CB, Wilcox C, Finland M \"Comparative studies of antibacterial activity in vitro and absorption and excretion of lincomycin and clindamycin.\" Am J Med Sci 256 (1968): 279-92 | [2] \"Product Information. Lincocin (lincomycin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] McCall CE, Steigbigel NH, Finland M \"Lincomycin: activity in vitro and absorption and excretion in normal young men.\" Am J Med Sci 254 (1967): 144-55 | [4] \"Product Information. Cleocin (clindamycin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [5] Albert KS, DeSante KA, Welch RD, DiSanto AR \"Pharmacokinetic evaluation of a drug interaction between kaolin-pectin and clindamycin.\" J Pharm Sci 67 (1978): 1579-82"
+}

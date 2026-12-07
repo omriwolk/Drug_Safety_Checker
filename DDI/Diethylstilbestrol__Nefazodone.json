@@ -1,0 +1,12 @@
+{
+  "name": "Diethylstilbestrol<->Nefazodone",
+  "Drug_A": "Diethylstilbestrol",
+  "Drug_B": "Nefazodone",
+  "Level": "Moderate",
+  "Interaction_ID": "142696",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with nefazodone may increase the plasma concentrations and pharmacologic effects of ethinyl estradiol and other estrogens. The mechanism is nefazodone inhibition of CYP450 3A4, the isoenzyme responsible for the metabolism of estrogens.",
+  "Management": "Clinicians and patients should be aware of the potential for increased pharmacologic effects of estrogens during concomitant administration with nefazodone. Adjustments in the estrogen dosage may be required if an interaction is suspected. Alternatively, antidepressants that do not significantly interfere with CYP450 3A4 metabolism may be considered, including the SSRIs (except fluvoxamine) and venlafaxine.",
+  "References": "[1] Adson DE, Kotlyar M \"A probable interaction between a very low-dose oral contraceptive and the antidepressant nefazodone: a case report.\" J Clin Psychopharmacol 21 (2001): 618-9 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [7] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

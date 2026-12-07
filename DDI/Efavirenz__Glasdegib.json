@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Glasdegib",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Glasdegib",
+  "Level": "Major",
+  "Interaction_ID": "95952",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Efavirenz can cause significant QT interval prolongation in patients with the CYP450 2B6 *6/*6 genotype due to reduced metabolic clearance of the drug stemming from decreased levels of functional CYP450 2B6 isoenzyme. Glasdegib may cause dos-related prolongation of the QT interval. Coadministration with moderate inducers of CYP450 3A4 may decrease the plasma concentrations of glasdegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Coadministration of glasdegib with efavirenz should generally be avoided. Consider alternatives to efavirenz. Caution and clinical monitoring are recommended if concomitant use is required. Patients should have electrocardiograms (ECGs) performed prior to initiation of treatment with glasdegib, approximately one week after initiation, and then once monthly for the next two months, although patients with risk factors may require more frequent and ongoing ECG monitoring. If QTc interval is greater than 500 msec at any time during treatment, interrupt and reduce glasdegib dosing in accordance with product labeling recommendations. Glasdegib should be permanently discontinued in patients who develop QTc interval prolongation with signs or symptoms of life-threatening arrhythmia. Because hypokalemia and hypomagnesemia are risk factors for ventricular arrhythmias, electrolyte levels should also be obtained prior to and during treatment, and any abnormalities corrected as necessary.",
+  "References": "[1] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

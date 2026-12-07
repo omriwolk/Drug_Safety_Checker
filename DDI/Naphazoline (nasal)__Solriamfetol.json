@@ -1,0 +1,12 @@
+{
+  "name": "Naphazoline (nasal)<->Solriamfetol",
+  "Drug_A": "Naphazoline (nasal)",
+  "Drug_B": "Solriamfetol",
+  "Level": "Moderate",
+  "Interaction_ID": "166761",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive or synergistic effects on blood pressure and/or heart rate may occur when solriamfetol is combined with other drugs that increase blood pressure and/or heart rate. The use of solriamfetol alone has been associated with dose-dependent increases in blood pressure and heart rate.",
+  "Management": "Caution is advised if solriamfetol is used with other drugs that increase blood pressure and/or heart rate. Blood pressure should be monitored prior to initiating solriamfetol therapy and regularly during treatment. In addition, hypertension should be controlled prior to treatment, and any new-onset hypertension or exacerbations of pre-existing hypertension that occur during solriamfetol therapy should be treated. Discontinuation of solriamfetol should be considered in patients who experience an increase in blood pressure or heart rate that cannot be managed with dose reduction of solriamfetol or other appropriate medical intervention.",
+  "References": "[1] \"Product Information. Sunosi (solriamfetol).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

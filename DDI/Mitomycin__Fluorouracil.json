@@ -1,0 +1,12 @@
+{
+  "name": "Mitomycin<->Fluorouracil",
+  "Drug_A": "Mitomycin",
+  "Drug_B": "Fluorouracil",
+  "Level": "Major",
+  "Interaction_ID": "141527",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Fluorouracil may increase the risk of hemolytic uremic syndrome (HUS) associated with mitomycin C. HUS can be fatal in up to 50% of affected patients. The mechanism of this interaction and incidence are unknown. It has been suggested that the symptoms may be exacerbated by blood transfusions.",
+  "Management": "Patients should be carefully monitored with frequent and regular CBCs as well as serum BUN and creatinine measurements. The authors of a case report suggest that treatment should be interrupted at the first signs of intravascular hemolysis, proteinuria, and rising urea.",
+  "References": "[1] Higashihara J, Berens ME, Collins LA, Homesley HD, Welander CE \"Combined antiproliferative activity of 5-fluorouracil and mitomycin-C against primary human ovarian tumors and cell lines in a clonogenic assay.\" Gynecol Oncol 48 (1993): 171-9 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [4] \"Product Information. Mutamycin (mitomycin).\" Bristol-Myers Squibb, Princeton, NJ."
+}

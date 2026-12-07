@@ -1,0 +1,12 @@
+{
+  "name": "Boceprevir<->Brigatinib",
+  "Drug_A": "Boceprevir",
+  "Drug_B": "Brigatinib",
+  "Level": "Major",
+  "Interaction_ID": "47985",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of brigatinib, which is partially metabolized by the isoenzyme.",
+  "Management": "Concomitant use of brigatinib with potent CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the brigatinib once daily dose should be reduced by approximately 50% (i.e., from 180 mg to 90 mg, or from 90 mg to 60 mg). Patients should be closely monitored for increased adverse reactions such as nausea, vomiting, diarrhea, hypertension, bradycardia, hyperglycemia, visual disturbances, lymphopenia, anemia, and elevations in pancreatic enzymes and creatine phosphokinase. Following discontinuation of the CYP450 3A4 inhibitor, the brigatinib dose that was tolerated previously may be resumed.",
+  "References": "[1] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Alefacept<->Vincristine",
+  "Drug_A": "Alefacept",
+  "Drug_B": "Vincristine",
+  "Level": "Moderate",
+  "Interaction_ID": "13661",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The use of interleukin blockers with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Plasma concentrations of drugs that are CYP450 substrates may decrease following the initiation of interleukin inhibitors in patients with chronic inflammatory diseases.",
+  "Management": "Concomitant use of interleukin blockers with other immuno- or myelosuppressive agents should be avoided if possible. Caution is advised when interleukin inhibitors are prescribed to patients receiving concomitant drugs that are CYP450 substrates, particularly those with narrow therapeutic ranges such as immunosuppressants or antineoplastic agents. Clinical and/or laboratory monitoring should be considered following the initiation or withdrawal of interleukin inhibitor therapy, and the dosage(s) of these drugs adjusted accordingly. Clinicians should note that the effects of interleukin inhibitors on CYP450 activities may persist for several weeks after stopping therapy.",
+  "References": "[1] \"Product Information. Arcalyst (rilonacept).\" Regeneron Pharmaceuticals Inc, Tarrytown, NY. | [2] \"Product Information. Sylvant (siltuximab).\" Janssen Biotech, Inc., Horsham, PA, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Actemra (tocilizumab).\" Genentech, South San Francisco, CA. | [5] \"Product Information. Stelara (ustekinumab).\" Centocor Inc, Malvern, PA. | [6] \"Product Information. Amevive (alefacept).\" Biogen, Cambridge, MA. | [7] \"Product Information. Taltz Autoinjector (ixekizumab).\" Eli Lilly and Company, Indianapolis, IN. | [8] \"Product Information. Cosentyx (secukinumab).\" Novartis Pharmaceuticals, East Hanover, NJ. | [9] \"Product Information. Ilaris (canakinumab).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

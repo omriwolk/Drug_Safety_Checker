@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Phenyl salicylate",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Phenyl salicylate",
+  "Level": "Moderate",
+  "Interaction_ID": "293906",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Nonsteroidal anti-inflammatory drugs (NSAIDs) may potentiate the nephrotoxic effects of cyclosporine, especially if dehydration is present.",
+  "Management": "Renal function should be closely monitored in patients receiving concomitant therapy with cyclosporine and NSAIDs.",
+  "References": "[1] Sesin GP, O'Keefe E, Roberto P \"Sulindac-induced elevation of serum cyclosporine concentration.\" Clin Pharm 8 (1989): 445-6 | [2] Branthwaite JP, Nicholls A \"Cyclosporin and diclofenac interaction in rheumatoid arthritis.\" Lancet 337 (1991): 252 | [3] Harris KP, Jenkins D, Walls J \"Nonsteroidal antiinflammatory drugs and cyclosporine.\" Transplantation 46 (1988): 598-9 | [4] Deray G, Le Hoang P, Aupetit B, Achour A, Rottembourg J, Baumelou A \"Enhancement of cyclosporine A nephrotoxicity by diclofenac.\" Clin Nephrol 27 (1987): 213-4 | [5] Brouwers JRBJ, Desmet PAGM \"Pharmacokinetic-pharmacodynamic drug interactions with nonsteroidal anti-inflammatory drugs.\" Clin Pharmacokinet 27 (1994): 462-85 | [6] \"Product Information. Arthrotec (diclofenac-misoprostol).\" Searle (2001):"
+}

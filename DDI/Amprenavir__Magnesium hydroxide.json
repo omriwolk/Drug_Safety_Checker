@@ -1,0 +1,12 @@
+{
+  "name": "Amprenavir<->Magnesium hydroxide",
+  "Drug_A": "Amprenavir",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "188844",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of antacids or other agents with acid-neutralizing effects may decrease the oral bioavailability of amprenavir and reduce its concentrations in plasma. Amprenavir solubility decreases with increasing pH, thus reduction in gastric acidity may interfere with dissolution of the drug. Subtherapeutic antiretroviral drug levels may lead to reduced viral susceptibility and development of resistance. In contrast, the prodrug fosamprenavir appears to be less affected by antacids.",
+  "Management": "Amprenavir should be administered at least 1 hour before or after antacids or other oral preparations containing antacids (e.g., didanosine buffered tablets or pediatric oral solution).",
+  "References": "[1] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] \"Product Information. Lexiva (fosamprenavir).\" GlaxoSmithKline, Research Triangle Park, NC. | [3] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] Demarles D, Gillotin C, Bonaventure-Paci S, Vincent I, Fosse S, Taburet AM \"Single-dose pharmacokinetics of amprenavir coadministered with grapefruit juice.\" Antimicrob Agents Chemother 46 (2002): 1589-1590"
+}

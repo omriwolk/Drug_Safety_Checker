@@ -1,0 +1,12 @@
+{
+  "name": "Sevelamer<->Delafloxacin",
+  "Drug_A": "Sevelamer",
+  "Drug_B": "Delafloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "82701",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of sevelamer hydrochloride may decrease the oral bioavailability of ciprofloxacin and other quinolones, potentially reducing antibiotic efficacy and increasing the risk of bacterial resistance. The proposed mechanism is reduced quinolone absorption due to chelation with the protonated amine groups of sevelamer in the intestine.",
+  "Management": "Oral quinolone antibiotics should not be administered simultaneously with sevelamer hydrochloride. The optimal length of time needed to separate ingestion of these drugs is currently unknown. Based on the fact that it took up to 4 hours to achieve ciprofloxacin Cmax in all 15 volunteers of the study, the authors suggested a separation time of at least 4 hours between sevelamer and ciprofloxacin administration to reduce the likelihood of a significant interaction, particularly in patients with end-stage renal disease whose gastrointestinal motility may be slowed.",
+  "References": "[1] Kays MB, Overholser BR, Mueller BA, Moe SM, Sowinski KM \"Effects of sevelamer hydrochloride and calcium acetate on the oral bioavailability of ciprofloxacin.\" Am J Kidney Dis 42 (2003): 1253-9 | [2] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [3] \"Product Information. Renagel (sevelamer).\" Genzyme Corporation, Cambridge, MA."
+}

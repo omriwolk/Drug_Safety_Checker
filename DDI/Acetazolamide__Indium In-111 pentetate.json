@@ -1,0 +1,12 @@
+{
+  "name": "Acetazolamide<->Indium In-111 pentetate",
+  "Drug_A": "Acetazolamide",
+  "Drug_B": "Indium In-111 pentetate",
+  "Level": "Moderate",
+  "Interaction_ID": "6288",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Carbonic anhydrase inhibitors may cause false-positive cisternogram results with indium pentetate In-111. Carbonic anhydrase inhibition may reduce the rate of cerebrospinal fluid production by the choroid plexus and alter CSF kinetics.",
+  "Management": "Clinicians should be aware of the possibility of a diagnostic interference.",
+  "References": "[1] \"Product Information. Indium In-111 DTPA (indium pentetate In-111).\" GE Healthcare, Princeton, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mecamylamine<->Sodium bicarbonate",
+  "Drug_A": "Mecamylamine",
+  "Drug_B": "Sodium bicarbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "105725",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Alkalinization of the urine can decrease the renal elimination of mecamylamine. A more pronounced and prolonged antihypertensive action may result.",
+  "Management": "Blood pressure should be closely monitored. It may be necessary to decrease mecamylamine dosage.",
+  "References": "[1] Allanby KD, Trounce JR \"Excretion of mecamylamine after intravenous and oral administration.\" Br Med J 2 (1957): 1219-21"
+}

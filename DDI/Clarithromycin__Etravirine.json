@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Etravirine",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Etravirine",
+  "Level": "Moderate",
+  "Interaction_ID": "67796",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with etravirine may decrease the plasma concentrations of clarithromycin and increase concentrations of the active metabolite, 14-hydroxy-clarithromycin. The mechanism is etravirine induction of CYP450 3A4, the isoenzyme that metabolizes clarithromycin to 14-hydroxy-clarithromycin.",
+  "Management": "Because 14-hydroxy-clarithromycin has demonstrated reduced activity relative to the parent drug against Mycobacterium avium complex (MAC), overall activity against this pathogen may be altered during coadministration of clarithromycin with etravirine. Therefore, alternatives to clarithromycin (e.g., azithromycin) should be considered for the treatment of MAC in patients receiving etravirine.",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [3] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Furosemide",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Furosemide",
+  "Level": "Moderate",
+  "Interaction_ID": "167551",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Sucralfate may reduce the absorption and therapeutic effects of oral furosemide. The clinical significance is unknown.",
+  "Management": "Oral furosemide and sucralfate doses should be separated by at least 2 hours.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Multum Information Services, Inc. Expert Review Panel\" | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

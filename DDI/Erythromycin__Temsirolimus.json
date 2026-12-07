@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Temsirolimus",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "95814",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of temsirolimus with inhibitors of CYP450 3A4 may increase the plasma concentrations of sirolimus, a major active metabolite of temsirolimus and known substrate of CYP450 3A4.",
+  "Management": "Caution is advised if temsirolimus is prescribed in combination with CYP450 3A4 inhibitors. Pharmacologic response to temsirolimus should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the temsirolimus dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

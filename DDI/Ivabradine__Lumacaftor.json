@@ -1,0 +1,12 @@
+{
+  "name": "Ivabradine<->Lumacaftor",
+  "Drug_A": "Ivabradine",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301221",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ivabradine and its active N-desmethylated metabolite, both of which are primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ivabradine with potent CYP450 3A4 inducers should generally be avoided. If coadministration is required, the possibility of diminished therapeutic response to ivabradine should be considered. Pharmacologic response to ivabradine should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the dosage adjusted as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Portoles A, Terleira A, Calvo A, Martinez I, Resplandy G \"Effects of Hypericum perforatum on ivabradine pharmacokinetics in healthy volunteers: an open-label, pharmacokinetic interaction clinical trial.\" J Clin Pharmacol 46 (2006): 1188-94 | [3] \"Product Information. Corlanor (ivabradine).\" Amgen USA (2015):"
+}

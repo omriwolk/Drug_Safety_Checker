@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Doxorubicin",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Doxorubicin",
+  "Level": "Minor",
+  "Interaction_ID": "32588",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "One study found that ascorbic acid can improve the antineoplastic activity of doxorubicin, cisplatin, and paclitaxel in human breast carcinoma cells in vitro. The clinical significance of this finding is not known.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Kurbacher CM, Wagner U, Kolster B, Andreotti PE, Krebs D, Bruckner HW \"Ascorbic acid (vitamin c) improves the antineoplastic activity of doxorubicin, cisplatin, and paclitaxel in human breast carcinoma cells in vitro.\" Cancer Lett 103 (1996): 183-9 | [3] Starr SP, Hammann F, Gotta V, et al. \"Pharmacokinetic interaction between taxanes and amiodarone leading to severe toxicity.\" Br J Clin Pharmacol 450 (2016): 22-27 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] McInnes GT, Brodie MJ \"Drug interactions that matter: a critical reappraisal.\" Drugs 36 (1988): 83-110 | [6] \"Product Information. Taxotere (docetaxel).\" Rhone-Poulenc Rorer, Collegeville, PA. | [7] Engels FK, Mathot RA, Loos WJ, van Schaik RH, Verweij J \"Influence of high-dose ketoconazole on the pharmacokinetics of docetaxel.\" Cancer Biol Ther 5 (2006): 833-9 | [8] Yong WP, Wang LZ, Tham LS, et al. \"A phase I study of docetaxel with ketoconazole modulation in patients with advanced cancers.\" Cancer Chemother Pharmacol 62 (2008): 243-51 | [9] Aronson JK, Grahame-Smith DG \"Clinical pharmacology: adverse drug interactions.\" Br Med J 282 (1981): 288-91 | [10] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [11] Valenzuela B, Rebollo J, Perez T, Brugarolas A, Perez-Ruixo JJ \"Effect of grapefruit juice on the pharmacokinetics of docetaxel in cancer patients: a case report.\" Br J Clin Pharmacol (2011):"
+}

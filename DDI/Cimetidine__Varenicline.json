@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Varenicline",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Varenicline",
+  "Level": "Minor",
+  "Interaction_ID": "65815",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with cimetidine has been shown to slightly increase the plasma concentrations of varenicline. The proposed mechanism is cimetidine inhibition of the active renal secretion of varenicline via human organic cation transporter, OCT2.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Chantix (varenicline).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] FDA. U.S. Food and Drug Administration \"Drug Safety Communications: FDA updates label for stop smoking drug Chantix (varenicline) to include potential alcohol interaction, rare risk of seizures, and studies of side effects on mood, behavior, and thinking. Safety announcement. Available from: UR\" ([2015 Mar 9]): | [3] \"Product Information. Chantix (varenicline).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

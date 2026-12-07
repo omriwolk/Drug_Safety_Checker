@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Proguanil",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Proguanil",
+  "Level": "Moderate",
+  "Interaction_ID": "101070",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ritonavir may decrease the plasma concentrations of atovaquone and proguanil. The mechanism of interaction has not been established, but may involve ritonavir induction of the glucuronidation of atovaquone and the CYP450 2C19-mediated metabolism of proguanil.",
+  "Management": "The potential for treatment failure should be considered when atovaquone or atovaquone/proguanil is used with ritonavir. Some experts recommend avoiding concomitant use. If coadministration is required, an increased dosage of atovaquone and proguanil may be required.",
+  "References": "[1] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Van Luin M, Van der Ende ME, Richter C, et al. \"Lower atovaquone/proguanil concentrations in patients taking efavirenz, lopinavir/ritonavir or atazanavir/ritonavir.\" AIDS 24 (2010): 1223-6 | [3] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

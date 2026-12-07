@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Methimazole",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Methimazole",
+  "Level": "Moderate",
+  "Interaction_ID": "100516",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Antithyroid agents such as methimazole and propylthiouracil can affect the therapeutic response to thyroid hormone therapy. These agents decrease thyroid hormone secretion, which may result in hypothyroidism. Conversely, thyroid hormone therapy can antagonize the pharmacologic effects of antithyroid agents by supplying an exogenous source of the hormone.",
+  "Management": "Concomitant use of antithyroid agents and thyroid hormones should generally be avoided due to mutually negating effects.",
+  "References": "[1] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [4] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

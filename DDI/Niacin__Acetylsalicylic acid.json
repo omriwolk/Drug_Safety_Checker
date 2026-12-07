@@ -1,0 +1,12 @@
+{
+  "name": "Niacin<->Acetylsalicylic acid",
+  "Drug_A": "Niacin",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Minor",
+  "Interaction_ID": "33951",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Salicylates may cause an elevation in serum levels of nicotinic acid. The mechanism is not completely understood. However, salicylates also significantly decrease the serum levels of nicotinuric acid--a metabolite--and some experts hypothesize that salicylic acid causes a concentration-dependent decrease in the total clearance of nicotinic acid. Such a decrease would result in the saturation of the nicotinuric acid conjugation pathway. Data are available for aspirin only. No special precautions appear to be necessary.",
+  "Management": "-",
+  "References": "[1] Ding RW, Kolbe K, Merz B, de Vries J, Weber E, Benet LZ \"Pharmacokinetics of nicotinic acid-salicylic acid interaction.\" Clin Pharmacol Ther 46 (1989): 642-7"
+}

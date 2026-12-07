@@ -1,0 +1,12 @@
+{
+  "name": "Cefdinir<->Iron",
+  "Drug_A": "Cefdinir",
+  "Drug_B": "Iron",
+  "Level": "Moderate",
+  "Interaction_ID": "60083",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The oral bioavailability of cefdinir may be significantly decreased by concomitant administration of iron preparations. The proposed mechanism is chelation of cefdinir by the iron cation, forming a complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "To minimize potential interaction with iron, the product labeling recommends that cefdinir be taken at least 2 hours before or 2 hours after administration of iron-containing products. However, this separation time may not be sufficient to prevent the interaction when sustained-release iron products are used, especially in higher dosages. Patients should be advised that reddish stools may occur due to formation of a nonabsorbable complex between cefdinir or its breakdown products and iron in the gastrointestinal tract.",
+  "References": "[1] \"Product Information. Omnicef (cefdinir).\" Parke-Davis, Morris Plains, NJ. | [2] Ueno K, Tanaka K, Tsujimura K, Morishima Y, Iwashige H, Yamazaki K, Nakata I \"Impairment of cefdinir absorption by iron ion.\" Clin Pharmacol Ther 54 (1993): 473-5"
+}

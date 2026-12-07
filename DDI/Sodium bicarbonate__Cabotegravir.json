@@ -1,0 +1,12 @@
+{
+  "name": "Sodium bicarbonate<->Cabotegravir",
+  "Drug_A": "Sodium bicarbonate",
+  "Drug_B": "Cabotegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "166557",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with antacids may decrease the bioavailability of oral cabotegravir. The proposed mechanism likely involves a pH-dependent reduction in dissolution and absorption of cabotegravir, which is poorly soluble over a wide pH range. The interaction has not been studied specifically with antacids.",
+  "Management": "To minimize the risk of reduced viral susceptibility and resistance development associated with subtherapeutic levels of cabotegravir, antacids or other medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution) should be administered at least 2 hours before or 4 hours after the oral cabotegravir dose.",
+  "References": "[1] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015):"
+}

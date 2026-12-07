@@ -1,0 +1,12 @@
+{
+  "name": "Pramipexole<->Quinine",
+  "Drug_A": "Pramipexole",
+  "Drug_B": "Quinine",
+  "Level": "Minor",
+  "Interaction_ID": "156239",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Drugs that are secreted by the renal tubules via the cationic transport system may decrease the oral clearance of pramipexole by approximately 20%. The mechanism is competitive inhibition of tubular secretion of pramipexole. This interaction is not likely to be of clinical importance, although it may be prudent to monitor the patient for increased adverse effects due to pramipexole.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Mirapex (pramipexole).\" Boehringer Ingelheim, Ridgefield, CT. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Elvitegravir<->Apalutamide",
+  "Drug_A": "Elvitegravir",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27532",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of elvitegravir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic drug levels, concomitant use of elvitegravir with potent CYP450 3A4 inducers is generally not recommended. In addition, other antiretroviral agents that are typically combined with elvitegravir may be contraindicated for use with potent CYP450 3A4 inducers.",
+  "References": "[1] \"Product Information. Vitekta (elvitegravir).\" Gilead Sciences, Foster City, CA. | [2] \"Product Information. Tybost (cobicistat).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Genvoya (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [10] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [11] \"Product Information. Vitekta (elvitegravir).\" Gilead Sciences, Foster City, CA. | [12] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA."
+}

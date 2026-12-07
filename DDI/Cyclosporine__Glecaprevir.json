@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Glecaprevir",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Glecaprevir",
+  "Level": "Major",
+  "Interaction_ID": "299980",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Distribution; Metabolism",
+  "Interaction": "Coadministration with cyclosporine may significantly increase the plasma concentrations of glecaprevir. The proposed mechanism is inhibition of organic anion transporting polypeptide (OATP) 1B1-mediated hepatic uptake of glecaprevir by cyclosporine. Inhibition of P-glycoprotein (P-gp)- and breast cancer resistance protein (BCRP)-mediated intestinal transport and CYP450 3A4-mediated metabolism of glecaprevir may also contribute.",
+  "Management": "Glecaprevir-pibrentasvir is not recommended for use in patients requiring stable cyclosporine dosages greater than 100 mg/day.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Modafinil<->Ifosfamide",
+  "Drug_A": "Modafinil",
+  "Drug_B": "Ifosfamide",
+  "Level": "Minor",
+  "Interaction_ID": "123724",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant use of modafinil may theoretically alter the metabolic activation and inactivation of ifosfamide and cyclophosphamide. Modafinil is a modest CYP450 2B6 and 3A4 inducer in vitro. Ifosfamide and cyclophosphamide are substrates of these isoenzymes. If these drugs are to be used together, close monitoring of the patient for altered efficacy and safety is recommended.",
+  "Management": "-",
+  "References": "[1] Robertson P, Decory HH, Madan A, Parkinson A \"In vitro inhibition and induction of human hepatic cytochrome P450 enzymes by modafinil.\" Drug Metab Dispos 28 (2000): 664-71 | [2] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [3] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [4] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA."
+}

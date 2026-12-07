@@ -1,0 +1,12 @@
+{
+  "name": "Caspofungin<->Dexamethasone",
+  "Drug_A": "Caspofungin",
+  "Drug_B": "Dexamethasone",
+  "Level": "Major",
+  "Interaction_ID": "39053",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers or mixed inducer/inhibitors of certain metabolic pathways may produce clinically meaningful reductions in the plasma concentrations of caspofungin. This assumption is based on results from regression analyses of patient pharmacokinetic data derived from a small number of patients who were administered the drugs efavirenz, nelfinavir, nevirapine, phenytoin, rifampin, dexamethasone, or carbamazepine prior to and/or concurrently with caspofungin. There are no data from formal drug interaction studies to evaluate these regression analyses, and it is not known which metabolic pathway involved in caspofungin clearance may be inducible.",
+  "Management": "The manufacturer of caspofungin states that during coadministration with efavirenz, nelfinavir, nevirapine, phenytoin, rifampin, dexamethasone or carbamazepine, an increase in the daily dosage to 70 mg (following the usual 70 mg loading dose) should be considered in patients who are not clinically responding.",
+  "References": "[1] \"Product Information. Cancidas (caspofungin)\" Merck & Co, Inc, West Point, PA."
+}

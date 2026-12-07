@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Cholic Acid",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Cholic Acid",
+  "Level": "Moderate",
+  "Interaction_ID": "64839",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with inhibitors of the bile salt efflux pump (BSEP) may exacerbate accumulation of conjugated bile salts in the liver and lead to clinical symptoms in patients treated with cholic acid.",
+  "Management": "Concomitant use of cholic acid with drugs that inhibit canalicular membrane bile acid transporters such as the BSEP should generally be avoided. If coadministration is required, close monitoring of serum transaminases and bilirubin is recommended. In addition, serum and urine bile acid levels should be monitored, and the cholic acid dose adjusted accordingly.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Cholbam (cholic acid).\" Manchester Pharmaceutical, Fort Collins, CO. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

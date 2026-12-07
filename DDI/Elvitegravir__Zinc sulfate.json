@@ -1,0 +1,12 @@
+{
+  "name": "Elvitegravir<->Zinc sulfate",
+  "Drug_A": "Elvitegravir",
+  "Drug_B": "Zinc sulfate",
+  "Level": "Major",
+  "Interaction_ID": "97902",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with supplements containing polyvalent cations such as zinc may decrease the plasma concentrations of integrase strand transfer inhibitors (INSTIs) such as elvitegravir and raltegravir. The mechanism involves chelation of the INSTI by polyvalent cations, forming a complex that is poorly absorbed from the gastrointestinal tract. The clinical relevance is unknown.",
+  "Management": "If concomitant use is required, monitor for virologic efficacy and administer the INSTI such as elvitegravir or raltegravir at least 2 hours before or 6 hours after supplements containing polyvalent cations such as zinc.",
+  "References": "[1] US National Library of Medicine \"Guidelines for the use of antiretroviral agents in adults and adolescents with HIV. Available from: URL: https://aidsinfo.nih.gov/guidelines/html/1/adult-and-adolescent-arv-guidelines/287/insti-drug-interactions.\" ([2019, Nov 6]):"
+}

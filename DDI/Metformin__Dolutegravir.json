@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Dolutegravir",
+  "Drug_A": "Metformin",
+  "Drug_B": "Dolutegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "140",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with dolutegravir may decrease the renal elimination of metformin resulting in increased metformin plasma concentrations and an increased risk of lactic acidosis. The proposed mechanism is dolutegravir-mediated inhibition of the renal organic cation transporter 2 (OCT2) of which metformin is a substrate.",
+  "Management": "Caution is advised if dolutegravir must be used concurrently with metformin. The dose of metformin may require adjustment whenever dolutegravir is added to or withdrawn from therapy, especially in patients with risk factors for increased metformin levels. One manufacturer recommends the total daily dose of metformin be limited to 1000 mg if these drugs must be used together. Clinical and laboratory monitoring, including renal function and blood glucose monitoring should be performed when these drugs are used concomitantly.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Triumeq (abacavir/dolutegravir/lamiVUDine).\" ViiV Healthcare, Research Triangle Park, NC. | [4] \"Product Information. Juluca (dolutegravir-rilpivirine).\" ViiV Healthcare, Research Triangle Park, NC. | [5] Soong IH, Zong J, Borland J, et.al \"The effect of dolutegravir on the pharmacokinetics of metformin in healthy subjects.\" J Acquir Immune Defic Syndr 72 (2016): 400-7 | [6] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC. | [7] \"Product Information. Glucophage (metformin).\" Bristol-Myers Squibb, Princeton, NJ. | [8] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [9] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Yohimbine",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Yohimbine",
+  "Level": "Moderate",
+  "Interaction_ID": "91438",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Some antidepressants such as the tricyclics may potentiate the pressor effect of yohimbine. The mechanism is a synergistic sympathomimetic effect due to stimulation of norepinephrine release by yohimbine and inhibition of norepinephrine reuptake by certain antidepressants.",
+  "Management": "Yohimbine should be avoided in patients undergoing concurrent treatment with tricyclic antidepressants or other drugs that interfere with neuronal uptake or metabolism of norepinephrine.",
+  "References": "[1] Mansoor GA \"Herbs and alternative therapies in the hypertension clinic.\" Am J Hypertens 14(9 Pt 1) (2001): 971-5 | [2] Fugh-Berman A \"Herb-drug interactions.\" Lancet 355 (2000): 134-8 | [3] \"Product Information. Yocon (yohimbine).\" Glenwood Inc, Tenafly, NJ."
+}

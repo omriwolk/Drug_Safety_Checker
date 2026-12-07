@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Ferrous gluconate",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Ferrous gluconate",
+  "Level": "Moderate",
+  "Interaction_ID": "62291",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Chloramphenicol can cause bone marrow depression and inhibit red blood cell maturation, which may interfere with the therapeutic effects of iron or vitamin B12 in the treatment of anemia.",
+  "Management": "Patients with preexisting anemia should preferably not receive chloramphenicol due to the drug's depressive effect on bone marrow and reticulocytes. If use is unavoidable, the lowest effective dosage of chloramphenicol should be given. Hematologic response to iron or vitamin B12 therapy should be closely monitored.",
+  "References": "[1] Scott JL, Finegold SY, Belkin GA, Lawrence JS \"A controlled double-blind study of the hematologic toxicity of chloramphenicol.\" N Engl J Med 272 (1965): 1137-42 | [2] Haile CA \"Chloramphenicol toxicity.\" South Med J 70 (1977): 479-80 | [3] Saidi P, Wallerstein RO, Aggeler PM \"Effect of chloramphenicol on erythropoiesis.\" J Lab Clin Med 57 (1961): 247-56"
+}

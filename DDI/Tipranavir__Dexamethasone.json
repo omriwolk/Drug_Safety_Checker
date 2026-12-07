@@ -1,0 +1,12 @@
+{
+  "name": "Tipranavir<->Dexamethasone",
+  "Drug_A": "Tipranavir",
+  "Drug_B": "Dexamethasone",
+  "Level": "Moderate",
+  "Interaction_ID": "39491",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with protease inhibitors may increase the plasma concentration and pharmacologic effects of dexamethasone. The proposed mechanism is protease inhibitor-mediated inhibition of CYP450 3A4, the isoenzyme involved in the metabolic clearance of dexamethasone. Corticosteroids such as dexamethasone may cause hypokalemia and potentiate the risk of QT and/or PR interval prolongation associated with the use of certain protease inhibitors such as atazanavir, lopinavir-ritonavir, and saquinavir-ritonavir. The risk of torsade de pointes arrhythmia, bradycardia, and heart block may be increased.",
+  "Management": "Caution is advised if dexamethasone must be used concomitantly with protease inhibitors or cobicistat. Some authorities advise against concomitant use unless the potential benefit outweighs the risk. Adrenal function should be monitored regularly during chronic use of these agents, and dexamethasone dosage adjusted as necessary. Patients should be monitored for symptoms of hypercorticism (e.g., acne, easy bruising, moon face, edema, hirsutism, buffalo hump, skin striae, glucose intolerance, and irregular menstruations), immunosuppression, and osteoporosis. In addition, it may be appropriate to monitor patients for potentially reduced antiretroviral response following initiation or any dosage increase of dexamethasone. Serum potassium and ECG monitoring should also be considered during coadministration of dexamethasone with certain protease inhibitors in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [7] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vandetanib<->Naloxegol",
+  "Drug_A": "Vandetanib",
+  "Drug_B": "Naloxegol",
+  "Level": "Minor",
+  "Interaction_ID": "126099",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) and/or weak inhibitors of CYP450 3A4 may increase the plasma concentrations of naloxegol, which is a substrate of both the efflux transporter and the isoenzyme.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

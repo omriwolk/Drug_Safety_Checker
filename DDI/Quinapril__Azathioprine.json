@@ -1,0 +1,12 @@
+{
+  "name": "Quinapril<->Azathioprine",
+  "Drug_A": "Quinapril",
+  "Drug_B": "Azathioprine",
+  "Level": "Moderate",
+  "Interaction_ID": "37364",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited clinical data suggest that angiotension converting enzyme (ACE) inhibitors and azathioprine may have additive hematologic effects, resulting in an increased risk of neutropenia or leukopenia during coadministration. Data have been reported for captopril and enalapril. It is unknown whether this effect could occur with other ACE inhibitors.",
+  "Management": "Patients should be monitored for clinical and laboratory evidence of hematologic abnormalities during concomitant administration. Patients should be advised to report symptoms such as unusual bleeding, bruising, fever, sore throat, mouth sores, or symptoms of infection.",
+  "References": "[1] Elijovisch F, Krakoff LR \"Captopril associated granulocytopenia in hypertension after renal transplantation .\" Lancet 1 (1980): 927-8 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Gossmann J, Thurmann P, Bachmann T, Weller S, Kachel HG, Schoeppe W, Scheuermann EH \"Mechanism of angiotensin converting enzyme inhibitor-related anemia in renal transplant recipients.\" Kidney Int 50 (1996): 973-8 | [4] Edwards CR, Drury P, Penketh A, Damluji SA \"Successful reintroduction of captopril following neutropenia.\" Lancet 1 (1981): 723 | [5] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Azasan (azaTHIOprine).\" Salix Pharmaceuticals, Raleigh, NC. | [8] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538 | [9] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [10] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20"
+}

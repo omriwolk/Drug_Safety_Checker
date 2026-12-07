@@ -1,0 +1,12 @@
+{
+  "name": "Deferoxamine<->Busulfan",
+  "Drug_A": "Deferoxamine",
+  "Drug_B": "Busulfan",
+  "Level": "Moderate",
+  "Interaction_ID": "51858",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with iron chelating agents, such as deferasirox, may result in an increase in the plasma concentrations and the risk of toxicity of busulfan. A reduction in the clearance of busulfan is suspected via an undetermined mechanism.",
+  "Management": "Discontinuation of iron chelating agents prior to initiating treatment with busulfan is recommended. Deferasirox should be discontinued approximately 5 half-lives (2 to 3 days) before initiating busulfan. If concomitant therapy is unavoidable, a dosage reduction as well as clinical and laboratory monitoring of busulfan should be considered.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Busulfex (busulfan).\" ESP Pharma Inc, Edison, NJ. | [3] Sweiss K, Patel P, Rondelli D \"Deferasirox increases BU blood concentrations.\" Bone Marrow Transplant (2011):"
+}

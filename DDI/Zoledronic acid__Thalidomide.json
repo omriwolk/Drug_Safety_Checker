@@ -1,0 +1,12 @@
+{
+  "name": "Zoledronic acid<->Thalidomide",
+  "Drug_A": "Zoledronic acid",
+  "Drug_B": "Thalidomide",
+  "Level": "Moderate",
+  "Interaction_ID": "170863",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "In multiple myeloma patients, the risk of renal dysfunction may be increased when intravenous bisphosphonates are used in combination with thalidomide. The mechanism of interaction has not been described.",
+  "Management": "Caution is advised if pamidronate, zoledronic acid, or other intravenous formulations of bisphosphonates must be used in multiple myeloma patients who are receiving treatment with thalidomide. Renal function and serum electrolytes should be monitored. Product labelings for pamidronate and zoledronic acid recommend that single doses not exceed 90 mg and 4 mg, respectively, and the duration of infusion not less than 2 hours and 15 minutes, respectively. Patients should have serum creatinine assessed prior to each treatment, and treatment should be withheld for renal deterioration. In those treated for bone metastases, treatment should not be resumed until renal function returns to baseline.",
+  "References": "[1] \"Product Information. Zometa (zoledronic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Activated charcoal",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Activated charcoal",
+  "Level": "Major",
+  "Interaction_ID": "125017",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with bile acid sequestrants or activated charcoal may decrease the bioavailability of mycophenolic acid.",
+  "Management": "Given the risk of organ rejection associated with inadequate immunosuppressant blood levels, mycophenolic acid products should not be administered with cholestyramine or other agents that may interfere with enterohepatic recirculation or bind bile acids (e.g., activated charcoal).",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

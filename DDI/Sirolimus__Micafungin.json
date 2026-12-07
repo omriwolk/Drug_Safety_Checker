@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Micafungin",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Micafungin",
+  "Level": "Moderate",
+  "Interaction_ID": "102697",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with micafungin may increase the serum concentrations of sirolimus. The exact mechanism of interaction is unknown but may involve inhibition of sirolimus metabolism, since micafungin has been shown to be a weak inhibitor of CYP450 3A in vitro.",
+  "Management": "Due to the narrow therapeutic index of sirolimus, pharmacologic response and sirolimus blood levels should be closely monitored following initiation or discontinuation of micafungin therapy in patients who are stabilized on their antirejection regimen, and the sirolimus dosage adjusted accordingly. Patients should be monitored for potential signs and symptoms of sirolimus toxicity such as fever, infection, diarrhea, hypokalemia, anemia, thrombocytopenia, leukopenia, and hyperlipidemia.",
+  "References": "[1] \"Product Information. Mycamine (micafungin).\" Fujisawa, Deerfield, IL. | [2] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

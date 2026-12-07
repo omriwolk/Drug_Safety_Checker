@@ -1,0 +1,12 @@
+{
+  "name": "Terazosin<->Finasteride",
+  "Drug_A": "Terazosin",
+  "Drug_B": "Finasteride",
+  "Level": "Minor",
+  "Interaction_ID": "168782",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Study data (n=90) reported a statistically significant interaction between finasteride and terazosin affecting finasteride pharmacokinetics, but not those of terazosin. No special precautions are recommended at this time.",
+  "Management": "-",
+  "References": "[1] Samara EE, Hosmane B, Locke C, Eason C, Cavanaugh J, Granneman GR \"Assessment of the pharmacokinetic-pharmacodynamic interaction between terazosin and finasteride.\" J Clin Pharmacol 36 (1996): 1169-78 | [2] Vashi V, Chung M, Hilbert J, Lawrence V, Phillips K \"Pharmacokinetic interaction between finasteride and terazosin, but not finasteride and doxazosin.\" J Clin Pharmacol 38 (1998): 1072-6"
+}

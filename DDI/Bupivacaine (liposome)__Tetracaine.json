@@ -1,0 +1,12 @@
+{
+  "name": "Bupivacaine (liposome)<->Tetracaine",
+  "Drug_A": "Bupivacaine (liposome)",
+  "Drug_B": "Tetracaine",
+  "Level": "Major",
+  "Interaction_ID": "113574",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Administration of bupivacaine liposome suspension together with other local anesthetics, either simultaneously in the same syringe or sequentially to the same site, may impact the pharmacokinetic and/or physicochemical properties of bupivacaine liposome. Additive toxicities may occur when bupivacaine liposome suspension is coadministered with other local anesthetics. The potential for increased risk of systemic toxicities such as methemoglobinemia and central nervous system and cardiovascular adverse reactions should be recognized.",
+  "Management": "Bupivacaine liposome suspension should not be admixed with other, non-bupivacaine based local anesthetics. It may be admixed with bupivacaine hydrochloride as long as the ratio of the milligram dose of bupivacaine HCl to bupivacaine liposome does not exceed 1:2. Additional use of local anesthetics should generally be avoided within 96 hours following administration of bupivacaine liposome suspension. Because the toxic effects of these medications are additive, caution and close observation for development of methemoglobinemia as well as central nervous system and cardiovascular adverse reactions are advised during concomitant use. Early warning signs of central nervous system toxicity may include restlessness, anxiety, incoherent speech, dizziness, lightheadedness, numbness and tingling of the mouth and lips, metallic taste, tinnitus, blurred vision, tremors, twitching, depression, and drowsiness. Cardiovascular toxicity include atrioventricular block, ventricular arrhythmias, cardiac arrest, and decreased cardiac output and arterial blood pressure due to depressed cardiac conductivity, excitability, and myocardial contractility. Patients should have cardiovascular and respiratory vital signs and state of consciousness constantly monitored while under treatment.",
+  "References": "[1] Kharitonov V \"A review of the compatibility of liposome bupivacaine with other drug products and commonly used implant materials.\" Postgrad Med 126 (2014): 129-38 | [2] \"Product Information. Exparel (bupivacaine liposome).\" Pacira Pharmaceuticals Inc, San Diego, CA."
+}

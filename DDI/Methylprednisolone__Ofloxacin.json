@@ -1,0 +1,12 @@
+{
+  "name": "Methylprednisolone<->Ofloxacin",
+  "Drug_A": "Methylprednisolone",
+  "Drug_B": "Ofloxacin",
+  "Level": "Major",
+  "Interaction_ID": "135819",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant administration of corticosteroids may potentiate the risk of tendinitis and tendon rupture associated with fluoroquinolone treatment. The mechanism is unknown. Tendinitis and tendon rupture have most frequently involved the Achilles tendon, although cases involving the rotator cuff (the shoulder), the hand, the biceps, and the thumb have also been reported. Some have required surgical repair or resulted in prolonged disability. Tendon rupture can occur during or up to several months after completion of fluoroquinolone therapy.",
+  "Management": "Caution is recommended if fluoroquinolones are prescribed in combination with corticosteroids, particularly in patients with other concomitant risk factors (e.g., age over 60 years; recipient of kidney, heart, and/or lung transplant). Patients should be advised to stop taking the fluoroquinolone, avoid exercise and use of the affected area, and promptly contact their physician if they experience pain, swelling, or inflammation of a tendon.",
+  "References": "[1] Khaliq Y, Zhanel GG \"Fluoroquinolone-Associated Tendinopathy: A Critical Review of the Literature.\" Clin Infect Dis 36 (2003): 1404-1410 | [2] \"Product Information. Cipro (ciprofloxacin).\" Bayer, West Haven, CT. | [3] van der Linden PD, Sturkenboom MC, Herings RM, Leufkens HM, Rowlands S, Stricker BH \"Increased risk of achilles tendon rupture with quinolone antibacterial use, especially in elderly patients taking oral corticosteroids.\" Arch Intern Med 163 (2003): 1801-7 | [4] \"Product Information. Levaquin (levofloxacin).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [5] \"Product Information. Baxdela (delafloxacin).\" Melinta Therapeutics, Lincolnshire, IL. | [6] FDA. U.S. Food and Drug Administration \"Information for Healthcare Professionals. Fluoroquinolone Antimicrobial Drugs. FDA Alert [7/8/2008]. Available from: URL: http://www.fda.gov/cder/drug/InfoSheets/HCP/fluoroquinolonesHCP.htm.\" ([7/8/2008]): | [7] \"Product Information. Avelox (moxifloxacin)\" Bayer, West Haven, CT."
+}

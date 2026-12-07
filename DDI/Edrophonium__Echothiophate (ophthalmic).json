@@ -1,0 +1,12 @@
+{
+  "name": "Edrophonium<->Echothiophate (ophthalmic)",
+  "Drug_A": "Edrophonium",
+  "Drug_B": "Echothiophate (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "95160",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive adverse effects may occur when echothiopate ophthalmic is administered concurrently with systemic anticholinesterase agents for myasthenia gravis.",
+  "Management": "Patients should be monitored for excessive cholinergic effects and worsening of myasthenic symptoms.",
+  "References": "[1] \"Product Information. Phospholine Iodide (echothiophate iodide ophthalmic).\" Wyeth Laboratories, Philadelphia, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cobicistat<->Glecaprevir",
+  "Drug_A": "Cobicistat",
+  "Drug_B": "Glecaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "299975",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution; Metabolism",
+  "Interaction": "Coadministration with cobicistat may significantly increase the plasma concentrations of glecaprevir. The proposed mechanism is inhibition of organic anion transporting polypeptide (OATP) 1B1-mediated hepatic uptake of glecaprevir by cobicistat. Inhibition of P-glycoprotein-mediated intestinal efflux and CYP450 3A4-mediated metabolism of glecaprevir may also contribute.",
+  "Management": "According to the manufacturer, no dosage adjustment is necessary for glecaprevir-pibrentasvir during coadministration with cobicistat. However, the potential for increased adverse effects of glecaprevir-pibrentasvir should be considered.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

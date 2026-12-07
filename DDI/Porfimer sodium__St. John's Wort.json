@@ -1,0 +1,12 @@
+{
+  "name": "Porfimer sodium<->St. John's Wort",
+  "Drug_A": "Porfimer sodium",
+  "Drug_B": "St. John's Wort",
+  "Level": "Moderate",
+  "Interaction_ID": "155793",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of porfimer with drugs known to cause photosensitivity may increase the risk of a photosensitivity reaction. Photosensitivity with porfimer is due to residual drug being present in the skin. Patients treated with porfimer will be photosensitive for at least 30 days.",
+  "Management": "Concomitant use of photosensitizing agents with porfimer should be avoided for at least 30 days and maybe up to 90 days or longer depending on patient's hepatic and/or renal function.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Photofrin (porfimer).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [3] Blakely KM, Drucker AM, Rosen CF \"Drug-induced photosensitivity—an update: Culprit drugs, prevention and management.\" Drug Saf 42 (2019): 827-47 | [4] Hoffman GA, Gradl G, Schulz M, Haidinger G, Tanew A, Weber B \"The frequency of photosensitizing drug dispensings in Austria and Germany: A correlation with their photosensitizing potential based on published literature.\" J Eur Acad Dermatol Venereol 34 (2020): 589-600 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

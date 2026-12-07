@@ -1,0 +1,12 @@
+{
+  "name": "Tolvaptan<->Niraparib",
+  "Drug_A": "Tolvaptan",
+  "Drug_B": "Niraparib",
+  "Level": "Moderate",
+  "Interaction_ID": "111045",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with tolvaptan may increase the plasma concentrations of drugs that are substrates of P-glycoprotein (P-gp). The proposed mechanism is decreased clearance due to inhibition of P-glycoprotein-mediated drug efflux in the intestine, liver, and/or kidney by tolvaptan.",
+  "Management": "Caution is advised when tolvaptan is prescribed with drugs that are P-gp substrates, particularly those with a narrow therapeutic range such as digoxin and dabigatran etexilate. Alternatives should be considered whenever possible. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate following the initiation or discontinuation of tolvaptan. The prescribing information for the coadministered drug should be consulted for specific dosing recommendations.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Jynarque (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [4] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ropinirole<->Primaquine",
+  "Drug_A": "Ropinirole",
+  "Drug_B": "Primaquine",
+  "Level": "Moderate",
+  "Interaction_ID": "109932",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are inhibitors of CYP450 1A2 may increase the plasma concentrations of ropinirole, which is metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to ropinirole should be monitored more closely whenever a CYP450 1A2 inhibitor is added to or withdrawn from therapy, and the ropinirole dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Requip (ropinirole).\" SmithKline Beecham, Philadelphia, PA. | [2] \"Product Information. Noroxin (norfloxacin).\" Merck & Co, Inc, West Point, PA. | [3] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

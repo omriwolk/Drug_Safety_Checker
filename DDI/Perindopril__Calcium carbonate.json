@@ -1,0 +1,12 @@
+{
+  "name": "Perindopril<->Calcium carbonate",
+  "Drug_A": "Perindopril",
+  "Drug_B": "Calcium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "153001",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with antacids may decrease the oral bioavailability of captopril and other angiotensin converting enzyme (ACE) inhibitors due to delayed gastric emptying and/or elevated gastric pH. Based on available data, the clinical significance of this interaction appears to be minor. As a precaution, patients may want to consider separating the administration times of ACE inhibitors and antacids or oral medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution) by 1 to 2 hours.",
+  "Management": "-",
+  "References": "[1] Mantyla R, Mannisto PT, Vuorela A, Sundberg S, Ottoila P \"Impairment of captopril bioavailability by concomitant food and antacid intake.\" Int J Clin Pharmacol Ther Toxicol 22 (1984): 626-9 | [2] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [3] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [4] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Saquinavir",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Saquinavir",
+  "Level": "Moderate",
+  "Interaction_ID": "118401",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "According to the manufacturer, ketoconazole (200 mg/day) increased the steady-state area under the plasma concentration-time curve (AUC) of saquinavir (administered as saquinavir mesylate 600 mg orally three times a day) by nearly 1.5-fold in 12 healthy volunteers, presumably due to its inhibition of saquinavir metabolism via CYP450 3A4.",
+  "Management": "When saquinavir mesylate or SGC is administered in combination with ketoconazole, patients should be monitored for potentially excessive plasma levels and increased adverse effects of saquinavir such as diarrhea, nausea, abdominal discomfort, dyspepsia, dyslipidemia, and lipodystrophy. However, ketoconazole should not be expected to reliably enhance the systemic exposure of saquinavir mesylate.",
+  "References": "[1] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ. | [2] Khaliq Y, Gallicano K, Venance S, Kravcik S, Cameron DW \"Effect of ketoconazole on ritonavir and saquinavir concentrations in plasma and cerebrospinal fluid from patients infected with human immunodeficiency virus.\" Clin Pharmacol Ther 68 (2000): 637-46 | [3] Collazos J, Martinez E, Mayo J, Blanco MS \"Effect of ketoconazole on plasma concentrations of saquinavir.\" J Antimicrob Chemother 46 (2000): 151-3 | [4] \"Product Information. Fortovase (saquinavir)\" Roche Laboratories, Nutley, NJ. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Kupferschmidt HHT, Fattinger KE, Ha HR, Follath F, Krahenbuhl S \"Grapefruit juice enhances the bioavailability of the HIV protease inhibitor saquinavir in man.\" Br J Clin Pharmacol 45 (1998): 355-9 | [9] Eagling VA, Profit L, Back DJ \"Inhibition of the CYP3A4-mediated metabolism and P-glycoprotein-mediated transport of the HIV-I protease inhibitor saquinavir by grapefruit juice components.\" Br J Clin Pharmacol 48 (1999): 543-52 | [10] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ."
+}

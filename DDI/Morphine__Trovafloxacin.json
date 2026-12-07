@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Trovafloxacin",
+  "Drug_A": "Morphine",
+  "Drug_B": "Trovafloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "32487",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration of oral trovafloxacin with intravenous morphine significantly decreases the absorption of trovafloxacin. Loss of efficacy may result. The mechanism of the interaction is not known.",
+  "Management": "If these drugs must be coadministered, intravenous morphine should be administered at least two hours after the oral trovafloxacin dose in the fasted state and at least four hours after oral trovafloxacin in the fed state.",
+  "References": "[1] \"Product Information. Trovan (trovafloxacin).\" Pfizer US Pharmaceuticals, New York, NY. | [2] Vincent J, Hunt T, Teng RL, Robarge L, Willavize SA, Friedman HL \"The pharmacokinetic effects of coadministration of morphine and trovafloxacin in healthy subjects.\" Am J Surg 176 (1998): s32-8"
+}

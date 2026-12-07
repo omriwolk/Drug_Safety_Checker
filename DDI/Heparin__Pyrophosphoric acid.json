@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Pyrophosphoric acid",
+  "Drug_A": "Heparin",
+  "Drug_B": "Pyrophosphoric acid",
+  "Level": "Moderate",
+  "Interaction_ID": "191566",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Sodium heparin anticoagulant therapy may interfere with the blood pool images taken using Technetium Tc 99m pyrophosphate. This is characterized by a reduction in the amount of injected radioactivity remaining in the blood pool.",
+  "Management": "Clinicians should be aware of the possibility of a diagnostic interference.",
+  "References": "[1] \"Product Information. Pyrophosphate (pyrophosphate).\" Pharmalucence Inc, Billerica, MA."
+}

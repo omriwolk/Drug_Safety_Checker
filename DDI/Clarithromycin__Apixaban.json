@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Apixaban",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Apixaban",
+  "Level": "Moderate",
+  "Interaction_ID": "27930",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with clarithromycin, a combined P-glycoprotein (P-gp) and strong CYP450 3A4 inhibitor, may increase the plasma concentrations of apixaban, which is a substrate of the efflux transporter as well as the isoenzyme.",
+  "Management": "No dosage adjustment for apixaban is recommended during coadministration with clarithromycin. However, caution is advised and pharmacologic effects of apixaban should be monitored more closely whenever clarithromycin is added to or withdrawn from therapy. Patients should be routinely evaluated for signs and symptoms suggesting blood loss such as a decrease in hemoglobin and/or hematocrit, hypotension, or fetal distress (in pregnant women).",
+  "References": "[1] Chang SH, Chou IJ, Yeh YH, et. al \"Association between use of non–vitamin K oral anticoagulants with and without concurrent medications and risk of major bleeding in nonvalvular atrial fibrillation.\" JAMA 318 (2017): 1250-9 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Eliquis (apixaban).\" Bristol-Myers Squibb Canada Inc, Montreal, IN. | [4] \"Product Information. Biaxin (clarithromycin).\" Abbott Pharmaceutical, Abbott Park, IL. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [7] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

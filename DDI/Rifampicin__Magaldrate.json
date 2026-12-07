@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Magaldrate",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Magaldrate",
+  "Level": "Moderate",
+  "Interaction_ID": "161483",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Limited data suggest that some antacids may decrease the oral bioavailability of rifampin. The mechanisms include decreased dissolution of rifampin in the presence of increased gastric pH and/or aluminum chelation with rifampin.",
+  "Management": "Rifampin should be administered at least 1 hour before antacids. Monitoring for altered therapeutic effect is advisable.",
+  "References": "[1] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

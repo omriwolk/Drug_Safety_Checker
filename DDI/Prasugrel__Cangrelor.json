@@ -1,0 +1,12 @@
+{
+  "name": "Prasugrel<->Cangrelor",
+  "Drug_A": "Prasugrel",
+  "Drug_B": "Cangrelor",
+  "Level": "Major",
+  "Interaction_ID": "54806",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: The antiplatelet effect of clopidogrel or prasugrel may be inhibited when they are administered at the same time as cangrelor. The mechanism is competitive inhibition of P2Y12 platelet receptors by cangrelor, which, unlike clopidogrel or prasugrel, binds reversibly at the receptor site and causes a temporary rather than persistent inhibition of ADP-induced platelet activation and aggregation. According to the product labeling for cangrelor, the expected antiplatelet effect of a 600 mg loading dose of clopidogrel or a 60 mg loading dose of prasugrel was blocked when these agents were administered during a cangrelor infusion. Conversely, pretreatment with clopidogrel or prasugrel does not impair the antiplatelet effect of cangrelor, but may result in additive platelet inhibition.",
+  "Management": "To maintain platelet inhibition, clopidogrel 600 mg or prasugrel 60 mg should be administered immediately after discontinuation of the cangrelor infusion. Do not administer prior to discontinuation of cangrelor, as clopidogrel and prasugrel will have no antiplatelet effect until the next dose is administered. Alternatively, ticagrelor 180 mg may be administered at any time during cangrelor infusion or immediately after discontinuation.",
+  "References": "[1] Dovlatova NL, Jakubowski JA, Sugidachi A, Heptinstall S \"The reversible P2Y antagonist cangrelor influences the ability of the active metabolites of clopidogrel and prasugrel to produce irreversible inhibition of platelet function.\" J Thromb Haemost 6 (2008): 1153-9 | [2] \"Product Information. Kengreal (cangrelor).\" The Medicines Company, Parsippany, NJ. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

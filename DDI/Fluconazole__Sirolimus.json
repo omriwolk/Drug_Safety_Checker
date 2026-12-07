@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Sirolimus",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Sirolimus",
+  "Level": "Major",
+  "Interaction_ID": "159910",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluconazole may significantly increase the oral bioavailability of sirolimus. The proposed mechanism is fluconazole inhibition of sirolimus metabolism via intestinal CYP450 3A4.",
+  "Management": "Extreme caution is advised if sirolimus is prescribed with fluconazole. Sirolimus blood levels should be closely monitored and the dosage adjusted accordingly, particularly following initiation, discontinuation, or change of dosage of fluconazole in patients who are stabilized on their antirejection regimen. Patients should be monitored for the development of sirolimus toxicity such as fluid retention, hypertension, hyperlipidemia, renal impairment, proteinuria, interstitial lung disease, infections, and various types of malignancies including lymphoma and skin cancer.",
+  "References": "[1] Venkatakrishnan K, von Moltke LL, Greenblatt DJ \"Effects of the antifungal agents on oxidative drug metabolism: clinical relevance.\" Clin Pharmacokinet 38 (2000): 111-80 | [2] Albengres E, Le Louet H, Tillement JP \"Systemic antifungal agents. Drug interactions of clinical significance.\" Drug Saf 18 (1998): 83-97 | [3] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [4] Dodds-Ashley E \"Management of drug and food interactions with azole antifungal agents in transplant recipients.\" Pharmacotherapy 30 (2010): 842-54 | [5] Cervelli MJ \"Fluconazole-sirolimus drug interaction.\" Transplantation 74 (2002): 1477-8 | [6] Sadaba B, Campanero MA, Quetglas EG, Azanza JR \"Clinical relevance of sirolimus drug interactions in transplant patients.\" Transplant Proc 36 (2004): 3226-8 | [7] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

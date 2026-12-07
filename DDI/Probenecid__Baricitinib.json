@@ -1,0 +1,12 @@
+{
+  "name": "Probenecid<->Baricitinib",
+  "Drug_A": "Probenecid",
+  "Drug_B": "Baricitinib",
+  "Level": "Major",
+  "Interaction_ID": "38867",
+  "DDInter_Level": "Major",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with potent inhibitors of organic anion transporter 3 (OAT3) may decrease the renal clearance and increase the plasma concentrations of baricitinib, which has been shown in vitro to be a substrate of the transporter.",
+  "Management": "The dosage of baricitinib should be reduced by one-half during coadministration with potent OAT3 inhibitors. For the treatment of rheumatoid arthritis, baricitinib dosage should be reduced from 2 mg once daily to 1 mg once daily. For the treatment of COVID-19, the FDA Emergency Use Authorization fact sheet recommends reducing the baricitinib dosage as follows: (1) If the recommended dosage is 4 mg once daily, reduce to 2 mg once daily; (2) If the recommended dosage is 2 mg once daily, reduce to 1 mg once daily; (3) If the recommended dosage is 1 mg once daily, consider discontinuing the OAT3 inhibitor. Patients should be monitored for adverse effects of baricitinib such as infections, malignancies, thrombosis, hematologic abnormalities, gastrointestinal perforations, hyperlipidemia, and hepatic transaminase elevations.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] US Food and Drug Administration \"Emergency Use Authorization. Emergency Use Authorization (EUA) information, and list of all current EUAs. Available from: URL: https://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/emergency-use-authorization#20\" ([2020 Apr 06]): | [4] \"Product Information. Olumiant (baricitinib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

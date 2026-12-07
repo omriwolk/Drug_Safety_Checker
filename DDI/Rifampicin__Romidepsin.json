@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Romidepsin",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Romidepsin",
+  "Level": "Major",
+  "Interaction_ID": "161513",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with rifampin may significantly increase the plasma concentrations and pharmacologic effects of romidepsin. The exact mechanism of interaction has not been established, but is likely due to rifampin inhibition of an undetermined hepatic uptake process that is important in the clearance of romidepsin.",
+  "Management": "The use of romidepsin in combination with rifampin should generally be avoided.",
+  "References": "[1] \"Product Information. Istodax (romidepsin).\" Gloucester Pharmaceuticals, Cambridge, MA."
+}

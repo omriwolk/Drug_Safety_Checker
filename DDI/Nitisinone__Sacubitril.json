@@ -1,0 +1,12 @@
+{
+  "name": "Nitisinone<->Sacubitril",
+  "Drug_A": "Nitisinone",
+  "Drug_B": "Sacubitril",
+  "Level": "Moderate",
+  "Interaction_ID": "299389",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with nitisinone may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of organic anion transporter 1 and/or 3 (OAT1/OAT3).",
+  "Management": "Caution is advised if nitisinone is used in combination with OAT1/OAT3 substrates. Patients should be monitored for potential adverse reactions related to increased plasma concentrations of the OAT1/OAT3 substrate.",
+  "References": "[1] \"Product Information. Orfadin (nitisinone).\" Orphan Medical (2002):"
+}

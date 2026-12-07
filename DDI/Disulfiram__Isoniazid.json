@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Isoniazid",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Isoniazid",
+  "Level": "Moderate",
+  "Interaction_ID": "89044",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Isoniazid and disulfiram taken together have been reported to cause acute changes in behavior and coordination. The mechanism may be related to excess dopaminergic activity due to inhibition of metabolic pathways for dopamine by both drugs.",
+  "Management": "If these agents must be coadministered, the clinician should consider monitoring the patient closely for altered mental status (drowsiness, ataxia, mood changes or behavioral changes). Disulfiram should be discontinued or the dosage reduced if an interaction is suspected.",
+  "References": "[1] Whittington HG, Grey L \"Possible interaction between disulfiram and isoniazid.\" Am J Psychiatry 125 (1969): 1725-9 | [2] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [5] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [6] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [7] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1"
+}

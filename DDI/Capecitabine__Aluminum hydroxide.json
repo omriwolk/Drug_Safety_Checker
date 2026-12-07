@@ -1,0 +1,12 @@
+{
+  "name": "Capecitabine<->Aluminum hydroxide",
+  "Drug_A": "Capecitabine",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "55273",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited data indicate that aluminum and magnesium containing antacids may cause a small increase in the serum levels of capecitabine and one metabolite. The clinical significance of this interaction is not known.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Xeloda (capecitabine).\" Roche Laboratories, Nutley, NJ."
+}

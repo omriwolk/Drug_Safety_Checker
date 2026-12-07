@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Itraconazole",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Itraconazole",
+  "Level": "Minor",
+  "Interaction_ID": "121149",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with itraconazole may slightly increase the plasma concentrations of rosuvastatin. The mechanism of interaction has not been described.",
+  "Management": "-",
+  "References": "[1] Holtzman CW, Wiggins BS, Spinler SA \"Role of P-glycoprotein in statin drug interactions.\" Pharmacotherapy 26 (2006): 1601-7 | [2] \"Product Information. Crestor (rosuvastatin).\" AstraZeneca Pharma Inc, Mississauga, ON. | [3] \"Product Information. Sporanox oral solution (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [4] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [5] Van Peer A, Woestenborghs R, Heykants J, et al \"The effects of food and dose on the oral systemic availability of itraconazole in healthy subjects.\" Eur J Clin Pharmacol 36 (1989): 423-6 | [6] Penzak SR, Gubbins PO, Gurley BJ, Wang PL, Saccente M \"Grapefruit juice decreases the systemic availability of itraconazole capsules in healthy volunteers.\" Ther Drug Monit 21 (1999): 304-9 | [7] Katz HI \"Drug interactions of the newer oral antifungal agents.\" Br J Dermatol 141 (1999): 26-32 | [8] Kawakami M, Suzuki K, Ishizuka T, Hidaka T, Matsuki Y, Nakamura H \"Effect of grapefruit juice on pharmacokinetics of itraconazole in healthy subjects.\" Int J Clin Pharmacol Ther 36 (1998): 306-8 | [9] Barone JA, Koh JG, Bierman RH, Colaizzi JL, Swanson KA, Gaffar MC, Moskovitz BL, Mechlinski W, Van de Velde V \"Food interaction and steady-state pharmacokinetics of itraconazole capsules in healthy male volunteers.\" Antimicrob Agents Chemother 37 (1993): 778-84 | [10] Wishart JM \"The influence of food on the pharmacokinetics of itraconazole in patients with superficial fungal infection.\" J Am Acad Dermatol 17 (1987): 220-3 | [11] Zimmermann T, Yeates RA, Albrecht M, Laufen H, Wildfeuer A \"Influence of concomitant food intake on the gastrointestinal absorption of fluconazole and itraconazole in japanese subjects.\" Int J Clin Pharmacol Res 14 (1994): 87-93 | [12] Barone JA, Moskotitz BL, Guarnieri J, Hassell AE, Colaizzi JL, Bierman RH, Jessen L \"Food interaction and steady-state pharmacokinetics of itraconazole oral solution in healthy volunteers.\" Pharmacotherapy 18 (1998): 295-301"
+}

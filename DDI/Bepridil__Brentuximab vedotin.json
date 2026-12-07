@@ -1,0 +1,12 @@
+{
+  "name": "Bepridil<->Brentuximab vedotin",
+  "Drug_A": "Bepridil",
+  "Drug_B": "Brentuximab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "46926",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of monomethyl auristatin E (MMAE), the microtubule-disrupting component of brentuximab vedotin.",
+  "Management": "Caution is advised when brentuximab is used with P-gp inhibitors. Close monitoring for adverse effects including neutropenia, infection, peripheral neuropathy, and hepatotoxicity is recommended.",
+  "References": "[1] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc, Bothell, WA. | [2] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc, Bothell, WA. | [3] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Melatonin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Melatonin",
+  "Level": "Minor",
+  "Interaction_ID": "65657",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of cimetidine may increase the serum concentration of melatonin. The mechanism is inhibition of CYP450 2D6-mediated hepatic metabolism.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Hartter S, Nordmark A, Rose DM, Bertilsson L, Tybring G, Laine K \"Effects of caffeine intake on the pharmacokinetics of melatonin, a probe drug for CYP1A2 activity.\" Br J Clin Pharmacol 56 (2003): 679-682"
+}

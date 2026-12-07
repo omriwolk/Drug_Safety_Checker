@@ -1,0 +1,12 @@
+{
+  "name": "Minoxidil<->Iloperidone",
+  "Drug_A": "Minoxidil",
+  "Drug_B": "Iloperidone",
+  "Level": "Moderate",
+  "Interaction_ID": "102741",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Phenothiazines and neuroleptic agents may potentiate the hypotensive effect of some medications secondary to their peripheral alpha-1 adrenergic blocking activity. Orthostatic hypotension and syncope associated with vasodilation may occur, particularly during initial dosing and/or parenteral administration of the phenothiazine or neuroleptic.",
+  "Management": "Close clinical monitoring for development of hypotension is recommended if phenothiazines or neuroleptic agents are used in patients receiving antihypertensive medications or vasodilators. A lower starting dosage and slower titration of the phenothiazine or neuroleptic may be appropriate, especially in the elderly. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their physician if they experience dizziness, lightheadedness, syncope, orthostasis, or tachycardia. Patients should also avoid driving or operating hazardous machinery.",
+  "References": "[1] \"Product Information. Seroquel (quetiapine).\" Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [3] \"Product Information. Clozaril (clozapine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Risperdal (risperidone).\" Janssen Pharmaceutica, Titusville, NJ. | [5] \"Product Information. Abilify (aripiprazole).\" Bristol-Myers Squibb, Princeton, NJ. | [6] Markowitz JS, Wells BG, Carson WH \"Interactions between antipsychotic and antihypertensive drugs.\" Ann Pharmacother 29 (1995): 603-9 | [7] Aronowitz JS, Chakos MH, Safferman AZ, Lieberman JA \"Syncope associated with the combination of clozapine and enalapril.\" J Clin Psychopharmacol 14 (1994): 429-30 | [8] \"Product Information. Zyprexa (olanzapine).\" Lilly, Eli and Company, Indianapolis, IN. | [9] Fruncillo R, Gibbons W, Vlasses P, Ferguson R \"Severe hypotension associated with concurrent clonidine and antipsychotic medication.\" Am J Psychiatry 142 (1985): 274 | [10] \"Product Information. Geodon (ziprasidone).\" Pfizer US Pharmaceuticals, New York, NY. | [11] White WB \"Hypotension with postural syncope secondary to the combination of chlorpromazine and captopril.\" Arch Intern Med 146 (1986): 1833-4"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Naproxen",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Naproxen",
+  "Level": "Moderate",
+  "Interaction_ID": "103233",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The concomitant administration of H2 blockers may increase the dissolution rate of enteric-coated naproxen, causing the drug to be released in the stomach instead of the small intestine.",
+  "Management": "H2 antagonists should be avoided in patients taking enteric-coated formulations of naproxen.",
+  "References": "[1] \"Product Information. Naprosyn (naproxen).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Naprosyn (naproxen).\" Syntex Laboratories Inc, Palo Alto, CA. | [3] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

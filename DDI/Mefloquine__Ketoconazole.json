@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Ketoconazole",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Major",
+  "Interaction_ID": "123154",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole may significantly increase the plasma concentrations of mefloquine. The proposed mechanism is ketoconazole inhibition of mefloquine metabolism via hepatic CYP450 3A4. Because mefloquine prolongs the QT interval in a dose-dependent manner, high plasma levels of mefloquine may increase the risk of ventricular arrhythmias such as ventricular tachycardia, ventricular fibrillation, and torsade de pointes.",
+  "Management": "Ketoconazole should not be administered with mefloquine or within 15 weeks of the last dose of mefloquine due to increased risk of potentially fatal prolongation of the QTc interval.",
+  "References": "[1] Ridtitid W, Wongnawa M, Mahatthanatrakul W, Raungsri N, Sunbhanich M \"Ketoconazole increases plasma concentrations of antimalarial mefloquine in healthy human volunteers.\" J Clin Pharm Ther 30 (2005): 285-90 | [2] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ. | [3] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502 | [4] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ."
+}

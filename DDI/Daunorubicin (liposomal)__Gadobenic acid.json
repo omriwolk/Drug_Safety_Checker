@@ -1,0 +1,12 @@
+{
+  "name": "Daunorubicin (liposomal)<->Gadobenic acid",
+  "Drug_A": "Daunorubicin (liposomal)",
+  "Drug_B": "Gadobenic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "80886",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Gadobenate dimeglumine may compete with other substrates of the canalicular multispecific organic anion transporter, also known as cMOAT or MRP2, which is an endogenous transporter protein that works in coordination with the conjugation process to facilitate drug excretion. In solid tumor cells, overexpression of MRP2 confers resistance to a wide variety of anticancer chemotherapeutic agents. Substrates of MRP2 include anthracyclines, protease inhibitors, taxanes, vinca alkaloids, cisplatin, etoposide, methotrexate, and tamoxifen. Theoretically, competition for MRP2 transport may interfere with the clearance of these drugs and/or gadobenate dimeglumine.",
+  "Management": "Caution is advised during concomitant use of gadobenate dimeglumine and other substrates of MRP2. Patients should be monitored for potentially increased pharmacologic effects of gadobenate dimeglumine as well as the coadministered drug(s).",
+  "References": "[1] \"Product Information. Multihance (gadobenate dimeglumine).\" Bracco Diagnostics Inc, Princeton, NJ. | [2] Huisman MT, Smit JW, Crommentuyn KM, et al. \"Multidrug resistance protein 2 (MRP2) transports HIV protease inhibitors, and transport can be enhanced by other drugs.\" AIDS 16 (2002): 2295-2301"
+}

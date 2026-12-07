@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Danazol",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Danazol",
+  "Level": "Moderate",
+  "Interaction_ID": "78498",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited data suggest that danazol may inhibit the CYP450 3A4 hepatic metabolism of tacrolimus. Tacrolimus serum concentrations and risk of nephrotoxicity may increase significantly.",
+  "Management": "Until more data are available, these agents should be used concomitantly only with caution. Close monitoring of tacrolimus concentrations, blood pressure, electrolytes, and kidney function is recommended. Tacrolimus dose reductions may be required. Patients should be advised to report symptoms such as nausea, vomiting, diarrhea, abdominal pain, headache, dizziness, paresthesias, or tremor.",
+  "References": "[1] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [2] Shapiro R, Venkataramanan R, Warty VS, et al \"Fk 506 interaction with danazol.\" Lancet 341 (1993): 1344-5 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11"
+}

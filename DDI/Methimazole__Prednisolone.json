@@ -1,0 +1,12 @@
+{
+  "name": "Methimazole<->Prednisolone",
+  "Drug_A": "Methimazole",
+  "Drug_B": "Prednisolone",
+  "Level": "Moderate",
+  "Interaction_ID": "181838",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The clearance of prednisolone may be increased when coadministered with some antithyroid agents, such as carbimazole and methimazole. The mechanism for this interaction has not been delineated, but may involve induction of CYP450-mediated metabolism of prednisolone.",
+  "Management": "Patients should be closely monitored for altered efficacy and safety while achieving a euthyroid state or when carbimazole or methimazole are added, discontinued, or the dosage is changed. Prednisolone dosage adjustments may be required. Patients should be advised to notify their clinician if they experience a worsening or change in their symptoms.",
+  "References": "[1] Legler UF \"Impairment of prednisolone disposition in patients with Graves' disease taking methimazole.\" J Clin Endocrinol Metab 66 (1988): 221-3 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

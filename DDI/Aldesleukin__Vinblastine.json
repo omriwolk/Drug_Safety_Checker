@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Vinblastine",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Vinblastine",
+  "Level": "Major",
+  "Interaction_ID": "13292",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Aldesleukin in combination with certain antineoplastic agents (cisplatin, dacarbazine, vinblastine) has been associated with fatal tumor lysis syndrome. Symptoms include hyperkalemia, hyperphosphatasemia, hyperuricemia, hypocalcemia, and acute renal failure.",
+  "Management": "Concomitant use is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA."
+}

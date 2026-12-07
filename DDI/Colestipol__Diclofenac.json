@@ -1,0 +1,12 @@
+{
+  "name": "Colestipol<->Diclofenac",
+  "Drug_A": "Colestipol",
+  "Drug_B": "Diclofenac",
+  "Level": "Minor",
+  "Interaction_ID": "53933",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The concomitant administration of colestipol with diclofenac results in a significant reduction in diclofenac's bioavailability. The clinical significance of this reduction is not clear. Separating the time of administration between colestipol and diclofenac may diminish the effects of this interaction.",
+  "Management": "-",
+  "References": "[1] Alballa SR, Elsayed YM, Almeshal MA, Gouda MW \"The effects of cholestyramine and colestipol on the absorption of diclofenac in man.\" Int J Clin Pharmacol Ther 32 (1994): 441-5"
+}

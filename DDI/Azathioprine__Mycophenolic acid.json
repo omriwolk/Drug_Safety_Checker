@@ -1,0 +1,12 @@
+{
+  "name": "Azathioprine<->Mycophenolic acid",
+  "Drug_A": "Azathioprine",
+  "Drug_B": "Mycophenolic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "37327",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Mycophenolic acid and azathioprine both exert their immunosuppressant effect by inhibiting purine metabolism. Coadministration may increase the risk and severity of hematologic toxicity due to additive pharmacodynamic effects.",
+  "Management": "Due to their similar mechanism of action, concomitant administration of mycophenolic acid and azathioprine is not recommended.",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

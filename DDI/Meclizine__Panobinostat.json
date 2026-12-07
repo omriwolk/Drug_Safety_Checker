@@ -1,0 +1,12 @@
+{
+  "name": "Meclizine<->Panobinostat",
+  "Drug_A": "Meclizine",
+  "Drug_B": "Panobinostat",
+  "Level": "Moderate",
+  "Interaction_ID": "135613",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with panobinostat may increase the plasma concentrations of drugs that are substrates of CYP450 2D6. The mechanism is decreased clearance due to inhibition of CYP450 2D6 activity by panobinostat.",
+  "Management": "Given the high interpatient variability with respect to magnitude of interaction, concomitant use of panobinostat with sensitive CYP450 2D6 substrates (e.g., atomoxetine, desipramine, dextromethorphan, metoprolol, nebivolol, perphenazine, tolterodine, venlafaxine) or CYP450 2D6 substrates that have a narrow therapeutic index (e.g., pimozide, thioridazine) should generally be avoided. Caution is advised when panobinostat is used with other drugs that are metabolized by CYP450 2D6.",
+  "References": "[1] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

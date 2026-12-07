@@ -1,0 +1,12 @@
+{
+  "name": "Doxorubicin<->Valganciclovir",
+  "Drug_A": "Doxorubicin",
+  "Drug_B": "Valganciclovir",
+  "Level": "Moderate",
+  "Interaction_ID": "92165",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of ganciclovir with other potentially myelotoxic and/or nephrotoxic agents may increase the risk and severity of hematologic toxicity and/or nephrotoxicity due to both additive pharmacodynamic effects and additive effects on the kidney. Ganciclovir alone may cause severe leucopenia, neutropenia, anemia, thrombocytopenia, pancytopenia, bone marrow depression, aplastic anemia, increased serum creatinine levels, and acute renal failure, and the risk may theoretically increase when coadministered with other myelotoxic or nephrotoxic therapy.",
+  "Management": "Ganciclovir or its prodrug, valganciclovir, should generally not be combined with other drugs associated with myelosuppression and/or nephrotoxicity unless the benefits are anticipated to outweigh the potential risks. Extreme caution is advised if they are used in patients who have recently received or are receiving treatment with myelotoxic and/or nephrotoxic drugs, and vice versa. If coadministration is required, reduced dosages of one or more of the drugs may be required, and the patient should be monitored for the development of hematologic and/or renal adverse effects both during and after discontinuation of therapy.",
+  "References": "[1] \"Product Information. Valcyte (valganciclovir)\" Roche Laboratories, Nutley, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Cytovene (ganciclovir).\" Genentech, South San Francisco, CA. | [5] \"Product Information. Cytovene (ganciclovir).\" Genentech, South San Francisco, CA. | [6] Jung D, Griffy K, Dorr A \"Effect of food on high-dose oral ganciclovir disposition in HIV-positive subjects.\" J Clin Pharmacol 39 (1999): 161-5 | [7] Lavelle J, Follansbee S, Trapnell CB, Buhles WC, Griffy KG, Jung D, Dorr A, Conner J \"Effect of food on the relative bioavailability of oral ganciclovir.\" J Clin Pharmacol 36 (1996): 238-41"
+}

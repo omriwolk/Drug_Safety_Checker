@@ -1,0 +1,12 @@
+{
+  "name": "Olopatadine (nasal)<->Diamorphine",
+  "Drug_A": "Olopatadine (nasal)",
+  "Drug_B": "Diamorphine",
+  "Level": "Moderate",
+  "Interaction_ID": "301763",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concurrent use of olopatadine nasal spray with alcohol or other central nervous system (CNS) depressants may result in additive impairment of mental alertness and performance.",
+  "Management": "Concomitant use of olopatadine nasal spray with alcohol or other CNS depressants should generally be avoided if possible. In the event that they are used together, patients should be counseled to avoid hazardous activities requiring complete mental alertness and motor coordination until they know how these agents affect them, and to notify their doctor if they experience excessive or prolonged CNS effects that interfere with their normal activities.",
+  "References": "[1] \"Product Information. Patanase (olopatadine nasal).\" Alcon Laboratories Inc (2008): | [2] \"Product Information. Ryaltris (mometasone-olopatadine nasal).\" Hikma Americas, Inc (2022):"
+}

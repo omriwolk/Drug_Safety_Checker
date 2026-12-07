@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Apalutamide",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Apalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "27508",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with apalutamide may decrease the plasma concentrations and therapeutic effects of drugs that are substrates of CYP450 3A4, 2C9, 2C19, breast cancer resistance protein (BCRP), uridine diphosphate glucuronosyltransferase (UGT), organic anion transporting polypeptide 1B1 (OATP1B1), and/or P-glycoprotein (P-gp) efflux transporter. The proposed mechanism involves accelerated clearance via these routes due to apalutamide-mediated induction. The resulting plasma concentrations will depend on the sensitivity of the affected drugs to these isoenzymes.",
+  "Management": "Caution is advised when apalutamide is used concomitantly with drugs that are substrates of CYP450 3A4, 2C9, 2C19, BCRP, UGT, OATP1B1, and/or P-gp, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever apalutamide is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Erleada (apalutamide).\" Janssen Biotech, Inc., Horsham, PA, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Yoovathaworn KC, Sriwatanakul K, Thithapandha A \"Influence of caffeine on aspirin pharmacokinetics.\" Eur J Drug Metab Pharmacokinet 11 (1986): 71-6 | [4] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [5] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

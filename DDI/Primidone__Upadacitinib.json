@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Upadacitinib",
+  "Drug_A": "Primidone",
+  "Drug_B": "Upadacitinib",
+  "Level": "Major",
+  "Interaction_ID": "157115",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of upadacitinib, which is primarily metabolized by the isoenzyme. The interaction may result in loss of or reduced clinical response.",
+  "Management": "The use of upadacitinib in combination with potent CYP450 3A4 inducers should generally be avoided. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible.",
+  "References": "[1] \"Product Information. Rinvoq (upadacitinib).\" AbbVie US LLC, North Chicago, IL. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Morphine (liposomal)<->Yohimbine",
+  "Drug_A": "Morphine (liposomal)",
+  "Drug_B": "Yohimbine",
+  "Level": "Minor",
+  "Interaction_ID": "194397",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "double-blind, placebo-controlled study of patients with postoperative dental pain found that while yohimbine itself did not affect pain, the overall analgesic effect of morphine was significantly enhanced in the presence of yohimbine. The mechanism of interaction is unknown. Additional research involving other pain states is needed.",
+  "Management": "-",
+  "References": "[1] Gear RW, Gordon NC, Heller PH, Levine JD \"Enhancement of morphine analgesia by the alpha(2)-adrenergic antagonist yohimbine.\" Neuroscience 66 (1995): 5-8"
+}

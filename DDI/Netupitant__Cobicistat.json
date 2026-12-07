@@ -1,0 +1,12 @@
+{
+  "name": "Netupitant<->Cobicistat",
+  "Drug_A": "Netupitant",
+  "Drug_B": "Cobicistat",
+  "Level": "Minor",
+  "Interaction_ID": "290538",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of netupitant.",
+  "Management": "No dosage adjustment is necessary for single-dose administration of netupitant-palonosetron when used with potent CYP450 3A4 inhibitors. However, patients may experience increased adverse effects such as headache, asthenia, dyspepsia, fatigue, constipation, and erythema.",
+  "References": "[1] \"Product Information. Akynzeo (netupitant-palonosetron).\" Eisai Inc (2014):"
+}

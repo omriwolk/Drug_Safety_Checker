@@ -1,0 +1,12 @@
+{
+  "name": "Atomoxetine<->Cinacalcet",
+  "Drug_A": "Atomoxetine",
+  "Drug_B": "Cinacalcet",
+  "Level": "Major",
+  "Interaction_ID": "35474",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 2D6 may significantly increase the plasma concentrations of atomoxetine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to atomoxetine should be monitored more closely whenever a potent CYP450 2D6 inhibitor such as fluoxetine, paroxetine, or quinidine is added to or withdrawn from therapy, as dosage adjustment of atomoxetine may be necessary in extensive metabolizers. The initial recommended dose should only be increased up to the usual target dose if symptoms fail to improve after 4 weeks and the initial dose is well tolerated. During coadministration, patients should be advised to contact their physician if they experience excessive adverse effects of atomoxetine such as dizziness, dry mouth, anorexia, sleep disturbances, and palpitations.",
+  "References": "[1] \"Product Information. Paxil (paroxetine).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Strattera (atomoxetine).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Belle DJ, Ernest CS, Sauer JM, Smith BP, Thomasson HR, Witcher JW \"Effect of potent CYP2D6 inhibition by paroxetine on atomoxetine pharmacokinetics.\" J Clin Pharmacol 42 (2002): 1219-27 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

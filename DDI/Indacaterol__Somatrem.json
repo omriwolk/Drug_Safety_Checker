@@ -1,0 +1,12 @@
+{
+  "name": "Indacaterol<->Somatrem",
+  "Drug_A": "Indacaterol",
+  "Drug_B": "Somatrem",
+  "Level": "Moderate",
+  "Interaction_ID": "188275",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with human growth hormone may decrease the plasma concentrations of drugs that are metabolized by CYP450 3A4.",
+  "Management": "Caution is advised when human growth hormone is used concurrently with drugs that are known CYP450 3A4 substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever human growth hormone is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Zorbtive (somatropin).\" Serono Laboratories Inc, Rockland, MA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Humatrope (somatropin).\" Lilly, Eli and Company, Indianapolis, IN."
+}

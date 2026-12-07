@@ -1,0 +1,12 @@
+{
+  "name": "Succinylcholine<->Magnesium sulfate",
+  "Drug_A": "Succinylcholine",
+  "Drug_B": "Magnesium sulfate",
+  "Level": "Moderate",
+  "Interaction_ID": "109314",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Magnesium salts may enhance the effects of nondepolarizing neuromuscular blocking agents. One study showed a 25% increase in vecuronium potency after intravenous administration of 40 mg/kg of magnesium sulfate.",
+  "Management": "Patients should be closely monitored for excessive or prolonged neuromuscular blockade and ventilatory support should be immediately available.",
+  "References": "[1] \"Product Information. Norcuron (vecuronium).\" Organon, West Orange, NJ. | [2] Fuchs-Buder T, Wilder-Smith OH, Borgeat A, Tassonyi E \"Interaction of magnesium sulphate with vecuronium-induced neuromuscular block.\" Br J Anaesth 74 (1995): 405-9"
+}

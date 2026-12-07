@@ -1,0 +1,12 @@
+{
+  "name": "Hydrocodone<->Rifampicin",
+  "Drug_A": "Hydrocodone",
+  "Drug_B": "Rifampicin",
+  "Level": "Major",
+  "Interaction_ID": "27340",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of opioids that are primarily metabolized by the isoenzyme such as butorphanol, fentanyl, hydrocodone, and oxycodone. Reduced efficacy or withdrawal symptoms may occur in patients maintained on their narcotic pain regimen following the addition of a CYP450 3A4 inducer. Conversely, discontinuation of the inducer may increase opioid plasma concentrations and potentiate the risk of overdose and fatal respiratory depression.",
+  "Management": "Pharmacologic response to the opioid should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the opioid dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Mycobutin (rifabutin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] \"Product Information. OxyContin (oxycodone).\" Purdue Frederick Company, Norwalk, CT. | [4] \"Product Information. Ionsys (fentanyl).\" Ortho McNeil Pharmaceutical, Raritan, NJ. | [5] \"Product Information. Butorphanol Tartrate (butorphanol).\" Apotex Corporation, Weston, FL. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] \"Product Information. Duragesic Transdermal System (fentanyl).\" Janssen Pharmaceutica, Titusville, NJ. | [9] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [10] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA. | [11] \"Product Information. Olinvyk (oliceridine).\" Trevena Inc, Chesterbrook, PA. | [12] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX."
+}

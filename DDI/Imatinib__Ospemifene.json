@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Ospemifene",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Ospemifene",
+  "Level": "Moderate",
+  "Interaction_ID": "148770",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are known to inhibit both CYP450 3A4 and 2C9 may increase the plasma concentrations of ospemifene, which is primarily metabolized by these isoenzymes, with additional contribution from CYP450 2C19 and other pathways. The interaction has been studied with fluconazole, a moderate CYP450 3A4/potent CYP450 2C9/moderate CYP450 2C19 inhibitor.",
+  "Management": "Caution is advised if ospemifene is used in combination with drugs that are inhibitors of both CYP450 3A4 and 2C9. Patients should be advised to seek medical attention if they develop potential signs and symptoms of thromboembolism such as chest pain, shortness of breath, and pain or swelling in the arms or legs.",
+  "References": "[1] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ."
+}

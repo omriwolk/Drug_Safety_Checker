@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Levofloxacin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Levofloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "130278",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "In one case report, coadministration of fluconazole and levofloxacin was suspected in causing QT prolongation and torsade de pointes ventricular arrhythmia. The exact mechanism of interaction is unknown, although both agents have individually been associated with these events on rare occasions.",
+  "Management": "Caution is advised if fluconazole is coadministered with levofloxacin. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] Frothingham R \"Rates of torsades de pointes associated with ciprofloxacin, ofloxacin, levofloxacin, gatifloxacin, and moxifloxacin.\" Pharmacotherapy 21 (2001): 1468-72 | [2] Gandhi PJ, Menezes PA, Vu HT, Rivera AL, Ramaswamy K \"Fluconazole- and levofloxacin-induced torsades de pointes in an intensive care unit patient.\" Am J Health Syst Pharm 60 (2003): 2479-83 | [3] Khazan M, Mathis AS \"Probable case of torsades de pointes induced by fluconazole.\" Pharmacotherapy 22 (2002): 1632-7 | [4] Wassmann S, Nickenig G, Bohm M \"Long QT syndrome and Torsade de Pointes in a patient receiving fluconazole.\" Ann Intern Med 131 (1999): 797 | [5] Tholakanahalli VN, Potti A, Hanley JF, Merliss AD \"Fluconazole-induced torsade de pointes.\" Ann Pharmacother 35 (2001): 432-4 | [6] Samaha FF \"QTC interval prolongation and polymorphic ventricular tachycardia in association with levofloxacin.\" Am J Med 107 (1999): 528-9 | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

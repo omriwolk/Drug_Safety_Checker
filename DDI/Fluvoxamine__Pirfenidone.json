@@ -1,0 +1,12 @@
+{
+  "name": "Fluvoxamine<->Pirfenidone",
+  "Drug_A": "Fluvoxamine",
+  "Drug_B": "Pirfenidone",
+  "Level": "Major",
+  "Interaction_ID": "154742",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 1A2 may significantly increase the plasma concentrations of pirfenidone, which is primarily (70% to 80%) metabolized by the isoenzyme. Other CYP450 isoenzymes also contribute to a minor extent, including CYP450 2C9, 2C19, 2D6, and 2E1.",
+  "Management": "Concomitant use of pirfenidone with potent CYP450 1A2 inhibitors such as fluvoxamine and enoxacin should generally be avoided. These drugs should be discontinued prior to the initiation of pirfenidone and avoided during therapy. If coadministration is required, pirfenidone maintenance dosage should be reduced to 267 mg three times a day. Patients should be closely monitored for adverse reactions such as hepatotoxicity, photosensitivity, rash, nausea, diarrhea, vomiting and dyspepsia, and consideration be given to brief interruption or permanent discontinuation of pirfenidone if clinically necessary in accordance with the product labeling. Canadian and some European health authorities consider the concomitant use of pirfenidone and fluvoxamine to be contraindicated.",
+  "References": "[1] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc, Brisbane, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [7] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc, Brisbane, CA. | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

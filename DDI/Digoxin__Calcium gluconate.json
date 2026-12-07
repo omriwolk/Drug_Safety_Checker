@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Calcium gluconate",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Calcium gluconate",
+  "Level": "Major",
+  "Interaction_ID": "86636",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The administration of parenteral calcium preparations, particularly by rapid IV injection, may precipitate serious cardiac arrhythmias in digitalized patients. The mechanism is probably related to the additive or synergistic inotropic effects of calcium and digitalis glycosides on the myocardium.",
+  "Management": "Intravenous calcium should preferably not be used in patients receiving digitalis glycosides, or it should be given slowly or in small amounts to avoid high serum calcium concentrations. Patients should be monitored for development of arrhythmias.",
+  "References": "[1] \"Product Information. PhosLo (calcium acetate)\" Braintree, Braintree, MA. | [2] \"Product Information. Lanoxin (digoxin).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Product Information. Calcium Gluconate (calcium gluconate).\" Fresenius Kabi USA, LLC, Lake Zurich, IL."
+}

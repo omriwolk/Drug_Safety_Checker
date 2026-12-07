@@ -1,0 +1,12 @@
+{
+  "name": "Clostridium tetani toxoid antigen (formaldehyde inactivated)<->Ocrelizumab",
+  "Drug_A": "Clostridium tetani toxoid antigen (formaldehyde inactivated)",
+  "Drug_B": "Ocrelizumab",
+  "Level": "Moderate",
+  "Interaction_ID": "8534",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The administration of inactivated, killed, or otherwise noninfectious vaccines to immunosuppressed patients is generally safe but may be associated with a diminished or suboptimal immunologic response due to antibody inhibition.",
+  "Management": "Ocrelizumab therapy may interfere with the effectiveness of non-live vaccines. The immunization status of patients should be reviewed prior to initiating therapy with ocrelizumab and recommended immunizations with non-live vaccines completed at least 2 weeks prior to initiating therapy (some authorities have recommended at least 6 weeks). Annual influenza vaccines are recommended for patients being treated with ocrelizumab. For infants of mothers exposed to ocrelizumab during pregnancy, non-live vaccines may be administered as indicated, however, adequacy of vaccine response should be assessed; this may include a consultation with a qualified specialist or measurement of vaccine-induced response titers to verify that a protective immune response has been mounted.",
+  "References": "[1] \"Product Information. Ocrevus (ocrelizumab).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

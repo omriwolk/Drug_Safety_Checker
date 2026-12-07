@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Daclatasvir",
+  "Drug_A": "Metformin",
+  "Drug_B": "Daclatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "18011",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with daclatasvir may increase the systemic exposure and risk of adverse effects of drugs that are substrates of the hepatic uptake transporter, organic cation transporter 1 (OCT1). The proposed mechanism is decreased clearance due to daclatasvir-mediated inhibition of OCT1. The clinical significance is unknown.",
+  "Management": "Caution is advised if daclatasvir is used concomitantly with drugs that are substrates of OCT1, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever daclatasvir is added to or withdrawn from therapy with these drugs. Patients should also be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Tenex (guanfacine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY."
+}

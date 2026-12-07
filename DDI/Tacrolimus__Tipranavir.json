@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Tipranavir",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Tipranavir",
+  "Level": "Moderate",
+  "Interaction_ID": "168317",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with tipranavir in combination with ritonavir may alter the pharmacokinetics of immunosuppressants that are dual substrates of CYP450 3A4 and P-glycoprotein. The potential changes cannot be predicted due to the conflicting effects of tipranavir and ritonavir on CYP450 3A4 and P-glycoprotein. Specifically, ritonavir is a potent inhibitor of CYP450 3A4 and tend to reduce clearance of substrate drugs, while tipranavir is a potent inducer of P-glycoprotein intestinal efflux transporters and tend to increase clearance of substrate drugs.",
+  "Management": "Caution is advised if immunosuppressants such as cyclosporine, sirolimus, and tacrolimus are coadministered with tipranavir/ritonavir. More frequent concentration monitoring of these drugs is recommended until blood levels have been stabilized.",
+  "References": "[1] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (lipid complex)<->Digitoxin",
+  "Drug_A": "Amphotericin B (lipid complex)",
+  "Drug_B": "Digitoxin",
+  "Level": "Moderate",
+  "Interaction_ID": "24525",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Although amphotericin does not alter the pharmacokinetics of digoxin, it may increase the risk of toxicity. The mechanism is reduction of serum potassium via renal potassium wasting.",
+  "Management": "The patient's potassium should be replenished, and serum potassium levels should be checked frequently during therapy. Electrocardiographic monitoring may also be indicated.",
+  "References": "[1] Cushard WG, Kohanim M, Lantis LR \"Blastomycosis of bone.\" J Bone Joint Surg Am 51A (1969): 704-12 | [2] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ. | [3] Miller R, Bates J \"Amphotericin B toxicity.\" Ann Intern Med 71 (1969): 1089-95"
+}

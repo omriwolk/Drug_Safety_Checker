@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Levomefolic acid",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Levomefolic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "106146",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration of methotrexate with vitamin preparations containing folic acid, folinic acid (leucovorin) or their derivatives may diminish the therapeutic effects of methotrexate. The proposed mechanism involves pharmacodynamic antagonism and/or competitive inhibition at the receptor site.",
+  "Management": "Although folic acid or folinic acid are frequently used along with methotrexate to reduce adverse effects or as an antidote to high dose methotrexate therapy, patients receiving methotrexate should be advised to avoid the inadvertent use of vitamin preparations containing folic acid or its derivatives.",
+  "References": "[1] \"Product Information. Methotrexate Sodium (methotrexate).\" Teva Pharmaceuticals (formerly IVAX), Miami, FL. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

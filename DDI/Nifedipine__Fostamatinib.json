@@ -1,0 +1,12 @@
+{
+  "name": "Nifedipine<->Fostamatinib",
+  "Drug_A": "Nifedipine",
+  "Drug_B": "Fostamatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "8780",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fostamatinib with inhibitors of CYP450 3A4 may increase exposure to the active metabolite known as R406, the predominant moiety in the systemic circulation following fostamatinib administration. Fostamatinib is metabolized in the gut by alkaline phosphatase to R406, which then undergoes oxidation via CYP450 3A4 and glucuronidation via UGT1A9. In vitro, R406 is also a substrate of the P-glycoprotein (P-gp) efflux transporter.",
+  "Management": "Patients should be monitored for toxicities of fostamatinib during concomitant use of potent or moderate CYP450 3A4 inhibitors or dual CYP450 3A4/P-gp inhibitors, and the fostamatinib dosage adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Tavalisse (fostamatinib).\" Rigel Pharmaceuticals, South San Francisco, CA."
+}

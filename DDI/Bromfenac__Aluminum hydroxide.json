@@ -1,0 +1,12 @@
+{
+  "name": "Bromfenac<->Aluminum hydroxide",
+  "Drug_A": "Bromfenac",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "190842",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant administration of bromfenac with an aluminum hydroxide-containing antacid has led to a reduction in peak plasma levels of bromfenac by 36%. The overall extent of absorption was not affected. No special precautions appear necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Duract (bromfenac).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Duract (bromfenac).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

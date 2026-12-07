@@ -1,0 +1,12 @@
+{
+  "name": "Pentostatin<->Fingolimod",
+  "Drug_A": "Pentostatin",
+  "Drug_B": "Fingolimod",
+  "Level": "Major",
+  "Interaction_ID": "152459",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of fingolimod with antineoplastic, immunosuppressive, or other immune-modulating therapies may increase the risk of infections. Fingolimod causes reversible sequestration of lymphocytes in lymphoid tissues.",
+  "Management": "The safety and efficacy of fingolimod in combination with antineoplastic, immunosuppressive, or immune-modulating agents have not been evaluated. Caution is advised during coadministration. A complete blood count is recommended prior to starting fingolimod if a recent one (i.e., within last 6 months) is not available.",
+  "References": "[1] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ivacaftor<->Relugolix",
+  "Drug_A": "Ivacaftor",
+  "Drug_B": "Relugolix",
+  "Level": "Major",
+  "Interaction_ID": "97184",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of the P-glycoprotein (P-gp) efflux transporter may increase the plasma concentrations of relugolix, particularly when the inhibitors are given orally. Relugolix is a substrate for intestinal P-gp.",
+  "Management": "Concomitant use of relugolix with orally administered P-gp inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends taking relugolix first and separating the dosing by at least 6 hours. Patients should be monitored more frequently for adverse effects. Alternatively, treatment with relugolix may be interrupted for up to two weeks if a short course of treatment with a P-gp inhibitor is necessary.",
+  "References": "[1] \"Product Information. Orgovyx (relugolix).\" Myovant Sciences, Inc., Brisbane, CA. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA."
+}

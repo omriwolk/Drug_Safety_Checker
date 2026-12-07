@@ -1,0 +1,12 @@
+{
+  "name": "Aripiprazole<->Lumefantrine",
+  "Drug_A": "Aripiprazole",
+  "Drug_B": "Lumefantrine",
+  "Level": "Moderate",
+  "Interaction_ID": "293153",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or 2D6 may increase the plasma concentrations of aripiprazole, which is primarily metabolized by these isoenzymes.",
+  "Management": "Pharmacologic response to aripiprazole should be monitored more closely whenever a CYP450 3A4 and/or 2D6 inhibitor is added to or withdrawn from therapy, and the aripiprazole dosage adjusted as necessary. The manufacturer recommends that aripiprazole dosage be reduced to one-half the normal dosage during concomitant administration with ketoconazole or quinidine, and additional dosage adjustments be made based on clinical evaluation. No dosage recommendations are available for concomitant administration with less potent CYP450 2D6 or 3A4 inhibitors.",
+  "References": "[1] \"Product Information. Abilify (aripiprazole).\" Bristol-Myers Squibb (2002):"
+}

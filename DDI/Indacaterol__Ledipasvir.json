@@ -1,0 +1,12 @@
+{
+  "name": "Indacaterol<->Ledipasvir",
+  "Drug_A": "Indacaterol",
+  "Drug_B": "Ledipasvir",
+  "Level": "Minor",
+  "Interaction_ID": "300252",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein may increase the systemic exposure to indacaterol following oral inhalation, as it is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Indacaterol oral inhalation powder has been evaluated in clinical trials for up to one year at doses up to 600 mcg. No dosage adjustment is necessary at the 75 mcg dose when used with CYP450 3A4 and P-glycoprotein inhibitors.",
+  "References": "[1] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals (2011):"
+}

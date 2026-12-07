@@ -1,0 +1,12 @@
+{
+  "name": "Saquinavir<->Deferasirox",
+  "Drug_A": "Saquinavir",
+  "Drug_B": "Deferasirox",
+  "Level": "Moderate",
+  "Interaction_ID": "81695",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with deferasirox may decrease the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism may involve induction of CYP450 3A4 activity by deferasirox, although in vitro, the drug has been shown to inhibit CYP450 3A4.",
+  "Management": "Caution is advised if deferasirox must be used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever deferasirox is added to or withdrawn from therapy.",
+  "References": "[1] Skerjanec A, Wang J, Maren K, Rojkjaer L \"Investigation of the pharmacokinetic interactions of deferasirox, a once-daily oral iron chelator, with midazolam, rifampin, and repaglinide in healthy volunteers.\" J Clin Pharmacol 50 (2010): 205-13 | [2] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

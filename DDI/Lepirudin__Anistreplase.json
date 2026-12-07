@@ -1,0 +1,12 @@
+{
+  "name": "Lepirudin<->Anistreplase",
+  "Drug_A": "Lepirudin",
+  "Drug_B": "Anistreplase",
+  "Level": "Major",
+  "Interaction_ID": "193361",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of thrombin inhibitors and thrombolytic agents may increase the risk of bleeding complications. Intracranial bleeding has been reported in patients with acute myocardial infarction treated with argatroban or lepirudin and thrombolytic therapy (recombinant tPA or streptokinase). The mechanism may be attributable to complementary or synergistic effects of these agents on thrombin-dependent functions and activated partial thromboplastin time (aPPT).",
+  "Management": "Coadministration should be undertaken with caution and only after thorough assessment of risks and benefits. Close clinical and laboratory observation for bleeding complications is recommended.",
+  "References": "[1] \"Product Information. Refludan (lepirudin).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

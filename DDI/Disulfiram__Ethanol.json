@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Ethanol",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "12536",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Consumption of ethanol during treatment with disulfiram may cause flushing, nausea, blurred vision, dyspnea, tachypnea, tachycardia, and hypotension. Death has been reported. The mechanism is probably related to inhibition of aldehyde dehydrogenase, the enzyme responsible for the oxidation of acetaldehyde to acetyl CoA. Accumulation of acetaldehyde probably results.",
+  "Management": "Ethanol should be avoided in patients receiving disulfiram.",
+  "References": "[1] Stoll D, King LE \"Disulfiram-alcohol skin reaction to beer-containing shampoo.\" JAMA 244 (1980): 2045 | [2] van Ieperen L \"Sudden death during disulfiram-ethanol reaction.\" S Afr Med J 66 (1984): 165 | [3] Jones RO \"Death following the ingestion of alcohol in an antabuse treated patient.\" Can Med Assoc J 60 (1949): 609-12"
+}

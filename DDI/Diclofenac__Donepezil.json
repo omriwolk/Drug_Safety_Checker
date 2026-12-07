@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Donepezil",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Donepezil",
+  "Level": "Minor",
+  "Interaction_ID": "53956",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Donepezil may increase gastric acid secretion by increasing cholinergic activity. The risk for gastrointestinal bleeding is, therefore, theoretically increased in patients receiving donepezil in combination with a nonsteroidal anti-inflammatory agent. Caution is recommended when this combination is used.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Aricept (donepezil).\" Pfizer US Pharmaceuticals, New York, NY."
+}

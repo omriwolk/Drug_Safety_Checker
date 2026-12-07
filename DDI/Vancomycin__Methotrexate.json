@@ -1,0 +1,12 @@
+{
+  "name": "Vancomycin<->Methotrexate",
+  "Drug_A": "Vancomycin",
+  "Drug_B": "Methotrexate",
+  "Level": "Moderate",
+  "Interaction_ID": "106369",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Concurrent or recent exposure to systemic vancomycin may significantly prolong the clearance of methotrexate (MTX) and increase the risk of toxicity. The mechanism is impaired renal excretion of MTX due to vancomycin-induced nephrotoxicity.",
+  "Management": "Methotrexate, particularly in high dosages, should be administered cautiously in patients who have recently received or are receiving treatment with intravenous vancomycin, even in the absence of overt renal impairment (e.g., abnormal BUN or serum creatinine). The author of the case report recommends assessing GFR in these patients to allow for dose modification of MTX if necessary. Patients should be monitored closely for development of MTX toxicity such as myelosuppression and mucositis.",
+  "References": "[1] Ann Oncol \"Significant impairment of high-dose methotrexate clearance following vancomycin administration in the absence of overt renal impairment.\" Ann Oncol 13 (2002): 327-30 | [2] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

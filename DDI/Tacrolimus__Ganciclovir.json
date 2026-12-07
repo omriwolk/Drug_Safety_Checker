@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Ganciclovir",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Ganciclovir",
+  "Level": "Moderate",
+  "Interaction_ID": "168201",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concurrent or sequential use of tacrolimus and ganciclovir may increase the risk of toxicities such as myelotoxicity, nephrotoxicity, and neurotoxicity. Patients who are debilitated, dehydrated, or who have preexisting renal dysfunction may be at a greater risk of developing adverse reactions.",
+  "Management": "Some authorities advise that these medicines should be coadministered only if the benefits are anticipated to outweigh the potential risks. If concomitant use is required, close clinical and laboratory monitoring of renal and neurologic function and drug serum concentrations (if clinically appropriate) as well as for the development of severe hematologic adverse effects is recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [4] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [5] \"Product Information. Valcyte (valganciclovir)\" Roche Laboratories, Nutley, NJ. | [6] Brown F, Banken L, Saywell K, Arum I \"Pharmacokinetics of valganciclovir and ganciclovir following multiple oral dosages of valganciclovir in HIV- and CMV-seropositiv volunteers.\" Clin Pharmacokinet 37 (1999): 167-76"
+}

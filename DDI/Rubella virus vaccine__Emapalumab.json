@@ -1,0 +1,12 @@
+{
+  "name": "Rubella virus vaccine<->Emapalumab",
+  "Drug_A": "Rubella virus vaccine",
+  "Drug_B": "Emapalumab",
+  "Level": "Major",
+  "Interaction_ID": "97938",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live or live attenuated vaccines during emapalumab therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence. Emapalumab is a monoclonal antibody that binds to and neutralizes interferon gamma, which may increase susceptibility to certain pathogens and increase the risk of fatal and serious infections.",
+  "Management": "The use of live or live attenuated vaccines should be avoided during and for at least 4 weeks after the last dose of emapalumab.",
+  "References": "[1] \"Product Information. Gamifant (emapalumab).\" Sobi Inc, Ardmore, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dasatinib<->Cobimetinib",
+  "Drug_A": "Dasatinib",
+  "Drug_B": "Cobimetinib",
+  "Level": "Moderate",
+  "Interaction_ID": "72963",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein (P-gp) may increase the plasma concentrations of cobimetinib, which is a substrate of both the isoenzyme and the efflux transporter.",
+  "Management": "Caution is advised when cobimetinib is prescribed with CYP450 3A4 and/or P-gp inhibitors. Patients should be monitored for adverse effects such as diarrhea, nausea, vomiting, stomatitis, hemorrhage, cardiomyopathy, rash, photosensitivity, retinopathy, retinal vein occlusion, liver enzyme abnormalities and rhabdomyolysis, and the cobimetinib dosage adjusted accordingly or treatment discontinued as necessary.",
+  "References": "[1] \"Product Information. Cotellic (cobimetinib).\" Genentech, South San Francisco, CA. | [2] \"Product Information. Cotellic (cobimetinib).\" Genentech, South San Francisco, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Cotellic (cobimetinib).\" Genentech, South San Francisco, CA. | [5] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

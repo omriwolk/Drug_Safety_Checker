@@ -1,0 +1,12 @@
+{
+  "name": "Ponatinib<->Magaldrate",
+  "Drug_A": "Ponatinib",
+  "Drug_B": "Magaldrate",
+  "Level": "Minor",
+  "Interaction_ID": "155612",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with drugs that elevate the gastric pH such as proton pump inhibitors, H2-receptor antagonists, and antacids may decrease the oral bioavailability of ponatinib and reduce its concentrations in plasma. The aqueous solubility of ponatinib has been shown to be pH-dependent, with higher pH resulting in decreased solubility.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [3] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

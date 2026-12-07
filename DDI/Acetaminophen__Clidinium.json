@@ -1,0 +1,12 @@
+{
+  "name": "Acetaminophen<->Clidinium",
+  "Drug_A": "Acetaminophen",
+  "Drug_B": "Clidinium",
+  "Level": "Minor",
+  "Interaction_ID": "4469",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Anticholinergic agents may delay and/or decrease the gastrointestinal absorption of acetaminophen by reducing gastric motility and delaying gastric emptying. However, the clinical relevance is probably minimal.",
+  "Management": "-",
+  "References": "[1] Clark JM, Seager SJ \"Gastric emptying following premedication with glycopyrrolate or atropine.\" Br J Anaesth 55 (1983): 1195-9 | [2] Nimmo J, Heading RC, Tothill P, Prescott LF \"Pharmacological modification of gastric emptying: effects of propantheline and metoclopramide on paracetamol absorption.\" Br Med J 1 (1973): 587-9 | [3] \"Product Information. Transderm Scop (scopolamine).\" Ciba Self-Medication Inc, Woodbridge, NJ. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] \"Product Information. Sanctura (trospium chloride).\" Odyssey Pharmaceutical, East Hanover, NJ."
+}

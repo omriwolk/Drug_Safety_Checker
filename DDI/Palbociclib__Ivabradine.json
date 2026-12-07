@@ -1,0 +1,12 @@
+{
+  "name": "Palbociclib<->Ivabradine",
+  "Drug_A": "Palbociclib",
+  "Drug_B": "Ivabradine",
+  "Level": "Moderate",
+  "Interaction_ID": "121363",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ivabradine, which is primarily metabolized by the isoenzyme. Elevated plasma levels of ivabradine may increase the risk of excessive bradycardia and conduction disturbances.",
+  "Management": "Caution is advised when ivabradine is prescribed with CYP450 3A4 inhibitors. Patients should be monitored for adverse effects such as bradycardia and atrial fibrillation, and the dosage of ivabradine adjusted as necessary in accordance with the product labeling",
+  "References": "[1] \"Product Information. Corlanor (ivabradine).\" Amgen USA, Thousand Oaks, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Corlanor (ivabradine).\" Amgen USA, Thousand Oaks, CA. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

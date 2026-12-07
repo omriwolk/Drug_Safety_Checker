@@ -1,0 +1,12 @@
+{
+  "name": "Amlodipine<->Tacrolimus",
+  "Drug_A": "Amlodipine",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "23153",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with amlodipine may increase the blood concentrations of tacrolimus. The exact mechanism of interaction is unknown but may involve inhibition of the CYP450 3A5 metabolism of tacrolimus.",
+  "Management": "Caution is advised if tacrolimus is administered concomitantly with amlodipine. Tacrolimus blood levels should be monitored frequently and the dosage adjusted accordingly, particularly following initiation or discontinuation of amlodipine therapy in patients who are stabilized on their tacrolimus regimen. Patients should be advised to contact their physician if they experience potential signs and symptoms of tacrolimus toxicity such as fever, infection, diarrhea, tremor, headache, fatigue, lethargy, and changes in motor function, mental status, or sensory function.",
+  "References": "[1] Zhao W, Baudouin V, Fakhoury M, Storme T, Deschenes G, Jacqz-Aigrain E \"Pharmacokinetic interaction between tacrolimus and amlodipine in a renal transplant child.\" Transplantation 93 (2012): e29-30 | [2] Khaira A, Rathi OP, Gupta A, et al. \"Galactorrhoea and mastalgia in a renal transplant recipient on tacrolimus and amlodipine.\" Nephrology (Carlton) 14 (2009): 700-1 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Norvasc (amlodipine).\" Pfizer US Pharmaceuticals, New York, NY. | [6] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [7] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

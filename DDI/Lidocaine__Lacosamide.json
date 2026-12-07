@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Lacosamide",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Lacosamide",
+  "Level": "Moderate",
+  "Interaction_ID": "3396",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Lacosamide has been shown to prolong the PR interval of the electrocardiogram in some patients. Theoretically, coadministration with other agents that prolong the PR interval (e.g., beta blockers, calcium channel blockers, digoxin, atazanavir, mefloquine) may result in elevated risk of conduction disturbances and atrioventricular block.",
+  "Management": "Caution is advised if lacosamide is used concomitantly with other agents that prolong the PR interval, especially in the elderly and patients with known conduction problems (e.g., marked first-degree AV block, second-degree or higher AV block and sick sinus syndrome without pacemaker) or severe cardiac disease such as myocardial ischemia or heart failure. An ECG should be obtained in these patients before initiating lacosamide and after titration to steady-state.",
+  "References": "[1] \"Product Information. Vimpat (lacosamide).\" UCB Pharma Inc, Smyrna, GA."
+}

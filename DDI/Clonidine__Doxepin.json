@@ -1,0 +1,12 @@
+{
+  "name": "Clonidine<->Doxepin",
+  "Drug_A": "Clonidine",
+  "Drug_B": "Doxepin",
+  "Level": "Major",
+  "Interaction_ID": "71382",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Potentially life-threatening elevations in blood pressure have been observed when tricyclic antidepressants (TCAs) and clonidine have been administered concomitantly. The mechanism is postulated to be enhancement of the pressor response by the TCA. Reports are available for clomipramine, desipramine and imipramine.",
+  "Management": "It is recommended that this combination be avoided. If no alternatives exist and this combination must be used, blood pressure should be monitored closely, especially during the first few weeks of therapy. When clonidine, the TCA, or the combination is discontinued, gradual withdrawal is recommended to prevent abrupt blood pressure fluctuations. Patients should be advised to seek medical help if they develop potential symptoms of a hypertensive crisis such as nausea, vomiting, sweating, flushing, dizziness, stiff neck, headache or palpitations.",
+  "References": "[1] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [2] Stiff JL, Harris DB \"Clonidine withdrawal complicated by amitriptyline therapy.\" Anesthesiology 59 (1983): 73-4 | [3] Elliott HL, McLean K, Sumner DJ, Reid JL \"Absence of an effect of mianserin on the actions of clonidine or methyldopa in hypertensive patients.\" Eur J Clin Pharmacol 24 (1983): 15-9 | [4] Gundert-Remy U, Amann E, Hildebrandt R, Weber E \"Lack of interaction between the tetracyclic antidepressant maprotiline and the centrally acting antihypertensive drug clonidine.\" Eur J Clin Pharmacol 25 (1983): 595-9 | [5] Elliott HL, Whiting B, Reid JL \"Assessment of the interaction between mianserin and centrally-acting antihypertensive drugs.\" Br J Clin Pharmacol 15 (1983): s323-8 | [6] Checkley SA, Slade AP, Shur E, Dawling S \"A pilot study of the mechanism of action of desipramine.\" Br J Psychiatry 138 (1981): 248-51"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (lipid complex)<->Gallium nitrate",
+  "Drug_A": "Amphotericin B (lipid complex)",
+  "Drug_B": "Gallium nitrate",
+  "Level": "Major",
+  "Interaction_ID": "15718",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of gallium nitrate and amphotericin B may increase the risk that severe renal insufficiency will develop in patients with hypercalcemia of malignancy.",
+  "Management": "Adequate hydration and close monitoring of renal function are recommended. The manufacturer recommends discontinuing gallium nitrate before starting therapy with other nephrotoxic agents.",
+  "References": "[1] \"Product Information. Ganite (gallium nitrate).\" Fujisawa, Deerfield, IL."
+}

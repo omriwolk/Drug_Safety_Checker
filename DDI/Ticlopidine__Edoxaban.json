@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Edoxaban",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Edoxaban",
+  "Level": "Major",
+  "Interaction_ID": "95442",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of edoxaban with other agents that alter hemostasis such as aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), platelet aggregation inhibitors, other anticoagulants, thrombolytic agents, or drugs that cause thrombocytopenia may increase the risk of bleeding.",
+  "Management": "Caution is recommended if edoxaban must be used with other agents that alter hemostasis. Patients should be monitored for increased anticoagulant effects and bleeding complications. In patients undergoing neuraxial intervention, coadministration of these agents should be approached with caution and only after thorough assessment of risks and benefits. Besides bleeding complications, patients should also be monitored frequently for signs and symptoms of neurologic impairment such as midline back pain, sensory and motor deficits (numbness or weakness in lower limbs), and bowel or bladder dysfunction.",
+  "References": "[1] \"Product Information. Savaysa (edoxaban).\" Daiichi Sankyo, Inc., Parsippany, NJ."
+}

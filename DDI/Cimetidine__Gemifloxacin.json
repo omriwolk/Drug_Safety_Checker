@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Gemifloxacin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Gemifloxacin",
+  "Level": "Minor",
+  "Interaction_ID": "15922",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with cimetidine has been shown to slightly increase the plasma concentrations of gemifloxacin.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Factive (gemifloxacin).\" GeneSoft Inc, San Francisco, CA."
+}

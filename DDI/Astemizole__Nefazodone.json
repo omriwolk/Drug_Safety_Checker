@@ -1,0 +1,12 @@
+{
+  "name": "Astemizole<->Nefazodone",
+  "Drug_A": "Astemizole",
+  "Drug_B": "Nefazodone",
+  "Level": "Major",
+  "Interaction_ID": "142667",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Nefazodone has been shown in vitro to inhibit CYP450 3A4, the isoenzyme responsible for the metabolism of astemizole. Accumulation of astemizole following administration of other drugs that inhibit CYP450 3A4 has resulted in prolonged QT interval and, rarely, serious arrhythmias and death.",
+  "Management": "Although there have been no clinical reports of adverse events related to the coadministration of nefazodone and astemizole, the manufacturer of nefazodone considers this combination to be contraindicated.",
+  "References": "[1] \"Product Information. Serzone (nefazodone).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Hismanal (astemizole).\" Janssen Pharmaceutica, Titusville, NJ. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

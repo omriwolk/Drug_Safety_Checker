@@ -1,0 +1,12 @@
+{
+  "name": "Leucovorin<->Ceftriaxone",
+  "Drug_A": "Leucovorin",
+  "Drug_B": "Ceftriaxone",
+  "Level": "Major",
+  "Interaction_ID": "60468",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of ceftriaxone with calcium-containing solutions, even via different infusion lines, may cause precipitation of ceftriaxone-calcium salt. There have been cases of fatal reactions involving the presence of these precipitates in the lung and kidneys of both term and premature neonates as well as infants up to 1 year of age.",
+  "Management": "Ceftriaxone must not be mixed or administered simultaneously with intravenous calcium-containing solutions (e.g., Ringer's or Hartmann's solution; parenteral nutrition containing calcium) via a Y-site in any patient regardless of age. Concomitant use of ceftriaxone and intravenous calcium-containing products (or within 48 hours of each other) is considered contraindicated in neonates 28 days of age or younger, even when administered via different infusion lines at different sites. Ceftriaxone should not be used in neonates if they are receiving, or are expected to receive, calcium-containing intravenous products. In patients older than 28 days, ceftriaxone and calcium-containing products may be administered sequentially, provided the infusion lines are thoroughly flushed between infusions with a compatible fluid. No data or recommendations are available for concomitant use of intravenous ceftriaxone and oral calcium-containing products or intramuscular ceftriaxone and calcium-containing products (IV or oral).",
+  "References": "[1] CDER. Center for Drug Evaluation and Research. FDA. U.S. Food and Drug Admninistration \"Information for health care professionals: ceftriaxone (marketed as Rocephin and its generics). Available from: URL: http://www.fda.gov/cder/drug/InfoSheets/HCP/ceftriaxone042009HCP.htm.\" ([2009 Apr 14]): | [2] Bradley JS, Wassel RT, Lee L, Nambiar S \"Intravenous Ceftriaxone and Calcium in the Neonate: Assessing the Risk for Cardiopulmonary Adverse Events.\" Pediatrics (2009): | [3] \"Product Information. Rocephin (ceftriaxone).\" Roche Laboratories, Nutley, NJ. | [4] Canadian Vigilance program \"Notice to hospitals: Health Canada issued important safety informatin on ceftriaxone. Association of ceftriaxone with fatal outcome when administered intravenously with calcium-containing solutions. Available from: URL: http://www.hc-sc.gc.ca/dhp-mps/alt_\" ([2008 Jul 31]):"
+}

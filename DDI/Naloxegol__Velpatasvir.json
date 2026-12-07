@@ -1,0 +1,12 @@
+{
+  "name": "Naloxegol<->Velpatasvir",
+  "Drug_A": "Naloxegol",
+  "Drug_B": "Velpatasvir",
+  "Level": "Minor",
+  "Interaction_ID": "299511",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) and/or weak inhibitors of CYP450 3A4 may increase the plasma concentrations of naloxegol, which is a substrate of both the efflux transporter and the isoenzyme.",
+  "Management": "Coadministration with inhibitors of P-glycoprotein (P-gp) and/or weak inhibitors of CYP450 3A4 may increase the plasma concentrations of naloxegol, which is a substrate of both the efflux transporter and the isoenzyme. When a single 25 mg dose of naloxegol was administered with a single 600 mg dose of quinidine, a potent P-gp inhibitor and weak CYP450 3A4 inhibitor, naloxegol peak plasma concentration (Cmax) and systemic exposure (AUC) increased by 147% and 39%, respectively. These changes are not considered clinically significant; therefore, no dosage adjustments are necessary.",
+  "References": "[1] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals (2014):"
+}

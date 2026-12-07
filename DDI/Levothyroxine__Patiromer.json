@@ -1,0 +1,12 @@
+{
+  "name": "Levothyroxine<->Patiromer",
+  "Drug_A": "Levothyroxine",
+  "Drug_B": "Patiromer",
+  "Level": "Moderate",
+  "Interaction_ID": "100151",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Ion-exchange resins may bind to and decrease the gastrointestinal absorption of thyroid hormones.",
+  "Management": "Thyroid hormone preparations and ion-exchange resins should be administered at least 4 hours apart. Close clinical and laboratory monitoring of thyroid function is recommended during coadministration, since adjusting the dosing interval may not completely prevent the interaction.",
+  "References": "[1] McLean M, Kirkwood I, Epstein M, Jones B, Hall C \"Cation-exchange resin and inhibition of intestinal absorption of thyroxine.\" Lancet 34 (1993): 1286 | [2] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [3] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [6] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Ramelteon",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Ramelteon",
+  "Level": "Moderate",
+  "Interaction_ID": "65742",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 may increase the plasma concentrations and pharmacologic effects of ramelteon, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when ramelteon is used with CYP450 1A2 inhibitors. A reduction in the ramelteon dosage may be necessary in patients who experience excessive sedation or other adverse effects.",
+  "References": "[1] \"Product Information. Rozerem (ramelteon).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [2] \"Product Information. Rozerem (ramelteon).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

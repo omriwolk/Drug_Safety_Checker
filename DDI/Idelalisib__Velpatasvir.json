@@ -1,0 +1,12 @@
+{
+  "name": "Idelalisib<->Velpatasvir",
+  "Drug_A": "Idelalisib",
+  "Drug_B": "Velpatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "299473",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein (P-gp) may increase the plasma concentrations of idelalisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Caution is advised if idelalisib is prescribed in combination with CYP450 3A4 and/or P-gp inhibitors. Pharmacologic response to idelalisib should be monitored more closely whenever a CYP450 3A4/P-gp inhibitor is added to or withdrawn from therapy, and the idelalisib dosing adjusted or interrupted as necessary in accordance with the product labeling. Patients should be closely monitored for idelalisib toxicity such as hepatotoxicity, diarrhea, colitis, intestinal perforation, pneumonitis, neutropenia, and thrombocytopenia.",
+  "References": "[1] \"Product Information. Zydelig (idelalisib).\" Gilead Sciences (2014):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Silodosin<->Rucaparib",
+  "Drug_A": "Silodosin",
+  "Drug_B": "Rucaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "163245",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of silodosin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if silodosin is prescribed in combination with inhibitors of CYP450 3A4. Pharmacologic response to silodosin should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the silodosin dosage adjusted as necessary. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their physician if they experience dizziness, lightheadedness, syncope, orthostasis, or tachycardia.",
+  "References": "[1] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [2] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA."
+}

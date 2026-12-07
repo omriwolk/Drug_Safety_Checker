@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Mexiletine",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Mexiletine",
+  "Level": "Minor",
+  "Interaction_ID": "32597",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Agents that acidify the urine enhance the plasma clearance of mexiletine. The result may be decreased plasma mexiletine levels and decreased effectiveness. The clinical significance is unknown. It is recommended that such drugs or diet be discontinued or that mexiletine dosage increased as needed and tolerated.",
+  "Management": "-",
+  "References": "[1] Mitchell BG, Clements JA, Pottage A, Prescott LF \"Mexiletine disposition: individual variation in response to urine acidification and alkalinisation.\" Br J Clin Pharmacol 16 (1983): 281-4"
+}

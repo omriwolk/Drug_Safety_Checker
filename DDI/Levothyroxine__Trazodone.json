@@ -1,0 +1,12 @@
+{
+  "name": "Levothyroxine<->Trazodone",
+  "Drug_A": "Levothyroxine",
+  "Drug_B": "Trazodone",
+  "Level": "Minor",
+  "Interaction_ID": "100193",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "small series of cases has suggested that exogenous thyroid hormones may potentiate the antidepressant actions of trazodone. The mechanism of the interaction has not been completely elucidated.",
+  "Management": "-",
+  "References": "[1] Browne JL, Rice JL, Evans DL, Prange AJ \"Triiodothyronine augmentation of the antidepressant effect of the nontricyclic antidepressant trazodone.\" J Nerv Ment Dis 178 (1990): 598-9 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [7] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [8] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

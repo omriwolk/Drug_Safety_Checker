@@ -1,0 +1,12 @@
+{
+  "name": "Topiramate<->Ethanol",
+  "Drug_A": "Topiramate",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12830",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topiramate, when coadministered with other CNS depressants including alcoholic beverages, may lead to excessive somnolence and other forms of nervous system depression.",
+  "Management": "The patient should be informed to avoid alcohol or to use caution if these agents are coadministered, especially if performing hazardous tasks such as driving or operating machinery.",
+  "References": "[1] \"Product Information. Topamax (topiramate).\" Ortho Pharmaceutical Corporation, Raritan, NJ."
+}

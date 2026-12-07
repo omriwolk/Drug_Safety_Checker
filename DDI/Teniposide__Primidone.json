@@ -1,0 +1,12 @@
+{
+  "name": "Teniposide<->Primidone",
+  "Drug_A": "Teniposide",
+  "Drug_B": "Primidone",
+  "Level": "Moderate",
+  "Interaction_ID": "157083",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Some anticonvulsants such as carbamazepine, phenobarbital, phenytoin, and primidone may reduce the systemic exposure of teniposide. The proposed mechanism is accelerated clearance of teniposide due to induction of hepatic CYP450 enzymes by these anticonvulsants.",
+  "Management": "During concomitant therapy with certain anticonvulsants, patients should be observed for potentially inadequate or altered response to teniposide, and the dosage adjusted accordingly as necessary.",
+  "References": "[1] Baker DK, Relling MV, Pui CH, Christensen ML, Evans WE, Rodman JH \"Increased teniposide clearance with concomitant anticonvulsant therapy.\" J Clin Oncol 10 (1992): 311-5"
+}

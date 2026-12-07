@@ -1,0 +1,12 @@
+{
+  "name": "Palifermin<->Heparin",
+  "Drug_A": "Palifermin",
+  "Drug_B": "Heparin",
+  "Level": "Moderate",
+  "Interaction_ID": "150286",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Palifermin has been shown to bind to heparin in vitro.",
+  "Management": "If heparin is used to maintain an IV line, saline should be used to rinse the line prior to and after palifermin administration.",
+  "References": "[1] \"Product Information. Kepivance (palifermin).\" Shire US Inc, Florence, KY."
+}

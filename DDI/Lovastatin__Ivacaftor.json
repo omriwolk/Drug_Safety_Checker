@@ -1,0 +1,12 @@
+{
+  "name": "Lovastatin<->Ivacaftor",
+  "Drug_A": "Lovastatin",
+  "Drug_B": "Ivacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "113614",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ivacaftor may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme and/or P-glycoprotein (P-gp) efflux transporter. The mechanism is decreased clearance via these pathways due to inhibition by ivacaftor and its pharmacologically active M1 metabolite.",
+  "Management": "Caution is advised when ivacaftor is used with drugs that are substrates of CYP450 3A4 and/or P-gp, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ivacaftor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [2] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [3] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice-simvastatin interaction: Effect on serum concentrations of simvastatin, simvastatin acid, and HMG-CoA reductase inhibitors.\" Clin Pharmacol Ther 64 (1998): 477-83 | [4] Kantola T, Kivisto KT, Neuvonen PJ \"Grapefruit juice greatly increases serum concentrations of lovastatin and lovastatin acid.\" Clin Pharmacol Ther 63 (1998): 397-402 | [5] \"Product Information. Mevacor (lovastatin).\" Merck & Co, Inc, West Point, PA. | [6] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [7] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [8] Thompson PD, Clarkson P, Karas RH \"Statin-associated myopathy.\" JAMA 289 (2003): 1681-90 | [9] \"Product Information. Zocor (simvastatin).\" Merck & Co, Inc, West Point, PA. | [10] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [11] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [12] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [13] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

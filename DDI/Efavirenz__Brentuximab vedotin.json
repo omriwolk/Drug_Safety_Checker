@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Brentuximab vedotin",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Brentuximab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "293715",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of efavirenz with other agents known to induce hepatotoxicity may potentiate the risk of liver injury.",
+  "Management": "The risk of hepatic injury should be considered when efavirenz is used in combination with other agents that are potentially hepatotoxic (e.g., acetaminophen; alcohol; androgens and anabolic steroids; antituberculous agents; azole antifungal agents; ACE inhibitors; cyclosporine (high dosages); disulfiram; endothelin receptor antagonists; interferons; ketolide and macrolide antibiotics; kinase inhibitors; minocycline; nonsteroidal anti-inflammatory agents; other HIV reverse transcriptase inhibitors; proteasome inhibitors; retinoids; sulfonamides; tamoxifen; thiazolidinediones; tolvaptan; vincristine; zileuton; anticonvulsants such as carbamazepine, hydantoins, felbamate, and valproic acid; lipid-lowering medications such as fenofibrate, lomitapide, mipomersen, niacin, and statins; herbals and nutritional supplements such as black cohosh, chaparral, comfrey, DHEA, kava, pennyroyal oil, and red yeast rice). Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice. Monitoring of liver function tests should occur before and during treatment, especially in patients with underlying hepatic disease (including hepatitis B or C coinfection) or marked transaminase elevations. The benefit of continued therapy with efavirenz should be considered against the unknown risks of significant liver toxicity in patients who develop persistent elevations of serum transaminases greater than five times the upper limit of normal.",
+  "References": "[1] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals (2001): | [2] Elsharkawy AM, Schwab U, McCarron B, et al. \"Efavirenz induced acute liver failure requiring liver transplantation in a slow drug metaboliser.\" J Clin Virol 58 (2013): 331-3"
+}

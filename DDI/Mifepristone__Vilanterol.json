@@ -1,0 +1,12 @@
+{
+  "name": "Mifepristone<->Vilanterol",
+  "Drug_A": "Mifepristone",
+  "Drug_B": "Vilanterol",
+  "Level": "Moderate",
+  "Interaction_ID": "292480",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the systemic exposure to vilanterol following oral inhalation, as it is primarily metabolized by the isoenzyme.",
+  "Management": "Due to the risk of cardiovascular adverse effects such as increases in pulse rate and blood pressure and ECG changes such as flattening of the T wave, prolongation of the QTc interval, and ST segment depression, caution is recommended when medications containing vilanterol are coadministered with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, nefazodone, cobicistat, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics. An increased risk of systemic corticosteroid effects should also be considered when fluticasone-vilanterol is used.",
+  "References": "[1] \"Product Information. Breo Ellipta (fluticasone-vilanterol).\" GlaxoSmithKline (2013): | [2] Kempsford R, Norris V, Siederer S \"Vilanterol trifenatate, a novel inhaled long-acting beta2 adrenoceptor agonist, is well tolerated in healthy subjects and demonstrates prolonged bronchodilation in subjects with asthma and COPD.\" Pulm Pharmacol Ther 26 (2013): 256-64 | [3] \"Product Information. Anoro Ellipta (umeclidinium-vilanterol).\" GlaxoSmithKline (2022):"
+}

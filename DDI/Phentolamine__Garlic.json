@@ -1,0 +1,12 @@
+{
+  "name": "Phentolamine<->Garlic",
+  "Drug_A": "Phentolamine",
+  "Drug_B": "Garlic",
+  "Level": "Minor",
+  "Interaction_ID": "107783",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Garlic has been found in some studies to lower blood pressure and may theoretically potentiate the effects of hypotensive agents. A meta-analysis of 11 randomized, placebo-controlled studies showed a mean decrease of 4.6 mmHg for systolic blood pressure and no significant effect for diastolic blood pressure in subjects treated with garlic (most often garlic powder 600 to 900 mg/day, providing 3.6 to 5.4 mg of the active component allicin) compared to placebo.",
+  "Management": "-",
+  "References": "[1] Tattelman E \"Health effects of garlic.\" Am Fam Physician 72 (2005): 103-6 | [2] Richard CL, Jurgens TM \"Effects of natural health products on blood pressure.\" Ann Pharmacother 39 (2005): 712-20"
+}

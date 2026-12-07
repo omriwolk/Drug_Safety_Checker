@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Ropivacaine",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Ropivacaine",
+  "Level": "Minor",
+  "Interaction_ID": "97586",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Ropivacaine serum concentrations may increase when given with drugs metabolized by the cytochrome P-450 isoenzyme 1A2. The theorized mechanism is via competitive inhibition. Information is only available from in vitro studies. Theophylline and mexiletine, drugs metabolized by CYP450 1A2, may participate in this interaction.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Naropin (ropivacaine).\" Astra USA, Westborough, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

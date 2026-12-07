@@ -1,0 +1,12 @@
+{
+  "name": "Darunavir<->Entrectinib",
+  "Drug_A": "Darunavir",
+  "Drug_B": "Entrectinib",
+  "Level": "Major",
+  "Interaction_ID": "79770",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of entrectinib, which is primarily metabolized by the isoenzyme. Increased exposure to entrectinib may increase the risk and/or severity of adverse effects such as cognitive impairment, mood disorders, dizziness, sleep disturbances, liver enzyme elevations, hyperuricemia, congestive heart failure, edema, myocarditis, QT prolongation, vision problems, anemia, and neutropenia.",
+  "Management": "Concomitant use of entrectinib with moderate CYP450 3A4 inhibitors should be avoided when possible. If coadministration is necessary, the dosage of entrectinib should be reduced to 100 mg once daily for adults and pediatrics patients (12 years and older) with a body surface area (BSA) greater than 1.5 m2. Following discontinuation, and after an appropriate washout period of the CYP450 3A4 inhibitor (i.e., 3 to 5 half-lives), the entrectinib dosage taken prior to initiating the CYP450 3A4 inhibitor may be resumed. For pediatric patients with a body surface area of 1.5 m2 or less, concomitant use of entrectinib with moderate CYP450 3A4 inhibitors should be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [3] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [4] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

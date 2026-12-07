@@ -1,0 +1,12 @@
+{
+  "name": "Tolevamer<->Aluminum hydroxide",
+  "Drug_A": "Tolevamer",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Major",
+  "Interaction_ID": "111512",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Systemic alkalosis has been reported when cation-exchange resins were administered orally in combination with nonabsorbable cation-donating preparations such as antacids or laxatives. The mechanism involves binding of the cation to the resin, which prevents the cation from neutralizing bicarbonate ions in the intestine and also interferes with the resin's potassium exchange capability.",
+  "Management": "Nonabsorbable calcium, magnesium, or aluminum preparations such as antacids or laxatives should not be used in patients receiving oral cation-exchange resins. Alternatively, the interaction may be avoided by administering the resin as an enema.",
+  "References": "[1] Ziessman HA \"Alkalosis and seizure due to a cation-exchange resin and magnesium hydroxide.\" South Med J 69 (1976): 497-9 | [2] Madias NE, Levey AS \"Metabolic alkalosis due to absorption of \"nonabsorbable\" antacids.\" Am J Med 74 (1983): 155-8 | [3] \"Product Information. Resonium Calcium (calcium polystyrene sulfonate).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [4] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [5] Baluarte HJ, Prebis J, Goldberg M, Gruskin AB \"Metabolic alkalosis in an anephric child caused by the combined use of Kayexalate and Basaljel.\" J Pediatr 92 (1978): 237-9 | [6] Foresti V \"Intestinal obstruction due to kayexalate in a patient concurrently treated with aluminum hydroxide and morphine sulfate.\" Clin Nephrol 41 (1994): 252 | [7] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

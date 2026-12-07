@@ -1,0 +1,12 @@
+{
+  "name": "Tramadol<->Opium",
+  "Drug_A": "Tramadol",
+  "Drug_B": "Opium",
+  "Level": "Major",
+  "Interaction_ID": "6011",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of seizures may be increased during coadministration of tramadol with any substance that can reduce the seizure threshold, such as selective serotonin reuptake inhibitors (SSRI antidepressants or anorectics), monoamine oxidase inhibitors, neuroleptic agents, central nervous system stimulants, opioids, tricyclic antidepressants, other tricyclic compounds (e.g., cyclobenzaprine, phenothiazines), carbapenems, cholinergic agents, fluoroquinolones, interferons, chloroquine, mefloquine, lindane, and theophylline. These agents are often individually epileptogenic and may have additive effects when combined. Many of these agents also exhibit CNS- and/or respiratory-depressant effects, which may be enhanced during their concomitant use with tramadol.",
+  "Management": "Caution is advised if tramadol is administered with any substance that can reduce the seizure threshold, particularly in the elderly and in patients with epilepsy, a history of seizures, or other risk factors for seizures (e.g., head trauma, brain tumor, metabolic disorders, alcohol and drug withdrawal, CNS infections).",
+  "References": "[1] \"Product Information. Ultram (tramadol).\" McNeil Pharmaceutical, Raritan, NJ. | [2] Gardiner JS, Blough D, Drinkard CR, et al. \"Tramadol and seizures: a surveillance study in a managed care population.\" Pharmacotherapy 20 (2000): 1423-31 | [3] Pisani F, Spina E, Oteri G \"Antidepressant drugs and seizure susceptibility: from in vitro data to clinical practice.\" Epilepsia 40(Suppl 10) (1999): S48-56 | [4] Rosenstein DL, Nelson JC, Jacobs SC \"Seizures associated with antidepressants: a review.\" J Clin Psychiatry 54 (1993): 289-99 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

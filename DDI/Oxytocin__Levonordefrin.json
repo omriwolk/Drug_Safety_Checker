@@ -1,0 +1,12 @@
+{
+  "name": "Oxytocin<->Levonordefrin",
+  "Drug_A": "Oxytocin",
+  "Drug_B": "Levonordefrin",
+  "Level": "Moderate",
+  "Interaction_ID": "296258",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of oxytocic agents with sympathomimetic amines may increase the risk of hypertension due to additive vasoconstrictive effects.",
+  "Management": "Close monitoring of blood pressure is recommended during coadministration.",
+  "References": "[1] \"Product Information. Syntocinon (oxytocin).\" Sandoz Pharmaceuticals Corporation (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

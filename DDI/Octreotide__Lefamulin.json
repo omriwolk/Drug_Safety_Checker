@@ -1,0 +1,12 @@
+{
+  "name": "Octreotide<->Lefamulin",
+  "Drug_A": "Octreotide",
+  "Drug_B": "Lefamulin",
+  "Level": "Moderate",
+  "Interaction_ID": "128284",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-gp may increase the plasma concentrations of lefamulin, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Caution is advised when lefamulin is used with CYP450 3A4 and/or P-gp inhibitors. Patients should be monitored for increased adverse effects and seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA. | [2] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA. | [3] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL. | [4] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA."
+}

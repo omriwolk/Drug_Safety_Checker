@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Cobicistat",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "72749",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with cobicistat may increase serum digoxin concentrations and the risk of digoxin toxicity. The proposed mechanism is reduced clearance of digoxin due to inhibition of P-glycoprotein-mediated renal tubular secretion by cobicistat.",
+  "Management": "Caution is advised if digoxin must be used in combination with cobicistat. Pharmacologic response and serum digoxin levels should be monitored more closely whenever cobicistat is added to or withdrawn from therapy, and the digoxin dosage adjusted as necessary. Patients should be advised to notify their physician if they experience potential signs and symptoms of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeats.",
+  "References": "[1] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

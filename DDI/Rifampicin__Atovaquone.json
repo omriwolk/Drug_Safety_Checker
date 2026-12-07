@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Atovaquone",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Atovaquone",
+  "Level": "Moderate",
+  "Interaction_ID": "35972",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a rifamycin may decrease the plasma concentrations of atovaquone. The exact mechanism is unknown but may be related to the enzyme-inducing effects of rifamycins.",
+  "Management": "The use of atovaquone in combination with rifampin or rifabutin is not recommended. The same precaution may be applicable to rifapentine, although clinical data are lacking.",
+  "References": "[1] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] Goodwin SD, Fish DN \"Criteria for use of atovaquone oral suspension in adult inpatients and outpatients.\" Am J Health Syst Pharm 52 (1995): 2460-2 | [3] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [6] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

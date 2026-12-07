@@ -1,0 +1,12 @@
+{
+  "name": "Vinblastine<->Palbociclib",
+  "Drug_A": "Vinblastine",
+  "Drug_B": "Palbociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "150263",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with palbociclib may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme.",
+  "Management": "Caution is advised when palbociclib is used with sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index (e.g., ergot alkaloids, alfentanil, cisapride, colchicine, cyclosporine, fentanyl, ivacaftor, macrolide immunosuppressants, oral midazolam, pimozide, quinidine, sufentanil, triazolam, vinca alkaloids). Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever palbociclib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

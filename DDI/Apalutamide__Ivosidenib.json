@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Ivosidenib",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Ivosidenib",
+  "Level": "Major",
+  "Interaction_ID": "27618",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of ivosidenib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ivosidenib with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Cambridge, MA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

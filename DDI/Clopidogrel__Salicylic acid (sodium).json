@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Salicylic acid (sodium)",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Moderate",
+  "Interaction_ID": "71741",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Clopidogrel has been shown to potentiate the inhibition of platelet aggregation due to aspirin. The safety of chronic administration of aspirin or other salicylates with clopidogrel has not been established.",
+  "Management": "Until further data are available, caution is recommended, especially in patients at risk of bleeding (i.e., GI ulceration), if clopidogrel is coadministered on a long-term basis with drugs that may cause GI lesions. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, red or black stools, or bloody or coffee-ground emesis. Patients should also be counseled to avoid any other over-the-counter salicylate products.",
+  "References": "[1] Klinkhardt U, Kirchmaier CM, Westrup D, Graff J, Mahnel R, Breddin HK, Harder S \"Ex vivo-in vitro interaction between aspirin, clopidogrel, and the glycoprotein IIb/IIIa inhibitors abciximab and SR121566A.\" Clin Pharmacol Ther 67 (2000): 305-13 | [2] \"Product Information. Plavix (clopidogrel).\" Bristol-Myers Squibb, Princeton, NJ."
+}

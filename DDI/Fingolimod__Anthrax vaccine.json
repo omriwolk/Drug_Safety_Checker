@@ -1,0 +1,12 @@
+{
+  "name": "Fingolimod<->Anthrax vaccine",
+  "Drug_A": "Fingolimod",
+  "Drug_B": "Anthrax vaccine",
+  "Level": "Moderate",
+  "Interaction_ID": "26055",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The administration of inactivated, killed, or otherwise noninfectious vaccines during fingolimod therapy is generally safe but may be associated with a diminished or suboptimal immunologic response. Vaccination may be less effective during and for up to two months after discontinuation of fingolimod therapy.",
+  "Management": "Immune response to vaccines may be reduced during and for up to two months after discontinuation of fingolimod therapy. In patients who have recently been vaccinated, fingolimod therapy should preferably be postponed for one month to allow the full effect of vaccination to occur.",
+  "References": "[1] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Mebendazole",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Mebendazole",
+  "Level": "Moderate",
+  "Interaction_ID": "135390",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with anticonvulsant drugs such as carbamazepine, phenytoin, phenobarbital, and primidone may decrease mebendazole levels. The mechanism is unknown, but induction of hepatic metabolism by these anticonvulsant drugs has been proposed.",
+  "Management": "Caution and monitoring for altered clinical efficacy are recommended if mebendazole is used concomitantly with anticonvulsant drugs such as carbamazepine, phenytoin, phenobarbital, or primidone in patients being treated for systemic helminthic infections. Dose adjustments or alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Pawluk SA, Roels CA, Wilby KJ, Ensom MHH \"A review of pharmacokinetic drug–drug interactions with the anthelmintic medications albendazole and mebendazole.\" Clin Pharmacokinet 54 (2015): 371-83 | [2] Bekhti A, Pirotte J, Woestenborghs R \"A correlation between serum mebendazole concentrations and the aminopyrine breath test: implications in the treatment of hyatid disease.\" Br J Clin Pharmacol 21 (1986): 223-6 | [3] Luder PJ, Siffert B, Witassek F, Meister F, Bircher J \"Treatment of hydatid disease with high oral doses of membendazole.\" Eur J Clin Pharmacol 31 (1986): 443-8 | [4] Romo ML, Carpio A, Kelvin EA \"Routine drug and food interactions during antihelminthic treatment of neurocysticercosis: a reason for the variable efficacy of albendazole and praziquantel?\" J Clin Pharmacol 54 (2014): 361-7"
+}

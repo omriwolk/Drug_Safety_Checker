@@ -1,0 +1,12 @@
+{
+  "name": "Halofantrine<->Lumefantrine",
+  "Drug_A": "Halofantrine",
+  "Drug_B": "Lumefantrine",
+  "Level": "Major",
+  "Interaction_ID": "293280",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Halofantrine and artemether-lumefantrine may have additive prolonging effects on the QT interval. Theoretically, coadministration may increase the risk of ventricular arrhythmias including ventricular tachycardia and torsade de pointes, which can lead to cardiac arrest and sudden death in some cases.",
+  "Management": "Halofantrine and lumefantrine should not be administered within one month of each other due to their long elimination half-lives (6 to 10 days for halofantrine and 3 to 6 days for lumefantrine).",
+  "References": "[1] \"Product Information. Halfan (halofantrine).\" GlaxoSmithKline (2003): | [2] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009):"
+}

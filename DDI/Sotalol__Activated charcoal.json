@@ -1,0 +1,12 @@
+{
+  "name": "Sotalol<->Activated charcoal",
+  "Drug_A": "Sotalol",
+  "Drug_B": "Activated charcoal",
+  "Level": "Moderate",
+  "Interaction_ID": "166989",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Charcoal reduces the absorption of sotalol by 99% and effectively shortens its elimination half-life. Subtherapeutic levels will result.",
+  "Management": "While charcoal is an effective antidote for sotalol overdose, its use as a remedy for GI symptoms should be avoided by patients taking sotalol.",
+  "References": "[1] Karkkainen S, Neuvonen PJ \"Effect of oral charcoal and urine pH on sotalol pharmacokinetics.\" Int J Clin Pharmacol Ther Toxicol 22 (1984): 441-6"
+}

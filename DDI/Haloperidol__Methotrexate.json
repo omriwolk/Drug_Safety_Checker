@@ -1,0 +1,12 @@
+{
+  "name": "Haloperidol<->Methotrexate",
+  "Drug_A": "Haloperidol",
+  "Drug_B": "Methotrexate",
+  "Level": "Minor",
+  "Interaction_ID": "106104",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "In an isolated case report, a man whose psoriasis had been well controlled on methotrexate for ten months developed pellagra-like photosensitive dermatitis two weeks following the addition of haloperidol. A possible interaction between methotrexate and haloperidol, combined with a deficiency of niacin, riboflavin and other water-soluble vitamins, was considered. The condition resolved within 5 days after discontinuation of haloperidol and initiation of multivitamin supplements, but reactivation occurred less than 24 hours after the next dose of methotrexate was given, probably due to photosensitivity recall phenomenon, which is an important but rarely encountered adverse effect of methotrexate. Treatment was stopped, and within one week, the dermatitis resolved. Methotrexate was restarted two weeks later without incident.",
+  "Management": "-",
+  "References": "[1] Thami GP, Kaur S, Kanwar AJ \"Delayed reactivation of haloperidol induced photosensitive dermatitis by methotrexate.\" Postgrad Med J 78 (2002): 116-7 | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

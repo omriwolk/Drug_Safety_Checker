@@ -1,0 +1,12 @@
+{
+  "name": "Orlistat<->Glycerol phenylbutyrate",
+  "Drug_A": "Orlistat",
+  "Drug_B": "Glycerol phenylbutyrate",
+  "Level": "Moderate",
+  "Interaction_ID": "148252",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Concomitant use of glycerol phenylbutyrate with medicines known to inhibit pancreatic lipases may theoretically lead to reduced intestinal absorption of its active moiety phenylbutyrate, and hence reduced control of plasma ammonia levels. After oral ingestion, pancreatic lipases hydrolyse glycerol phenylbutyrate in the small intestine to glycerol and phenylbutyrate, allowing the absorption of phenylbutyrate and its subsequent conversion to the active metabolite, phenylacetic acid, by beta-oxidation. Clinical data are not available.",
+  "Management": "Caution and close monitoring of ammonia levels is recommended if glycerol phenylbutyrate is to be administered with a gastrointestinal lipase inhibitor such as orlistat. The dose of glycerol phenylbutyrate should be adjusted as necessary per local guidelines.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ravicti (glycerol phenylbutyrate).\" Hyperion Therapeutics Inc, South San Francisco, CA."
+}

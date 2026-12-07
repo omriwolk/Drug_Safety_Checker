@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Letermovir",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Letermovir",
+  "Level": "Moderate",
+  "Interaction_ID": "27634",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of the P-glycoprotein (P-gp) efflux transporter and/or the uridine diphosphate glucuronosyltransferase (UGT) enzymes may decrease the plasma concentrations of letermovir according to the product labeling. Because letermovir is a substrate of P-gp and UGT 1A1 and 1A3, induction of the efflux transporter and metabolic enzymes may theoretically increase the clearance of letermovir.",
+  "Management": "Due to the potential loss of efficacy, use of letermovir with inducers of the P-glycoprotein (P-gp) efflux transporter and/or the uridine diphosphate glucuronosyltransferase (UGT) enzymes is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Prevymis (letermovir).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

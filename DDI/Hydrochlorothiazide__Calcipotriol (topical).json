@@ -1,0 +1,12 @@
+{
+  "name": "Hydrochlorothiazide<->Calcipotriol (topical)",
+  "Drug_A": "Hydrochlorothiazide",
+  "Drug_B": "Calcipotriol (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "17000",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Elevations in serum calcium levels have been observed in patients treated with topical vitamin D analogs. Concomitant use with systemic vitamin D products, calcium supplements, or other agents that can increase serum calcium concentrations such as thiazide diuretics, estrogens, anabolic steroids, and parathyroid hormone or parathyroid hormone analogs may increase the risk of clinically significant hypercalcemia.",
+  "Management": "Calcium and vitamin D status should be monitored closely when topical vitamin D analogs are used in combination with systemic vitamin D products or other agents that can increase serum calcium levels.",
+  "References": "[1] \"Product Information. Dovonex (calcipotriene).\" Westwood Squibb Pharmaceutical Corporation, Eatontown, NJ. | [2] \"Product Information. Vectical (calcitriol topical).\" Galderma Laboratories Inc, Cranbury, NJ."
+}

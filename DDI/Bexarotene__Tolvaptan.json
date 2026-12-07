@@ -1,0 +1,12 @@
+{
+  "name": "Bexarotene<->Tolvaptan",
+  "Drug_A": "Bexarotene",
+  "Drug_B": "Tolvaptan",
+  "Level": "Moderate",
+  "Interaction_ID": "43374",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of tolvaptan, which is primarily metabolized by the isoenzyme. When tolvaptan was administered with the potent CYP450 3A4 inducer rifampin, tolvaptan peak plasma concentration (Cmax) and systemic exposure (AUC) decreased by approximately 85%.",
+  "Management": "The potential for diminished pharmacologic effects of tolvaptan should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [3] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

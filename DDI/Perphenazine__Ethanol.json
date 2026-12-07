@@ -1,0 +1,12 @@
+{
+  "name": "Perphenazine<->Ethanol",
+  "Drug_A": "Perphenazine",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12734",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concurrent use of ethanol and phenothiazines may result in additive CNS depression and psychomotor impairment. Also, ethanol may precipitate dystonic reactions in patients who are taking phenothiazines.",
+  "Management": "Patients should be advised to avoid alcohol during phenothiazine therapy.",
+  "References": "[1] Freed E \"Alcohol-triggered-neuroleptic-induced tremor, rigidity and dystonia.\" Med J Aust 2 (1981): 44-5 | [2] Lutz EG \"Neuroleptic-induced akathisia and dystonia triggered by alcohol.\" JAMA 236 (1976): 2422-3"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vinblastine<->Efavirenz",
+  "Drug_A": "Vinblastine",
+  "Drug_B": "Efavirenz",
+  "Level": "Moderate",
+  "Interaction_ID": "96313",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with efavirenz may decrease the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is accelerated clearance due to induction of CYP450 3A4 activity by efavirenz.",
+  "Management": "Caution is advised if efavirenz must be used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever efavirenz is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE."
+}

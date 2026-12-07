@@ -1,0 +1,12 @@
+{
+  "name": "Ipratropium<->Bethanechol",
+  "Drug_A": "Ipratropium",
+  "Drug_B": "Bethanechol",
+  "Level": "Moderate",
+  "Interaction_ID": "42744",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Anticholinergic agents and other agents with significant anticholinergic activity (e.g., clozapine, class IA antiarrhythmics especially disopyramide) may antagonize the effects of direct-acting cholinergic agents such as bethanechol, carbachol, cevimeline, and pilocarpine. This interaction is sometimes desirable and is the basis for using atropine in the treatment of excessive muscarinic side effects and cholinergic crisis induced by cholinergic overdose. Conversely, cholinergic agents may also counteract the pharmacologic effects of anticholinergic agents and other agents that rely partially on their anticholinergic activity for therapeutic effects (e.g., some antiparkinsonian and antiemetic/antivertigo agents). The mechanism of interaction involves opposing pharmacodynamic action on muscarinic receptor sites.",
+  "Management": "It may be appropriate to avoid concomitant use of anticholinergic agents and cholinergic agents, depending on the needs of the patient. If concurrent use is necessary, the patient should be monitored for reduced pharmacologic effects of both drugs.",
+  "References": "[1] Benjamin KW \"Toxicity of ocular medications.\" Int Ophthalmol Clin 19 (1979): 199-255 | [2] \"Product Information. Salagen Tablets (pilocarpine).\" Boehringer-Ingelheim, Ridgefield, CT."
+}

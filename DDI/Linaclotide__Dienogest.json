@@ -1,0 +1,12 @@
+{
+  "name": "Linaclotide<->Dienogest",
+  "Drug_A": "Linaclotide",
+  "Drug_B": "Dienogest",
+  "Level": "Moderate",
+  "Interaction_ID": "298485",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The absorption and efficacy of oral contraceptives may be reduced if severe diarrhea occurs with linaclotide treatment. Linaclotide has been associated with severe and prolonged diarrhea.",
+  "Management": "In patients who develop severe diarrhea during treatment with linaclotide, European labeling recommends use of an additional contraceptive method to prevent possible failure of oral contraception.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid\" (2007): | [3] \"Product Information. Linzess (linaclotide).\" Forest Pharmaceuticals (2012):"
+}

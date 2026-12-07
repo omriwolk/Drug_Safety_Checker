@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Carbamazepine",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Carbamazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "56267",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with carbamazepine may result in decreased plasma concentrations of cyclophosphamide and thiotepa, while concentrations of their main active metabolites increase. The proposed mechanism is carbamazepine induction of CYP450 2B6 and 3A4, the isoenzymes responsible for the bioactivation of cyclophosphamide and thiotepa to 4-hydroxycyclophosphamide and tepa, respectively.",
+  "Management": "Given the potential for interaction and the high degree of interpatient variability with respect to hepatic enzyme activities, the use of cyclophosphamide or thiotepa in combination with carbamazepine should be avoided if possible. Anticonvulsants with no significant effects on CYP450 hepatic enzymes such as valproic acid, lamotrigine, or gabapentin may be appropriate alternatives. If carbamazepine is required, consideration should be given to dosage reduction of the chemotherapeutic agents. In addition, plasma levels of the active metabolites should be monitored to guide further dosing.",
+  "References": "[1] Chang TK, Yu L, Maurel P, Waxman DJ \"Enhanced cyclophosphamide and ifosfamide activation in primary human hepatocyte cultures: response to cytochrome P-450 inducers and autoinduction by oxazaphosphorines.\" Cancer Res 57 (1997): 1946-54 | [2] Joerger M, Huitema AD, Richel DJ, et al. \"Population Pharmacokinetics and Pharmacodynamics of Doxorubicin and Cyclophosphamide in Breast Cancer Patients : A Study by the EORTC-PAMM-NDDG.\" Clin Pharmacokinet 46 (2007): 1051-1068 | [3] Ekhart C, Rodenhuis S, Beijnen JH, Huitema AD \"Carbamazepine induces bioactivation of cyclophosphamide and thiotepa.\" Cancer Chemother Pharmacol 63 (2008): 543-7 | [4] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [5] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [6] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

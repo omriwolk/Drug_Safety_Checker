@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Teriflunomide",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Teriflunomide",
+  "Level": "Moderate",
+  "Interaction_ID": "170367",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of teriflunomide with known strong inducers of CYP450 isoenzymes and efflux transporters, such as phenobarbital and St. John's wort, may decrease the plasma concentrations and therapeutic effects of teriflunomide. The proposed mechanism is induction of CYP450 isoenzymes and/or efflux transporters responsible for the metabolic clearance of teriflunomide.",
+  "Management": "Caution and close clinical and laboratory monitoring are recommended if teriflunomide is coadministered with strong inducers of CYP450 isoenzymes and/or efflux transporters. Dosage adjustments may be required whenever a strong inducer is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (cholesteryl sulfate)<->Plazomicin",
+  "Drug_A": "Amphotericin B (cholesteryl sulfate)",
+  "Drug_B": "Plazomicin",
+  "Level": "Moderate",
+  "Interaction_ID": "155170",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The potential nephrotoxicity associated with amphotericin B and aminoglycosides may be additive.",
+  "Management": "Just before the start and just before the end of each amphotericin infusion, hydration of the patient with 500 mL of normal saline may be helpful. The patient's renal function should be monitored frequently during therapy.",
+  "References": "[1] Churchill DN, Seely J \"Nephrotoxicity associated with combined gentamicin - amphotericin B therapy.\" Nephron 19 (1977): 176-81 | [2] \"Product Information. Arikayce (amikacin liposome).\" Insmed Incorporated, Bridgewater, NJ. | [3] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ."
+}

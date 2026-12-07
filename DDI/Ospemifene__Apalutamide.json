@@ -1,0 +1,12 @@
+{
+  "name": "Ospemifene<->Apalutamide",
+  "Drug_A": "Ospemifene",
+  "Drug_B": "Apalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "27714",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4, 2C9, and/or 2C19 may decrease the plasma concentrations of ospemifene, which is metabolized by these isoenzymes.",
+  "Management": "The potential for reduced therapeutic effects of ospemifene should be considered when used in combination with potent inducers of CYP450 3A4, 2C9, and/or 2C19.",
+  "References": "[1] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ."
+}

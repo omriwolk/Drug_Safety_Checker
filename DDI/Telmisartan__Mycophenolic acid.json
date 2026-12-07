@@ -1,0 +1,12 @@
+{
+  "name": "Telmisartan<->Mycophenolic acid",
+  "Drug_A": "Telmisartan",
+  "Drug_B": "Mycophenolic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "113473",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with telmisartan may decrease the plasma concentrations and therapeutic effects of mycophenolate mofetil (MMF). The proposed mechanism is increased clearance due to telmisartan-mediated induction of UGT1A9. Adverse effects, such as graft rejection in transplant patients, have not been reported.",
+  "Management": "Until more information is available, caution is advised when telmisartan is used concomitantly with mycophenolate mofetil. Dosage adjustments as well as clinical and laboratory monitoring should be considered.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [4] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA. | [6] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [7] Kane GC, Lipsky JJ \"Drug-grapefruit juice interactions.\" Mayo Clin Proc 75 (2000): 933-42 | [8] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [9] Bailey DG, Arnold JMO, Spence JD \"Grapefruit juice and drugs - how significant is the interaction.\" Clin Pharmacokinet 26 (1994): 91-8 | [10] Vincent J, Harris SI, Foulds G, Dogolo LC, Willavize S, Friedman HL \"Lack of effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of amlodipine.\" Br J Clin Pharmacol 50 (2000): 455-63 | [11] Josefsson M, Ahlner J \"Amlodipine and grapefruit juice.\" Br J Clin Pharmacol 53 (2002): 405; discussion 406 | [12] Josefsson M, Zackrisson AL, Ahlner J \"Effect of grapefruit juice on the pharmacokinetics of amlodipine in healthy volunteers.\" Eur J Clin Pharmacol 51 (1996): 189-93"
+}

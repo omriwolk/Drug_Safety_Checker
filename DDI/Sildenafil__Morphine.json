@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Morphine",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Morphine",
+  "Level": "Moderate",
+  "Interaction_ID": "32439",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Acute intake of opiates during sildenafil use may result in prolonged erections. The proposed mechanism is an opiate-induced acute increase in cyclic guanosine monophosphate concentrations in peripheral nerve endings, which can be additive with that produced by sildenafil.",
+  "Management": "Patients using sildenafil should be advised of the potential for prolonged erections during acute intake of opiates, and to contact their physician if problems occur. The interaction may not occur during chronic use of opiates.",
+  "References": "[1] Goldmeier D, Lamba H \"Prolonged erections produced by dihydrocodeine and sildenafil.\" BMJ 324 (2002): 1555 | [2] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

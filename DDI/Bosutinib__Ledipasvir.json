@@ -1,0 +1,12 @@
+{
+  "name": "Bosutinib<->Ledipasvir",
+  "Drug_A": "Bosutinib",
+  "Drug_B": "Ledipasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "300212",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein (P-gp) may increase the plasma concentrations of bosutinib, which is a substrate of the isoenzyme and efflux transporter.",
+  "Management": "Caution is advised when bosutinib is used with CYP450 3A4 or P-gp inhibitors. Patients should be monitored more closely for development of adverse effects such as diarrhea, nausea, vomiting, abdominal pain, myelosuppression, hepatotoxicity, and fluid retention (e.g., pericardial effusion, pleural effusion, pulmonary edema, peripheral edema).",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group (2012):"
+}

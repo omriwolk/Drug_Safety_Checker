@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Iopamidol",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Iopamidol",
+  "Level": "Major",
+  "Interaction_ID": "3389",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Intrathecal administration of iodinated contrast media may induce seizures. Although clinical data are generally lacking, there may be a theoretical risk of increased seizure potential when used with selective serotonin reuptake inhibitors (SSRI antidepressants or anorectics), monoamine oxidase inhibitors, neuroleptic agents, central nervous system stimulants, opioids, tricyclic antidepressants, other tricyclic compounds (e.g., cyclobenzaprine, phenothiazines), and/or any substance that can reduce the seizure threshold (e.g., carbapenems, cholinergic agents, fluoroquinolones, interferons, chloroquine, mefloquine, lindane, theophylline). These agents are often individually epileptogenic and may have additive effects when combined.",
+  "Management": "Drugs that can lower the seizure threshold should preferably be withheld for at least 48 hours prior to and 24 hours following intrathecal administration of iodinated contrast media, provided that temporary interruption of therapy does not pose an undue risk to the patient. Otherwise, close monitoring is advised during and after contrast administration.",
+  "References": "[1] \"Product Information. Amipaque (metrizamide)\" Nycomed Inc, Princeton, NJ. | [2] Hindmarsh T, Grepe A, Widen L \"Metrizamide-phenothiazine interaction: report of a case with seizures following myelography.\" Acta Radiol Diagn (Stockh) 16 (1975): 129-35 | [3] \"Product Information. Omnipaque 180 (iohexol).\" Amersham Health, Princeton, NJ. | [4] \"Product Information. Osmovist 240 (iotrolan).\" Berlex Canada Inc, Lachine, QC. | [5] \"Product Information. Isovue-M-200 (iopamidol).\" Bracco Diagnostics Inc, Princeton, NJ."
+}

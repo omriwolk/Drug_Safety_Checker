@@ -1,0 +1,12 @@
+{
+  "name": "Vancomycin<->Atracurium",
+  "Drug_A": "Vancomycin",
+  "Drug_B": "Atracurium",
+  "Level": "Moderate",
+  "Interaction_ID": "114876",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Like other polypeptide antibiotics, vancomycin may prolong apnea and respiratory paralysis after use of neuromuscular blocking agents. The mechanism may be related to decreased intracellular potassium or decreased ionized serum calcium.",
+  "Management": "Patients should be monitored for excessive and prolonged neuromuscular blockade.",
+  "References": "[1] Kronenfeld MA, Thomas SJ, Turndorf H \"Recurrence of neuromuscular blockade after reversal of vecuronium in a patient receiving polymyxin/amikacin sternal irrigation.\" Anesthesiology 65 (1986): 93-4 | [2] Huang KC, Heise A, Shrader AK, Tsueda K \"Vancomycin enhances the neuromuscular blockade of vecuronium.\" Anesth Analg 71 (1990): 194-6"
+}

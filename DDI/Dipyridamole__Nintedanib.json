@@ -1,0 +1,12 @@
+{
+  "name": "Dipyridamole<->Nintedanib",
+  "Drug_A": "Dipyridamole",
+  "Drug_B": "Nintedanib",
+  "Level": "Moderate",
+  "Interaction_ID": "33954",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of nintedanib and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications. Vascular endothelial growth factor receptor (VEGFR) inhibitors like nintedanib can cause bleeding.",
+  "Management": "Concomitant use of nintedanib and medications that interfere with platelet function or coagulation should be approached cautiously. Close clinical and laboratory observation for bleeding complications is recommended for patients on full anticoagulation therapy, and the anticoagulant dose adjusted as necessary. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] \"Product Information. Ofev (nintedanib).\" Boehringer Ingelheim, Ridgefield, CT. | [2] \"Product Information. Ofev (nintedanib).\" Boehringer Ingelheim, Ridgefield, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Heparin",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Heparin",
+  "Level": "Minor",
+  "Interaction_ID": "71667",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The safety of the combined use of clopidogrel with heparin has not been established. In healthy volunteers, clopidogrel did not alter the effect of heparin-induced anticoagulation. Heparin did not alter inhibition of platelet aggregation due to clopidogrel. Although adverse events and interactions have not been reported with the combined use of these drugs, the clinician should exercise caution when these drugs are coadministered.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Plavix (clopidogrel).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Heparin Sodium (heparin).\" Lilly, Eli and Company, Indianapolis, IN."
+}

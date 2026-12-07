@@ -1,0 +1,12 @@
+{
+  "name": "Nefazodone<->Artemether",
+  "Drug_A": "Nefazodone",
+  "Drug_B": "Artemether",
+  "Level": "Major",
+  "Interaction_ID": "293366",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of artemether and lumefantrine, both of which are primarily metabolized by the isoenzyme.",
+  "Management": "No dose adjustment of artemether-lumefantrine is necessary when administered in combination with potent CYP450 3A4 inhibitors such as azole antifungal agents, nefazodone, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics. However, caution is advised due to increased risk of QT interval prolongation. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope. Patients should also be monitored for reduced effects or potential loss of efficacy of the concomitant drug(s), especially antiretroviral agents.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009):"
+}

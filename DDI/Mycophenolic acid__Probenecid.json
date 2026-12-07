@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Probenecid",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Probenecid",
+  "Level": "Moderate",
+  "Interaction_ID": "125094",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Animal studies have shown that coadministration with probenecid results in a 2-fold increase in the systemic exposure (AUC) of mycophenolic acid and a 3-fold increase in the AUC of mycophenolic acid glucuronide, an inactive metabolite. The proposed mechanism is competition of these agents for renal tubular secretion.",
+  "Management": "Caution is advised if mycophenolic acid products must be used concomitantly with probenecid. The dosage of one or both drugs may require adjustments.",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

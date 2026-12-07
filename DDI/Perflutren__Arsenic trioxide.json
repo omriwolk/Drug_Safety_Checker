@@ -1,0 +1,12 @@
+{
+  "name": "Perflutren<->Arsenic trioxide",
+  "Drug_A": "Perflutren",
+  "Drug_B": "Arsenic trioxide",
+  "Level": "Major",
+  "Interaction_ID": "31695",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Perflutren lipid microsphere suspension (Definity)has been reported to cause prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Concomitant use of perflutren lipid microsphere suspension with other agents that can prolong the QT interval should be avoided in some cases. Please refer to the prescribing information for these drugs for more information. No data are available regarding the effect of perflutren protein-type A microsphere suspension (Optison) on the QT interval of the electrocardiogram.",
+  "References": "[1] \"Product Information. Optison (perflutren).\" Mallinckrodt Medical Inc, St. Louis, MO. | [2] \"Product Information. Definity (perflutren).\" Lantheus Medical Imaging Inc, North Billerica, MA."
+}

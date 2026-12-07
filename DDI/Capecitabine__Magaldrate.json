@@ -1,0 +1,12 @@
+{
+  "name": "Capecitabine<->Magaldrate",
+  "Drug_A": "Capecitabine",
+  "Drug_B": "Magaldrate",
+  "Level": "Minor",
+  "Interaction_ID": "55347",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited data indicate that aluminum and magnesium containing antacids may cause a small increase in the serum levels of capecitabine and one metabolite. The clinical significance of this interaction is not known.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Xeloda (capecitabine).\" Roche Laboratories, Nutley, NJ."
+}

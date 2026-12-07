@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Ferrous fumarate",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Ferrous fumarate",
+  "Level": "Minor",
+  "Interaction_ID": "298928",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The tannic acid present in some herbs like St. John's wort and saw palmetto may inhibit the absorption of iron.",
+  "Management": "The administration of these herbs and iron-containing supplements should be separated by several hours.",
+  "References": "[1] Miller LG \"Herbal medicinals: selected clinical considerations focusing on known or potential drug-herb interactions.\" Arch Intern Med 158 (1998): 2200-11"
+}

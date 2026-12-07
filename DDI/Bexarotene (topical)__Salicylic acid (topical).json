@@ -1,0 +1,12 @@
+{
+  "name": "Bexarotene (topical)<->Salicylic acid (topical)",
+  "Drug_A": "Bexarotene (topical)",
+  "Drug_B": "Salicylic acid (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "16469",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of retinoids and keratolytic or astringent topicals may result in excessive irritation and/or drying.",
+  "Management": "Depending on circumstances (e.g., areas of application), concomitant use should preferably be avoided, and a rest period considered in between use of these products.",
+  "References": "[1] \"Product Information. Retin-A (tretinoin).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [2] \"Product Information. Tazorac (tazarotene topical).\" Allergan Inc, Irvine, CA."
+}

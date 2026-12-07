@@ -1,0 +1,12 @@
+{
+  "name": "Zafirlukast<->Lesinurad",
+  "Drug_A": "Zafirlukast",
+  "Drug_B": "Lesinurad",
+  "Level": "Moderate",
+  "Interaction_ID": "99903",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 may increase the plasma concentrations of lesinurad, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when lesinurad is prescribed with CYP450 2C9 inhibitors. Patients should be closely monitored for adverse renal effects such as serum creatinine elevations, renal function impairment, and nephrolithiasis. It may be advisable to avoid concomitant use with a potent CYP450 2C9 inhibitor such as gemfibrozil.",
+  "References": "[1] \"Product Information. Zurampic (lesinurad).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

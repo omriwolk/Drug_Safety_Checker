@@ -1,0 +1,12 @@
+{
+  "name": "Drospirenone<->Artemether",
+  "Drug_A": "Drospirenone",
+  "Drug_B": "Artemether",
+  "Level": "Moderate",
+  "Interaction_ID": "293226",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with artemether may decrease the plasma concentrations of contraceptive hormones. The proposed mechanism is artemether induction of CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of sex hormones.",
+  "Management": "Women using hormonal contraceptives should be advised of the risk of breakthrough bleeding and unintended pregnancy during concomitant therapy with artemether-lumefantrine. Alternative or additional methods of birth control should be used. Intrauterine systems are unlikely to be significantly affected because of their local action. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed.",
+  "References": "[1] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009): | [2] Faculty of Sexual & Reproductive Healthcare \"FSRH Clinical Guidance: Drug Interactions with Hormonal Contraception. file:///C:/Users/df033684/Downloads/ceuguidancedruginteractionshormonal.pdf\" (2016):"
+}

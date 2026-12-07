@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Ospemifene",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Ospemifene",
+  "Level": "Major",
+  "Interaction_ID": "148764",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluconazole may significantly increase the plasma concentrations of ospemifene. The proposed mechanism is fluconazole inhibition of ospemifene metabolism via CYP450 3A4, 2C9, and 2C19.",
+  "Management": "Ospemifene should not be prescribed in combination with fluconazole.",
+  "References": "[1] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ. | [2] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Nintedanib",
+  "Drug_A": "Primidone",
+  "Drug_B": "Nintedanib",
+  "Level": "Major",
+  "Interaction_ID": "144733",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of P-glycoprotein (P-gp) and CYP450 3A4 may decrease the plasma concentrations of nintedanib, which is a substrate of the efflux transporter and a minor substrate of the isoenzyme.",
+  "Management": "Concomitant use of nintedanib with P-gp and CYP450 3A4 inducers should generally be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Ofev (nintedanib).\" Boehringer Ingelheim, Ridgefield, CT. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Ofev (nintedanib).\" Boehringer Ingelheim, Ridgefield, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Gemfibrozil",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Gemfibrozil",
+  "Level": "Major",
+  "Interaction_ID": "162956",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with gemfibrozil may significantly increase the plasma concentrations of rosuvastatin. The proposed mechanism is gemfibrozil inhibition of the hepatic uptake of rosuvastatin via organic anion transporting polypeptide 2 (OATP-2).",
+  "Management": "Concurrent use of rosuvastatin and gemfibrozil should generally be avoided unless the benefit of further alterations in lipid levels is anticipated to outweigh the potential risks. Addition of fibrates to HMG-CoA reductase inhibitor therapy typically provides little additional reduction in LDL cholesterol, but further reductions of triglycerides and increases in HDL cholesterol may be attained. The daily dosage of rosuvastatin should not exceed 10 mg when used in combination with gemfibrozil. Patients should be advised to promptly report any unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever. Therapy should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed.",
+  "References": "[1] Schneck DW, Birmingham BK, Zalikowski JA, et al. \"The effect of gemfibrozil on the pharmacokinetics of rosuvastatin.\" Clin Pharmacol Ther 75 (2004): 455-63 | [2] \"Product Information. Crestor (rosuvastatin).\" AstraZeneca Pharma Inc, Mississauga, ON."
+}

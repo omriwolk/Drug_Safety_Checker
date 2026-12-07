@@ -1,0 +1,12 @@
+{
+  "name": "Indomethacin<->Cyclophosphamide",
+  "Drug_A": "Indomethacin",
+  "Drug_B": "Cyclophosphamide",
+  "Level": "Minor",
+  "Interaction_ID": "76730",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "single case report suggests that the combination of cyclophosphamide and indomethacin may cause serious hyponatremia. It is well known that cyclophosphamide alone can cause hyponatremia by causing a renal tubular concentrating defect, as well as a syndrome that resembles the syndrome of inappropriate antidiuretic hormone secretion (SIADH). Indomethacin may contribute to acute water intoxication by inhibiting synthesis of prostaglandins (which are important in maintaining water and electrolyte homeostasis and renal blood flow). However, it is not known whether indomethacin or other nonsteroidal anti-inflammatory drugs (NSAIDs) potentiate any side effects from cyclophosphamide. More data are needed.",
+  "Management": "-",
+  "References": "[1] Webberley MJ, Murray JA \"Life-threatening acute hyponatraemia induced by low dose cyclophosphamide and indomethacin.\" Postgrad Med J 65 (1989): 950-2"
+}

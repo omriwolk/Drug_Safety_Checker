@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Ethanol",
+  "Drug_A": "Morphine",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "12693",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Alcohol may potentiate the central nervous system (CNS) depressant effects of opioid analgesics including morphine. Concomitant use may result in additive CNS depression and impairment of judgment, thinking, and psychomotor skills. In more severe cases, hypotension, respiratory depression, profound sedation, coma, or even death may occur. Consumption of alcohol while taking some sustained-release formulations of morphine may cause rapid release of the drug, resulting in high systemic levels of morphine that may be potentially lethal. Alcohol apparently can disrupt the release mechanism of some sustained-release formulations.",
+  "Management": "Until more information is available, patients taking sustained-release formulations of morphine should not consume alcohol or use medications that contain alcohol. In general, potent narcotics such as morphine should not be combined with alcohol.",
+  "References": "[1] \"Product Information. Avinza (morphine).\" Ligand Pharmaceuticals, San Diego, CA. | [2] Ghalie R \"Dear Health Care Professional. Available from: URL: http://www.fda.gov/medwatch/safety/2005/AVINZA_DHCP_Letter_Oct2005.pdf.\" ([2005 Oct]): | [3] \"Product Information. Avinza (morphine).\" Ligand Pharmaceuticals, San Diego, CA. | [4] Ghalie R \"Dear Health Care Professional. Available from: URL: http://www.fda.gov/medwatch/safety/2005/AVINZA_DHCP_Letter_Oct2005.pdf.\" ([2005 Oct]):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cilostazol<->Ivacaftor",
+  "Drug_A": "Cilostazol",
+  "Drug_B": "Ivacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "65303",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or 2C19 may increase the plasma concentrations of cilostazol and or its pharmacologically active metabolites, which are substrates of these isoenzymes. The possibility of prolonged and/or increased pharmacologic effects of cilostazol should be considered.",
+  "Management": "Close clinical and laboratory monitoring is advised whenever a CYP450 3A4 and/or 2C19 inhibitor is added to or withdrawn from cilostazol therapy, and the dosage adjusted as necessary. Patients should be advised to contact their physician if they experience adverse effects of cilostazol such as dizziness, nausea, diarrhea, bleeding, or irregular heartbeat.",
+  "References": "[1] Suri A, Bramer SL \"Effect of omeprazole on the metabolism of cilostazol.\" Clin Pharmacokinet 37 (1999): 53-9 | [2] Herrlin K, Segerdahl M, Gustafsson LL, Kalso E \"Methadone, ciprofloxacin, and adverse drug reactions.\" Lancet 356 (2000): 2069-70 | [3] \"Product Information. Pletal (cilostazol).\" Otsuka American Pharmaceuticals, Rockville, MD. | [4] Suri A, Forbes WP, Bramer SL \"Effects of CYP3A inhibition on the metabolism of cilostazol.\" Clin Pharmacokinet 37 (1999): 61-8 | [5] Sriwiriyajan S, Samaeng M, Ridtitid W, Mahatthanatrakul W, Wongnawa M \"Pharmacokinetic interactions between ciprofloxacin and itraconazole in healthy male volunteers.\" Biopharm Drug Dispos 32 (2011): 168-74 | [6] Shahzadi A, Javed I, Aslam B, et al. \"Therapeutic effects of ciprofloxacin on the pharmacokinetics of carbamazepine in healthy adult male volunteers.\" Pak J Pharm Sci 24 (2011): 63-8 | [7] Sawant RD \"Rhabdomyolysis due to an uncommon interaction of ciprofloxacin with simvastatin.\" Can J Clin Pharmacol 16 (2009): e78-9 | [8] Hedaya MA, El-Afify DR, El-Maghraby GM \"The effect of ciprofloxacin and clarithromycin on sildenafil oral bioavailability in human volunteers.\" Biopharm Drug Dispos 27 (2006): 103-10 | [9] McLellan RA, Drobitch RK, Monshouwer M, Renton KW \"Fluoroquinolone antibiotics inhibit cytochrome P450-mediated microsomal drug metabolism in rat and human.\" Drug Metab Dispos 24 (1996): 1134-8 | [10] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [11] \"Product Information. Pletal (cilostazol).\" Otsuka American Pharmaceuticals, Rockville, MD."
+}

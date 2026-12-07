@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Lumateperone",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Lumateperone",
+  "Level": "Moderate",
+  "Interaction_ID": "133668",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of lumateperone with uridine diphosphate glucuronosyltransferase (UGT) inhibitors may increase the plasma concentrations of lumateperone, which is metabolized by the enzyme in vitro.",
+  "Management": "The use of lumateperone with UGT inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY. | [2] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [3] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY."
+}

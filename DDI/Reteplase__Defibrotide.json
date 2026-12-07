@@ -1,0 +1,12 @@
+{
+  "name": "Reteplase<->Defibrotide",
+  "Drug_A": "Reteplase",
+  "Drug_B": "Defibrotide",
+  "Level": "Major",
+  "Interaction_ID": "82050",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of defibrotide with fibrinolytic therapy may increase the risk of bleeding. In vitro, defibrotide increased the activity of fibrinolytic enzymes.",
+  "Management": "Concomitant use of defibrotide with fibrinolytic therapy is considered contraindicated. Fibrinolytic agents should be discontinued prior to initiation of defibrotide. Preferably, defibrotide administration should be delayed until the effects of fibrinolytic therapy have subsided. Patients should be monitored for signs of bleeding during defibrotide therapy. If bleeding develops, defibrotide should be discontinued and treatment/supportive care provided until the bleeding stops.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Defitelio (defibrotide).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

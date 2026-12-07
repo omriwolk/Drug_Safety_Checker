@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Ethanol",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Ethanol",
+  "Level": "Minor",
+  "Interaction_ID": "12553",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Ethanol, when combined with erythromycin, may delay absorption and therefore the clinical effects of the antibiotic. The mechanism appears to be due to slowed gastric emptying by ethanol. Data is available only for erythromycin ethylsuccinate. Patients should be advised to avoid ethanol while taking erythromycin salts.",
+  "Management": "-",
+  "References": "[1] Morasso MI, Chavez J, Gai MN, Arancibia A \"Influence of alcohol consumption on erythromycin ethylsuccinate kinetics.\" Int J Clin Pharmacol 28 (1990): 426-9 | [2] Malmborg AS \"Effect of food on absorption of erythromycin. A study of two derivatives, the stearate and the base.\" J Antimicrob Chemother 5 (1979): 591-9 | [3] Welling PG, Elliott RL, Pitterle ME, et al \"Plasma levels following single and repeated doses of erythromycin estolate and erythromycin stearate.\" J Pharm Sci 68 (1979): 150-5 | [4] Kanazawa S, Ohkubo T, Sugawara K \"The effects of grapefruit juice on the pharmacokinetics of erythromycin.\" Eur J Clin Pharmacol 56 (2001): 799-803 | [5] Coyne TC, Shum S, Chun AH, Jeansonne L, Shirkey HC \"Bioavailability of erythromycin ethylsuccinate in pediatric patients.\" J Clin Pharmacol 18 (1978): 194-202 | [6] Welling PG, Huang H, Hewitt PF, Lyons LL \"Bioavailability of erythromycin stearate: influence of food and fluid volume.\" J Pharm Sci 67 (1978): 764-6 | [7] Welling PG \"Influence of food and diet on gastrointestinal drug absorption: a review.\" J Pharmacokinet Biopharm 5 (1977): 291-334 | [8] Randinitis EJ, Sedman AJ, Welling PG, Kinkel AW \"Effect of a high-fat meal on the bioavailability of a polymer-coated erythromycin particle tablet formulation.\" J Clin Pharmacol 29 (1989): 79-84"
+}

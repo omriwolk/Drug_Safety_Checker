@@ -1,0 +1,12 @@
+{
+  "name": "Cobicistat<->Sacubitril",
+  "Drug_A": "Cobicistat",
+  "Drug_B": "Sacubitril",
+  "Level": "Moderate",
+  "Interaction_ID": "299371",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of the hepatic uptake transporters OATP1B1, OATP1B3, OAT1, or OAT3 may increase systemic exposure to the active metabolite of sacubitril, LBQ657, which is a substrate of these transporters.",
+  "Management": "Caution is advised if sacubitril is used in combination with inhibitors of OATP1B1, OATP1B3, OAT1, or OAT3. Pharmacologic response and blood pressure should be monitored more closely following the addition, discontinuation, or change of dosage of the transporter inhibitor, and the sacubitril dosage adjusted as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics (2020): | [5] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics (2020):"
+}

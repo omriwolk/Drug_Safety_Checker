@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Diphenoxylate",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Diphenoxylate",
+  "Level": "Moderate",
+  "Interaction_ID": "293786",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Alcohol may potentiate some of the pharmacologic effects of central nervous system (CNS)-active agents. Use in combination may result in additive CNS depression and/or impairment of judgment, thinking, and psychomotor skills.",
+  "Management": "Patients receiving CNS-active agents should be advised to avoid or limit consumption of alcohol. Ambulatory patients should be counseled against driving, operating machinery, or engaging in potentially hazardous activities requiring mental alertness and motor coordination until they know how these agents affect them, and to notify their physician if they experience excessive or prolonged CNS effects that interfere with their normal activities.",
+  "References": "[1] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [2] Gilman AG, eds., Nies AS, Rall TW, Taylor P \"Goodman and Gilman's the Pharmacological Basis of Therapeutics.\" New York, NY: Pergamon Press Inc. (1990): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc (2012): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc (2015):"
+}

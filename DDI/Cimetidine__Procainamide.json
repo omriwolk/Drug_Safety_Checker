@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Procainamide",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Procainamide",
+  "Level": "Moderate",
+  "Interaction_ID": "65731",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Cimetidine may increase plasma concentrations of procainamide and its active metabolite, NAPA. The mechanism is related to decreased renal tubular secretion of procainamide and NAPA. Increased procainamide serum concentrations may result in ECG changes such as QRS widening or prolonged QT interval and increased risk of arrhythmias such as torsades de pointes.",
+  "Management": "If these two drugs are given together, serum procainamide and NAPA levels, ECG changes, and hemodynamic status should be closely monitored. Patients should be advised to promptly notify their physician if they experience drowsiness, dizziness, syncope, confusion, tremor, or palpitations. Famotidine and nizatidine do not appear to interact in this manner and may be considered as alternatives.",
+  "References": "[1] Rodvold KA, Paloucek FP, Jung D, Gallastegui J \"Interaction of steady-state procainamide with H2-receptor antagonists cimetidine and ranitidine.\" Ther Drug Monit 9 (1987): 378-83 | [2] Somogyi A, McLean A, Heinzow B \"Cimetidine-procainamide pharmacokinetic interaction in man: evidence of competition for tubular secretion of basic drugs.\" Eur J Clin Pharmacol 25 (1983): 339-45 | [3] Christian CD, Meredith CG, Speeg KV \"Cimetidine inhibits renal procainamide clearance.\" Clin Pharmacol Ther 36 (1984): 221-7 | [4] Higbee MD, Wood JS, Mead RA \"Procainamide-cimetidine interaction: a potential toxic interaction in the elderly.\" J Am Geriatr Soc 32 (1984): 162-4 | [5] Lai MY, Jiang FM, Chung CH, et al \"Dose dependent effect of cimetidine on procainamide disposition in man.\" Int J Clin Pharmacol Ther Toxicol 26 (1988): 118-21 | [6] Bauer LA, Black D, Gensler A \"Procainamide-cimetidine drug interaction in elderly male patients.\" J Am Geriatr Soc 38 (1990): 467-9"
+}

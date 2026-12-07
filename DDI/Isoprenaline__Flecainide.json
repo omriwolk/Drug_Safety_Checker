@@ -1,0 +1,12 @@
+{
+  "name": "Isoprenaline<->Flecainide",
+  "Drug_A": "Isoprenaline",
+  "Drug_B": "Flecainide",
+  "Level": "Moderate",
+  "Interaction_ID": "120104",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Flecainide suppression of anterograde conduction through an accessory AV pathway was reversed after an isoproterenol infusion, according to one case report. The proposed mechanism is counteractive pharmacologic effects on the AV-conductive tissue. Patients who have underlying arrhythmias may suffer recurrent or new arrhythmias when isoproterenol is added to their medical regimens, even if antiarrhythmic therapy was previously adequate.",
+  "Management": "Patients should be monitored for altered antiarrhythmic efficacy during concurrent administration.",
+  "References": "[1] Brembilla-Perrot B, Admant P, Le Helloco A, Pernot C \"Loss of efficacy of flecainide in the Wolff-Parkinson-White syndrome after isoproterenol administration.\" Eur Heart J 6 (1985): 1074-8"
+}

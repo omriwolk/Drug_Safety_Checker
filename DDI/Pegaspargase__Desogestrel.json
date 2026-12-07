@@ -1,0 +1,12 @@
+{
+  "name": "Pegaspargase<->Desogestrel",
+  "Drug_A": "Pegaspargase",
+  "Drug_B": "Desogestrel",
+  "Level": "Moderate",
+  "Interaction_ID": "293063",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with another thiazolidinedione, troglitazone, has been shown to decrease the plasma concentrations of contraceptive hormones. The proposed mechanism is induction of hormone metabolism via CYP450 3A4.",
+  "Management": "The use of oral contraceptives during asparaginase treatment is not recommended. Other non-oral contraceptive methods should be used in women of childbearing potential. According to the manufacturer, females of reproductive potential should be advised to use effective contraception during asparaginase treatment and for at least 3 to 6 months after the last dose.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Asparlas (calaspargase pegol).\" Servier (2019):"
+}

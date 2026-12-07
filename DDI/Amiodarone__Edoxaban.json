@@ -1,0 +1,12 @@
+{
+  "name": "Amiodarone<->Edoxaban",
+  "Drug_A": "Amiodarone",
+  "Drug_B": "Edoxaban",
+  "Level": "Major",
+  "Interaction_ID": "21477",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of edoxaban, which is a substrate of the efflux transporter.",
+  "Management": "When used for the treatment of deep vein thrombosis and pulmonary embolism, the manufacturer recommends that edoxaban dosage be reduced to 30 mg once daily in patients receiving concomitant treatment with certain P-gp inhibitors including azithromycin, clarithromycin, erythromycin, oral itraconazole, oral ketoconazole, quinidine, and verapamil. This dosage recommendation is based on data from a clinical study, the Hokusai VTE study, and is limited to use with the specific P-gp inhibitors mentioned.",
+  "References": "[1] Mendell J, Zahir H, Matsushima N, et al. \"Drug-Drug Interaction Studies of Cardiovascular Drugs Involving P-Glycoprotein, an Efflux Transporter, on the Pharmacokinetics of Edoxaban, an Oral Factor Xa Inhibitor.\" Am J Cardiovasc Drugs (2013): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Savaysa (edoxaban).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [4] Parasrampuria DA, Mendell J, Shi M, Matsushima N, Zahir H, Truitt K \"Edoxaban drug–drug interactions with ketoconazole, erythromycin, and cyclosporine.\" Br J Clin Pharmacol 0 (2016): epub | [5] Mendell J, Zahir H, Matsushima N, et al. \"Drug-Drug Interaction Studies of Cardiovascular Drugs Involving P-Glycoprotein, an Efflux Transporter, on the Pharmacokinetics of Edoxaban, an Oral Factor Xa Inhibitor.\" Am J Cardiovasc Drugs (2013): | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Savaysa (edoxaban).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [8] Parasrampuria DA, Mendell J, Shi M, Matsushima N, Zahir H, Truitt K \"Edoxaban drug–drug interactions with ketoconazole, erythromycin, and cyclosporine.\" Br J Clin Pharmacol 0 (2016): epub | [9] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

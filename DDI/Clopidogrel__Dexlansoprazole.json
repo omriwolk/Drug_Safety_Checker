@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Dexlansoprazole",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Dexlansoprazole",
+  "Level": "Minor",
+  "Interaction_ID": "71632",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of clopidogrel with dexlansoprazole does not appear to significantly alter the systemic exposure to the active metabolite of clopidogrel or the drug's effect on platelet inhibition. The bioactivation of clopidogrel is mediated in part by CYP450 2C19. Since dexlansoprazole is also a substrate of CYP450 2C19, competitive inhibition could theoretically occur, which may lead to reduced formation of the active metabolite of clopidogrel and reduced therapeutic efficacy. No dosage adjustment of clopidogrel is necessary when administered with an approved dosage of dexlansoprazole.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Dexilant (dexlansoprazole).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

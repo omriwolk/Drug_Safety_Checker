@@ -1,0 +1,12 @@
+{
+  "name": "Mirtazapine<->Ethinylestradiol",
+  "Drug_A": "Mirtazapine",
+  "Drug_B": "Ethinylestradiol",
+  "Level": "Moderate",
+  "Interaction_ID": "10892",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of mirtazapine with drugs that inhibit one or more of its metabolic pathways may result in increased plasma concentrations of mirtazapine. In vitro data from human liver microsomes indicate that CYP450 2D6 and 1A2 are involved in the formation of the 8-hydroxy metabolite, while CYP450 3A4 is primarily responsible for the formation of the N-desmethyl and N-oxide metabolites.",
+  "Management": "The possibility of prolonged and/or increased pharmacologic effects of mirtazapine should be considered during coadministration of drugs that inhibit CYP450 1A2, 2D6 and/or 3A4. Therapeutic response to mirtazapine should be monitored more closely following initiation, discontinuation, or dosing change of CYP450 inhibitors, and the mirtazapine dosage adjusted as necessary.",
+  "References": "[1] Sitsen JM, Maris FA, Timmer CJ \"Concomitant use of mirtazapine and cimetidine: a drug-drug interaction study in healthy male subjects.\" Eur J Clin Pharmacol 56 (2000): 389-94 | [2] \"Product Information. Remeron (mirtazapine).\" Organon, West Orange, NJ. | [3] Stormer E, von Moltke LL, Shader RI, Greenblatt DJ \"Metabolism of the antidepressant mirtazapine in vitro: contribution of cytochromes P-450 1A2, 2D6, and 3A4\" Drug Metab Dispos 28 (2000): 1168-75 | [4] Okubo M, Murayama N, Miura J, Chiba Y, Yamazaki H \"Effects of cytochrome P450 2D6 and 3A5 genotypes and possible coadministered medicines on the metabolic clearance of antidepressant mirtazapine in Japanese patients.\" Biochem Pharmacol 93 (2015): 104-9 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

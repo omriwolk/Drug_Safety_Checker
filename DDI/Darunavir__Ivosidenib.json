@@ -1,0 +1,12 @@
+{
+  "name": "Darunavir<->Ivosidenib",
+  "Drug_A": "Darunavir",
+  "Drug_B": "Ivosidenib",
+  "Level": "Major",
+  "Interaction_ID": "79847",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ivosidenib, which is primarily metabolized by the isoenzyme. Increased exposure to ivosidenib may increase the risk of QT interval prolongation, which has been associated with ventricular arrhythmias including torsade de pointes and sudden death. Coadministration with ivosidenib may decrease the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4, including many of the known moderate inhibitors of the isoenzyme such as amprenavir, aprepitant, crizotinib, darunavir, diltiazem, dronedarone, erythromycin, imatinib, isavuconazonium, mifepristone, netupitant, and verapamil. Ivosidenib is an inducer of CYP450 3A4 and induces its own metabolism following multiple dosing.",
+  "Management": "Concomitant use of ivosidenib with moderate CYP450 3A4 inhibitors, particularly those that are also substrates of CYP450 3A4, should generally be avoided. If coadministration is required, close monitoring of electrocardiograms and electrolytes is recommended.",
+  "References": "[1] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Cambridge, MA. | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [5] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR."
+}

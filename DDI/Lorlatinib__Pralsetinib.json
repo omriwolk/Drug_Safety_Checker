@@ -1,0 +1,12 @@
+{
+  "name": "Lorlatinib<->Pralsetinib",
+  "Drug_A": "Lorlatinib",
+  "Drug_B": "Pralsetinib",
+  "Level": "Moderate",
+  "Interaction_ID": "132860",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inducers of CYP450 3A may decrease the plasma concentrations of pralsetinib which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of pralsetinib should be considered during coadministration with moderate CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [2] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [3] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX."
+}

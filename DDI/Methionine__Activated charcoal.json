@@ -1,0 +1,12 @@
+{
+  "name": "Methionine<->Activated charcoal",
+  "Drug_A": "Methionine",
+  "Drug_B": "Activated charcoal",
+  "Level": "Moderate",
+  "Interaction_ID": "188701",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of oral methionine and activated charcoal may reduce the efficacy of methionine in the treatment of acetaminophen overdose. The mechanism is absorption of methionine by activated charcoal in the stomach.",
+  "Management": "Concomitant use should either be avoided, or the activated charcoal should be cleared from the stomach before methionine is administered.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

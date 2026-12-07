@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Dexfenfluramine",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Dexfenfluramine",
+  "Level": "Moderate",
+  "Interaction_ID": "187975",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with imatinib may increase the plasma concentrations of drugs that are substrates of CYP450 2C9, 2D6 and/or 3A4. The mechanism is decreased clearance due to inhibition of these isoenzymes by imatinib.",
+  "Management": "Caution is advised when imatinib is used concomitantly with drugs that undergo metabolism by CYP450 2C9, 2D6 and/or 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever imatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

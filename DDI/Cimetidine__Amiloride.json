@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Amiloride",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Amiloride",
+  "Level": "Minor",
+  "Interaction_ID": "20951",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Amiloride may decrease cimetidine serum levels by an unknown mechanism. The clinical significance of this interaction is not known.",
+  "Management": "-",
+  "References": "[1] Smith AJ, Smith RN \"Kinetics and bioavailability of two formulations of amiloride in man.\" Br J Pharmacol 48 (1973): 646-9 | [2] Somogyi AA, Hovens CM, Muirhead MR, Bochner F \"Renal tubular secretion of amiloride and its inhibition by cimetidine in humans and in an animal model.\" Drug Metab Dispos 17 (1989): 190-6"
+}

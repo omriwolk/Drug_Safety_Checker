@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Proguanil",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Proguanil",
+  "Level": "Major",
+  "Interaction_ID": "96169",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with efavirenz may significantly decrease the plasma concentrations of atovaquone and proguanil. The mechanism of interaction has not been established, but may involve induction of the glucuronidation of atovaquone and the CYP450 2C19-mediated metabolism of proguanil.",
+  "Management": "Given the potential for treatment failure when atovaquone or atovaquone/proguanil is administered with efavirenz, concomitant use is not recommended.",
+  "References": "[1] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [2] Van Luin M, Van der Ende ME, Richter C, et al. \"Lower atovaquone/proguanil concentrations in patients taking efavirenz, lopinavir/ritonavir or atazanavir/ritonavir.\" AIDS 24 (2010): 1223-6 | [3] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE."
+}

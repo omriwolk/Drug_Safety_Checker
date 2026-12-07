@@ -1,0 +1,12 @@
+{
+  "name": "Anagrelide<->Acetylsalicylic acid",
+  "Drug_A": "Anagrelide",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "24675",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Anagrelide and aspirin may potentiate each other's antiplatelet effects when they are coadministered.",
+  "Management": "Before initiation of combination treatment, the risks and benefits should be assessed, especially in patients who have a high risk for hemorrhage and/or whose platelet counts are greater than 1000 x 10(9)/L.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Agrylin (anagrelide).\" Roberts Pharmaceutical Corporation, Eatontown, NJ. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

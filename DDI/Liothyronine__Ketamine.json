@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Ketamine",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Ketamine",
+  "Level": "Moderate",
+  "Interaction_ID": "100500",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Isolated case reports suggest that the concomitant use of ketamine and thyroid hormones may result in hypertension and tachycardia. The mechanism is unknown.",
+  "Management": "Caution is recommended if ketamine is administered to patients receiving thyroid hormone therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Ketalar (ketamine).\" JHP Pharmaceuticals, Saddle River, NJ. | [6] Peltoniemi MA, Saari TI, Hagelberg NM, Laine K, Neuvonen PJ, Olkkola KT \"S-ketamine concentrations are greatly increased by grapefruit juice.\" Eur J Clin Pharmacol 68 (2012): 979-86 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

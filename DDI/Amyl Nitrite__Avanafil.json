@@ -1,0 +1,12 @@
+{
+  "name": "Amyl Nitrite<->Avanafil",
+  "Drug_A": "Amyl Nitrite",
+  "Drug_B": "Avanafil",
+  "Level": "Major",
+  "Interaction_ID": "36286",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Phosphodiesterase-5 (PDE5) inhibitors may potentiate the hypotensive effect of organic nitrates. Severe hypotension, syncope, or myocardial ischemia may result from use of the combination. The mechanism involves peripheral vasodilation secondary to enhanced levels of cyclic guanosine monophosphate (cGMP) in vascular smooth muscle cells, as PDE5 inhibitors prevent degradation of cGMP while nitrates promote its synthesis.",
+  "Management": "The use of PDE5 inhibitors in patients receiving organic nitrates or other nitric oxide donors, either regularly or intermittently, is considered contraindicated. A suitable time interval following sildenafil or vardenafil use for the safe administration of nitrates has not been determined. For patients treated with avanafil or tadalafil, at least 12 hours after the last dose of avanafil and 48 hours after the last dose of tadalafil are recommended before nitrate administration, should it be deemed medically necessary in a life-threatening situation. Even then, nitrates should only be administered under close medical supervision with appropriate hemodynamic monitoring. Patients should be advised to seek immediate medical attention if they experience anginal chest pain after taking a PDE5 inhibitor.",
+  "References": "[1] \"Product Information. Levitra (vardenafil).\" Bayer, West Haven, CT. | [2] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [3] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [4] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [5] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Dexamethasone",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Dexamethasone",
+  "Level": "Moderate",
+  "Interaction_ID": "39008",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Aminoglutethimide may significantly increase dexamethasone clearance by induction of CYP450 3A4 hepatic microsomal enzymes. It is unknown whether other corticosteroids would be affected to the same extent.",
+  "Management": "Dexamethasone should not be used in patients receiving aminoglutethimide for adrenal suppression. If glucocorticoid replacement is necessary, hydrocortisone is recommended as an alternative because it does not appear to interact.",
+  "References": "[1] Kvinssland S, Lonning PE, Ueland PM \"Aminoglutethimide as an inducer of microsomal enzymes. Part 1: Pharmacological aspects.\" Breast Cancer Res Treat 7 (1986): s73-6 | [2] \"Product Information. Cytadren (aminoglutethimide).\" Ciba Self-Medication Inc, Woodbridge, NJ."
+}

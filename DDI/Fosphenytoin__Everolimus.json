@@ -1,0 +1,12 @@
+{
+  "name": "Fosphenytoin<->Everolimus",
+  "Drug_A": "Fosphenytoin",
+  "Drug_B": "Everolimus",
+  "Level": "Major",
+  "Interaction_ID": "181190",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may significantly decrease the blood concentrations and pharmacologic effects of everolimus.",
+  "Management": "Concomitant use of everolimus with potent CYP450 3A4 and/or P-gp inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered. Some manufacturers recommend that, if concomitant use is unavoidable, the daily everolimus dose should be doubled to achieve the recommended therapeutic range for the condition being treated. Please refer to the manufacturer's labeling for specific dosing information. If the potent CYP450 3A4 and/or P-gp inducer is discontinued, the everolimus dosage should be returned to the dosage used before the potent inducer was commenced after a washout period of approximately 3 to 5 days. Everolimus whole blood trough levels should be closely monitored during treatment, particularly 2 weeks after a dose increase, and 2 weeks after discontinuation of the potent inducers.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] \"Product Information. Zortress (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ. | [6] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

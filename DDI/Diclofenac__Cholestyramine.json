@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Cholestyramine",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Cholestyramine",
+  "Level": "Minor",
+  "Interaction_ID": "53922",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of cholestyramine and diclofenac significantly reduces the bioavailability of diclofenac. The clinical significance of this reduction is not clear. Separating the administration of diclofenac and cholestyramine doses may diminish the effects of this interaction.",
+  "Management": "-",
+  "References": "[1] Alballa SR, Elsayed YM, Almeshal MA, Gouda MW \"The effects of cholestyramine and colestipol on the absorption of diclofenac in man.\" Int J Clin Pharmacol Ther 32 (1994): 441-5"
+}

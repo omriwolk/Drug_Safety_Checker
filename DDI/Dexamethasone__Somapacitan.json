@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Somapacitan",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Somapacitan",
+  "Level": "Moderate",
+  "Interaction_ID": "39457",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Human growth hormone may reduce the pharmacologic effects of corticosteroids. Growth hormone is thought to enhance the activity of CYP450 3A4, an enzyme involved in the catabolism of corticosteroids. In addition, growth hormone (GH) inhibits microsomal enzyme 11-beta-hydroxysteroid dehydrogenase type 1 (11BHSD-1), which is required for conversion of cortisone to its active metabolite, cortisol, in hepatic and adipose tissue. Treatment with pharmacologic and supraphysiologic glucocorticoid dosages may attenuate the growth promoting effects of human growth hormone in children due to inhibition of the hypothalamic-pituitary-adrenal axis.",
+  "Management": "Higher dosages of corticosteroids may be required during concomitant use of human growth hormone. Patients treated with glucocorticoid replacement for previously diagnosed hypoadrenalism may require an increase in their maintenance or stress doses following initiation of GH treatment. In addition, glucocorticoid replacement dosing should be carefully adjusted in children receiving concomitant GH treatment to avoid both hypoadrenalism and an inhibitory effect on growth.",
+  "References": "[1] \"Product Information. Protropin (somatrem).\" Genentech, South San Francisco, CA. | [2] \"Product Information. Norditropin Cartridge (somatropin).\" Novo Nordisk Pharmaceuticals Inc, Princeton, NJ. | [3] \"Product Information. Nutropin (somatropin).\" Genentech, South San Francisco, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bleomycin<->Brentuximab vedotin",
+  "Drug_A": "Bleomycin",
+  "Drug_B": "Brentuximab vedotin",
+  "Level": "Major",
+  "Interaction_ID": "45340",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of brentuximab with bleomycin may increase the risk of pulmonary toxicity. The mechanism has not been described. Patients typically reported cough and dyspnea. Interstitial infiltration and/or inflammation were observed on radiographs and computed tomographic imaging of the chest. Most patients responded to corticosteroids.",
+  "Management": "Concomitant use of brentuximab and bleomycin is considered contraindicated.",
+  "References": "[1] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc, Bothell, WA."
+}

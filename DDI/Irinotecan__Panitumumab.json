@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan<->Panitumumab",
+  "Drug_A": "Irinotecan",
+  "Drug_B": "Panitumumab",
+  "Level": "Major",
+  "Interaction_ID": "106713",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with irinotecan-based chemotherapy increases the toxicity of panitumumab, especially severe diarrhea. The mechanism has not been described.The most increased serious adverse events were diarrhea, dehydration, and pulmonary embolism. No evidence of pharmacokinetic interaction has been seen in clinical studies in which panitumumab was administered concurrently with irinotecan-containing chemotherapy regimens.",
+  "Management": "Due to a high incidence of severe diarrhea, which may lead to electrolyte depletion and acute renal failure, the use of panitumumab in combination with the IFL regimen should generally be avoided. Patients treated with panitumumab should be monitored for signs and symptoms of severe diarrhea and dehydration such as decreased urine output, dizziness, low blood pressure, and rapid heartbeat. Appropriate medical therapy should be rendered promptly as necessary for the treatment of these complications, and panitumumab withheld until the patient recovers.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Vectibix (panitumumab).\" Amgen USA, Thousand Oaks, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Idarubicin<->Neratinib",
+  "Drug_A": "Idarubicin",
+  "Drug_B": "Neratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "143553",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of daunorubicin and idarubicin, both of which are substrates of the efflux transporter also known as ABCB1 or MDR1. The interaction has been studied with cyclosporine, a potent P-gp inhibitor, in attempt to overcome multidrug resistance in MDR1-overexpressing tumors.",
+  "Management": "Caution is advised if daunorubicin or idarubicin is prescribed in combination with a P-gp inhibitor. Patients should be closely monitored for increased adverse effects including cardiotoxicity and myelosuppression.",
+  "References": "[1] \"Product Information. Daunoxome (daunorubicin liposomal).\" Nexstar Pharmaceuticals Inc, Boulder, CO. | [2] \"Product Information. Idamycin (idarubicin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] \"Multum Information Services, Inc. Expert Review Panel\" | [4] \"Product Information. Cerubidine (daunorubicin).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

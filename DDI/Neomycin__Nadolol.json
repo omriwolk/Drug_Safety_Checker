@@ -1,0 +1,12 @@
+{
+  "name": "Neomycin<->Nadolol",
+  "Drug_A": "Neomycin",
+  "Drug_B": "Nadolol",
+  "Level": "Minor",
+  "Interaction_ID": "125633",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption; Excretion",
+  "Interaction": "Orally administered aminoglycosides may increase the gastrointestinal absorption and elimination of nadolol. The clinical implications of this interaction are unknown. No special precautions appear to be necessary.",
+  "Management": "-",
+  "References": "[1] du Souich P, Caille G, Larochelle P \"Enhancement of nadolol elimination by activated charcoal and antibiotics.\" Clin Pharmacol Ther 33 (1983): 585-90"
+}

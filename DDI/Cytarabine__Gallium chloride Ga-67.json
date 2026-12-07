@@ -1,0 +1,12 @@
+{
+  "name": "Cytarabine<->Gallium chloride Ga-67",
+  "Drug_A": "Cytarabine",
+  "Drug_B": "Gallium chloride Ga-67",
+  "Level": "Moderate",
+  "Interaction_ID": "190346",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "The concomitant use of certain medications (e.g., cytarabine, fluorouracil, methotrexate, and iron) may cause displacement of gallium citrate Ga-67 from plasma protein binding sites and interfere with test results.",
+  "Management": "Clinicians should be aware of possible interference with diagnostic tests in patients who are taking these medications.",
+  "References": "[1] \"Product Information. Gallium Citrate Ga-67 (gallium citrate 67 Ga (gallium citrate 67Ga)).\" Bristol-Myers Squibb, Princeton, NJ."
+}

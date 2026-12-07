@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Nitroglycerin",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Nitroglycerin",
+  "Level": "Minor",
+  "Interaction_ID": "105588",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "Omeprazole may inhibit the drug delivery of oral nitrates. Antianginal effects may be diminished, and myocardial ischemia may be exacerbated. If an interaction is suspected, alternate acid-suppressant therapy may be considered.",
+  "Management": "-",
+  "References": "[1] Kajinami K, Mabuchi H \"Omeprazole and diminished antianginal drug delivery.\" Ann Intern Med 121 (1994): 385-6"
+}

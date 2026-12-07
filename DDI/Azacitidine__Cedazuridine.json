@@ -1,0 +1,12 @@
+{
+  "name": "Azacitidine<->Cedazuridine",
+  "Drug_A": "Azacitidine",
+  "Drug_B": "Cedazuridine",
+  "Level": "Moderate",
+  "Interaction_ID": "296299",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cedazuridine may increase the systemic exposure of drugs that are metabolized by the cytidine deaminase (CDA) enzyme. The mechanism involves inhibition of CDA by cedazuridine. Increased toxicity or altered efficacy of CDA substrates may result.",
+  "Management": "Coadministration of cedazuridine with drugs that are metabolized by CDA should generally be avoided.",
+  "References": "[1] \"Product Information. Xeloda (capecitabine).\" Roche Laboratories (2001): | [2] Garcia-Manero G, Stoltz M, Ward M, et al. \"A pilot pharmacokinetic study of oral azacitidine.\" Leukemia 22 (2008): 1680-4 | [3] Bhatla D, Gerbing RB, Alonzo TA, et al. \"Cytidine deaminase genotype and toxicity of cytosine arabinoside therapy in children with acute myeloid leukemia.\" Br J Haematol 144 (2009): 388-94 | [4] Gilbert JA, Salavaggione OE, Ji Y, et al. \"Gemcitabine pharmacogenomics: dytidine deaminase and deoxycytidylate deaminase gene resequencing and functional genomics.\" Clin Cancer Res 12 (2006): 1794-803 | [5] \"Product Information. Inqovi (cedazuridine-decitabine).\" Taiho Oncology, Inc. (2020):"
+}

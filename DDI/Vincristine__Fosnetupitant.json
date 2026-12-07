@@ -1,0 +1,12 @@
+{
+  "name": "Vincristine<->Fosnetupitant",
+  "Drug_A": "Vincristine",
+  "Drug_B": "Fosnetupitant",
+  "Level": "Moderate",
+  "Interaction_ID": "291181",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with netupitant or its prodrug, fosnetupitant, may increase the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by netupitant and its desmethyl metabolite.",
+  "Management": "Caution is advised when netupitant or fosnetupitant is used concomitantly with drugs that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever netupitant or fosnetupitant is added to or withdrawn from therapy. The inhibitory effect on CYP450 3A4 can last for 6 days after administration of a single dose of netupitant or fosnetupitant.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Akynzeo (netupitant-palonosetron).\" Eisai Inc (2014): | [3] \"Product Information. Akynzeo for Injection (fosnetupitant-palonosetron).\" Helsinn Therapeutics Inc (2018):"
+}

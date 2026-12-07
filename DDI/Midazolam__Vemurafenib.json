@@ -1,0 +1,12 @@
+{
+  "name": "Midazolam<->Vemurafenib",
+  "Drug_A": "Midazolam",
+  "Drug_B": "Vemurafenib",
+  "Level": "Minor",
+  "Interaction_ID": "140278",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Vemurafenib may decrease the plasma concentration of midazolam. The mechanism is related to induction of hepatic CYP450 3A4 enzymes responsible for the metabolism of midazolam.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [5] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [6] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [7] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [8] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [9] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [10] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

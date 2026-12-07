@@ -1,0 +1,12 @@
+{
+  "name": "Paclitaxel<->Vemurafenib",
+  "Drug_A": "Paclitaxel",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "2064",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with drugs that are inducers of CYP450 2C8 and/or 3A4 may decrease the plasma concentrations of paclitaxel, which is metabolized by these isoenzymes.",
+  "Management": "Clinicians should recognize the potential for interaction with drugs that induce CYP450 2C8 and/or 3A4 and monitor for evidence of reduced therapeutic response to paclitaxel during coadministration.",
+  "References": "[1] Jamis-Dow CA, Klecker RW, Katki AG, Collins JM \"Metabolism of Taxol by human liver microsomes and effect of inhibitors (Meeting abstract).\" Proc Annu Meet Am Assoc Cancer Res 34 (1993): a21981993 | [2] \"Product Information. Abraxane (paclitaxel protein-bound).\" American Pharmaceutical Partners, Schaumberg, IL. | [3] \"Product Information. Taxol (paclitaxel).\" Bristol-Myers Squibb, Princeton, NJ. | [4] Spencer CM, Faulds D \"Paclitaxel. A review of its pharmacodynamic and pharmacokinetic properties and therapeutic potential in the treatment of cancer.\" Drugs 48 (1994): 794-847 | [5] \"Product Information. Taxotere (docetaxel).\" Rhone-Poulenc Rorer, Collegeville, PA. | [6] Starr SP, Hammann F, Gotta V, et al. \"Pharmacokinetic interaction between taxanes and amiodarone leading to severe toxicity.\" Br J Clin Pharmacol 450 (2016): 22-27 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] Yong WP, Wang LZ, Tham LS, et al. \"A phase I study of docetaxel with ketoconazole modulation in patients with advanced cancers.\" Cancer Chemother Pharmacol 62 (2008): 243-51 | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] Aronson JK, Grahame-Smith DG \"Clinical pharmacology: adverse drug interactions.\" Br Med J 282 (1981): 288-91 | [11] Valenzuela B, Rebollo J, Perez T, Brugarolas A, Perez-Ruixo JJ \"Effect of grapefruit juice on the pharmacokinetics of docetaxel in cancer patients: a case report.\" Br J Clin Pharmacol (2011): | [12] McInnes GT, Brodie MJ \"Drug interactions that matter: a critical reappraisal.\" Drugs 36 (1988): 83-110 | [13] Engels FK, Mathot RA, Loos WJ, van Schaik RH, Verweij J \"Influence of high-dose ketoconazole on the pharmacokinetics of docetaxel.\" Cancer Biol Ther 5 (2006): 833-9"
+}

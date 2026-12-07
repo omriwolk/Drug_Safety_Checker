@@ -1,0 +1,12 @@
+{
+  "name": "Pitolisant<->Rucaparib",
+  "Drug_A": "Pitolisant",
+  "Drug_B": "Rucaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "155113",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that pitolisant may produce mild to moderate QT interval prolongation (10 to 13 milliseconds) at doses 3 to 6 times the standard therapeutic dose. Theoretically, concurrent use of two or more drugs that can cause QT interval prolongation may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Concomitant use of pitolisant with other agents associated with QT interval prolongation should generally be avoided. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Wakix (pitolisant).\" Harmony Biosciences, LLC, Plymouth Meeting, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Ingrezza (valbenazine).\" Neurocrine Biosciences, Inc., San Diego, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Duvelisib",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Duvelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "94497",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with duvelisib may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 3A4 by duvelisib. The interaction may be particularly important for sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index.",
+  "Management": "Caution is advised if duvelisib is used in combination with sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index (e.g., ergot alkaloids, colchicine, fentanyl, macrolide immunosuppressants, midazolam, triazolam, vinca alkaloids).",
+  "References": "[1] \"Product Information. Copiktra (duvelisib).\" Verastem, Inc., Needham, MA."
+}

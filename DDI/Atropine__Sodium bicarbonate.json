@@ -1,0 +1,12 @@
+{
+  "name": "Atropine<->Sodium bicarbonate",
+  "Drug_A": "Atropine",
+  "Drug_B": "Sodium bicarbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "36164",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of antacids or adsorbent antidiarrheal agents may decrease the oral bioavailability of atropine.",
+  "Management": "Doses of antacids or adsorbent antidiarrheals should be separated from oral atropine by 3 to 4 hours.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

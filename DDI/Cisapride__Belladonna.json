@@ -1,0 +1,12 @@
+{
+  "name": "Cisapride<->Belladonna",
+  "Drug_A": "Cisapride",
+  "Drug_B": "Belladonna",
+  "Level": "Moderate",
+  "Interaction_ID": "189434",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant administration of anticholinergic agents would be expected to compromise the beneficial effects of cisapride. Cisapride enhances the release of acetylcholine to produce increased gastrointestinal motility. Anticholinergic agents by blocking this action could delay gastric emptying and worsen esophageal reflux.",
+  "Management": "This combination should be avoided.",
+  "References": "[1] \"Product Information. Propulsid (cisapride).\" Janssen Pharmaceutica, Titusville, NJ. | [2] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [3] Lewin MB, Bryant RM, Fenrich AL, Grifka RG \"Cisapride-induced long QT interval.\" J Pediatr 128 (1996): 279-81 | [4] Offman EM, Freeman DJ, Dresser GK, Munoz C, Bend JR, Bailey DG \"Red wine-cisapride interaction: Comparison with grapefruit juice.\" Clin Pharmacol Ther 70 (2001): 17-23 | [5] Hill SL, Evangelista JK, Pizzi AM, Mobassaleh M, Fulton DR, Berul CI \"Proarrhythmia associated with cisapride in children.\" Pediatrics 101 (1998): 1053-6 | [6] \"Product Information. Propulsid (cisapride).\" Janssen Pharmaceutica, Titusville, NJ. | [7] Kivisto KT, Lilja TJ, Backman JT, Neuvonen PJ \"Repeated consumption of grapefruit juice considerably increases plasma concentrations of cisapride.\" Clin Pharmacol Ther 66 (1999): 448-53 | [8] Desta Z, Soukhova N, Mahal SK, Flockhart DA \"Interaction of cisapride with the human cytochrome P450 system: metabolism and inhibition studies.\" Drug Metab Dispos 28 (2000): 789-800 | [9] Michalets EL, Williams CR \"Drug interactions with cisapride: clinical implications.\" Clin Pharmacokinet 39 (2000): 49-75 | [10] Gross AS, Goh YD, Addison RS, Shenfield GM \"Influence of grapefruit juice on cisapride pharmacokinetics.\" Clin Pharmacol Ther 65 (1999): 395-401 | [11] Bran S, Murray WA, Hirsch IB, Palmer JP \"Long QT syndrome during high-dose cisapride.\" Arch Intern Med 155 (1995): 765-8"
+}

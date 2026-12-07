@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Saquinavir",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Saquinavir",
+  "Level": "Major",
+  "Interaction_ID": "118292",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ritonavir-boosted saquinavir may increase the plasma concentrations of dapsone. The proposed mechanism is inhibition of the CYP450 3A4-mediated metabolism of dapsone. Pharmacokinetic data are not available.",
+  "Management": "According to the prescribing information for saquinavir, concomitant use with dapsone is contraindicated due to the potential for serious and/or life-threatening cardiac arrhythmias.",
+  "References": "[1] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Kupferschmidt HHT, Fattinger KE, Ha HR, Follath F, Krahenbuhl S \"Grapefruit juice enhances the bioavailability of the HIV protease inhibitor saquinavir in man.\" Br J Clin Pharmacol 45 (1998): 355-9 | [8] Eagling VA, Profit L, Back DJ \"Inhibition of the CYP3A4-mediated metabolism and P-glycoprotein-mediated transport of the HIV-I protease inhibitor saquinavir by grapefruit juice components.\" Br J Clin Pharmacol 48 (1999): 543-52 | [9] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ."
+}

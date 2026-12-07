@@ -1,0 +1,12 @@
+{
+  "name": "Bisacodyl<->Magnesium hydroxide",
+  "Drug_A": "Bisacodyl",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "44580",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: By increasing gastric pH, antacids may reduce the resistance of the enteric coating of bisacodyl tablets, resulting in earlier release of bisacodyl and gastric irritation and dyspepsia.",
+  "Management": "The administration of antacids and bisacodyl should be separated by at least one hour.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

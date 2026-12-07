@@ -1,0 +1,12 @@
+{
+  "name": "Pindolol<->Methacholine",
+  "Drug_A": "Pindolol",
+  "Drug_B": "Methacholine",
+  "Level": "Major",
+  "Interaction_ID": "154606",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Patients who are concurrently receiving beta blockers may have exaggerated or prolonged responses (i.e., bronchoconstriction) to methacholine challenge and may not respond readily to treatment. Beta-2-adrenergic blockade increases airway resistance. Ophthalmically applied beta blockers undergo some systemic absorption and potentially may also interact.",
+  "Management": "Administration of methacholine to a patient on any beta blocker therapy is considered contraindicated.",
+  "References": "[1] \"Product Information. Provocholine (methacholine).\" Methapharm Inc, Brantford, ON."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Cytarabine",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Cytarabine",
+  "Level": "Moderate",
+  "Interaction_ID": "76686",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant or sequential administration of multiple antineoplastic agents may result in additive toxicities, particularly in the bone marrow and gastrointestinal tract.",
+  "Management": "Close clinical and laboratory monitoring for hematologic and nonhematologic toxicities are recommended when antineoplastic agents are administered concurrently or during close intervals. Dosing adjustments may be necessary. The manufacturers' recommendations and institutional protocols for dosage, treatment regimens, monitoring, and management of toxicities should be consulted.",
+  "References": "[1] \"Product Information. Fluorouracil injection (fluorouracil).\" Roche Laboratories, Nutley, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Paraplatin (carboplatin).\" Bristol-Myers Squibb, Princeton, NJ. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Ellence (epirubicin)\" Pharmacia and Upjohn, Kalamazoo, MI. | [7] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [8] \"Product Information. Ifex (ifosfamide).\" Bristol-Myers Squibb, Princeton, NJ. | [9] \"Product Information. Zanosar (streptozocin).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

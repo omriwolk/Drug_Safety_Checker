@@ -1,0 +1,12 @@
+{
+  "name": "Clofarabine<->Guanfacine",
+  "Drug_A": "Clofarabine",
+  "Drug_B": "Guanfacine",
+  "Level": "Moderate",
+  "Interaction_ID": "70021",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with guanfacine may theoretically increase the plasma concentrations and risk of adverse effects of drugs that are substrates of the hepatic uptake transporter, organic cation transporter 1 (OCT1). The proposed mechanism is decreased clearance due to guanfacine-mediated inhibition of OCT1. Based on in vitro data, guanfacine may be an inhibitor of OCT1 at maximal portal vein concentrations. Concomitant use of guanfacine with OCT1 substrates with a similar time to maximum concentration (Tmax) (e.g., metformin), may increase the maximum plasma concentration (Cmax) of these medicines. The clinical significance of this interaction is unknown.",
+  "Management": "Caution is advised if guanfacine is used concomitantly with drugs that are substrates of OCT1, such as metformin. Dosage adjustment and monitoring may be required whenever guanfacine is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Tenex (guanfacine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY."
+}

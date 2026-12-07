@@ -1,0 +1,12 @@
+{
+  "name": "Fludrocortisone<->Pitolisant",
+  "Drug_A": "Fludrocortisone",
+  "Drug_B": "Pitolisant",
+  "Level": "Moderate",
+  "Interaction_ID": "155030",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with pitolisant may decrease the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4. Pitolisant is a borderline/weak inducer of CYP450 3A4.",
+  "Management": "Caution is advised when pitolisant is used in combination with sensitive CYP450 3A4 substrates. Clinical and laboratory monitoring may be appropriate whenever pitolisant is added to or withdrawn from therapy, and dosage adjustments made if necessary. It may be advisable to avoid concomitant use of pitolisant and CYP450 3A4 substrates with a narrow therapeutic index, if possible.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Wakix (pitolisant).\" Harmony Biosciences, LLC, Plymouth Meeting, PA."
+}

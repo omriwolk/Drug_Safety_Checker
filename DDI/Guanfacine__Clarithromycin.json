@@ -1,0 +1,12 @@
+{
+  "name": "Guanfacine<->Clarithromycin",
+  "Drug_A": "Guanfacine",
+  "Drug_B": "Clarithromycin",
+  "Level": "Major",
+  "Interaction_ID": "67826",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of guanfacine, which is primarily metabolized by the isoenzyme. The risk of adverse reactions such as hypotension, bradycardia, and sedation may increase.",
+  "Management": "Caution and dosage adjustment are advised when guanfacine is administered with potent and moderate CYP450 3A4 inhibitors. For extended-release guanfacine, the manufacturers recommend reducing the dosage to half the recommended level during concomitant use . Further dosage adjustments may be required based on patient tolerance and response.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY. | [3] \"Product Information. Tenex (guanfacine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY."
+}

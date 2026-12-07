@@ -1,0 +1,12 @@
+{
+  "name": "Cisplatin<->Lithium carbonate",
+  "Drug_A": "Cisplatin",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "66630",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with cisplatin may transiently decrease the serum concentrations of lithium. The exact mechanism and clinical significance of the interaction is unknown.",
+  "Management": "-",
+  "References": "[1] Beijnen JH, Vlasveld LT, Wanders J, ten Bokkel, Huinink WW, Rodenhuis S \"Effect of cisplatin-containing chemotherapy on lithium serum concentrations.\" Ann Pharmacother 26 (1992): 488-90 | [2] Beijnen JH, Bais EM, ten Bokkel Huinink WW \"Lithium pharmacokinetics during cisplatin-based chemotherapy: a case report.\" Cancer Chemother Pharmacol 33 (1994): 523-6 | [3] Pietruszka LJ, Biermann WA, Vlasses PH \"Evaluation of cisplatin-lithium interaction.\" Drug Intell Clin Pharm 19 (1985): 31-2 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

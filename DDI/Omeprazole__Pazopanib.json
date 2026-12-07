@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Pazopanib",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Pazopanib",
+  "Level": "Major",
+  "Interaction_ID": "34177",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors or H2-receptor antagonists may significantly decrease the oral bioavailability of pazopanib and reduce its concentrations in plasma. The solubility of pazopanib is pH-dependent, thus an increase in pH may interfere with its absorption.",
+  "Management": "Concomitant use of pazopanib with proton pump inhibitors and H2-receptor antagonists should generally be avoided. If acid-suppression therapy is required, short-acting antacids should be considered, with dosing separated by several hours from pazopanib dosing. Similarly, when coadministration with an H2-receptor antagonist is required, it has been recommended that pazopanib be taken without food at least 2 hours before or 10 hours after a dose of the H2-receptor antagonist.",
+  "References": "[1] van Leeuwen RW, van Gelder T, Mathijssen RH, Jansman FG \"Drug-drug interactions with tyrosine-kinase inhibitors: a clinical perspective.\" Lancet Oncol 15 (2014): e315-e326 | [2] Yu G, Zheng QS, Wang DX, Zhou HH, Li GF \"Drug interactions between tyrosine-kinase inhibitors and acid suppressive agents: more than meets the eye.\" Lancet Oncol 15 (2014): e469-70 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Votrient (pazopanib).\" GlaxoSmithKline, Research Triangle Park, NC. | [5] Tan AR, Gibbon DG, Stein MN, et al. \"Effects of ketoconazole and esomeprazole on the pharmacokinetics of pazopanib in patients with solid tumors.\" Cancer Chemother Pharmacol 71 (2013): 1635-43 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Votrient (pazopanib).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

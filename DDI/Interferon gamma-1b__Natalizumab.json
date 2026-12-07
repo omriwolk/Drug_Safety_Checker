@@ -1,0 +1,12 @@
+{
+  "name": "Interferon gamma-1b<->Natalizumab",
+  "Drug_A": "Interferon gamma-1b",
+  "Drug_B": "Natalizumab",
+  "Level": "Major",
+  "Interaction_ID": "117869",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant or recent use of immunosuppressant, immunomodulating, or antineoplastic agents in patients treated with natalizumab may increase the risk of infections including progressive multifocal leukoencephalopathy (PML), a severely disabling, potentially fatal opportunistic viral infection of the brain.",
+  "Management": "The safety and efficacy of natalizumab in combination with immunosuppressant, immunomodulating, antineoplastic or other myelosuppressive agents have not been established. In general, patients receiving chronic therapy with such agents should not be treated with natalizumab due to potentially increased risk of PML and other serious infections. Typical symptoms associated with PML are diverse, progress over days to weeks, and include progressive weakness on one side of the body, clumsiness of limbs, disturbance of vision, and changes in thinking, memory, and orientation leading to confusion and personality changes. Due to the long half-life of natalizumab, immune effects are possible for up to 2 to 3 months following its discontinuation.",
+  "References": "[1] \"Product Information. Tysabri (natalizumab).\" Elan Pharmaceutical/Athena Neurosciences Inc, South San Francisco, CA."
+}

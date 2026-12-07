@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine (bismuth citrate)<->Didanosine",
+  "Drug_A": "Ranitidine (bismuth citrate)",
+  "Drug_B": "Didanosine",
+  "Level": "Minor",
+  "Interaction_ID": "86352",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Ranitidine may slightly increase the bioavailability of didanosine by increasing gastric pH. This interaction is unlikely to be clinically significant.",
+  "Management": "-",
+  "References": "[1] Knupp CA, Graziano FM, Dixon RM, Barbhaiya RH \"Pharmacokinetic-interaction study of didanosine and ranitidine in patients seropositive for human immunodeficiency virus.\" Antimicrob Agents Chemother 36 (1992): 2075-9 | [2] \"Product Information. Videx (didanosine).\" Bristol-Myers Squibb, Princeton, NJ. | [3] \"Product Information. Videx (didanosine).\" Bristol-Myers Squibb, Princeton, NJ."
+}

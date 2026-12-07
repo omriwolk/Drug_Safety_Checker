@@ -1,0 +1,12 @@
+{
+  "name": "Infliximab<->Vincristine",
+  "Drug_A": "Infliximab",
+  "Drug_B": "Vincristine",
+  "Level": "Major",
+  "Interaction_ID": "135253",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of tumor necrosis factor (TNF) blockers with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Serious infections and sepsis, including fatalities, have been reported with the use of TNF blockers, particularly in patients on concomitant immunosuppressive therapy. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids. Concomitant use of TNF blockers with other immunosuppressants such as azathioprine or mercaptopurine may also increase the risk of a rare and often fatal cancer of white blood cells known as hepatosplenic T-Cell lymphoma (HSTCL).",
+  "Management": "Patients receiving a TNF blocker alone or with other immunosuppressive or myelosuppressive agents should be monitored closely for the development of infections. TNF blocker therapy should be discontinued if a serious infection or sepsis occurs. Close monitoring for signs and symptoms of HSTCL (e.g., splenomegaly, hepatomegaly, abdominal pain, persistent fever, night sweats, weight loss) is also recommended during use of TNF blockers, particularly in combination with other immunosuppressants such as azathioprine and mercaptopurine.",
+  "References": "[1] FDA. U.S. Food and Drug Administration \"FDA Drug Safety Communication: Drug labels for the Tumor Necrosis Factor-alpha (TNFa) blockers now include warnings about infection with Legionella and Listeria bacteria. Available from: URL: http://www.fda.gov/Drugs/DrugSafety/ucm270849.htm.\" ([2011 Sept 7]): | [2] \"Product Information. Cimzia (certolizumab).\" UCB Pharma Inc, Smyrna, GA. | [3] \"Product Information. Simponi (golimumab).\" Centocor Inc, Malvern, PA. | [4] \"Product Information. Enbrel (etanercept).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] \"Product Information. Remicade (infliximab).\" Centocor Inc, Malvern, PA. | [6] \"Product Information. Humira (adalimumab).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ibrutinib<->Apalutamide",
+  "Drug_A": "Ibrutinib",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27592",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ibrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The use of ibrutinib in combination with potent CYP450 3A4 inducers such as carbamazepine, enzalutamide, phenobarbital, phenytoin, and rifamycins should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA."
+}

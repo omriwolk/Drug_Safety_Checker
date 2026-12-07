@@ -1,0 +1,12 @@
+{
+  "name": "Spironolactone<->Tacrolimus",
+  "Drug_A": "Spironolactone",
+  "Drug_B": "Tacrolimus",
+  "Level": "Major",
+  "Interaction_ID": "59420",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with potassium-sparing diuretics may potentiate the risk of hyperkalemia associated with the use of tacrolimus, especially in patients with renal impairment.",
+  "Management": "Potassium-sparing diuretics should generally be avoided during tacrolimus therapy. Patients treated with tacrolimus should have serum potassium levels and renal function monitored regularly, and advised to seek medical attention if they experience signs and symptoms of hyperkalemia such as weakness, listlessness, confusion, tingling of the extremities, and irregular heartbeat.",
+  "References": "[1] \"Product Information. Midamor (amiloride).\" Merck & Co, Inc, West Point, PA. | [2] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [3] Marcy TR, Ripley TL \"Aldosterone antagonists in the treatment of heart failure.\" Am J Health Syst Pharm 63 (2006): 49-58 | [4] Perazella MA \"Drug-induced hyperkalemia: old culprits and new offenders.\" Am J Med 109 (2000): 307-14 | [5] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [6] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

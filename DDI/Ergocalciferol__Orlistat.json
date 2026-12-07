@@ -1,0 +1,12 @@
+{
+  "name": "Ergocalciferol<->Orlistat",
+  "Drug_A": "Ergocalciferol",
+  "Drug_B": "Orlistat",
+  "Level": "Minor",
+  "Interaction_ID": "148245",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Orlistat decreases the absorption of fat-soluble vitamins. Vitamin supplements should be taken at least two hours before or after orlistat administration.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Xenical (orlistat).\" Roche Laboratories, Nutley, NJ."
+}

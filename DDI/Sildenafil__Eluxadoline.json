@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Eluxadoline",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Eluxadoline",
+  "Level": "Moderate",
+  "Interaction_ID": "97830",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "It is not known whether, and to what extent, eluxadoline may inhibit CYP450 3A4 and may interact with substrates of the isoenzyme. In vitro studies have shown that eluxadoline is not an inhibitor of CYP450 3A4 at clinically relevant systemic concentrations, but they were not adequate to rule out inhibition of CYP450 3A4 in the gut by eluxadoline. Therefore, the potential for eluxadoline to increase plasma concentrations of oral drugs that are metabolized by CYP450 3A4 should be considered.",
+  "Management": "Caution is advised when eluxadoline is used with sensitive CYP450 3A4 substrates or substrates with narrow therapeutic ranges. These drugs include, but are not limited to: cisapride, colchicine, cyclosporine, fentanyl, ivacaftor, lovastatin, simvastatin, oral midazolam, triazolam, pimozide, quinidine, sildenafil, ergot derivatives, and macrolide immunosuppressants.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [3] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [4] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [5] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [6] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [7] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [8] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [9] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [10] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Isoprenaline<->Opicapone",
+  "Drug_A": "Isoprenaline",
+  "Drug_B": "Opicapone",
+  "Level": "Moderate",
+  "Interaction_ID": "120196",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "COMT inhibitors affect the elimination of drugs metabolized by catechol-O-methyltransferase (COMT) and may potentiate their effects. Arrhythmias, increased heart rate, and blood pressure changes may occur. Entacapone has increased heart rates up to 80% when coadministered with isoproterenol and epinephrine. Ventricular tachycardia has also been reported.",
+  "Management": "The manufacturer recommends that caution be exercised when these drugs are given together. Monitoring for changes in hemodynamic status and ECG is recommended.",
+  "References": "[1] \"Product Information. Comtan (entacapone)\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Tasmar (tolcapone).\" Valeant Pharmaceuticals, Costa Mesa, CA. | [3] Illi A, Sundberg S, Ojala-Karlsson P, Korhonen P, Scheinin M, Gordin A \"The effect of entacapone on the disposition and hemodynamic effects of intravenous isoproterenol and epinephrine.\" Clin Pharmacol Ther 58 (1995): 221-7 | [4] \"Product Information. Ongentys (opicapone).\" Neurocrine Biosciences, Inc., San Diego, CA. | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

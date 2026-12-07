@@ -1,0 +1,12 @@
+{
+  "name": "Naproxen<->Ramucirumab",
+  "Drug_A": "Naproxen",
+  "Drug_B": "Ramucirumab",
+  "Level": "Major",
+  "Interaction_ID": "103271",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretical concerns exist that nonsteroid anti-inflammatory drugs (NSAIDs) and salicylates may potentiate the risk of bleeding and gastrointestinal perforation associated with ramucirumab therapy. Ramucirumab can cause bleeding, including severe and sometimes fatal hemorrhagic complications.",
+  "Management": "Caution is advised if ramucirumab must be used with chronic NSAID or salicylate therapy. Close clinical and laboratory observation for bleeding complications is recommended. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools. Ramucirumab should be permanently discontinued in patients who experience severe bleeding or gastrointestinal perforation.",
+  "References": "[1] \"Product Information. Cyramza (ramucirumab).\" Eli Lilly and Company, Indianapolis, IN."
+}

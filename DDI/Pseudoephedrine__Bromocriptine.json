@@ -1,0 +1,12 @@
+{
+  "name": "Pseudoephedrine<->Bromocriptine",
+  "Drug_A": "Pseudoephedrine",
+  "Drug_B": "Bromocriptine",
+  "Level": "Moderate",
+  "Interaction_ID": "7563",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The combination of bromocriptine and pseudoephedrine has led to postpartum psychosis in one report. The mechanism may be due to synergistic effects of both drugs on the dopaminergic system. In addition, tachycardia, increased blood pressure, and seizure have been reported when other sympathomimetic drugs were given concomitantly. Although this interaction is potentially rare, and causality is not definite, the clinician should exercise caution when these two agents are coadministered.",
+  "Management": "If these two drugs must be taken concurrently, the patient's cardiovascular and mental status should be closely monitored.",
+  "References": "[1] Reeves RR, Pinkofsky HB \"Postpartum psychosis induced by bromocriptine and pseudoephedrine.\" J Fam Pract 45 (1997): 164-6 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

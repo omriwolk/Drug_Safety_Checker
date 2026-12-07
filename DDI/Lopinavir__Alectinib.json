@@ -1,0 +1,12 @@
+{
+  "name": "Lopinavir<->Alectinib",
+  "Drug_A": "Lopinavir",
+  "Drug_B": "Alectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "288175",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of alectinib with other agents that can slow the heart rate may increase the risk of bradycardia.",
+  "Management": "Caution is advised when alectinib is prescribed with other drugs that can cause bradycardia (e.g., beta-blockers; calcium channel blockers; digitalis; dolasetron; flecainide; ivabradine; lacosamide; mefloquine; moricizine; propafenone; quinine; succinylcholine; sunitinib; thalidomide; anticholinesterase or cholinergic agents; protease inhibitors such as atazanavir, lopinavir/ritonavir, and saquinavir/ritonavir). Heart rate and blood pressure should be monitored regularly, and patients should be counseled to seek medical attention if they experience dizziness, lightheadedness, fainting, or irregular heartbeat. Dosage modification of alectinib is not required in cases of asymptomatic bradycardia. However, if symptomatic bradycardia occurs, the manufacturer recommends withholding alectinib until recovery to asymptomatic bradycardia or to a heart rate of >=60 bpm. Evaluate concomitant medications known to cause bradycardia and all antihypertensive medications, then consider dosage adjustments or discontinuation of concomitant medication(s) or alectinib in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Alecensa (alectinib).\" Genentech (2015):"
+}

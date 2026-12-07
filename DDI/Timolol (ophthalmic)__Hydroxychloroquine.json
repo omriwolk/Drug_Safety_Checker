@@ -1,0 +1,12 @@
+{
+  "name": "Timolol (ophthalmic)<->Hydroxychloroquine",
+  "Drug_A": "Timolol (ophthalmic)",
+  "Drug_B": "Hydroxychloroquine",
+  "Level": "Moderate",
+  "Interaction_ID": "48752",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may increase the systemic effects of topically administered timolol, which is metabolized by the isoenzyme. Following ocular administration, timolol is systemically absorbed and can reach plasma levels associated with adverse beta-adrenergic blocking effects such as bronchospasm, depression, bradycardia, and hypotension. The risk may be increased if clearance of the drug is significantly diminished by concomitant CYP450 2D6 inhibitors.",
+  "Management": "Patients should be monitored for systemic beta-adrenergic blocking effects of topical timolol during coadministration with CYP450 2D6 inhibitors such as cimetidine, quinidine, and certain selective serotonin reuptake inhibitors. Particular caution is warranted in elderly patients, since they are generally more susceptible to adverse effects of topically administered beta blockers.",
+  "References": "[1] Fraunfelder FT, Fraunfelder FW; Randall JA \"Drug-Induced Ocular Side Effects 5th\" Boston, MA: Butterworth-Heinemann (2001): | [2] Edeki TI, He HB, Wood AJJ \"Pharmacogenetic explanation for excessive beta-blockade following timolol eye drops: potential for oral-ophthalmic drug interaction.\" JAMA 274 (1995): 1611-3 | [3] Lewis RV, Lennard MS, Jackson PR, Tucker GT, Ramsay LE, Woods HF \"Timolol and atenolol: relationships between oxidation phenotype, pharmacokinetics and pharmacodynamics.\" Br J Clin Pharmacol 19 (1985): 329-33 | [4] Dinai Y, Sharir M, Floman NN, Halkin H \"Bradycardia induced by interaction between quinidine and ophthalmic timolol.\" Ann Intern Med 103 (1985): 890-1 | [5] Higginbotham E \"Topical beta-adrenergic antagonists and quinidine: a risky interaction.\" Arch Ophthalmol 114 (1996): 745-6 | [6] Ishii Y, Nakamura K, Tsutsumi K, Kotegawa T, Nakano S, Nakatsuka K \"Drug interaction between cimetidine and timolol ophthalmic solution: Effect on heart rate and intraocular pressure in healthy Japanese volunteers.\" J Clin Pharmacol 40 (2000): 193-9 | [7] Alvan G, Calissendorff B, Seideman P, Widmark K, Widmark G \"Absorption of ocular timolol.\" Clin Pharmacokinet 5 (1980): 95-100"
+}

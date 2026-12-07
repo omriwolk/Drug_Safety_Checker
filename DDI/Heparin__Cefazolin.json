@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Cefazolin",
+  "Drug_A": "Heparin",
+  "Drug_B": "Cefazolin",
+  "Level": "Minor",
+  "Interaction_ID": "60063",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Cefazolin has been associated with an increase in prothrombin time and episodes of bleeding. These effects may potentiate the effects of heparin. Usually, no special management is necessary, but the patient should be monitored for bleeding if cefazolin and heparin must be given together. Vitamin K has been successfully used to treat cephalosporin-induced coagulopathies.",
+  "Management": "-",
+  "References": "[1] Lerner PI, Lubin A \"Coagulopathy with cefazolin in uremia.\" N Engl J Med 290 (1974): 1324 | [2] Khaleeli M, Giorgio AJ \"Defective platelet function after cephalosporin administration.\" Blood 48 (1976): 791-2 | [3] Angaran DM, Dias VC, Arom KV, et al \"The comparative influence of prophylactic antibiotics on the prothrombin response to warfarin in the postoperative prosthetic cardiac valve patient.\" Ann Surg 206 (1987): 155-61"
+}

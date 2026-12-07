@@ -1,0 +1,12 @@
+{
+  "name": "Ropivacaine<->Zafirlukast",
+  "Drug_A": "Ropivacaine",
+  "Drug_B": "Zafirlukast",
+  "Level": "Minor",
+  "Interaction_ID": "162809",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may modestly increase the plasma concentrations of ropivacaine. Although ropivacaine is primarily metabolized by CYP450 1A2, it has been shown to undergo some metabolism via CYP450 3A4.",
+  "Management": "-",
+  "References": "[1] Jokinen MJ, Ahonen J, Neuvonen PJ, Olkkola KT \"The effect of erythromycin, fluvoxamine, and their combination on the pharmacokinetics of ropivacaine.\" Anesth Analg 91 (2000): 1207-12 | [2] Ekstrom G, Gunnarsson UB \"Ropivacaine, a new amide-type local anesthetic agent, is metabolized by cytochromes P450 1A and 3A in human liver microsomes.\" Drug Metab Dispos 24 (1996): 955-61 | [3] Arlander E, Ekstrom G, Alm C, Carrillo JA, Bielenstein M, Bottiger Y, Bertilsson L, Gustafsson LL \"Metabolism of ropivacaine in humans is mediated by CYP1A2 and to a minor extent by CYP3A4: An interaction study with fluvoxamine and ketoconazole as in vivo inhibitors.\" Clin Pharmacol Ther 64 (1998): 484-91 | [4] McClure JH \"Ropivacaine.\" Br J Anaesth 76 (1996): 300-7 | [5] \"Product Information. Naropin (ropivacaine).\" Astra USA, Westborough, MA. | [6] Halldin MM, Bredberg E, Angelin B, Arvidsson T, Askemark Y, Elofsson S, Widman M \"Metabolism and excretion of ropivacaine in humans.\" Drug Metab Dispos 24 (1996): 962-8 | [7] Oda Y, Furuichi K, Tanaka K, Hiroi T, Imaoka S, Asada A, Fujimori M, Funae Y \"Metabolism of a new local anesthetic, ropivacaine, by human hepatic cytochrome P450.\" Anesthesiology 82 (1995): 214-20"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Salmeterol<->Atazanavir",
+  "Drug_A": "Salmeterol",
+  "Drug_B": "Atazanavir",
+  "Level": "Major",
+  "Interaction_ID": "34712",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the systemic levels and pharmacologic effects of salmeterol, which is primarily metabolized by the isoenzyme. Because salmeterol prolongs the QT interval in a dose-dependent manner, high systemic levels of salmeterol may increase the risk of ventricular arrhythmias such as ventricular tachycardia, ventricular fibrillation, and torsade de pointes.",
+  "Management": "The use of salmeterol in combination with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, voriconazole, nefazodone, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics is not recommended.",
+  "References": "[1] \"Product Information. Severent (salmeterol).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

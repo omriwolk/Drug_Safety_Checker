@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Mirabegron",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Mirabegron",
+  "Level": "Moderate",
+  "Interaction_ID": "91224",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with mirabegron may increase the plasma concentrations of drugs that are primarily metabolized by CYP450 2D6. The mechanism is decreased clearance due to inhibition of CYP450 2D6 activity by mirabegron.",
+  "Management": "Caution is advised if mirabegron must be used concomitantly with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever mirabegron is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Myrbetriq (mirabegron).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] \"Product Information. Myrbetriq (mirabegron).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

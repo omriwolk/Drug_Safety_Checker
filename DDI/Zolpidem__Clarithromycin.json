@@ -1,0 +1,12 @@
+{
+  "name": "Zolpidem<->Clarithromycin",
+  "Drug_A": "Zolpidem",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "68161",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of zolpidem, which is partially metabolized by the isoenzyme.",
+  "Management": "Caution is advised when zolpidem is used with CYP450 3A4 inhibitors. Patients should be advised to avoid driving, operating machinery, or engaging in potentially hazardous activities requiring mental alertness and motor coordination until they know how the medications affect them, and to notify their physician if they experience excessive somnolence or dizziness.",
+  "References": "[1] Luurila H, Kivisto KT, Neuvonen PJ \"Effect of itraconazole on the pharmacokinetics and pharmacodynamics of zolpidem.\" Eur J Clin Pharmacol 54 (1998): 163-6 | [2] Greenblatt DJ, vonMoltke LL, Harmatz JS, Mertzanis P, Graf JA, Durol ALB, Counihan M, RothSchechter B, Shader RI \"Kinetic and dynamic interaction study of zolpidem with ketoconazole, itraconazole, and fluconazole.\" Clin Pharmacol Ther 64 (1998): 661-71 | [3] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [4] Greenblatt DJ, von Moltke LL, Harmatz JS, et al. \"Differential impairment of triazolam and zolpidem clearance by ritonavir.\" J Acquir Immune Defic Syndr 24 (2000): 129-36 | [5] Saari TI, Laine K, Leino K, Valtonen M, Neuvonen PJ, Olkkola KT \"Effect of voriconazole on the pharmacokinetics and pharmacodynamics of zolpidem in healthy subjects.\" Br J Clin Pharmacol 63 (2007): 116-20 | [6] Farkas D, Volak L, Harmatz J, von Moltke L, Court M, Greenblatt D \"Short-term clarithromycin administration impairs clearance and enhances pharmacodynamic effects of trazodone but not of zolpidem.\" Clin Pharmacol Ther 85 (2009): 644-50 | [7] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [8] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84 | [9] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ."
+}

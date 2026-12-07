@@ -1,0 +1,12 @@
+{
+  "name": "Aluminum hydroxide<->Chenodeoxycholic acid",
+  "Drug_A": "Aluminum hydroxide",
+  "Drug_B": "Chenodeoxycholic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "62014",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Aluminum-based antacids have been shown to adsorb bile acids in vitro and may be expected to interfere with the gastrointestinal absorption of chenodeoxycholic acid, which is a naturally occurring human bile acid.",
+  "Management": "To minimize the potential for interaction, it may be helpful to separate the dosing of chenodeoxycholic acid and aluminum-based antacids by several hours. However, clinical data are lacking to support a recommendation.",
+  "References": "[1] \"Product Information. Chenodal (chenodeoxycholic acid).\" Manchester Pharmaceutical, Fort Collins, CO. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

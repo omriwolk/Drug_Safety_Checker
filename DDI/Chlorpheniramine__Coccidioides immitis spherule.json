@@ -1,0 +1,12 @@
+{
+  "name": "Chlorpheniramine<->Coccidioides immitis spherule",
+  "Drug_A": "Chlorpheniramine",
+  "Drug_B": "Coccidioides immitis spherule",
+  "Level": "Moderate",
+  "Interaction_ID": "3593",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Antihistamines may diminish the response to diagnostic skin test antigens. Falsely insignificant or false-negative results may occur in such patients.",
+  "Management": "Antihistamines should be discontinued approximately 2 to 4 days prior to skin testing procedures.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] NLM. National Library of Medicine. NIH. National Institutes of Health \"Trichophyton for intradermal skin testing (trichophyton mentagrophytes and trichophyton rubrum) injection [Allermed Laboratories, Inc.] Available from: URL: http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeffe62-b538-43ca-a3b9-47e28b765d89\" ([cited 2014]): | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ."
+}

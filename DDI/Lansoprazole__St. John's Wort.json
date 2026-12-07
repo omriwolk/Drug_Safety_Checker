@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->St. John's Wort",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "St. John's Wort",
+  "Level": "Moderate",
+  "Interaction_ID": "291964",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 2C19 and/or 3A4, such as rifampin and St. John's wort, may significantly decrease the plasma concentrations of drugs which are primarily metabolized by these isoenzymes.",
+  "Management": "Caution is advised when potent inducers of CYP450 2C19 and/or 3A4 are used concomitantly with medications that are substrates of these CYP450 isoenzymes. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever St. John's wort or rifampin is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Rifadin (rifampin).\" Hoechst Marion Roussel (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

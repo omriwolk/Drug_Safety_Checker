@@ -1,0 +1,12 @@
+{
+  "name": "Eplerenone<->Potassium citrate",
+  "Drug_A": "Eplerenone",
+  "Drug_B": "Potassium citrate",
+  "Level": "Major",
+  "Interaction_ID": "67308",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The principal risk of eplerenone is hyperkalemia. Coadministration with potassium salts or potassium-sparing diuretics may increase this risk due to additive pharmacodynamic effects.",
+  "Management": "Given the potential for serious, sometimes fatal cardiac arrhythmias associated with hyperkalemia, the use of eplerenone with potassium salts or potassium-sparing diuretics is considered contraindicated.",
+  "References": "[1] Marcy TR, Ripley TL \"Aldosterone antagonists in the treatment of heart failure.\" Am J Health Syst Pharm 63 (2006): 49-58 | [2] \"Product Information. Inspra (eplerenone).\" Searle, Chicago, IL."
+}

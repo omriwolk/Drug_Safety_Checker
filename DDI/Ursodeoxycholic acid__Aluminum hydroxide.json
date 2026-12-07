@@ -1,0 +1,12 @@
+{
+  "name": "Ursodeoxycholic acid<->Aluminum hydroxide",
+  "Drug_A": "Ursodeoxycholic acid",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "114871",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Aluminum-containing antacids may reduce the absorption of ursodiol. The clinical significance is unknown. Monitoring for altered efficacy may be advisable.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Actigall capsules (ursodiol).\" Novartis Pharmaceutical, Research Triangle Pk, NC."
+}

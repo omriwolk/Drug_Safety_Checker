@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium sulfate<->Baloxavir marboxil",
+  "Drug_A": "Magnesium sulfate",
+  "Drug_B": "Baloxavir marboxil",
+  "Level": "Moderate",
+  "Interaction_ID": "38522",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with polyvalent cation-containing products may decrease the plasma concentrations and therapeutic efficacy of baloxavir. The proposed mechanism is chelation of baloxavir by polyvalent cations, forming a complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Concurrent administration of baloxavir marboxil with polyvalent cation-containing laxatives, antacids, or oral supplements (e.g., aluminum, calcium, iron, magnesium, selenium, zinc) should generally be avoided.",
+  "References": "[1] \"Product Information. Xofluza (baloxavir marboxil).\" Genentech, South San Francisco, CA. | [2] \"Product Information. Xofluza (baloxavir marboxil).\" Genentech, South San Francisco, CA. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

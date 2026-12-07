@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Peginterferon beta-1a",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Peginterferon beta-1a",
+  "Level": "Moderate",
+  "Interaction_ID": "67582",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of cladribine with beta interferons may increase the risk of lymphopenia. The mechanism involves additive risk of lymphopenia.",
+  "Management": "Concomitant use of cladribine and beta interferons is not recommended.",
+  "References": "[1] Montalban X, Leist TP, Cohen BA, et.al \"Cladribine tablets added to IFN-â in active relapsing MS: The ONWARD study.\" Neurol Neruroimmunol Neuroinflamm 11 (2018): e477 | [2] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

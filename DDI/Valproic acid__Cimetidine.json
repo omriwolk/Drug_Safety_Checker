@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Cimetidine",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "65554",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may inhibit the hepatic metabolism of valproate. The clinical significance of this interaction is unknown. The interaction may be most significant in patients with serum valproic acid levels near the upper limit of the therapeutic range.",
+  "Management": "-",
+  "References": "[1] Webster LK, Mihaly GW, Jones DB, et al \"Effect of cimetidine and ranitidine on carbamazepine and sodium valproate pharmacokinetics.\" Eur J Clin Pharmacol 27 (1984): 341-3 | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

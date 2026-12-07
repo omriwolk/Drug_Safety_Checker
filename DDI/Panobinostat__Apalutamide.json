@@ -1,0 +1,12 @@
+{
+  "name": "Panobinostat<->Apalutamide",
+  "Drug_A": "Panobinostat",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27724",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of panobinostat, which is partially metabolized by the isoenzyme.",
+  "Management": "Concomitant use of panobinostat with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

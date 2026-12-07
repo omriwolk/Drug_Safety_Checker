@@ -1,0 +1,12 @@
+{
+  "name": "Carmustine<->Thiotepa",
+  "Drug_A": "Carmustine",
+  "Drug_B": "Thiotepa",
+  "Level": "Major",
+  "Interaction_ID": "59180",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Thiotepa may intensify the toxicity of other alkylating agents (or radiation) rather than enhance therapeutic response.",
+  "Management": "It is not advisable to combine chemotherapeutic agents (or modalities) that have the same mechanism of action. If these agents must follow each other, it is important that recovery from the first agent (or modality) be complete, as indicated by white blood cell count, before therapy with a second agent (or modality) is instituted.",
+  "References": "[1] \"Product Information. Thiotepa (thiotepa).\" Hikma USA (formerly West-Ward Pharmaceutical Corporation), Eatontown, NJ."
+}

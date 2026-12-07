@@ -1,0 +1,12 @@
+{
+  "name": "Clorazepic acid<->Ceritinib",
+  "Drug_A": "Clorazepic acid",
+  "Drug_B": "Ceritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "61067",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ceritinib may increase the plasma concentrations of drugs that are primarily metabolized by CYP450 2C9 and/or 3A4. In vitro data suggest that ceritinib may inhibit these isoenzymes at clinical concentrations.",
+  "Management": "Concomitant use of ceritinib and sensitive CYP450 2C9/3A4 substrates or substrates with narrow therapeutic ranges should generally be avoided. These drugs include alfentanil, colchicine, cyclosporine, ergot derivatives, fentanyl, lovastatin, simvastatin, oral midazolam, triazolam, phenytoin, pimozide, quinidine, sildenafil, sirolimus, tacrolimus, and warfarin. If coadministration is required, dosage reductions for the CYP450 2C9 or 3A4 substrates should be considered.",
+  "References": "[1] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Yoovathaworn KC, Sriwatanakul K, Thithapandha A \"Influence of caffeine on aspirin pharmacokinetics.\" Eur J Drug Metab Pharmacokinet 11 (1986): 71-6 | [4] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [6] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Urokinase<->Enalapril",
+  "Drug_A": "Urokinase",
+  "Drug_B": "Enalapril",
+  "Level": "Moderate",
+  "Interaction_ID": "98810",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of a tissue plasminogen activator with an angiotensin enzyme converting (ACE) inhibitor may increase the risk of angioedema and anaphylactoid reactions. The mechanism is unknown.",
+  "Management": "It is recommended to monitor patients for adverse reactions during concomitant therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Activase (alteplase).\" Genentech, South San Francisco, CA. | [4] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [5] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [6] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

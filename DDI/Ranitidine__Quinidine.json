@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine<->Quinidine",
+  "Drug_A": "Ranitidine",
+  "Drug_B": "Quinidine",
+  "Level": "Moderate",
+  "Interaction_ID": "6879",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may increase serum quinidine levels and the risk of toxicity. The mechanism may be related to decreased CYP450 hepatic metabolism or competitive inhibition of renal excretion.",
+  "Management": "If patients require cimetidine or ranitidine during quinidine therapy, monitoring for clinical and laboratory evidence of quinidine toxicity is recommended. Patients should be advised to notify their physician if they experience tinnitus, hearing loss, visual disturbances, diarrhea, dizziness, weakness, headache, syncope, or rapid or irregular heartbeats.",
+  "References": "[1] Iliopoulou A, Kontogiannis D, Tsoutsos D, Moulopoulos S \"Quinidine-ranitidine adverse reaction.\" Eur Heart J 7 (1986): 360 | [2] Hardy BG, Istvan ZT, Golden L, Lalka D, Schentag JJ \"Effect of cimetidine on the pharmacokinetics pharmacodynamics of quinidine.\" Am J Cardiol 52 (1983): 172-5 | [3] Farringer JA, McWay-Hess K, Clementi WA \"Cimetidine-quinidine interaction.\" Clin Pharm 3 (1984): 81-3 | [4] Kolb KW, Garnett WR, Small RE, Vetrovec GW, Kline BJ, Fox T \"Effect of cimetidine on quinidine clearance.\" Ther Drug Monit 6 (1984): 306-12 | [5] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [6] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [7] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71 | [8] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76"
+}

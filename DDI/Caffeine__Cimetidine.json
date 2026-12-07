@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Cimetidine",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "53369",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Caffeine effects may be increased in patients also taking cimetidine. The mechanism may be due to decreased caffeine metabolism induced by cimetidine. Although adequate clinical data are lacking, a reduction in dose or elimination of caffeine may be needed if excess CNS stimulation is observed.",
+  "Management": "-",
+  "References": "[1] Broughton LJ, Rodgers HJ \"Decreased systenuc clearance of caffeine due to cimetidine.\" Br J Clin Pharmacol 12 (1981): 155-9 | [2] \"Product Information. Tagamet (cimetidine).\" SmithKline Beecham, Philadelphia, PA. | [3] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [4] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

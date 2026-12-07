@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Osilodrostat",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Osilodrostat",
+  "Level": "Major",
+  "Interaction_ID": "148463",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or 2B6 may decrease the plasma concentrations of osilodrostat, which is partially metabolized by these isoenzymes.",
+  "Management": "An increase in the dosage of osilodrostat may be required during concomitant use of a potent CYP450 3A4 and/or 2B6 inducer. Dosage adjustments should be based on clinical response and tolerance. Patients should have regular monitoring of 24-hour urine free cortisol and serum or plasma cortisol during treatment, as well as regular evaluations of their signs and symptoms. A reduction in dosage of osilodrostat may be required if the potent CYP450 3A4 and/or 2B6 inducer is discontinued during treatment with osilodrostat.",
+  "References": "[1] \"Product Information. Isturisa (osilodrostat).\" Recordati Rare Diseases Inc, Lebanon, NJ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

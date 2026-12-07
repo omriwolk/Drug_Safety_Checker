@@ -1,0 +1,12 @@
+{
+  "name": "Allopurinol<->Bendamustine",
+  "Drug_A": "Allopurinol",
+  "Drug_B": "Bendamustine",
+  "Level": "Moderate",
+  "Interaction_ID": "17595",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of bendamustine with allopurinol may increase the risk of severe skin reactions. The potential mechanism of interaction has not been established.",
+  "Management": "Although allopurinol may be given to prevent tumor lysis syndrome during treatment with bendamustine, caution is advised when these medications are used together. Because skin reactions may be progressive and increase in severity with further treatment, patients who develop skin reactions should be closely monitored. The manufacturer recommends that bendamustine be withheld or discontinued if skin reactions are severe or progressive.",
+  "References": "[1] \"Product Information. Bendeka (bendamustine).\" Teva Pharmaceuticals USA, North Wales, PA. | [2] \"Product Information. Treanda (bendamustine).\" Cephalon Inc, West Chester, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Anastrozole<->Tucatinib",
+  "Drug_A": "Anastrozole",
+  "Drug_B": "Tucatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "25470",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C8 may increase the plasma concentrations of tucatinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Increased monitoring is advised if tucatinib is coadministered with CYP450 2C8 inhibitors. Dosage adjustments may be required based on clinical response and tolerance.",
+  "References": "[1] \"Product Information. Tukysa (tucatinib).\" Seattle Genetics Inc, Bothell, WA. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

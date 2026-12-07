@@ -1,0 +1,12 @@
+{
+  "name": "Rifapentine<->Cabozantinib",
+  "Drug_A": "Rifapentine",
+  "Drug_B": "Cabozantinib",
+  "Level": "Major",
+  "Interaction_ID": "53270",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of cabozantinib, which is a substrate of the isoenzyme.",
+  "Management": "Chronic use of potent CYP450 3A4 inducers during treatment with cabozantinib should be avoided whenever possible. If chronic coadministration is required, the daily dosage of cabozantinib should be increased in accordance with the prescribing information for the specific product. For the treatment of progressive, metastatic medullary thyroid cancer (capsule formulation), the recommendation is to increase cabozantinib dosage by 40 mg (e.g., from 140 mg to 180 mg daily or from 100 mg to 140 mg daily) as tolerated, not to exceed 180 mg/day.",
+  "References": "[1] \"Product Information. Cabometyx (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [2] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [3] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA."
+}

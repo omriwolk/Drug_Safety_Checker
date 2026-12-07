@@ -1,0 +1,12 @@
+{
+  "name": "Coagulation factor VIIa Recombinant Human<->Emicizumab",
+  "Drug_A": "Coagulation factor VIIa Recombinant Human",
+  "Drug_B": "Emicizumab",
+  "Level": "Moderate",
+  "Interaction_ID": "97949",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Preclinical experiments suggest a possibility for hypercoagulability when emicizumab is used with factor VIIa or factor VIII.",
+  "Management": "Patients should be monitored for development of thrombosis if emicizumab is coadministered with factors VIIa or VIII.",
+  "References": "[1] \"Product Information. Hemlibra (emicizumab).\" Genentech, South San Francisco, CA."
+}

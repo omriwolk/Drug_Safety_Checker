@@ -1,0 +1,12 @@
+{
+  "name": "Aminophylline<->Thyroid, porcine",
+  "Drug_A": "Aminophylline",
+  "Drug_B": "Thyroid, porcine",
+  "Level": "Moderate",
+  "Interaction_ID": "100199",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The metabolism of theophylline is directly related to thyroid function. Theophylline clearance is decreased in hypothyroid patients and increased in hyperthyroid patients. Toxicity or subtherapeutic levels may occur. Similar interactions may occur with other methylxanthines.",
+  "Management": "When thyroid hormone dosage is instituted, discontinued, or changed, close observation for altered theophylline effect and serum concentrations is recommended. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms, or any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeats.",
+  "References": "[1] Bauman JH, Teichman S, Wible DA \"Increased theophylline clearance in a patient with hyperthyroidism.\" Ann Allergy 52 (1984): 94-6 | [2] Vozeh S, Otten M, Staub JJ, Follath F \"Influence of thyroid function on theophylline kinetics.\" Clin Pharmacol Ther 36 (1984): 634-40 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [5] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

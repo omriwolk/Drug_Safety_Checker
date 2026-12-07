@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Clonidine",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Clonidine",
+  "Level": "Minor",
+  "Interaction_ID": "3332",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Clonidine prolongs the duration of lidocaine anesthesia in peripheral and central neuraxial blocks. Data have been conflicting as to whether the mechanism is pharmacokinetic or pharmacodynamic.",
+  "Management": "-",
+  "References": "[1] Kopacz DJ, Bernards CM \"Effect of Clonidine on Lidocaine Clearance In Vivo: A Microdialysis Study in Humans.\" Anesthesiology 95 (2001): 1371-1376 | [2] Inomata S, Tanaka E, Miyabe M, et al. \"Plasma Lidocaine Concentrations During Continuous Thoracic Epidural Anesthesia After Clonidine Premedication in Children.\" Anesth Analg 93 (2001): 1147-1151"
+}

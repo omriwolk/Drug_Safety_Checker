@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Kanamycin",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Kanamycin",
+  "Level": "Moderate",
+  "Interaction_ID": "106142",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of an oral aminoglycoside and methotrexate may lead to decreased gastrointestinal absorption of methotrexate which could result in reduced efficacy of methotrexate. The proposed mechanism is a malabsorption syndrome caused by oral aminoglycosides. It has been suggested that increased absorption could occur with kanamycin.",
+  "Management": "Patients should be closely monitored for altered efficacy and safety of methotrexate. Consider the intravenous route of administration for methotrexate to avoid the interaction.",
+  "References": "[1] Cohen MH, Creaven PJ, Fossieck BE, Johnston AV, Williams CL \"Effect of oral prophylactic broad spectrum nonabsorbable antibiotics on the gastrointestinal absorption of nutrients and methotrexate in small cell bronchogenic carcinoma patients.\" Cancer 38 (1976): 1556-9 | [2] Shen DD, Azarnoff DL \"Clinical pharmacokinetics of methotrexate.\" Clin Pharmacokinet 3 (1978): 1-13 | [3] Keusch GT, Troncale FJ, Buchanan RD \"Malabsorption due to paromomycin.\" Arch Intern Med 125 (1970): 273-6 | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

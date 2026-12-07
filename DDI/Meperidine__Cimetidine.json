@@ -1,0 +1,12 @@
+{
+  "name": "Meperidine<->Cimetidine",
+  "Drug_A": "Meperidine",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "65660",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the plasma concentrations of meperidine. The proposed mechanism is cimetidine inhibition of meperidine metabolism via hepatic microsomal enzymes.",
+  "Management": "Caution is advised if meperidine must be used with cimetidine. Patients should be closely monitored for potentially excessive or prolonged central nervous system and respiratory depression. Ambulatory patients should be made aware of the possibility of additive CNS effects (e.g., drowsiness, dizziness, lightheadedness, confusion) and counseled to avoid activities requiring mental alertness until they know how these agents affect them. Patients should also be advised to notify their physician if they experience excessive or prolonged CNS effects that interfere with their normal activities. Alternatively, use of another H2-antagonist such as famotidine, nizatidine, or ranitidine may be considered, as these agents have not been shown to significantly affect CYP450 metabolism.",
+  "References": "[1] \"Product Information. Demerol (meperidine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] Guay DR, Meatherall RC, Chalmers JL, Grahame GR, Hudson RJ \"Ranitidine does not alter pethidine disposition in man.\" Br J Clin Pharmacol 20 (1985): 55-9 | [3] Guay DR, Meatherall RC, Chalmers JL, Grahame GR \"Cimetidine alters pethidine disposition in man.\" Br J Clin Pharmacol 18 (1984): 907-14"
+}

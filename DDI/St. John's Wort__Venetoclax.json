@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Venetoclax",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Venetoclax",
+  "Level": "Major",
+  "Interaction_ID": "175663",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of venetoclax, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of venetoclax with potent and moderate CYP450 3A4 inducers should generally be avoided. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible.",
+  "References": "[1] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

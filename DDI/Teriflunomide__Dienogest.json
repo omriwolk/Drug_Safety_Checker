@@ -1,0 +1,12 @@
+{
+  "name": "Teriflunomide<->Dienogest",
+  "Drug_A": "Teriflunomide",
+  "Drug_B": "Dienogest",
+  "Level": "Moderate",
+  "Interaction_ID": "298552",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with teriflunomide may increase the plasma concentrations of contraceptive hormones. The mechanism of interaction has not been described.",
+  "Management": "Caution is advised if teriflunomide is prescribed in patients receiving hormonal contraceptives due to the potential for increased adverse effects such as thromboembolism. Consideration should be given to the type or dose of contraceptives used in combination with teriflunomide.",
+  "References": "[1] \"Product Information. Aubagio (teriflunomide).\" Genzyme Corporation (2012):"
+}

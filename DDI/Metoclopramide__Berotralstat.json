@@ -1,0 +1,12 @@
+{
+  "name": "Metoclopramide<->Berotralstat",
+  "Drug_A": "Metoclopramide",
+  "Drug_B": "Berotralstat",
+  "Level": "Moderate",
+  "Interaction_ID": "138924",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with berotralstat may increase the plasma concentrations and effects of drugs that are substrates of CYP450 3A4 and/or 2D6. The mechanism is decreased clearance due to inhibition of CYP450 3A4 and 2D6 activity by berotralstat.",
+  "Management": "Caution is advised when berotralstat is coadministered with drugs that are substrates of CYP450 3A4 and/or 2D6, particularly those with a narrow therapeutic index including but not limited to thioridazine, pimozide, cyclosporine, and fentanyl.",
+  "References": "[1] \"Product Information. Orladeyo (berotralstat).\" BioCryst Pharmaceuticals Inc, Durham, NC."
+}

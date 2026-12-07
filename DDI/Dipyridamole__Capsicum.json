@@ -1,0 +1,12 @@
+{
+  "name": "Dipyridamole<->Capsicum",
+  "Drug_A": "Dipyridamole",
+  "Drug_B": "Capsicum",
+  "Level": "Minor",
+  "Interaction_ID": "33801",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretically, capsicum may potentiate the risk of bleeding in patients treated with agents that affect hemostasis such as anticoagulants, platelet inhibitors, thrombin inhibitors, thrombolytic agents, or agents that commonly cause thrombocytopenia. Animal and limited human data suggest that capsicum may increase fibrinolytic activity, lower plasma fibrinogen levels, increase plasma antithrombin III levels, inhibit platelet aggregation, and prolong bleeding time. In patients who have used capsicum extensively prior to receiving anticoagulation, antiplatelet, or thrombolytic therapy, the potential for an interaction should be considered. Clinical and laboratory observation for hematologic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "Management": "-",
+  "References": "[1] Heck AM, DeWitt BA, Lukes AL \"Potential interactions between alternative therapies and warfarin.\" Am J Health Syst Pharm 57 (2000): 1221-7; quiz 1228-30"
+}

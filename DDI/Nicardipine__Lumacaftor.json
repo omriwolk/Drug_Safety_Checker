@@ -1,0 +1,12 @@
+{
+  "name": "Nicardipine<->Lumacaftor",
+  "Drug_A": "Nicardipine",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301273",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of calcium channel blockers, the majority of which are primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of calcium channel blockers with potent CYP450 3A4 inducers should generally be avoided. If coadministration is necessary, pharmacologic response should be monitored more closely following the initiation or discontinuation of the CYP450 3A4 inducer, and the CCB dosage adjusted accordingly.",
+  "References": "[1] Tada Y, Tsuda Y, Otsuka T, et al. \"Case report: nifedipine-rifampicin interaction attenuates the effect on blood pressure in a patient with essential hypertension.\" Am J Med Sci 303 (1992): 25-7 | [2] \"Product Information. Mycobutin (rifabutin).\" Pharmacia and Upjohn (2001): | [3] \"Product Information. Rifadin (rifampin).\" Hoechst Marion Roussel (2001):"
+}

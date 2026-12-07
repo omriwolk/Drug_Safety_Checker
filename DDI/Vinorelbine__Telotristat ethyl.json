@@ -1,0 +1,12 @@
+{
+  "name": "Vinorelbine<->Telotristat ethyl",
+  "Drug_A": "Vinorelbine",
+  "Drug_B": "Telotristat ethyl",
+  "Level": "Moderate",
+  "Interaction_ID": "169612",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with telotristat ethyl may decrease the plasma concentrations of drugs that are substrates of CYP450 3A4 and/or 2B6 isoenzymes. The proposed mechanism is accelerated clearance due to induction of CYP450 3A4 and/or 2B6 (in vitro) isoenzymes by telotristat ethyl.",
+  "Management": "When drugs that are known substrates of CYP450 3A4 and/or 2B6 are coadministered with telotristat ethyl, the possibility of a diminished therapeutic response to those drugs should be considered. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs, particularly those with a narrow therapeutic range, whenever telotristat ethyl is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX. | [3] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX."
+}

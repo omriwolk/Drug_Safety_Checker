@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Lomitapide",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Lomitapide",
+  "Level": "Major",
+  "Interaction_ID": "144142",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration of lomitapide with other agents known to induce hepatotoxicity may potentiate the risk of liver injury. Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of lomitapide, which is primarily metabolized by the isoenzyme.",
+  "Management": "The maximum recommended dosage of lomitapide is 30 mg daily when used in combination with weak CYP450 3A4 inhibitors such as amiodarone, atorvastatin, bicalutamide, cyclosporine, danazol, isoniazid, ivacaftor, lapatinib, nilotinib, pazopanib, zafirlukast, and zileuton. Caution is advised because these agents may also have additive hepatotoxic effects with lomitapide. Patients treated with lomitapide should have serum ALT, AST, alkaline phosphatase, and total bilirubin monitored prior to initiation of treatment and regularly during treatment in accordance with the product labeling, and the dosing adjusted or interrupted as necessary. Since alcohol may increase levels of hepatic fat and induce or exacerbate liver injury, the manufacturer recommends that patients taking lomitapide not consume more than one alcoholic drink per day. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice.",
+  "References": "[1] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [5] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [6] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [7] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1 | [8] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8"
+}

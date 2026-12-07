@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Trimetrexate",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Trimetrexate",
+  "Level": "Minor",
+  "Interaction_ID": "192765",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Trimetrexate is metabolized by cytochrome P-450 hepatic enzymes. Theoretically, drugs that inhibit this enzyme system, such as ketoconazole, may inhibit the metabolism of trimetrexate. This interaction has not yet been reported in a clinical situation.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Neutrexin (trimetrexate).\" US Bioscience, West Conshohocken, PA."
+}

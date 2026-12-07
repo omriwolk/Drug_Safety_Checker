@@ -1,0 +1,12 @@
+{
+  "name": "Cabazitaxel<->Erdafitinib",
+  "Drug_A": "Cabazitaxel",
+  "Drug_B": "Erdafitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "52695",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with erdafitinib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) efflux transporter, resulting in increased toxicity of these drugs. In vitro, erdafitinib has been shown to be an inhibitor of P-gp.",
+  "Management": "Concomitant use of erdafitinib and P-gp substrates should generally be avoided. If concomitant use is required, administer erdafitinib at least 6 hours before or after administration of P-gp substrates with narrow therapeutic ranges.",
+  "References": "[1] \"Product Information. Balversa (erdafitinib).\" Janssen Products, LP, Horsham, PA."
+}

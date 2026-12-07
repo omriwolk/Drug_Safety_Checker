@@ -1,0 +1,12 @@
+{
+  "name": "Methdilazine<->Lithium carbonate",
+  "Drug_A": "Methdilazine",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "131798",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although lithium and phenothiazines are frequently used together in the setting of acute mania, concurrent administration may induce a number of neurologic and psychiatric effects (despite decreased phenothiazine levels during lithium therapy). Mental status changes, delirium, seizures, extrapyramidal effects, fever, and other symptoms have been reported.",
+  "Management": "Patients receiving lithium and a phenothiazine should be closely monitored for altered efficacy and safety. In some circumstances, discontinuation of one or both agents may be necessary.",
+  "References": "[1] Rivera-Calimlim L, Kerzner B, Karch FE \"Effect of lithium on plasma chlorpromazine levels.\" Clin Pharmacol Ther 23 (1978): 451-5 | [2] \"Product Information. Eskalith (lithium).\" SmithKline Beecham, Philadelphia, PA. | [3] Sachdev PS \"Lithium potentiation of neuroleptic-related extrapyramidal side effects.\" Am J Psychiatry 143 (1986): 942 | [4] Prakash R, Kelwala S, Ban TA \"Neurotoxicity with combined administration of lithium and a neuroleptic.\" Compr Psychiatry 23 (1982): 567-71 | [5] Stevenson R, Blanshard C, Patterson D \"Ventricular fibrillation due to lithium withdrawal: an interaction with chlorpromazine?\" Postgrad Med J 65 (1989): 936-8 | [6] Yassa R \"A case of lithium-chlorpromazine interaction.\" J Clin Psychiatry 47 (1986): 90-1 | [7] Singh SV \"Lithium carbonate/fluphenazine decanoate producing irreversible brain damage.\" Lancet 2 (1982): 278 | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [10] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [11] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

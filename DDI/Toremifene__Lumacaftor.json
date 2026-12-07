@@ -1,0 +1,12 @@
+{
+  "name": "Toremifene<->Lumacaftor",
+  "Drug_A": "Toremifene",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301383",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of toremifene. According to the product labeling, toremifene is primarily metabolized by CYP450 3A4 to N-demethyltoremifene, an antiestrogenic metabolite with weak in vivo antitumor potency but whose serum concentrations are 2 to 4 times higher than those of toremifene at steady state.",
+  "Management": "Concomitant use of toremifene with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered whenever possible during treatment with toremifene. If coadministration is required, a doubling of the toremifene dosage may be necessary depending on patient tolerability. Close monitoring for toxicities (e.g., QT prolongation, hepatotoxicity, hypercalcemia and tumor flare) is recommended if the dosage of toremifene is increased. The dosage should be reduced to the indicated dosage following discontinuation of the potent CYP450 3A4 inducer.",
+  "References": "[1] \"Product Information. Fareston (toremifene).\" Schering Corporation (2001): | [2] Kivisto KT, Villikka K, Nyman L, Anttila M, Neuvonen PJ \"Tamoxifen and toremifene concentrations in plasma are greatly decreased by rifampin.\" Clin Pharmacol Ther 64 (1998): 648-54 | [3] Berthou F, Dreano Y, Belloc C, Kangas L, Gautier JC, Beaune P \"Involvement of cytochrome P450 3A enzyme family in the major metabolic pathways of toremifene in human liver microsomes.\" Biochem Pharmacol 47 (1994): 1883-95 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

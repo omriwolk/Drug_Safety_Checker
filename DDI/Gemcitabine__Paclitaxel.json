@@ -1,0 +1,12 @@
+{
+  "name": "Gemcitabine<->Paclitaxel",
+  "Drug_A": "Gemcitabine",
+  "Drug_B": "Paclitaxel",
+  "Level": "Moderate",
+  "Interaction_ID": "1890",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with paclitaxel may increase the plasma concentrations of gemcitabine, and high levels of gemcitabine may inhibit the intracellular accumulation of its active triphosphate metabolite. The mechanism of interaction has not been described.",
+  "Management": "The potential for diminished pharmacologic effects of gemcitabine should be considered during coadministration with paclitaxel.",
+  "References": "[1] Shord SS, Faucette SR, Gillenwater HH, et al. \"Gemcitabine pharmacokinetics and interaction with paclitaxel in patients with advanced non-small-cell lung cancer.\" Cancer Chemother Pharmacol 51 (2003): 328-336 | [2] \"Product Information. Taxotere (docetaxel).\" Rhone-Poulenc Rorer, Collegeville, PA. | [3] McInnes GT, Brodie MJ \"Drug interactions that matter: a critical reappraisal.\" Drugs 36 (1988): 83-110 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Engels FK, Mathot RA, Loos WJ, van Schaik RH, Verweij J \"Influence of high-dose ketoconazole on the pharmacokinetics of docetaxel.\" Cancer Biol Ther 5 (2006): 833-9 | [7] Aronson JK, Grahame-Smith DG \"Clinical pharmacology: adverse drug interactions.\" Br Med J 282 (1981): 288-91 | [8] Valenzuela B, Rebollo J, Perez T, Brugarolas A, Perez-Ruixo JJ \"Effect of grapefruit juice on the pharmacokinetics of docetaxel in cancer patients: a case report.\" Br J Clin Pharmacol (2011): | [9] Starr SP, Hammann F, Gotta V, et al. \"Pharmacokinetic interaction between taxanes and amiodarone leading to severe toxicity.\" Br J Clin Pharmacol 450 (2016): 22-27 | [10] Yong WP, Wang LZ, Tham LS, et al. \"A phase I study of docetaxel with ketoconazole modulation in patients with advanced cancers.\" Cancer Chemother Pharmacol 62 (2008): 243-51"
+}

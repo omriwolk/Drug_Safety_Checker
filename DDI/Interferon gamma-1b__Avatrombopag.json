@@ -1,0 +1,12 @@
+{
+  "name": "Interferon gamma-1b<->Avatrombopag",
+  "Drug_A": "Interferon gamma-1b",
+  "Drug_B": "Avatrombopag",
+  "Level": "Moderate",
+  "Interaction_ID": "36804",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Interferon preparations have been known to reduce platelet counts. This should be considered when avatrombopag is used concomitantly with interferon preparations as therapeutic efficacy may be diminished.",
+  "Management": "Patients should be monitored for decreased response to avatrombopag during concomitant treatment with interferon preparations.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Oxaprozin<->Potassium citrate",
+  "Drug_A": "Oxaprozin",
+  "Drug_B": "Potassium citrate",
+  "Level": "Moderate",
+  "Interaction_ID": "67372",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of nonsteroidal anti-inflammatory drugs (NSAIDs) with potassium salts may increase the risk of hyperkalemia. NSAIDs may produce potassium retention by reducing renal synthesis of prostaglandin E and impairing the renin-angiotensin system.",
+  "Management": "Closely monitor potassium levels in patients receiving both potassium salts and NSAID therapy, especially those with renal impairment, diabetes, older age, severe or worsening heart failure, dehydration, or concomitant therapy with other agents that increase serum potassium (e.g., beta-blockers, cyclosporine, heparin, tacrolimus, and trimethoprim). Patients should be advised to seek medical attention if they experience signs and symptoms of hyperkalemia such as nausea, vomiting, weakness, listlessness, tingling of the extremities, paralysis, confusion, weak pulse, and a slow or irregular heartbeat.",
+  "References": "[1] \"Product Information. Potassium Chloride ER (potassium chloride).\" Zydus Pharmaceuticals (USA) Inc, Princeton, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. K-Phos Original (potassium acid phosphate).\" Beach Pharmaceuticals, Tampa, FL. | [4] \"Product Information. Phospho-Trin 250 Neutral (potassium phosphate-sodium phosphate).\" Patrin Pharma, Skokie, IL. | [5] \"Product Information. SSKI (potassium iodide).\" Upsher-Smith Laboratories Inc, Minneapolis, MN. | [6] \"Product Information. Potassium Chloride (potassium chloride).\" Pharmaceutical Assoc Inc Div Beach Products, Greenville, SC."
+}

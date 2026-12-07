@@ -1,0 +1,12 @@
+{
+  "name": "Vincristine (liposome)<->Monomethyl fumarate",
+  "Drug_A": "Vincristine (liposome)",
+  "Drug_B": "Monomethyl fumarate",
+  "Level": "Moderate",
+  "Interaction_ID": "124528",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of monomethyl fumarate (MMF) or its prodrugs, dimethyl fumarate and diroximel fumarate, with other immunosuppressive or myelosuppressive agents may increase the risk of infections.",
+  "Management": "The safety and efficacy of monomethyl fumarate, dimethyl fumarate, or diroximel fumarate in combination with other immunosuppressive or myelosuppressive agents have not been evaluated. Until further information is available, concomitant use should be avoided if possible.",
+  "References": "[1] \"Product Information. Vumerity (diroximel fumarate).\" Alkermes, Inc, Cambridge, MA."
+}

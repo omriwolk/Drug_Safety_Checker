@@ -1,0 +1,12 @@
+{
+  "name": "Balsalazide<->Delafloxacin",
+  "Drug_A": "Balsalazide",
+  "Drug_B": "Delafloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "38562",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Balsalazide may be rendered less effective when administered with certain antibiotics. Balsalazide is acted upon in the lower gut by bacterial azoreduction to produce mesalamine, the therapeutically active ingredient. Although no studies have been done, it is theorized that oral antibiotics can interfere with this reduction to mesalamine.",
+  "Management": "If the patient must receive oral antibiotics, consideration should be given to using another 5-aminosalicylate such as mesalamine.",
+  "References": "[1] \"Product Information. Colazal (balsalazide)\" Salix Pharmaceuticals, Palo Alto, CA."
+}

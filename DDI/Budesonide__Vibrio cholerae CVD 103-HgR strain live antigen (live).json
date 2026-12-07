@@ -1,0 +1,12 @@
+{
+  "name": "Budesonide<->Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+  "Drug_A": "Budesonide",
+  "Drug_B": "Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+  "Level": "Moderate",
+  "Interaction_ID": "50062",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "There are no data regarding the use of live, attenuated cholera vaccine during treatment with immunosuppressive therapies, including alkylating agents, antimetabolites, radiation, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids. It is not known whether immunosuppressed patients may have an increased risk of adverse reactions or a decreased or suboptimal immunologic response to the vaccine.",
+  "Management": "The safety and efficacy of live, attenuated cholera vaccine have not been established in patients receiving immunosuppressive therapies.",
+  "References": "[1] \"Product Information. Vaxchora (cholera vaccine, live).\" PaxVax, Miami, FL. | [2] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ. | [3] \"Product Information. Vaxchora (cholera vaccine, live).\" PaxVax, Miami, FL."
+}

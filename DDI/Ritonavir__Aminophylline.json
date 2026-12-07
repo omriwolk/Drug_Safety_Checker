@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Aminophylline",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "100715",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with ritonavir may decrease the plasma concentrations of theophylline. The proposed mechanism is ritonavir induction of CYP450 1A2, the isoenzyme responsible for the metabolic clearance of theophylline.",
+  "Management": "During coadministration with ritonavir, the possibility of a diminished therapeutic response to theophylline should be considered. Dosage adjustment as well as clinical and laboratory monitoring may be appropriate whenever ritonavir is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Hsu A, Granneman GR, Witt G, Cavanaugh JH, Leonard J \"Assessment of multiple doses of ritonavir on the pharmacokinetics of theophylline.\" Int Conf AIDS 11 (1996): 89(ab.no.mo.b.1200) | [3] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

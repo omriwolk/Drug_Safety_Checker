@@ -1,0 +1,12 @@
+{
+  "name": "Atazanavir<->Abemaciclib",
+  "Drug_A": "Atazanavir",
+  "Drug_B": "Abemaciclib",
+  "Level": "Major",
+  "Interaction_ID": "1098",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of abemaciclib and its pharmacologically active metabolites, all of which are substrates of the isoenzyme.",
+  "Management": "When used with potent CYP450 3A4 inhibitors other than ketoconazole (which is not recommended), patients who would otherwise be on abemaciclib 200 mg or 150 mg twice daily should have their dosage reduced to 100 mg twice daily. In patients who have already had a dosage reduction to 100 mg twice daily due to adverse reactions, a further reduction of the abemaciclib dosage to 50 mg twice daily is recommended. Following discontinuation of the potent CYP450 3A4 inhibitor, abemaciclib dosage should be increased (after 3 to 5 half-lives of the inhibitor) to the dosage that was used before starting the inhibitor.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

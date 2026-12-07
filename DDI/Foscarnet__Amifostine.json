@@ -1,0 +1,12 @@
+{
+  "name": "Foscarnet<->Amifostine",
+  "Drug_A": "Foscarnet",
+  "Drug_B": "Amifostine",
+  "Level": "Moderate",
+  "Interaction_ID": "14952",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with other drugs that can reduce serum calcium may potentiate the risk of hypocalcemia associated with foscarnet. Foscarnet chelates with divalent metal ions and causes a dose-related reduction in ionized serum calcium.",
+  "Management": "Close monitoring is recommended during concomitant use of foscarnet with other drugs that are known to affect calcium concentrations. Serum creatinine and electrolyte levels should be assessed prior to initiating therapy and frequently during therapy. Patients should be advised to promptly notify their physician if they experience potential symptoms of hypocalcemia such as perioral tingling, numbness in extremities, and paresthesias.",
+  "References": "[1] \"Product Information. Foscavir (foscarnet).\" Astra USA, Westborough, MA. | [2] \"Foscarnet: a review.\" Drugs 41 (1991): 106-29 | [3] Youle M, Clarbour J, Gazzard B, Chanas A \"Severe hypocalcemia in AIDS patients treated with foscarnet and pentamidine.\" Lancet 1 (1988): 1455-6 | [4] \"Product Information. Skelid (tilundronate).\" Sanofi Winthrop Pharmaceuticals, New York, NY."
+}

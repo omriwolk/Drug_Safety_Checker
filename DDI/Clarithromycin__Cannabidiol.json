@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Cannabidiol",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Cannabidiol",
+  "Level": "Minor",
+  "Interaction_ID": "54873",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cannabidiol is a substrate for CYP450 3A4 and CYP450 2C19. Cannabidiol is metabolized in the liver and the gut (primarily in the liver) by CYP450 2C19 and CYP450 3A4 enzymes, and UGT1A7, UGT1A9, and UGT2B7 isoforms.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Epidiolex (cannabidiol).\" Greenwich Biosciences Inc, Carlsbad, CA. | [3] \"Product Information. Epidiolex (cannabidiol).\" Greenwich Biosciences Inc, Carlsbad, CA."
+}

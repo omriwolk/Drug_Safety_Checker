@@ -1,0 +1,12 @@
+{
+  "name": "Triamterene<->Cimetidine",
+  "Drug_A": "Triamterene",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "65804",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism; Excretion",
+  "Interaction": "Cimetidine may inhibit the hepatic metabolism and renal tubular secretion of triamterene, resulting in possible increased side effects of triamterene. Clinically, this is a minor interaction. Management consists of monitoring for side effects of triamterene during coadministration.",
+  "Management": "-",
+  "References": "[1] Muirhead MR, Somogyi AA, Rolan PE, Bochner F \"Effect of cimetidine on renal and hepatic drug elimination: studies with triamterene.\" Clin Pharmacol Ther 40 (1986): 400-7"
+}

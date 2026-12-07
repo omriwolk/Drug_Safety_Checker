@@ -1,0 +1,12 @@
+{
+  "name": "Enoxacin<->Acetylsalicylic acid",
+  "Drug_A": "Enoxacin",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "33852",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with nonsteroidal anti-inflammatory drugs (NSAIDs) may potentiate the risk of central nervous system toxicity sometimes associated with fluoroquinolone use. Some investigators suggest that the piperazine ring of fluoroquinolones may inhibit the binding of gamma-aminobutyric acid (GABA) to brain receptors and that NSAIDs may synergistically add to this effect. Patients with a history of seizures may be at greater risk.",
+  "Management": "Clinical monitoring for signs of CNS stimulation such as tremors, involuntary muscle movements, hallucinations, or seizures is recommended if fluoroquinolone antibiotics are prescribed in combination with NSAIDs.",
+  "References": "[1] \"Product Information. Factive (gemifloxacin).\" GeneSoft Inc, San Francisco, CA. | [2] \"Product Information. Avelox (moxifloxacin)\" Bayer, West Haven, CT. | [3] Davey PG \"Overview of drug interactions with the quinolones.\" J Antimicrob Chemother 22(suppl c) (1988): 97-107 | [4] Domagala JM \"Structure-activity and structure-side-effect relationships for the quinolone antibacterials.\" J Antimicrob Chemother 33 (1994): 685-706 | [5] \"Product Information. Cipro (ciprofloxacin).\" Bayer, West Haven, CT. | [6] \"Product Information. Floxin (ofloxacin).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [7] \"Product Information. Tequin (gatifloxacin)\" Bristol-Myers Squibb, Princeton, NJ. | [8] Segev S. Rehavi M, Rubinstein E \"Quinolones, theophylline, and diclofenac interactions with the gamma-aminobutyric acid receptor.\" Antimicrob Agents Chemother 32 (1988): 1624-6 | [9] Hooper DC, Wolfson JS \"The fluoroquinolones: pharmacology, clinical uses, and toxicities in humans.\" Antimicrob Agents Chemother 28 (1985): 716-21 | [10] Ball P \"Ciprofloxacin: an overview of adverse experiences.\" J Antimicrob Chemother 18 (1986): 187-93 | [11] \"Product Information. Penetrex (enoxacin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [12] \"Product Information. Raxar (grepafloxacin).\" Glaxo Wellcome, Research Triangle Park, NC. | [13] Ball P, Tillotson G \"Tolerability of fluoroquinolone antibiotics: past, present and future.\" Drug Saf 13 (1996): 343-8 | [14] \"Product Information. Levaquin (levofloxacin).\" Ortho Pharmaceutical Corporation, Raritan, NJ."
+}

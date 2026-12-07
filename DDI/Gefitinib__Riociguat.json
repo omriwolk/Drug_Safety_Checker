@@ -1,0 +1,12 @@
+{
+  "name": "Gefitinib<->Riociguat",
+  "Drug_A": "Gefitinib",
+  "Drug_B": "Riociguat",
+  "Level": "Moderate",
+  "Interaction_ID": "185127",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A1 may theoretically increase the plasma concentrations of riociguat, which is partially metabolized by the isoenzyme to its main active metabolite (1/10th to 1/3rd the pharmacologic activity of riociguat). Increased levels of riociguat may increase the risk for hypotension.",
+  "Management": "Caution is advised if riociguat is prescribed in combination with an inhibitor of CYP450 1A1. Blood pressure should be monitored, and a dose reduction of riociguat should be considered if necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Ziagen (abacavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [5] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

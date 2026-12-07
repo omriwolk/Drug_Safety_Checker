@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Hydrocortisone",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Hydrocortisone",
+  "Level": "Minor",
+  "Interaction_ID": "11453",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited data have shown that corticosteroids may significantly decrease ticlopidine-induced prolongations in bleeding times. The mechanism may be related to corticosteroid induced peripheral vasoconstriction as limited data have shown that corticosteroids do not affect ADP-mediated platelet aggregation in patients who are taking therapeutic doses of ticlopidine. The clinical relevance of this interaction is unknown, although it is suggested by some experts that systemic corticosteroids could be used prior to emergency surgery in patients who are taking ticlopidine. It is unknown whether the risk of thrombosis is increased in patients who are taking both drugs. More data are needed.",
+  "Management": "-",
+  "References": "[1] Thebault J, Blatrix C, Blanchard J, Panak E \"A possible method to control prolongations of bleeding time under antiplatelet therapy with ticlopidine.\" Thromb Haemost 48 (1982): 6-8 | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

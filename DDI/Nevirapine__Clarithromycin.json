@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Clarithromycin",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "67953",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with nevirapine may significantly decrease the plasma concentrations of clarithromycin. The mechanism is nevirapine induction of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of clarithromycin.",
+  "Management": "Clarithromycin should preferably not be used in the treatment and prophylaxis of Mycobacterium avium-intracellulare complex in patients treated with nevirapine. Alternatives such as azithromycin should be considered.",
+  "References": "[1] Back D, Gibbons S, Khoo S \"Pharmacokinetic drug interactions with nevirapine.\" J Acquir Immune Defic Syndr 34 Suppl 1 (2003): S8-14 | [2] \"Product Information. Viramune (nevirapine).\" Boehringer-Ingelheim, Ridgefield, CT. | [3] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

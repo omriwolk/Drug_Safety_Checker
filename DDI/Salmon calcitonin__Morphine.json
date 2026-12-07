@@ -1,0 +1,12 @@
+{
+  "name": "Salmon calcitonin<->Morphine",
+  "Drug_A": "Salmon calcitonin",
+  "Drug_B": "Morphine",
+  "Level": "Minor",
+  "Interaction_ID": "32170",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "study has suggested that epidural administration of salmon calcitonin potentiates the analgesic effects of morphine. The mechanism of this interaction is not completely understood.",
+  "Management": "-",
+  "References": "[1] Rossano C, Firetto V, Longoni A, Bottani MS, Bartucci F \"Double-blind, placebo-controlled study of salmon calcitonins potentiation of morphines analgesic effect against cancer pain.\" Curr Ther Res Clin Exp 54 (1993): 641-8 | [2] \"Product Information. Avinza (morphine).\" Ligand Pharmaceuticals, San Diego, CA. | [3] Ghalie R \"Dear Health Care Professional. Available from: URL: http://www.fda.gov/medwatch/safety/2005/AVINZA_DHCP_Letter_Oct2005.pdf.\" ([2005 Oct]):"
+}

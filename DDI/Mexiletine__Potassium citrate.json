@@ -1,0 +1,12 @@
+{
+  "name": "Mexiletine<->Potassium citrate",
+  "Drug_A": "Mexiletine",
+  "Drug_B": "Potassium citrate",
+  "Level": "Moderate",
+  "Interaction_ID": "67359",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Agents that alkalinize the urine reduce the plasma clearance of mexiletine. The result may be increased plasma mexiletine levels and possible toxicity. The clinical significance is unknown.",
+  "Management": "It is recommended that such drugs be avoided during mexiletine therapy.",
+  "References": "[1] Mitchell BG, Clements JA, Pottage A, Prescott LF \"Mexiletine disposition: individual variation in response to urine acidification and alkalinisation.\" Br J Clin Pharmacol 16 (1983): 281-4"
+}

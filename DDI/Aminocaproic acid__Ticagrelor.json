@@ -1,0 +1,12 @@
+{
+  "name": "Aminocaproic acid<->Ticagrelor",
+  "Drug_A": "Aminocaproic acid",
+  "Drug_B": "Ticagrelor",
+  "Level": "Minor",
+  "Interaction_ID": "21173",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Antifibrinolytic agents (e.g., aminocaproic acid or tranexamic acid) and recombinant factor VIIa may increase hemostasis and antagonize the effects of ticagrelor. They may be more effective in managing clinical bleeding events that occur during ticagrelor therapy compared to platelet infusions or desmopressin. No data exist regarding a hemostatic benefit of platelet transfusions in the presence of ticagrelor; circulating ticagrelor may inhibit transfused platelets. Template bleeding time did not decrease when ticagrelor was coadministered with desmopressin; therefore, desmopressin is unlikely to be effective in managing clinical bleeding events. Ticagrelor should be discontinued if active bleeding occurs, and may be resumed after the bleeding has been controlled and the cause identified.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

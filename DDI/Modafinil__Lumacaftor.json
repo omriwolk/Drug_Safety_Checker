@@ -1,0 +1,12 @@
+{
+  "name": "Modafinil<->Lumacaftor",
+  "Drug_A": "Modafinil",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301265",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of modafinil (the racemate) and armodafinil (the R-enantiomer), which are both partially metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to modafinil or armodafinil should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy. Dose adjustments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Provigil (modafinil).\" Cephalon, Inc (2001): | [2] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc (2007):"
+}

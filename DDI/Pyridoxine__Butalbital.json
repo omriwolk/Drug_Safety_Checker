@@ -1,0 +1,12 @@
+{
+  "name": "Pyridoxine<->Butalbital",
+  "Drug_A": "Pyridoxine",
+  "Drug_B": "Butalbital",
+  "Level": "Minor",
+  "Interaction_ID": "45610",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "One small study has suggested that pyridoxine may decrease serum levels of phenobarbital. The mechanism is unknown. Phenobarbital is the only barbiturate specifically implicated in this interaction. However, other barbiturates may behave in a similar fashion. Close observation for altered barbiturate effects is indicated if these drugs must be used together.",
+  "Management": "-",
+  "References": "[1] Hansson O, Sillanpaa M \"Pyridoxine and serum concentration of phenytoin and phenobarbitone.\" Lancet 1 (1976): 256"
+}

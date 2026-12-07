@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Nadolol",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Nadolol",
+  "Level": "Minor",
+  "Interaction_ID": "95663",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Some macrolide antibiotics may alter gastrointestinal flora. Biliary elimination of nadolol may be increased. The clinical implications of this interaction are not known. No special precautions are necessary.",
+  "Management": "-",
+  "References": "[1] du Souich P, Caille G, Larochelle P \"Enhancement of nadolol elimination by activated charcoal and antibiotics.\" Clin Pharmacol Ther 33 (1983): 585-90"
+}

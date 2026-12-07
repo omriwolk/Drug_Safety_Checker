@@ -1,0 +1,12 @@
+{
+  "name": "Ethinylestradiol<->Itraconazole",
+  "Drug_A": "Ethinylestradiol",
+  "Drug_B": "Itraconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "10844",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Azole antifungal agents may increase the plasma concentrations of estrogens and progestins. The mechanism is decreased clearance of the hormones due to inhibition of CYP450 3A4 activity by azole antifungals.",
+  "Management": "During concomitant therapy with azole antifungal agents, patients should be observed for increased or altered pharmacologic response to estrogens and progestins, and dosage(s) adjusted accordingly as necessary.",
+  "References": "[1] Lazar JD, Wilner KD \"Drug interactions with fluconazole.\" Rev Infect Dis 12 Suppl 3 (1990): s327-33 | [2] Weisberg E \"Interactions between oral contraceptives and antifungals antibacterials - Is contraceptive failure the result?.\" Clin Pharmacokinet 36 (1999): 309-13 | [3] Pillans PI, Sparrow MJ \"Pregnancy associated with a combined oral contraceptive and itraconazole.\" N Z Med J 106 (1993): 436 | [4] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [5] Devenport MH, Crook D, Wynn V, Lees LJ \"Metabolic effects of low-dose fluconazole in healthy female users and non-users of oral contraceptives.\" Br J Clin Pharmacol 27 (1989): 851-9 | [6] Sinofsky FE, Pasquale SA \"The effect of fluconazole on circulating ethinyl estradiol levels in women taking oral contraceptives.\" Am J Obstet Gynecol 178 (1998): 300-4 | [7] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [8] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

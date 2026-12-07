@@ -1,0 +1,12 @@
+{
+  "name": "Desmopressin<->Heparin",
+  "Drug_A": "Desmopressin",
+  "Drug_B": "Heparin",
+  "Level": "Moderate",
+  "Interaction_ID": "104206",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Drugs suspected of causing diabetes insipidus such as demeclocycline, lithium, foscarnet and clozapine may antagonize the antidiuretic effect and may decrease the pressor effect of vasopressin. Alcohol, noradrenaline and heparin also may decrease the antidiuretic effect of vasopressin when given concurrently. The mechanism of this interaction is unclear.",
+  "Management": "Hemodynamic monitoring is recommended. In addition, vasopressin dosage may be adjusted as needed if co-administered with any of the abovementioned drugs.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Vasostrict (vasopressin).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [4] \"Product Information. Pitressin (vasopressin).\" Parke-Davis, Morris Plains, NJ. | [5] Harper KM, Knapp DJ, Criswell HE, Breese GR \"Vasopressin and alcohol: A multifaceted relationship.\" Psychopharmacology (Berl) 235 (2018): 3363-79 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Collins GB, Brosnihan KB, Zuti RA, Messina M, Gupta MK \"Neuroendocrine, fluid balance, and thirst responses to alcohol in alcoholics.\" Alcohol Clin Exp Res 16 (1992): 228-32 | [8] Hirschl MM, Derfler K, Bieglmayer C, et.al \"Hormonal derangements in patients with severe alcohol intoxication.\" Alcohol Clin Exp Res 18 (1994): 761-6 | [9] \"Product Information. Vasostrict (vasopressin).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [10] Taivainen H, Laitinen K, Tahtela R, Kilanmaa K, Valimaki MJ \"Role of plasma vasopressin in changes of water balance accompanying acute alcohol intoxication.\" Alcohol Clin Exp Res 19 (1995): 759-62 | [11] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

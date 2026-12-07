@@ -1,0 +1,12 @@
+{
+  "name": "Cetuximab<->Fluorouracil",
+  "Drug_A": "Cetuximab",
+  "Drug_B": "Fluorouracil",
+  "Level": "Moderate",
+  "Interaction_ID": "61819",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of parenteral fluorouracil or capecitabine with cetuximab may increase the frequency of myocardial ischemia (infarction and congestive heart failure) and palmar-plantar erythrodysesthesia (hand-foot syndrome).",
+  "Management": "Patients who are receiving combination treatment with cetuximab and other antineoplastic drugs should be monitored for adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\""
+}

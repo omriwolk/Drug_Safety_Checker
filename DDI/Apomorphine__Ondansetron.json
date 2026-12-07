@@ -1,0 +1,12 @@
+{
+  "name": "Apomorphine<->Ondansetron",
+  "Drug_A": "Apomorphine",
+  "Drug_B": "Ondansetron",
+  "Level": "Major",
+  "Interaction_ID": "28829",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Severe hypotension and loss of consciousness has been reported during the concomitant use of apomorphine and ondansetron. The mechanism is unknown. Other 5-HT3 antagonists may also interact. In addition, dolasetron, palonosetron, and apomorphine have been associated with varying degrees of QT interval prolongation, which may increase the risk of torsades de pointes in susceptible patients.",
+  "Management": "The concomitant use of apomorphine and 5-HT3 antagonists is contraindicated by the manufacturer.",
+  "References": "[1] \"Product Information. Aloxi (palonosetron).\" MGI Pharma Inc, Minnetonka, MN. | [2] \"Product Information. Anzemet (dolasetron).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] \"Product Information. Apokyn (apomorphine).\" Mylan Pharmaceuticals Inc, Morgantown, WV."
+}

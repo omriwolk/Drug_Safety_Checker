@@ -1,0 +1,12 @@
+{
+  "name": "Ledipasvir<->Sodium zirconium cyclosilicate",
+  "Drug_A": "Ledipasvir",
+  "Drug_B": "Sodium zirconium cyclosilicate",
+  "Level": "Moderate",
+  "Interaction_ID": "300326",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Because sodium zirconium cyclosilicate can transiently increase gastric pH, it may affect the absorption of coadministered medications that exhibit pH-dependent solubility.",
+  "Management": "ADJUST DOSING INTERVAL: Because sodium zirconium cyclosilicate can transiently increase gastric pH, it may affect the absorption of coadministered medications that exhibit pH-dependent solubility. Altered efficacy or safety of these medications may occur when they are administered too close to the dosing of sodium zirconium cyclosilicate. According to the product labeling, 39 drugs were tested to determine potential interactions with sodium zirconium cyclosilicate. Drugs that did not show an in vitro interaction with sodium zirconium cyclosilicate were allopurinol, apixaban, aspirin, captopril, cyclosporine, digoxin, ethyl estradiol, lisinopril, magnesium, metformin, phenytoin, prednisone, propranolol, quinapril, spironolactone, and ticagrelor. Of the 23 drugs that showed an in vitro interaction, nine were subsequently tested in healthy volunteers. Losartan, glipizide, and levothyroxine did not demonstrate an in vivo interaction with sodium zirconium cyclosilicate. However, an increase in systemic exposure was observed for weak acids such as furosemide and atorvastatin when coadministered with sodium zirconium cyclosilicate, while a decrease in systemic exposure was observed for weak bases such as dabigatran.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Lokelma (sodium zirconium cyclosilicate).\" Astra-Zeneca Pharmaceuticals (2018):"
+}

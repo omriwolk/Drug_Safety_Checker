@@ -1,0 +1,12 @@
+{
+  "name": "Toremifene<->Dexamethasone",
+  "Drug_A": "Toremifene",
+  "Drug_B": "Dexamethasone",
+  "Level": "Major",
+  "Interaction_ID": "39497",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of toremifene.",
+  "Management": "Concomitant use of toremifene with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered whenever possible during treatment with toremifene. If coadministration is required, a doubling of the toremifene dosage may be necessary depending on patient tolerability. Close monitoring for toxicities (e.g., QT prolongation, hepatotoxicity, hypercalcemia and tumor flare) is recommended if the dosage of toremifene is increased. The dosage should be reduced to the indicated dosage following discontinuation of the potent CYP450 3A4 inducer.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Berthou F, Dreano Y, Belloc C, Kangas L, Gautier JC, Beaune P \"Involvement of cytochrome P450 3A enzyme family in the major metabolic pathways of toremifene in human liver microsomes.\" Biochem Pharmacol 47 (1994): 1883-95 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [5] Kivisto KT, Villikka K, Nyman L, Anttila M, Neuvonen PJ \"Tamoxifen and toremifene concentrations in plasma are greatly decreased by rifampin.\" Clin Pharmacol Ther 64 (1998): 648-54 | [6] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [7] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]): | [8] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Capmatinib<->Lorlatinib",
+  "Drug_A": "Capmatinib",
+  "Drug_B": "Lorlatinib",
+  "Level": "Major",
+  "Interaction_ID": "55622",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong or moderate CYP450 3A4 inducers may decrease the plasma concentrations and anti-tumor activity of capmatinib. The proposed mechanism involves induction of CYP450 3A4, which is one of the primary enzymes responsible for the metabolic clearance of capmatinib.",
+  "Management": "Coadministration of capmatinib with strong or moderate CYP450 3A4 inducers should be avoided.",
+  "References": "[1] \"Product Information. Tabrecta (capmatinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

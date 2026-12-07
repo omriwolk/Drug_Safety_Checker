@@ -1,0 +1,12 @@
+{
+  "name": "Granisetron<->Dalfopristin",
+  "Drug_A": "Granisetron",
+  "Drug_B": "Dalfopristin",
+  "Level": "Moderate",
+  "Interaction_ID": "297528",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Based on in vitro inhibition data, coadministration with dalfopristin-quinupristin may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by dalfopristin-quinupristin.",
+  "Management": "Caution is advised if dalfopristin-quinupristin must be used concurrently with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever dalfopristin-quinupristin is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Synercid (dalfopristin-quinupristin).\" Rhone Poulenc Rorer (2001):"
+}

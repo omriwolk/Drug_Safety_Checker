@@ -1,0 +1,12 @@
+{
+  "name": "Idarubicin<->Dasatinib",
+  "Drug_A": "Idarubicin",
+  "Drug_B": "Dasatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "80191",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "In vitro data suggest that dasatinib has the potential to prolong QT interval of the electrocardiogram. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is recommended if dasatinib is used in combination with cumulative high-dose anthracycline therapy or other drugs that can prolong the QT interval. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Harper KM, Knapp DJ, Criswell HE, Breese GR \"Vasopressin and alcohol: A multifaceted relationship.\" Psychopharmacology (Berl) 235 (2018): 3363-79 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Collins GB, Brosnihan KB, Zuti RA, Messina M, Gupta MK \"Neuroendocrine, fluid balance, and thirst responses to alcohol in alcoholics.\" Alcohol Clin Exp Res 16 (1992): 228-32 | [9] \"Product Information. Vasostrict (vasopressin).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [10] Hirschl MM, Derfler K, Bieglmayer C, et.al \"Hormonal derangements in patients with severe alcohol intoxication.\" Alcohol Clin Exp Res 18 (1994): 761-6 | [11] Taivainen H, Laitinen K, Tahtela R, Kilanmaa K, Valimaki MJ \"Role of plasma vasopressin in changes of water balance accompanying acute alcohol intoxication.\" Alcohol Clin Exp Res 19 (1995): 759-62"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Valdecoxib",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Valdecoxib",
+  "Level": "Minor",
+  "Interaction_ID": "105682",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with valdecoxib or its prodrug, parecoxib, may increase the plasma concentrations of omeprazole. The mechanism is valdecoxib inhibition of CYP450 2C19 and 3A4, the isoenzymes responsible for the metabolic clearance of omeprazole.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Bextra (valdecoxib).\" Pharmacia Corporation, Peapack, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Azithromycin<->Tacrolimus",
+  "Drug_A": "Azithromycin",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "37949",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Both azithromycin and tacrolimus have rarely been associated with QT interval prolongation. Theoretically, concomitant use may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death. Rarely, azithromycin has been reported to increase the plasma concentrations of tacrolimus. The exact mechanism has not been established, since azithromycin is not generally considered an inhibitor of CYP450 3A4 or P-glycoprotein, of which tacrolimus is a substrate.",
+  "Management": "Caution and clinical monitoring are recommended when azithromycin and tacrolimus are prescribed in combination. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitations, irregular heartbeat, shortness of breath, or syncope. It may be appropriate to monitor tacrolimus levels more closely following the initiation or discontinuation of azithromycin.",
+  "References": "[1] Ibrahim RB, Abella EM, Chandrasekar PH \"Tacrolimus-clarithromycin interaction in a patient receiving bone marrow transplantation.\" Ann Pharmacother 36 (2002): 1971-1972 | [2] Shullo MA, Schonder K, Teuteberg JJ \"Elevated tacrolimus levels associated with intravenous azithromycin and ceftriaxone: a case report.\" Transplant Proc 42 (2010): 1870-2 | [3] \"Product Information. Zithromax (azithromycin).\" Pfizer US Pharmaceuticals, New York, NY. | [4] Mori T, Aisa Y, Nakazato T, Yamazaki R, Ikeda Y, Okamoto S \"Tacrolimus-azithromycin interaction in a recipient of allogeneic bone marrow transplantation.\" Transpl Int 18 (2005): 757-8 | [5] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [6] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11"
+}

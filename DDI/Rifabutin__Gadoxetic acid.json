@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Gadoxetic acid",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Gadoxetic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "291977",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Anionic drugs such as rifamycins may interfere with the hepatic contrast enhancement of gadoxetate by competing for biliary excretion. In animal studies, rifampin blocked the hepatic uptake and decreased the hepatic contrast effect of gadoxetate.",
+  "Management": "Clinicians should be aware of possible interference with gadoxetate imaging in patients receiving rifamycin therapy.",
+  "References": "[1] \"Product Information. Eovist (gadoxetate).\" Bayer Pharmaceutical Inc (2008):"
+}

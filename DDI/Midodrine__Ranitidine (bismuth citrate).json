@@ -1,0 +1,12 @@
+{
+  "name": "Midodrine<->Ranitidine (bismuth citrate)",
+  "Drug_A": "Midodrine",
+  "Drug_B": "Ranitidine (bismuth citrate)",
+  "Level": "Minor",
+  "Interaction_ID": "140347",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Theoretically, the coadministration with midodrine may result in decreased clearance of drugs that are primarily eliminated by active tubular secretion such as metformin, cimetidine, ranitidine, procainamide, flecainide, quinidine, and triamterene. The proposed mechanism is competitive inhibition of renal excretion by desglymidodrine, the active metabolite of midodrine. Patients receiving midodrine in combination with drugs that undergo active tubular secretion should be monitored for excessive effects of one or both drugs.",
+  "Management": "-",
+  "References": "[1] \"Product Information. ProAmatine (midodrine).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

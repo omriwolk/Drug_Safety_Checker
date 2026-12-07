@@ -1,0 +1,12 @@
+{
+  "name": "Succinylcholine<->Cyclophosphamide",
+  "Drug_A": "Succinylcholine",
+  "Drug_B": "Cyclophosphamide",
+  "Level": "Moderate",
+  "Interaction_ID": "76822",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cyclophosphamide may increase the effects of succinylcholine. The mechanism is irreversible inhibition of plasma cholinesterase resulting in decreased metabolism of some neuromuscular blockers. Apnea has been associated with this drug combination.",
+  "Management": "Succinylcholine should probably be avoided in patients with low cholinesterase levels. Other patients should be closely monitored for excessive and prolonged neuromuscular blockade and ventilatory support should be available.",
+  "References": "[1] Walker IR, Zapf PW, Mackay IR \"Cyclophosphamide, cholinesterase and anaesthesia.\" Aust N Z J Med 2 (1972): 247-51 | [2] Dillman JB \"Safe use of succinylcholine during repeated anesthetics in a patient treated with cyclophosphamide.\" Anesth Analg 66 (1987): 351-3 | [3] \"Product Information. Anectine (succinylcholine).\" Glaxo Wellcome, Research Triangle Park, NC. | [4] Zsigmond EK, Robins G \"The effect of a series of anti-cancer drugs on plasma cholinesterase activity.\" Can Anaesth Soc J 19 (1972): 75-82"
+}

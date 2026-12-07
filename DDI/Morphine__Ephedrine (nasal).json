@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Ephedrine (nasal)",
+  "Drug_A": "Morphine",
+  "Drug_B": "Ephedrine (nasal)",
+  "Level": "Minor",
+  "Interaction_ID": "32239",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "One study has suggested that ephedrine may enhance the analgesic effects of morphine. The authors have reported that the addition of ephedrine produced analgesic effects that matched those of approximately double the dose of morphine--without morphine-induced respiratory depression. The clinical consequences of this potentially beneficial interaction have not been studied in large numbers of patients.",
+  "Management": "-",
+  "References": "[1] Tekol Y, Tercan E, Esmaoglu A \"Ephedrine enhances analgesic effect of morphine.\" Acta Anaesthesiol Scand 38 (1994): 396-7"
+}

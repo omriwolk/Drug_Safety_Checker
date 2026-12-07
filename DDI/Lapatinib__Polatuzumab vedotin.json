@@ -1,0 +1,12 @@
+{
+  "name": "Lapatinib<->Polatuzumab vedotin",
+  "Drug_A": "Lapatinib",
+  "Drug_B": "Polatuzumab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "127479",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase exposure to unconjugated monomethyl auristatin E (MMAE), the anti-mitotic and cytotoxic component of polatuzumab vedotin. MMAE is a substrate for CYP450 3A4.",
+  "Management": "Caution is advised when polatuzumab vedotin is used concomitantly with CYP450 3A4 inhibitors. Patients should be monitored for development or exacerbation of toxicities such as peripheral neuropathy, myelosuppression, opportunistic infections, tumor lysis syndrome and hepatotoxicity, and the dosing of polatuzumab vedotin adjusted or withheld as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Polivy (polatuzumab vedotin).\" Genentech, South San Francisco, CA."
+}

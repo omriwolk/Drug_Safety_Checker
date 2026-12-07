@@ -1,0 +1,12 @@
+{
+  "name": "Vincristine<->Capecitabine",
+  "Drug_A": "Vincristine",
+  "Drug_B": "Capecitabine",
+  "Level": "Minor",
+  "Interaction_ID": "55415",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fluorouracil and vincristine may lead to an earlier onset and/or increased severity of side effects. The mechanism is inhibition of the metabolism of both drugs by a hepatic cytochrome P-450 isoenzyme in the CYP 3A subfamily. The clinical significance of this interaction has not been established. If fluorouracil and vincristine are used concomitantly, caution and close observation are advised.",
+  "Management": "-",
+  "References": "[1] Zhou-Pan XR, Seree E, Zhou XJ, et al \"Involvement of human liver cytochrome P450 3A in vinblastine metabolism: drug interactions.\" Cancer Res 53 (1993): 5121-6 | [2] \"Product Information. Oncovin (vincristine).\" Lilly, Eli and Company, Indianapolis, IN."
+}

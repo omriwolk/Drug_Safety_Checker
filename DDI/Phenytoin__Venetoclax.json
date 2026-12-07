@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Venetoclax",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Venetoclax",
+  "Level": "Major",
+  "Interaction_ID": "154033",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of venetoclax, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of venetoclax with potent and moderate CYP450 3A4 inducers should generally be avoided. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible.",
+  "References": "[1] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [2] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [3] Cronk GA, Wheatley WB, Fellers GF, Albright H \"The relationship of food intake to the absorption of potassium alpha-phenoxyethyl penicillin and potassium phenoxymethyl penicillin from the gastrointestinal tract.\" Am J Med Sci 240 (1960): 219-25 | [4] Neuvonen PJ, Elonen E, Pentikainen PJ \"Comparative effect of food on absorption of ampicillin and pivampicillin.\" J Int Med Res 5 (1977): 71-6 | [5] Klein JO, Sabath LD, Finland M \"Laboratory studies on oxacillin. I: in vitro activity against staphylococci and some other bacterial pathogens. II: absorption and urinary excretion in normal young.\" Am J Med Sci 245 (1963): 399-411 | [6] Welling PG, Huang H, Koch PA, Madsen PO \"Bioavailability of ampicillin and amoxicillin in fasted and nonfasted subjects.\" J Pharm Sci 66 (1977): 549-52 | [7] McCarthy CG, Finland M \"Absorption and excretion of four penicillins.\" N Engl J Med 263 (1960): 315-26 | [8] Neu HC \"Antimicrobial activity and human pharmacology of amoxicillin.\" J Infect Dis 129 (1974): s123-31"
+}

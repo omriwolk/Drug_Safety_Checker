@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Betrixaban",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Betrixaban",
+  "Level": "Moderate",
+  "Interaction_ID": "42790",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inducers of P-glycoprotein (P-gp) may reduce the systemic exposure and pharmacodynamic effects of betrixaban, which is a substrate of the efflux transporter.",
+  "Management": "The use of betrixaban with P-gp inducers should generally be avoided. If use is unavoidable, pharmacologic response to betrixaban should be monitored closely.",
+  "References": "[1] Gelosa P, Castiglioni L, Tenconi M, et.al \"Pharmacokinetic drug interactions of the non-vitamin K antagonist oral anticoagulants (NOACs)\" Pharmacol Res 135 (2018): 60-79 | [2] \"Product Information. Bevyxxa (betrixaban).\" Portola Pharmaceuticals, South San Francisco, CA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [4] \"Product Information. Bevyxxa (betrixaban).\" Portola Pharmaceuticals, South San Francisco, CA."
+}

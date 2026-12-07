@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Rilpivirine",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Rilpivirine",
+  "Level": "Major",
+  "Interaction_ID": "98474",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with H2-receptor antagonists may significantly decrease the oral bioavailability of rilpivirine. The proposed mechanism involves a pH-dependent reduction in dissolution and absorption of rilpivirine, which is poorly soluble over a wide pH range.",
+  "Management": "To minimize the risk of reduced viral susceptibility and resistance development associated with subtherapeutic levels of rilpivirine, H2-receptor antagonists should be administered at least 12 hours before or 4 hours after the rilpivirine dose.",
+  "References": "[1] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Vemlidy (tenofovir).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Viread (tenofovir).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [5] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [6] \"Product Information. Viread (tenofovir).\" Gilead Sciences, Foster City, CA."
+}

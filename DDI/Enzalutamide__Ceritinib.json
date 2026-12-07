@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Ceritinib",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Ceritinib",
+  "Level": "Major",
+  "Interaction_ID": "61128",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ceritinib, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of ceritinib with potent CYP450 3A4 inducers should generally be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

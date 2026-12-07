@@ -1,0 +1,12 @@
+{
+  "name": "Naloxegol<->Berotralstat",
+  "Drug_A": "Naloxegol",
+  "Drug_B": "Berotralstat",
+  "Level": "Major",
+  "Interaction_ID": "126011",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of naloxegol, which is primarily metabolized by the isoenzyme. Increased exposure to naloxegol may precipitate opioid withdrawal symptoms such as hyperhidrosis, lacrimation, rhinorrhea, chills, diarrhea, abdominal pain, anxiety, insomnia, irritability, restlessness, and yawning.",
+  "Management": "Concomitant use of naloxegol with moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the dosage of naloxegol should be reduced to 12.5 mg once daily and the patient closely monitored for opioid withdrawal symptoms.",
+  "References": "[1] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

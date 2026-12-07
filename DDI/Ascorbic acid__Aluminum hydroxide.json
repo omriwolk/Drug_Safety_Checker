@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Aluminum hydroxide",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "32582",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption; Excretion",
+  "Interaction": "In patients with advanced renal impairment or on dialysis, chronic use of aluminum-containing preparations while taking high doses of ascorbic acid may result in increased blood levels of aluminum and aluminum toxicity. Patients with renal failure are at risk for toxicity due to impaired clearance of aluminum, and the risk may be further increased by the administration high dose Vitamin C due to increased intestinal absorption of aluminum. Toxicity may manifest as osteodystrophy, osteomalacia, myopathy, anemia, and encephalopathy.",
+  "Management": "Concomitant use of ascorbic acid in doses above the recommended dietary allowance with aluminum-containing products should be avoided in patients with renal failure. If higher doses of ascorbic acid are required, monitor for signs and symptoms of aluminum toxicity and consider monitoring serum phosphate levels.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Fairweather-Tait S, Hickson K, McGaw B, Reid M \"Orange juice enhances aluminium absorption from antacid preparation.\" Eur J Clin Nutr 48 (1994): 71-3 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Proguanil<->Typhoid vaccine (live)",
+  "Drug_A": "Proguanil",
+  "Drug_B": "Typhoid vaccine (live)",
+  "Level": "Moderate",
+  "Interaction_ID": "244434",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The coadministration of proguanil and live attenuated typhoid vaccine has been associated with diminished immunologic response to the vaccine. Proguanil possesses antibacterial activity and may be active against the vaccine strain of Salmonella typhi, thereby preventing a sufficient degree of multiplication to occur in order to induce a protective immune response.",
+  "Management": "Medications containing proguanil should not be administered until at least 10 days after the last dose of live attenuated typhoid vaccine.",
+  "References": "[1] \"Product Information. Vivotif Berna (typhoid vaccine, live).\" Crucell Vaccine Inc (2001):"
+}

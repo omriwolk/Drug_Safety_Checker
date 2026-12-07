@@ -1,0 +1,12 @@
+{
+  "name": "Ceritinib<->Lasmiditan",
+  "Drug_A": "Ceritinib",
+  "Drug_B": "Lasmiditan",
+  "Level": "Moderate",
+  "Interaction_ID": "61234",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with lasmiditan may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) transporters. The proposed mechanism, based on in vitro data, involves decreased clearance due to inhibition of P-gp and BCRP by lasmiditan.",
+  "Management": "Concomitant use of lasmiditan with drugs that are P-gp and/or BCRP substrates should be avoided when possible. If coadministration is required, patients should be carefully monitored for increased adverse reactions of these drugs and dosing adjusted as necessary.",
+  "References": "[1] \"Product Information. Reyvow (lasmiditan).\" Lilly, Eli and Company, Indianapolis, IN."
+}

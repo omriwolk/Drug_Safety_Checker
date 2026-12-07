@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Ibuprofen",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Ibuprofen",
+  "Level": "Minor",
+  "Interaction_ID": "10459",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "High doses of ibuprofen (greater than 400 mg/day) may displace valproic acid from protein binding sites in vitro. This interaction may be more significant in uremic patients. Free valproic acid concentrations should be measured if toxicity is suspected.",
+  "Management": "-",
+  "References": "[1] Dasgupta A, Volk A \"Displacement of valproic acid and carbamazepine from protein binding in normal and uremic sera by tolmetin, ibuprofen, and naproxen: presence of inhibitor in uremic serum that blocks valproic acid-naproxen interactions.\" Ther Drug Monit 18 (1996): 284-7 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

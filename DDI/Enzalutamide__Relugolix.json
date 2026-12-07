@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Relugolix",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Relugolix",
+  "Level": "Minor",
+  "Interaction_ID": "178178",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with lone inducers of CYP450 3A4 is unlikely to decrease the plasma concentrations of relugolix to a clinically significant extent.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Orgovyx (relugolix).\" Myovant Sciences, Inc., Brisbane, CA."
+}

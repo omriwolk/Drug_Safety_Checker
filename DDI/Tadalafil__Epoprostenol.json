@@ -1,0 +1,12 @@
+{
+  "name": "Tadalafil<->Epoprostenol",
+  "Drug_A": "Tadalafil",
+  "Drug_B": "Epoprostenol",
+  "Level": "Minor",
+  "Interaction_ID": "168387",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Based on their pharmacology, phosphodiesterase-5 (PDE5) inhibitors may conceivably potentiate the hypotensive effect of antihypertensive medications. These agents inhibit PDE5-mediated degradation of cyclic guanosine monophosphate (cGMP), which in vascular smooth muscles can cause peripheral vasodilation.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [3] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [4] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD."
+}

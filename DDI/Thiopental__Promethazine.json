@@ -1,0 +1,12 @@
+{
+  "name": "Thiopental<->Promethazine",
+  "Drug_A": "Thiopental",
+  "Drug_B": "Promethazine",
+  "Level": "Minor",
+  "Interaction_ID": "108753",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited evidence suggests that phenothiazines may increase neuromuscular excitation and hypotension in patients receiving barbiturate anesthetics. The mechanism is unknown. Caution should be exercised if these agents must be used together.",
+  "Management": "-",
+  "References": "[1] Dundee JW, Nicholl RM, Moore J \"Clinical studies of induction agents. 10: the effect of phenothiazine premedication on thiopentone anaesthesia.\" Br J Anaesth 36 (1964): 106-9 | [2] Dundee JW, Moore J \"The effects of premedication with phenothiazine derivatives on the course of methohexitone anaesthesia.\" Br J Anaesth 33 (1961): 382-96 | [3] McMurray TJ, Dundee JW, Henshaw JS \"The influence of probenecid on the induction dose of thiopentone.\" Br J Clin Pharmacol 17 (1984): p224"
+}

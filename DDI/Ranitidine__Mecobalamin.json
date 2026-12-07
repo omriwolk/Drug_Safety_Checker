@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine<->Mecobalamin",
+  "Drug_A": "Ranitidine",
+  "Drug_B": "Mecobalamin",
+  "Level": "Minor",
+  "Interaction_ID": "6849",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "By reducing or suppressing gastric acid secretion, H2-receptor antagonists and proton pump inhibitors may interfere with the gastrointestinal absorption of vitamin B12, a process that is dependent on the presence of gastric acid and pepsin. Clinical studies have shown that dietary (i.e., protein-bound) vitamin B12 malabsorption can occur during treatment with these agents, particularly proton pump inhibitors, although the likelihood of developing clinically significant deficiency over time is unknown.",
+  "Management": "-",
+  "References": "[1] Lavy NW \"Omeprazole and vitamin B12.\" Ann Intern Med 121 (1994): 74 | [2] Salom IL, Silvis SE, Doscherholmen A \"Effect of cimetidine on the absorption of vitamin B12.\" Scand J Gastroenterol 17 (1982): 129-31 | [3] Dutta SK \"Vitamin b-12 malabsorption and omeprazole therapy.\" J Am Coll Nutr 13 (1994): 544-5 | [4] Marcuard SP, Albernaz L, Khazanie PG \"Omeprazole therapy causes malabsorption of cyanocobalamin (vitamin-b12).\" Ann Intern Med 120 (1994): 211-5 | [5] Bradford GS, Taylor CT \"Omeprazole and vitamin B-12 deficiency.\" Ann Pharmacother 33 (1999): 641-3"
+}

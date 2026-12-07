@@ -1,0 +1,12 @@
+{
+  "name": "Pantoprazole<->Capmatinib",
+  "Drug_A": "Pantoprazole",
+  "Drug_B": "Capmatinib",
+  "Level": "Minor",
+  "Interaction_ID": "55653",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of capmatinib with a proton pump inhibitor may decrease the plasma concentrations and anti-tumor activity of capmatinib. The mechanism of the interaction is unknown. Caution and monitoring are advised if capmatinib is administered along with a proton pump inhibitor.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Tabrecta (capmatinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

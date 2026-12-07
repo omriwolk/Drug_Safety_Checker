@@ -1,0 +1,12 @@
+{
+  "name": "Acetaminophen<->Imatinib",
+  "Drug_A": "Acetaminophen",
+  "Drug_B": "Imatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "4496",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "In vitro inhibition data suggest that coadministration with imatinib may increase the plasma concentrations of acetaminophen. The proposed mechanism is imatinib inhibition of acetaminophen clearance via O-glucuronidation. However, no specific pharmacokinetic studies in humans have been performed. Pharmacodynamically, the potential may exist for additive adverse effects on the liver, since both agents individually are associated with hepatotoxicity.",
+  "Management": "Caution is advised if imatinib is used in combination with acetaminophen, particularly at higher dosages of the latter. All patients treated with imatinib should have liver function tests (transaminases, bilirubin, and alkaline phosphatase) prior to initiation of therapy and monthly thereafter or as clinically indicated. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, anorexia, nausea, vomiting, fatigue, right upper quadrant pain, dark urine, and jaundice. In addition, they should not take over-the-counter medications such as analgesics containing acetaminophen, flu preparations, or herbal products without first talking to their healthcare provider.",
+  "References": "[1] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Lin NU, Sarantopoulos S, Stone JR, et al. \"Fatal hepatic necrosis following imatinib mesylate therapy.\" Blood 102 (2003): 3455-6 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

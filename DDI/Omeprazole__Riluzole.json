@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Riluzole",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Riluzole",
+  "Level": "Minor",
+  "Interaction_ID": "105751",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Omeprazole may decrease the serum concentration of riluzole. Riluzole is metabolized by the CYP450 1A2 isoenzyme. Omeprazole may induce this particular isoenzyme, possibly increasing the riluzole elimination rate. The clinical significance of this interaction is not known. During coadministration, the patient should be more closely monitored for altered clinical effect.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Rilutek (riluzole).\" Rhone-Poulenc Rorer, Collegeville, PA."
+}

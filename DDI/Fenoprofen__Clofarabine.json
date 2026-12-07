@@ -1,0 +1,12 @@
+{
+  "name": "Fenoprofen<->Clofarabine",
+  "Drug_A": "Fenoprofen",
+  "Drug_B": "Clofarabine",
+  "Level": "Moderate",
+  "Interaction_ID": "70006",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion; Synergistic effect",
+  "Interaction": "Coadministration of clofarabine with other potentially nephrotoxic agents such as nonsteroidal anti-inflammatory drugs (NSAIDs) may increase the risk of renal impairment due to additive effects on the kidney. Moreover, renal impairment secondary to the use of these agents may reduce the clearance of clofarabine, which is primarily eliminated by renal excretion. This may increase the risk of other adverse effects such as nausea, vomiting, stomatitis, hypertension, hypotension, myelosuppression, hemorrhage, and hepatotoxicity.The liver is a known target organ for clofarabine toxicity, and concomitant use of other potentially hepatotoxic agents such as NSAIDs may increase the risk of liver injury.",
+  "Management": "If possible, drugs that are potentially nephrotoxic including NSAIDs should be avoided during the 5 days of clofarabine administration. Because NSAIDs can also be hepatotoxic, it may be appropriate to avoid them altogether in some patients during clofarabine therapy. If an NSAID is required, ibuprofen appears to have the highest liver safety profile among NSAIDs, while diclofenac and sulindac have been linked to a higher frequency of liver damage. Patients treated with clofarabine should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice. Renal and hepatic function should be monitored prior to and daily during clofarabine therapy, and administration discontinued immediately if substantial increases (e.g., grade 3 or higher) in creatinine, liver enzymes, or bilirubin are noted.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Clolar (clofarabine).\" sanofi-aventis, Bridgewater, NJ."
+}

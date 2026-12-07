@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Trovafloxacin",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Trovafloxacin",
+  "Level": "Minor",
+  "Interaction_ID": "105675",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Minor increases in trovafloxacin AUC and peak serum concentrations have occurred when trovafloxacin was administered with omeprazole. The mechanism has not been described. The manufacturer does not consider this pharmacokinetic drug interaction to be of clinical importance.",
+  "Management": "-",
+  "References": "[1] Teng R, Dogolo LC, Willavize SA, Friedman HL, Vincent J \"Effect of Maalox and omeprazole on the bioavailability of trovafloxacin.\" J Antimicrob Chemother 39 Suppl B (1997): 93-7 | [2] \"Product Information. Trovan (trovafloxacin).\" Pfizer US Pharmaceuticals, New York, NY."
+}

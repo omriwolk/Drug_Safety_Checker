@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Irinotecan (liposomal)",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Irinotecan (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "166894",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with sorafenib may increase the plasma concentrations of irinotecan and its pharmacologically active metabolite, SN-38. The proposed mechanism is sorafenib inhibition of CYP450 3A4 and UGT1A1, the enzymes responsible for the metabolic clearance of irinotecan and SN-38, respectively.",
+  "Management": "Sorafenib product labeling recommends caution during coadministration with irinotecan. High plasma levels of irinotecan and SN-38 may result in increased toxicities such as severe diarrhea, neutropenia, sepsis, and thromboembolism.",
+  "References": "[1] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Mross K, Steinbild S, Baas F, et al. \"Drug-drug interaction pharmacokinetic study with the Raf kinase inhibitor (RKI) BAY 43-9006 administered in combination with irinotecan (CPT-11) in patients with solid tumors.\" Int J Clin Pharmacol Ther 41 (2003): 618-9 | [3] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

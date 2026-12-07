@@ -1,0 +1,12 @@
+{
+  "name": "Lactulose<->Irinotecan",
+  "Drug_A": "Lactulose",
+  "Drug_B": "Irinotecan",
+  "Level": "Moderate",
+  "Interaction_ID": "119198",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Because irinotecan has been reported to cause diarrhea in the majority of treated patients, the use of laxatives may not be appropriate during irinotecan therapy.",
+  "Management": "In patients requiring laxatives for constipation associated with narcotic administration, the standard regimen may be continued under supervision of the clinician. However, patients should be advised to inform their physician of any changes in their bowel habit so that dosage adjustments or discontinuation of laxatives may be done promptly.",
+  "References": "[1] \"Product Information. Camptosar (irinotecan).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

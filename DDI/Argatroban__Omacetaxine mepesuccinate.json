@@ -1,0 +1,12 @@
+{
+  "name": "Argatroban<->Omacetaxine mepesuccinate",
+  "Drug_A": "Argatroban",
+  "Drug_B": "Omacetaxine mepesuccinate",
+  "Level": "Major",
+  "Interaction_ID": "147540",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of omacetaxine and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications. Treatment with omacetaxine is associated with a high frequency of thrombocytopenia.",
+  "Management": "Concomitant use of other medications that interfere with platelet function or coagulation should be avoided if the patient's platelet count is less than 50,000 per microliter. Close clinical and laboratory observation for bleeding complications is recommended during therapy. The CBC and platelet count should be monitored according to the manufacturer's recommendations.",
+  "References": "[1] \"Product Information. Synribo (omacetaxine).\" Teva Pharmaceuticals USA, North Wales, PA. | [2] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA."
+}

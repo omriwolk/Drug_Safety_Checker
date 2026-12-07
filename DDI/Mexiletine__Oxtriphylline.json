@@ -1,0 +1,12 @@
+{
+  "name": "Mexiletine<->Oxtriphylline",
+  "Drug_A": "Mexiletine",
+  "Drug_B": "Oxtriphylline",
+  "Level": "Major",
+  "Interaction_ID": "139858",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with mexiletine may increase the serum concentrations of theophylline. The proposed mechanism is inhibition of the CYP450 1A2-mediated metabolism of theophylline by mexiletine.",
+  "Management": "Caution is advised when theophylline is used with mexiletine. Close monitoring of serum theophylline levels is recommended, particularly following the addition, discontinuation or change of dosage of mexiletine, and the theophylline dosage adjusted accordingly. Patients should be advised to notify their physician if they experience signs of theophylline toxicity such as nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, palpitations, and cardiac arrhythmia.",
+  "References": "[1] Ueno K, Miyai K, Kato M, et al \"Mechanism of interaction between theophylline and mexiletine.\" DICP 25 (1991): 727-30 | [2] Katz A, Buskila D, Sukenik S \"Oral mexiletine-theophylline interaction.\" Int J Cardiol 17 (1987): 227-8 | [3] Stoysich AM, Mohiuddin SM, Destache CJ, et al \"Influence of mexiletine on the pharmacokinetics of theophylline in healthy volunteers.\" J Clin Pharmacol 31 (1991): 354-7 | [4] Stanley R, Comer T, Taylor JL, Saliba D \"Mexiletine-theophylline interaction.\" Am J Med 86 (1989): 733-4 | [5] Kessler KM, Interian A, Cox M, et al \"Proarrhythmia related to a kinetic and dynamic interaction of mexiletine and theophylline.\" Am Heart J 117 (1989): 964-6 | [6] Ueno K, Miyai K, Seki T, Kawaguchi Y \"Interaction between theophylline and mexiletine.\" DICP 24 (1990): 471-2 | [7] Hurwitz A, Vacek JL, Botteron GW, et al \"Mexiletine effects on theophylline disposition.\" Clin Pharmacol Ther 50 (1991): 299-307 | [8] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [9] Loi CM, Wei X, Vestal RE \"Inhibition of theophylline metabolism by mexiletine in young male and female nonsmokers.\" Clin Pharmacol Ther 49 (1991): 571-80"
+}

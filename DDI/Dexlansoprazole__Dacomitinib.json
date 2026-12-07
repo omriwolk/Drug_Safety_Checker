@@ -1,0 +1,12 @@
+{
+  "name": "Dexlansoprazole<->Dacomitinib",
+  "Drug_A": "Dexlansoprazole",
+  "Drug_B": "Dacomitinib",
+  "Level": "Major",
+  "Interaction_ID": "78030",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors (PPIs) may decrease the plasma concentrations of dacomitinib. The proposed mechanism is a pH-dependent reduction in dissolution or absorption of dacomitinib due to prolonged gastric acid suppression induced by PPIs.",
+  "Management": "Concomitant use of dacomitinib with PPIs should generally be avoided. If acid suppression therapy is required, locally-acting antacids or H2-receptor antagonists may be considered. The manufacturer recommends taking dacomitinib at least 6 hours before or 10 hours after H2-receptor antagonists.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Vizimpro (dacomitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

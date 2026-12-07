@@ -1,0 +1,12 @@
+{
+  "name": "Metoprolol<->Hydroxychloroquine",
+  "Drug_A": "Metoprolol",
+  "Drug_B": "Hydroxychloroquine",
+  "Level": "Minor",
+  "Interaction_ID": "139340",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Hydroxychloroquine may increase serum levels of metoprolol. The proposed mechanism is inhibition of CYP450 2D6 hepatic metabolism by hydroxychloroquine. Clinicians should be aware of the possibility of an interaction if adverse beta-blocker effects occur.",
+  "Management": "-",
+  "References": "[1] Somer M, Kallio J, Pesonen U, Pyykko K, Huupponen R, Scheinin M \"Influence of hydroxychloroquine on the bioavailability of oral metoprolol.\" Br J Clin Pharmacol 49 (2000): 549-54 | [2] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [3] \"Product Information. Lopressor (metoprolol).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

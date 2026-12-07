@@ -1,0 +1,12 @@
+{
+  "name": "Palbociclib<->Somatrem",
+  "Drug_A": "Palbociclib",
+  "Drug_B": "Somatrem",
+  "Level": "Moderate",
+  "Interaction_ID": "150224",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of palbociclib, which is a substrate of the isoenzyme.",
+  "Management": "The potential for diminished therapeutic effects of palbociclib should be considered when prescribed with inducers of CYP450 3A4. Pharmacologic effects of palbociclib should be monitored more closely whenever an inducer is added to or withdrawn from therapy, and alternative treatment considered if an interaction is suspected.",
+  "References": "[1] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

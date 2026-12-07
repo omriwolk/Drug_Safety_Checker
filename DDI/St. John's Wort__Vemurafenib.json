@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Vemurafenib",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Vemurafenib",
+  "Level": "Major",
+  "Interaction_ID": "175560",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of vemurafenib, which has been shown in vitro to be a substrate of the isoenzyme.",
+  "Management": "Concomitant use of vemurafenib with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered whenever possible during treatment with vemurafenib. If coadministration is required, the manufacturer recommends increasing the dose of vemurafenib by 240 mg (one tablet) as tolerated. Close monitoring for toxicities (e.g., QT prolongation, hepatotoxicity, nephrotoxicity, photosensitivity, dermatologic reactions, uveitis) is advised following dose increase. Two weeks after discontinuation of the strong CYP450 3A4 inducer, the vemurafenib dose that was taken prior to initiating the inducer may be resumed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA. | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

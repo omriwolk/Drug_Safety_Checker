@@ -1,0 +1,12 @@
+{
+  "name": "Testosterone (topical)<->Rucaparib",
+  "Drug_A": "Testosterone (topical)",
+  "Drug_B": "Rucaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "163281",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with potent inhibitors of P-glycoprotein (P-gp) may increase the plasma concentration and the risk of adverse effects of rucaparib, which has been shown to be a substrate of P-gp. However, the effects on the pharmacokinetics of rucaparib have not been evaluated in vivo.",
+  "Management": "Caution is advised if rucaparib is used concomitantly with potent P-gp inhibitors. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever a potent P-gp inhibitor is added to or withdrawn from therapy with rucaparib.",
+  "References": "[1] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]):"
+}

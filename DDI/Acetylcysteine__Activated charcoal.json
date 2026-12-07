@@ -1,0 +1,12 @@
+{
+  "name": "Acetylcysteine<->Activated charcoal",
+  "Drug_A": "Acetylcysteine",
+  "Drug_B": "Activated charcoal",
+  "Level": "Minor",
+  "Interaction_ID": "6511",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "number of studies have been conducted to determine whether activated charcoal absorbs N-acetylcysteine (NAC) and, if so, whether the interaction is clinically significant. No specific therapeutic blood level has been determined for NAC, so studies that show decreases in the area under the plasma concentration-time curve (AUC) may not be relevant.",
+  "Management": "-",
+  "References": "[1] Renzi FP, Donovan JW, Martin TG, Morgan L, Harrison EF \"Concomitant use of activated charcoal and N-acetylcysteine.\" Ann Emerg Med 14 (1985): 568-72 | [2] Mann KV \"Treatment of acetaminophen overdose when oral acetylcysteine therapy is not tolerated.\" Clin Pharm 7 (1988): 563-4 | [3] Spiller HA, Krenzelok EP, Grande GA, Safir EF, Diamond JJ \"A prospective evaluation of the effect of activated charcoal before oral N-acetylcysteine in acetaminophen overdose.\" Ann Emerg Med 23 (1994): 519-23 | [4] Rose SR \"Subtleties of managing acetaminophen poisoning.\" Am J Hosp Pharm 51 (1994): 3065-8 | [5] Brent J \"Are activated charcoal-N-acetylcysteine interactions of clinical significance?\" Ann Emerg Med 22 (1993): 1860-2 | [6] Watson WA, McKinney PE \"Activated charcoal and acetylcysteine absorption: issues in interpreting pharmacokinetic data.\" DICP 25 (1991): 1081-4 | [7] North DS, Peterson RG, Krenzelok EP \"Effect of activated charcoal administration on acetylcysteine serum levels in humans.\" Am J Hosp Pharm 38 (1981): 1022-4 | [8] Holdiness MR \"Clinical pharmacokinetics of N-acetylcysteine.\" Clin Pharmacokinet 20 (1991): 123-34 | [9] Perrone J, Hoffman RS, Goldfrank LR \"Special considerations in gastrointestinal decontamination.\" Emerg Med Clin North Am 12 (1994): 285-99 | [10] Smilkstein MJ \"A new loading dose for N-acetylcysteine? The answer is no.\" Ann Emerg Med 24 (1994): 538-9 | [11] Tenenbein PK, Sitar DS, Tenenbein M \"Interaction between N-acetylcysteine and activated charcoal: implications for the treatment of acetaminophen poisoning.\" Pharmacotherapy 21 (2001): 1331-6"
+}

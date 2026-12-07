@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Levodopa",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Levodopa",
+  "Level": "Minor",
+  "Interaction_ID": "56804",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Tricyclic antidepressants may slightly reduce the serum concentrations of levodopa and carbidopa and reduce their effects. The mechanism may be related to slowed gastric emptying and increased gastric degradation. Anecdotal reports also suggest that coadministration of tricyclic antidepressants and levodopa or carbidopa may occasionally result in hypertensive episodes; however, causality was not clearly established. The mechanism is unknown. Until more information is available, it may be prudent to monitor patients for altered efficacy and safety.",
+  "Management": "-",
+  "References": "[1] Morgan JP, Rivera-Calimlim L, Messiha F, Sundaresan PR, Trabert N \"Imipramine-mediated interference with levodopa absorption from the gastrointestinal tract in man.\" Neurology 25 (1975): 1029-34 | [2] Rampton DS \"Hypertensive crisis in a patient given Sinemet, metoclopramide, and amitriptyline.\" Br Med J 2 (1977): 607-8 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

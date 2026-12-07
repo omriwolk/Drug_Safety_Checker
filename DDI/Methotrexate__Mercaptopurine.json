@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Mercaptopurine",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Mercaptopurine",
+  "Level": "Minor",
+  "Interaction_ID": "106176",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Methotrexate inhibits the hepatic metabolism of the thiopurines. Decreased first-pass metabolism and increased bioavailability result. The clinical significance of this interaction has not been determined and is probably insignificant with standard intermittent oral doses of methotrexate. Generally the combination has beneficial effects when used in the treatment of acute lymphoblastic leukemia.",
+  "Management": "-",
+  "References": "[1] Balis FM, Holcenberg JS, Zimm S, et al \"The effect of methotrexate on the bioavailability of oral 6-mercaptopurine.\" Clin Pharmacol Ther 41 (1987): 384-7 | [2] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572 | [3] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502"
+}

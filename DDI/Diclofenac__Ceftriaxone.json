@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Ceftriaxone",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Ceftriaxone",
+  "Level": "Minor",
+  "Interaction_ID": "53917",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Diclofenac increases biliary excretion and decreases renal elimination of ceftriaxone in patients with bile duct drains. The mechanism and the clinical significance of this interaction are unknown.",
+  "Management": "-",
+  "References": "[1] Merle-Melet M, Bresler L, Lokiec F, et al \"Effects of diclofenac on ceftriaxone pharmacokinetics in humans.\" Antimicrob Agents Chemother 36 (1992): 2331-3"
+}

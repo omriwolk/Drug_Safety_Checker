@@ -1,0 +1,12 @@
+{
+  "name": "Levothyroxine<->Rifapentine",
+  "Drug_A": "Levothyroxine",
+  "Drug_B": "Rifapentine",
+  "Level": "Moderate",
+  "Interaction_ID": "100171",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin may decrease exogenous levothyroxine plasma concentrations resulting in elevated thyroid stimulating hormone (TSH) and exacerbation of hypothyroidism. The mechanism may be induction of hepatic CYP450 enzymes responsible for levothyroxine metabolism. Liothyronine may be similarly affected.",
+  "Management": "Clinical monitoring of patient response, including laboratory serum TSH concentrations, is recommended. Adjustment of thyroid hormone dosage may be indicated when initiating or discontinuing rifampin therapy.",
+  "References": "[1] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] Nolan SR, Self TH, Norwood JM \"Interaction between rifampin and levothyroxine.\" South Med J 92 (1999): 529-31 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [7] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

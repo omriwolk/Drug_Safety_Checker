@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin (topical)<->Bosutinib",
+  "Drug_A": "Doxepin (topical)",
+  "Drug_B": "Bosutinib",
+  "Level": "Moderate",
+  "Interaction_ID": "46561",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Bosutinib may cause QTc prolongation without associated arrhythmia. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution is recommended if bosutinib is used in combination with other drugs that can prolong the QT interval. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Abbas R, Hug BA, Leister C, Sonnichsen D \"A randomized, crossover, placebo- and moxifloxacin-controlled study to evaluate the effects of bosutinib (SKI-606), a dual Src/Abl tyrosine kinase inhibitor, on cardiac repolarization in healthy adult subjects.\" Int J Cancer 131 (2012): Epub | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Harper KM, Knapp DJ, Criswell HE, Breese GR \"Vasopressin and alcohol: A multifaceted relationship.\" Psychopharmacology (Berl) 235 (2018): 3363-79 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Collins GB, Brosnihan KB, Zuti RA, Messina M, Gupta MK \"Neuroendocrine, fluid balance, and thirst responses to alcohol in alcoholics.\" Alcohol Clin Exp Res 16 (1992): 228-32 | [7] \"Product Information. Vasostrict (vasopressin).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [8] Hirschl MM, Derfler K, Bieglmayer C, et.al \"Hormonal derangements in patients with severe alcohol intoxication.\" Alcohol Clin Exp Res 18 (1994): 761-6 | [9] Taivainen H, Laitinen K, Tahtela R, Kilanmaa K, Valimaki MJ \"Role of plasma vasopressin in changes of water balance accompanying acute alcohol intoxication.\" Alcohol Clin Exp Res 19 (1995): 759-62 | [10] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

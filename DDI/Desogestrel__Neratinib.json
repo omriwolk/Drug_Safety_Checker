@@ -1,0 +1,12 @@
+{
+  "name": "Desogestrel<->Neratinib",
+  "Drug_A": "Desogestrel",
+  "Drug_B": "Neratinib",
+  "Level": "Moderate",
+  "Interaction_ID": "293053",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with neratinib may reduce the efficacy of hormonal contraceptives. The mechanism for the potential interaction has not been established.",
+  "Management": "Although the clinical significance of this interaction is unknown, caution is advised when neratinib is prescribed concomitantly with hormonal contraceptives because of the potential to cause fetal harm. Women should avoid becoming pregnant during treatment with neratinib and for up to 1 month after discontinuing treatment. Women using hormonal contraceptives should add a barrier method. In addition, men receiving neratinib should use a barrier method of contraception during treatment and for 3 months after discontinuing treatment.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

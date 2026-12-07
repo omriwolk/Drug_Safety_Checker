@@ -1,0 +1,12 @@
+{
+  "name": "Crizotinib<->Avapritinib",
+  "Drug_A": "Crizotinib",
+  "Drug_B": "Avapritinib",
+  "Level": "Major",
+  "Interaction_ID": "36538",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of avapritinib, which has been shown in vitro to be primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C9. Increased exposure to avapritinib may increase the risk and/or severity of serious adverse effects such as intracranial hemorrhage, cognitive impairment, mood disorders, hallucinations, edema, and decreases in hemoglobin, leukocytes, neutrophils, and platelets.",
+  "Management": "Concomitant use of avapritinib with moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends reducing the starting dosage of avapritinib from 300 mg orally once daily to 100 mg orally once daily.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [3] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA."
+}

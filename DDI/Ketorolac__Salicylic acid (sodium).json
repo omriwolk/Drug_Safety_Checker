@@ -1,0 +1,12 @@
+{
+  "name": "Ketorolac<->Salicylic acid (sodium)",
+  "Drug_A": "Ketorolac",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Major",
+  "Interaction_ID": "8235",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of ketorolac in combination with other nonsteroidal anti-inflammatory drugs (NSAIDs) may increase the risk of serious adverse effects such as renal failure and gastrointestinal toxicity including inflammation, bleeding, ulceration, and perforation of the esophagus, stomach, or intestines.",
+  "Management": "Concurrent use of ketorolac with other NSAIDs or aspirin is considered contraindicated.",
+  "References": "[1] \"Product Information. Toradol (ketorolac).\" Roche Laboratories, Nutley, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Methscopolamine",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Methscopolamine",
+  "Level": "Moderate",
+  "Interaction_ID": "17346",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Theoretically, anticholinergic agents can reduce gastric acid secretion and reduce the oral bioavailability of ketoconazole, which requires an acidic environment for dissolution and absorption.",
+  "Management": "Anticholinergic agents should be administered at least 2 hours after ketoconazole.",
+  "References": "[1] \"Product Information. Nizoral (ketoconazole).\" Janssen Pharmaceutica, Titusville, NJ."
+}

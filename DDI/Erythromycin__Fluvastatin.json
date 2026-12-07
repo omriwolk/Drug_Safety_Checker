@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Fluvastatin",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Fluvastatin",
+  "Level": "Major",
+  "Interaction_ID": "95544",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Severe myopathy and rhabdomyolysis have been reported with concomitant use of HMG-CoA reductase inhibitors and erythromycin in severely ill patients. The suspected mechanism is inhibition of HMG-CoA reductase inhibitor metabolism by CYP450 3A4 isoenzymes.",
+  "Management": "While these effects have not been reported with concomitant use of fluvastatin and erythromycin, alternative therapy should be considered. If patients do receive this combination, they should be instructed to report symptoms of muscular pain, weakness, tenderness, malaise, or fever. If such symptoms occur, creatine kinase should be measured. Fluvastatin and erythromycin should be discontinued if creatine kinase is elevated.",
+  "References": "[1] Spach DH, Bauwens JE, Clark CD, Burke WG \"Rhabdomyolysis associated with lovastatin and erythromycin use.\" West J Med 154 (1991): 213-5 | [2] \"Product Information. Lescol (fluvastatin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Welling PG, Huang H, Hewitt PF, Lyons LL \"Bioavailability of erythromycin stearate: influence of food and fluid volume.\" J Pharm Sci 67 (1978): 764-6 | [4] Welling PG \"Influence of food and diet on gastrointestinal drug absorption: a review.\" J Pharmacokinet Biopharm 5 (1977): 291-334 | [5] Randinitis EJ, Sedman AJ, Welling PG, Kinkel AW \"Effect of a high-fat meal on the bioavailability of a polymer-coated erythromycin particle tablet formulation.\" J Clin Pharmacol 29 (1989): 79-84 | [6] Coyne TC, Shum S, Chun AH, Jeansonne L, Shirkey HC \"Bioavailability of erythromycin ethylsuccinate in pediatric patients.\" J Clin Pharmacol 18 (1978): 194-202 | [7] Malmborg AS \"Effect of food on absorption of erythromycin. A study of two derivatives, the stearate and the base.\" J Antimicrob Chemother 5 (1979): 591-9 | [8] Welling PG, Elliott RL, Pitterle ME, et al \"Plasma levels following single and repeated doses of erythromycin estolate and erythromycin stearate.\" J Pharm Sci 68 (1979): 150-5 | [9] Kanazawa S, Ohkubo T, Sugawara K \"The effects of grapefruit juice on the pharmacokinetics of erythromycin.\" Eur J Clin Pharmacol 56 (2001): 799-803"
+}

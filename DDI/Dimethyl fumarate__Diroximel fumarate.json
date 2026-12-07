@@ -1,0 +1,12 @@
+{
+  "name": "Dimethyl fumarate<->Diroximel fumarate",
+  "Drug_A": "Dimethyl fumarate",
+  "Drug_B": "Diroximel fumarate",
+  "Level": "Major",
+  "Interaction_ID": "87136",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of monomethyl fumarate (MMF) or its prodrugs, dimethyl fumarate and diroximel fumarate, with one another may result in elevated plasma concentrations of MMF and increase the risk of adverse effects such as lymphopenia, opportunistic infections (e.g., progressive multifocal leukoencephalopathy (PML), herpes zoster, herpes simplex, West Nile virus, cytomegalovirus, Candida, Aspergillus, Nocardia, Listeria monocytogenes, Mycobacterium tuberculosis), hepatotoxicity, and flushing. Both dimethyl fumarate and diroximel fumarate are metabolized to MMF, the primary active entity in the treatment of multiple sclerosis.",
+  "Management": "Coadministration of monomethyl fumarate, dimethyl fumarate, or diroximel fumarate with one another is considered contraindicated. According to the prescribing information, treatment with monomethyl fumarate may be initiated the day following discontinuation of dimethyl fumarate or diroximel fumarate. Likewise, diroximel fumarate may be started the day after stopping dimethyl fumarate.",
+  "References": "[1] \"Product Information. Vumerity (diroximel fumarate).\" Alkermes, Inc, Cambridge, MA. | [2] \"Product Information. Tecfidera (dimethyl fumarate).\" Biogen Inc, Cambridge, MA. | [3] \"Product Information. Vumerity (diroximel fumarate).\" Alkermes, Inc, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Clindamycin<->Bacampicillin",
+  "Drug_A": "Clindamycin",
+  "Drug_B": "Bacampicillin",
+  "Level": "Minor",
+  "Interaction_ID": "69448",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The combination of clindamycin and ampicillin may result in a higher incidence of diarrhea than with either drug alone. The mechanism may be related to additive effects on the gut microflora.",
+  "Management": "-",
+  "References": "[1] Brause BD, Romankiewicz JA, Gotz V, Franklin JE Jr, Roberts RB \"Comparative study of diarrhea associated with clindamycin and ampicillin therapy.\" Am J Gastroenterol 73 (1980): 244-8"
+}

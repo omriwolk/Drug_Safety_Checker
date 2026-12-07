@@ -1,0 +1,12 @@
+{
+  "name": "Danaparoid<->Protein C",
+  "Drug_A": "Danaparoid",
+  "Drug_B": "Protein C",
+  "Level": "Moderate",
+  "Interaction_ID": "158161",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Simultaneous administration of protein C concentrate with tissue plasminogen activators and/or anticoagulants may increase the risk of bleeding. The mechanism of interaction is unknown. Several bleeding episodes have been observed in clinical studies of protein C concentrate for which concurrent anticoagulant medication may have been responsible. However, a contributory effect by protein C cannot be completely ruled out.",
+  "Management": "Caution is advised if protein C concentrate is used in combination with tissue plasminogen activators and/or anticoagulants. Close clinical and laboratory observation for hematologic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their doctor, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] \"Product Information. Ceprotin (protein C).\" Baxter Healthcare Corporation, Deerfield, IL."
+}

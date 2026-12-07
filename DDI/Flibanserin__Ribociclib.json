@@ -1,0 +1,12 @@
+{
+  "name": "Flibanserin<->Ribociclib",
+  "Drug_A": "Flibanserin",
+  "Drug_B": "Ribociclib",
+  "Level": "Major",
+  "Interaction_ID": "161176",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate and potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of flibanserin, which is primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C19. High plasma levels of flibanserin may increase the risk of severe hypotension, syncope, and central nervous system depression.",
+  "Management": "Concomitant use of flibanserin with moderate or potent CYP450 3A4 inhibitors is considered contraindicated. When initiating flibanserin following treatment with a moderate or potent CYP450 3A4 inhibitor, the manufacturer recommends waiting until 2 weeks after the last dose of CYP450 3A4 inhibitor. Conversely, if a moderate or potent CYP450 3A4 inhibitor is required during flibanserin therapy, flibanserin should be discontinued at least 2 days before starting the CYP450 3A4 inhibitor.",
+  "References": "[1] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC. | [2] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Imiglucerase<->Miglustat",
+  "Drug_A": "Imiglucerase",
+  "Drug_B": "Miglustat",
+  "Level": "Moderate",
+  "Interaction_ID": "102701",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with miglustat may increase the clearance of imiglucerase. The mechanism of interaction has not been described. Imiglucerase had no significant effect on the pharmacokinetics of miglustat.",
+  "Management": "Miglustat labeling states that use with imiglucerase is not indicated.",
+  "References": "[1] \"Product Information. Zavesca (miglustat).\" Acetelion Pharmaceuticals US, Inc, South San Francisco, CA."
+}

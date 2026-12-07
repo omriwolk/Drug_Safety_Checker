@@ -1,0 +1,12 @@
+{
+  "name": "Fluphenazine<->Methimazole",
+  "Drug_A": "Fluphenazine",
+  "Drug_B": "Methimazole",
+  "Level": "Major",
+  "Interaction_ID": "181832",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of fluphenazine and antithyroid agents may theoretically increase the risk of agranulocytosis. The mechanism of this interaction is unknown but may be related to synergistic effects as both drugs have been associated with agranulocytosis.",
+  "Management": "If these drugs must be used together, close observation and testing for evidence of granulocytopenia is recommended. Patients should be advised to promptly report any symptoms such as tiredness, weakness, sore throat, fever, stomatitis, malaise, or flu-like symptoms.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

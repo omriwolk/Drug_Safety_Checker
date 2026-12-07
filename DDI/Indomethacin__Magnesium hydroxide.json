@@ -1,0 +1,12 @@
+{
+  "name": "Indomethacin<->Magnesium hydroxide",
+  "Drug_A": "Indomethacin",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "188479",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "One study has suggested that antacids such as aluminum hydroxide and magnesium hydroxide may decrease the bioavailability of indomethacin. However, the clinical significance of this interaction is unknown.",
+  "Management": "-",
+  "References": "[1] Galeazzi RL \"The effect of an antacid on the bioavailability of indomethacin.\" Eur J Clin Pharmacol 12 (1977): 65-8"
+}

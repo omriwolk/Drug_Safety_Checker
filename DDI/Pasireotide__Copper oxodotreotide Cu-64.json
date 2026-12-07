@@ -1,0 +1,12 @@
+{
+  "name": "Pasireotide<->Copper oxodotreotide Cu-64",
+  "Drug_A": "Pasireotide",
+  "Drug_B": "Copper oxodotreotide Cu-64",
+  "Level": "Major",
+  "Interaction_ID": "151015",
+  "DDInter_Level": "Major",
+  "Mechanism": "Distribution",
+  "Interaction": "INTERVAL: Coadministration of copper Cu 64 dotatate with non-radioactive somatostatin analogs may diminish the diagnostic effects of copper Cu 64 dotatate positron emission tomography (PET) imaging. Somatostatin analogs competitively bind to the same somatostatin receptor as copper Cu 64 dotatate, which may prevent the uptake of copper Cu 64 dotatate into tissues and affect the diagnostic imaging results.",
+  "Management": "PET imaging with copper Cu 64 dotatate should be performed prior to dosing with somatostatin analogs. For patients receiving short-acting somatostatin analogs, a washout period of 2 days is recommended prior to imaging. For patients receiving long-acting somatostatin analogs, a washout period of 28 days is recommended prior to imaging.",
+  "References": "[1] \"Product Information. Detectnet (copper cu 64 dotatate).\" Currax Pharmaceuticals LLC, Morristown, NJ."
+}

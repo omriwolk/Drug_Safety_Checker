@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Metronidazole",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Metronidazole",
+  "Level": "Major",
+  "Interaction_ID": "44724",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Use of a nitroimidazole in patients treated with disulfiram may result in psychotic reactions. The exact mechanism of interaction is unknown, but may involve additive effects on aldehyde dehydrogenase (ALDH) inhibition. The interaction has been reported with metronidazole.",
+  "Management": "Nitroimidazole therapy should not be administered with disulfiram. Metronidazole and benznidazole are specifically contraindicated in patients who have taken disulfiram within the last two weeks according to their product labeling.",
+  "References": "[1] \"Product Information. Metrogel-Vaginal (metronidazole).\" Curatek Pharmaceuticals Ltd, Elk Grove Village, IL. | [2] Scher JM \"Psychotic reaction to disulfiram.\" JAMA 201 (1967): 175 | [3] Knee ST, Razani J \"Acute organic brain syndrome: a complication of disulfiram therapy.\" Am J Psychiatry 131 (1974): 1281-2 | [4] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [5] Rothstein E, Clancy DD \"Toxicity of disulfiram combined with metronidazole.\" N Engl J Med 280 (1969): 1006-7 | [6] \"Product Information. Benznidazole (benznidazole).\" Everett Laboratories Inc, West Orange, NJ. | [7] Giannini AJ, DeFrance DT \"Metronidazole and alcohol: potential for combinative abuse.\" J Toxicol Clin Toxicol 20 (1983): 509-15 | [8] Edwards DL, Fink PC, Van Dyke PO \"Disulfiram-like reaction associated with intravenous trimethoprim-sulfamethoxazole and metronidazole.\" Clin Pharm 5 (1986): 999-1000 | [9] Krulewitch CJ \"An unexpected adverse drug effect.\" J Midwifery Womens Health 48 (2003): 67-8 | [10] Harries DP, Teale KF, Sunderland G \"Metronidazole and alcohol: potential problems.\" Scott Med J 35 (1990): 179-80 | [11] Visapaa JP, Tillonen JS, Kaihovaara PS, Salaspuro MP \"Lack of disulfiram-like reaction with metronidazole and ethanol.\" Ann Pharmacother 36 (2002): 971-4 | [12] \"Product Information. Benznidazole (benznidazole).\" Everett Laboratories Inc, West Orange, NJ. | [13] Williams CS, Woodcock KR \"Do ethanol and metronidazole interact to produce a disulfiram-like reaction?.\" Ann Pharmacother 34 (2000): 255-7 | [14] Alexander I \"Alcohol-antabuse syndrome in patients receiving metronidazole during gynaecological treatment.\" Br J Clin Pract 39 (1985): 292-3 | [15] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL."
+}

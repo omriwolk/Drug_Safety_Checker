@@ -1,0 +1,12 @@
+{
+  "name": "Moricizine<->Aminophylline",
+  "Drug_A": "Moricizine",
+  "Drug_B": "Aminophylline",
+  "Level": "Minor",
+  "Interaction_ID": "188990",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Moricizine may increase the plasma clearance of theophylline by 46% to 68% and decrease theophylline half-life by 20% to 34%. Conversely, theophylline toxicity may occur when moricizine is discontinued. The mechanism is unknown, but may be related to hepatic enzyme induction. Management consists of monitoring the patient for theophylline efficacy, checking levels if indicated, and adjusting theophylline dosage accordingly. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms.",
+  "Management": "-",
+  "References": "[1] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [2] Pieniaszek HJ Jr, Davidson AF, Benedek IH \"Effect of moricizine on the pharmacokinetics of single-dose theophylline in healthy subjects.\" Ther Drug Monit 15 (1993): 199-203 | [3] Siddoway LA, Schwartz SL, Barbey JT, Woosley RL \"Clinical pharmacokinetics of moricizine.\" Am J Cardiol 65 (1990): d21-5; disc. D68-71"
+}

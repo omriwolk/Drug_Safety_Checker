@@ -1,0 +1,12 @@
+{
+  "name": "Tofacitinib<->Elagolix",
+  "Drug_A": "Tofacitinib",
+  "Drug_B": "Elagolix",
+  "Level": "Moderate",
+  "Interaction_ID": "96565",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inducers of CYP450 3A4 may decrease the plasma concentrations of tofacitinib, which is primarily metabolized by the isoenzyme. The interaction may result in loss of or reduced clinical response; however, the extent to which these medications interact with tofacitinib has not been established.",
+  "Management": "Caution is recommended if tofacitinib is to be used in combination with moderate CYP450 3A4 inducers. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended when possible.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Xeljanz (tofacitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Epinephrine<->Milnacipran",
+  "Drug_A": "Epinephrine",
+  "Drug_B": "Milnacipran",
+  "Level": "Moderate",
+  "Interaction_ID": "10070",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive or synergistic effects on blood pressure and heart rate may occur when serotonin-norepinephrine reuptake inhibitors (SNRIs) such as milnacipran are combined with the sympathomimetic agents norepinephrine or epinephrine. The proposed mechanism is increased noradrenergic response due to SNRI-mediated inhibition of the reuptake of these sympathomimetics into the sympathetic nerve fibre. The use of milnacipran alone has also been associated with rare cases of sustained tachycardia, hypertension, and reversible cardiomyopathy requiring treatment discontinuation.",
+  "Management": "Caution is advised if SNRIs are used with other drugs that can increase blood pressure and/or heart rate. Blood pressure and pulse should be measured prior to initiating SNRI therapy and monitored at regular intervals thereafter. Dose reduction or discontinuation of the SNRI should be considered in patients who experience a sustained increase in blood pressure or pulse rate. Some authorities advise that if the hemostatic action of epinephrine via subcutaneous or gingival injection is needed in adults, an epinephrine dose of less than 0.1 mg in 10 minutes or 0.3 mg in an hour may be considered.",
+  "References": "[1] \"Product Information. Savella (milnacipran).\" Forest Pharmaceuticals, St. Louis, MO. | [2] Yoshida K, Higuchi H, Takahashi H, Shimizu T \"Elevation of blood pressure induced by high-dose milnacipran.\" Hum Psychopharmacol 17 (2002): 431 | [3] Forman MB, Sutej PG, Jackson EK \"Hypertension, tachycardia, and reversible cardiomyopathy temporally associated with milnacipran use.\" Tex Heart Inst J 38 (2011): 714-8 | [4] Palmer RH, Periclou A, Banerjee P \"Milnacipran: a selective serotonin and norepinephrine dual reuptake inhibitor for the management of fibromyalgia\" Ther Adv Musculoskelet Dis 2 (2010): 201-20 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Savella (milnacipran).\" Forest Pharmaceuticals, St. Louis, MO."
+}

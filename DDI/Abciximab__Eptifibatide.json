@@ -1,0 +1,12 @@
+{
+  "name": "Abciximab<->Eptifibatide",
+  "Drug_A": "Abciximab",
+  "Drug_B": "Eptifibatide",
+  "Level": "Major",
+  "Interaction_ID": "1004",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of multiple glycoprotein (GP) IIb/IIIa inhibitors may increase the risk of major bleeding events due to additive anticoagulation.",
+  "Management": "Some authorities consider concomitant use of multiple GP IIb/IIIa inhibitors to be contraindicated. If concomitant use is considered, close clinical and laboratory observation for bleeding complications, especially at arterial puncture sites, is recommended. Therapy should be immediately discontinued if serious or uncontrollable bleeding occurs.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. ReoPro (abciximab).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Integrilin (eptifibatide).\" Schering Laboratories, Kenilworth, NJ. | [5] \"Product Information. Aggrastat (tirofiban).\" Merck & Co, Inc, West Point, PA."
+}

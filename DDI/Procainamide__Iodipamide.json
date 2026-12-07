@@ -1,0 +1,12 @@
+{
+  "name": "Procainamide<->Iodipamide",
+  "Drug_A": "Procainamide",
+  "Drug_B": "Iodipamide",
+  "Level": "Moderate",
+  "Interaction_ID": "157195",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of iodine-containing contrast media for coronary angiography in patients treated with certain antiarrhythmics such as amiodarone may result in significant prolongation of the QT interval. These contrast agents can be arrhythmogenic when injected into the coronary arteries and may have additive effects on cardiac repolarization when coadministered with antiarrhythmic agents that prolong the QT interval.",
+  "Management": "Caution is advised if iodine-containing contrast media are used for coronary angiography in patients treated with class IA (e.g., disopyramide, quinidine, procainamide) or class III (e.g., amiodarone, dofetilide, ibutilide, sotalol) antiarrhythmic agents. Increased surveillance and ECG monitoring may be appropriate. Patients who receive outpatient angiographies should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of arrhythmia such as dizziness, palpitations, or syncope.",
+  "References": "[1] Goernig M, Kirmeier T, Krack A, Hartog CS, Figulla HR, Leder U \"Iohexol contrast medium induces QT prolongation in amiodarone patients.\" Br J Clin Pharmacol 58 (2004): 96-98 | [2] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [3] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Lesinurad",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Lesinurad",
+  "Level": "Moderate",
+  "Interaction_ID": "99811",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 2C9 may decrease the plasma concentrations of lesinurad. According to the manufacturer, administration of lesinurad with the potent CYP450 inducer rifampin (600 mg daily) decreased lesinurad peak plasma concentration (Cmax) and systemic exposure (AUC) by approximately 25% and 40%, respectively, compared to administration of lesinurad alone.",
+  "Management": "The potential for diminished pharmacologic effects of lesinurad should be considered during coadministration with CYP450 2C9 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Zurampic (lesinurad).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

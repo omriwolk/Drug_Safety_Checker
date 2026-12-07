@@ -1,0 +1,12 @@
+{
+  "name": "Sodium sulfate<->Gilteritinib",
+  "Drug_A": "Sodium sulfate",
+  "Drug_B": "Gilteritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "297097",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of bowel cleansing preparations may increase the risk of ventricular arrhythmia, particularly torsade de pointes, in patients treated with drugs that prolong the QT interval.",
+  "Management": "Caution is advised when bowel cleansing preparations are prescribed in patients treated with drugs that prolong the QT interval. Monitoring of baseline and posttreatment serum electrolyte levels is recommended, particularly in the elderly. Patients should be instructed to drink plenty of clear liquids before, during, and after the bowel preparation process. Consideration should be given to consumption of 36 to 48 fluid ounces of a carbohydrate-electrolyte solution in the six hours before the first dose. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Hill AG, Parry BR \"Hypokalaemia following bowel cleansing with sodium phosphate.\" N Z Med J 109 (1996): 347 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Fleet Phospho Soda (sodium acid phophate-sodium phosphate).\" Fleet, CB (2007): | [4] \"Product Information. Visicol (sodium acid phophate-sodium phosphate).\" Salix Pharmaceuticals (2007): | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories (2010): | [7] \"Product Information. Suclear (polyethylene glycol 3350 with electrolytes).\" Braintree Laboratories (2013):"
+}

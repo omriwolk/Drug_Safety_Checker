@@ -1,0 +1,12 @@
+{
+  "name": "Aminophylline<->Febuxostat",
+  "Drug_A": "Aminophylline",
+  "Drug_B": "Febuxostat",
+  "Level": "Moderate",
+  "Interaction_ID": "181635",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with febuxostat may alter the pharmacokinetics of theophylline. The proposed mechanism is inhibition of xanthine oxidase by febuxostat.",
+  "Management": "No dosage adjustment is necessary for theophylline when coadministered with febuxostat, but caution is advised. Because the safety of long-term exposure to 1-methylxanthine is unknown, this should be taken into consideration when deciding to use the combination.",
+  "References": "[1] \"Product Information. Uloric (febuxostat).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

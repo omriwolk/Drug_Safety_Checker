@@ -1,0 +1,12 @@
+{
+  "name": "Verapamil<->Ribociclib",
+  "Drug_A": "Verapamil",
+  "Drug_B": "Ribociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "75576",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations and risk of adverse effects of ribociclib, which is a substrate of the isoenzyme. Administration of erythromycin, a moderate CYP450 3A4 inhibitor, is predicted to increase ribociclib Cmax and AUC by 1.3- and 1.9-fold, respectively.",
+  "Management": "Caution is advised when ribociclib is used with CYP450 3A4 inhibitors. Dosage adjustment for ribociclib is not generally considered necessary for suspected interactions with mild to moderate inhibitors. However, some manufacturers of ribociclib recommend that concomitant use with moderate CYP450 3A4 inhibitor verapamil should be avoided (AU, UK). Patients should be monitored for the development of ribociclib-related adverse effects such as infections, neutropenia, leucopenia, anemia, thrombocytopenia, nausea, vomiting, diarrhea, stomatitis, anorexia, alopecia, fatigue, headache, and abnormal liver function.",
+  "References": "[1] \"Product Information. Kisqali (ribociclib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [5] \"Product Information. Kisqali (ribociclib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

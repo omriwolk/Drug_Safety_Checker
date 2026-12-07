@@ -1,0 +1,12 @@
+{
+  "name": "Tinzaparin<->Azilsartan medoxomil",
+  "Drug_A": "Tinzaparin",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "294328",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of angiotensin converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs) and heparin or low molecular weight heparins may increase the risk of hyperkalemia.",
+  "Management": "Caution is advised if ACE inhibitors or ARBs are used with heparin or low molecular weight heparin. Serum potassium and renal function should be checked regularly.",
+  "References": "[1] \"Product Information. Cozaar (losartan).\" Merck & Co., Inc (2001): | [2] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals (2001): | [3] \"Product Information. Avapro (irbesartan).\" Bristol-Myers Squibb (2001): | [4] \"Product Information. Teveten (eprosartan).\" SmithKline Beecham (2001): | [5] \"Product Information. Atacand (candesartan).\" Astra-Zeneca Pharmaceuticals (2001): | [6] \"Product Information. Micardis (telmisartan).\" Boehringer-Ingelheim (2001): | [7] \"Product Information. Benicar (olmesartan).\" Sankyo Pharma (2002): | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Perazella MA \"Drug-induced hyperkalemia: old culprits and new offenders.\" Am J Med 109 (2000): 307-14 | [10] \"Product Information. Edarbi (azilsartan).\" Takeda Pharmaceuticals America (2011):"
+}

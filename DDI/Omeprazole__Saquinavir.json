@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Saquinavir",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Saquinavir",
+  "Level": "Moderate",
+  "Interaction_ID": "34193",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant administration of some proton pump inhibitors with saquinavir, with or without ritonavir, may significantly increase exposure to saquinavir. The mechanism is unknown.",
+  "Management": "Clinical and laboratory monitoring for saquinavir toxicity is recommended during concurrent use of a proton pump inhibitor. According to some authorities, a dose reduction for saquinavir may be considered.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. NexIUM I.V. (esomeprazole).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Prilosec (omeprazole).\" Merck & Co, Inc, West Point, PA. | [5] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Kupferschmidt HHT, Fattinger KE, Ha HR, Follath F, Krahenbuhl S \"Grapefruit juice enhances the bioavailability of the HIV protease inhibitor saquinavir in man.\" Br J Clin Pharmacol 45 (1998): 355-9 | [10] Eagling VA, Profit L, Back DJ \"Inhibition of the CYP3A4-mediated metabolism and P-glycoprotein-mediated transport of the HIV-I protease inhibitor saquinavir by grapefruit juice components.\" Br J Clin Pharmacol 48 (1999): 543-52 | [11] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ."
+}

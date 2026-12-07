@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Capecitabine",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Capecitabine",
+  "Level": "Moderate",
+  "Interaction_ID": "55393",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with sorafenib may increase the plasma concentrations of capecitabine and its active metabolite, 5-fluorouracil (5-FU). The mechanism of interaction has not been described. Sorafenib pharmacokinetics were not significantly altered by capecitabine.",
+  "Management": "Caution may be advisable when capecitabine is used with sorafenib. Patients should be monitored closely for potential toxicities of capecitabine such as diarrhea, hand and foot syndrome, hyperbilirubinemia, myelosuppression and cardiotoxicity, and the dosage adjusted accordingly.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [3] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

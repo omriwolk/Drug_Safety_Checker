@@ -1,0 +1,12 @@
+{
+  "name": "Quinidine<->Clarithromycin",
+  "Drug_A": "Quinidine",
+  "Drug_B": "Clarithromycin",
+  "Level": "Major",
+  "Interaction_ID": "68034",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration of quinidine with some macrolide antibiotics (e.g., clarithromycin, erythromycin, troleandomycin) may increase the risk of ventricular arrhythmias including torsade de pointes and sudden death due to additive effects on the QT interval. In addition, the clearance of quinidine may be reduced.",
+  "Management": "The use of quinidine in combination with macrolide antibiotics should be avoided. Patients treated with these agents should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitations, irregular heartbeat, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. ERYC (erythromycin).\" Parke-Davis, Morris Plains, NJ. | [2] Lin JC, Quasny HA \"QT prolongation and development of torsades de pointes with the concomitant administration of oral erythromycin base and quinidine.\" Pharmacotherapy 17 (1997): 626-30 | [3] Damkier P, Hansen LL, Brosen K \"Effect of fluvoxamine on the pharmacokinetics of quinidine.\" Eur J Clin Pharmacol 55 (1999): 451-6 | [4] Spinler SA, Cheng JWM, Kindwall KE, Charland SL \"Possible inhibition of hepatic metabolism of quinidine by erythromycin.\" Clin Pharmacol Ther 57 (1995): 89-94 | [5] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [6] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [7] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [8] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Duvelisib",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Duvelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "39129",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of duvelisib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of duvelisib should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Copiktra (duvelisib).\" Verastem, Inc., Needham, MA."
+}

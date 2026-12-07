@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Apixaban",
+  "Drug_A": "Primidone",
+  "Drug_B": "Apixaban",
+  "Level": "Major",
+  "Interaction_ID": "28081",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 that also induce P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of apixaban, which is a substrate of both the isoenzyme and the efflux transporter.",
+  "Management": "Concomitant use of apixaban with dual P-gp and potent CYP450 3A4 inducers should generally be avoided, since efficacy of apixaban may be compromised.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Eliquis (apixaban).\" Bristol-Myers Squibb Canada Inc, Montreal, IN. | [3] \"Product Information. Eliquis (apixaban).\" Bristol-Myers Squibb Canada Inc, Montreal, IN. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

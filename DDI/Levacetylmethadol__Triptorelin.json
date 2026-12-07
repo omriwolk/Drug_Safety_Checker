@@ -1,0 +1,12 @@
+{
+  "name": "Levacetylmethadol<->Triptorelin",
+  "Drug_A": "Levacetylmethadol",
+  "Drug_B": "Triptorelin",
+  "Level": "Major",
+  "Interaction_ID": "114292",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Levomethadyl acetate may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death. High dosages of levomethadyl acetate alone have been associated with QT interval prolongation and torsade de pointes.",
+  "Management": "Coadministration of levomethadyl acetate with other drugs that can prolong the QT interval is considered contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Orlaam (levomethadyl acetate)\" Roxanne Laboratories Inc, Columbus, OH. | [3] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [4] Krantz MJ, Mehler PS \"Synthetic opioids and QT prolongation.\" Arch Intern Med 163 (2003): 1615; author reply 1615 | [5] Deamer RL, Wilson DR, Clark DS, Prichard JG \"Torsades de pointes associated with high dose levomethadyl acetate (ORLAAM).\" J Addict Dis 20 (2001): 7-14 | [6] \"Product Information. Orlaam (levomethadyl acetate)\" Roxanne Laboratories Inc, Columbus, OH."
+}

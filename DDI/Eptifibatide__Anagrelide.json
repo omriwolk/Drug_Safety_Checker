@@ -1,0 +1,12 @@
+{
+  "name": "Eptifibatide<->Anagrelide",
+  "Drug_A": "Eptifibatide",
+  "Drug_B": "Anagrelide",
+  "Level": "Major",
+  "Interaction_ID": "24758",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The combination of glycoprotein IIb/IIIa inhibitors and anagrelide can theoretically significantly increase the risk of bleeding. GP IIb/IIIa inhibitors inhibit platelet aggregation by blocking the fibrinogen, von Willebrand factor, and other adhesive ligands to platelets. The mechanism whereby anagrelide decreases platelet concentrations is not known. The combination of these drugs, therefore, could decrease platelet number and function.",
+  "Management": "Extraordinary precautions are recommended if these drugs must be used together, including monitoring platelet counts and hemoglobin concentrations. In addition, invasive procedures, such as urinary catheterization, nasogastric or nasotracheal intubation, and even venous punctures should be avoided or minimized. Non-compressible venous access sites, such as jugular or subclavian sites, should be avoided.",
+  "References": "[1] \"Product Information. Integrilin (eptifibatide).\" Schering Laboratories, Kenilworth, NJ. | [2] \"Product Information. ReoPro (abciximab).\" Lilly, Eli and Company, Indianapolis, IN."
+}

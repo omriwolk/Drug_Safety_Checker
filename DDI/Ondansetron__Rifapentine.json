@@ -1,0 +1,12 @@
+{
+  "name": "Ondansetron<->Rifapentine",
+  "Drug_A": "Ondansetron",
+  "Drug_B": "Rifapentine",
+  "Level": "Moderate",
+  "Interaction_ID": "148018",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of rifamycin derivatives with ondansetron may result in a reduced antiemetic effect, particularly after the oral administration of ondansetron. The proposed mechanism is induction of the CYP450 3A4/1A2 mediated metabolism of ondansetron.",
+  "Management": "Patients should be monitored for reduced antiemetic effects and the ondansetron dose adjusted as necessary.",
+  "References": "[1] Villikka K, Kivisto KT, Neuvonen PJ \"The effect of rifampin on the pharmacokinetics of oral and intravenous ondansetron.\" Clin Pharmacol Ther 65 (1999): 377-81"
+}

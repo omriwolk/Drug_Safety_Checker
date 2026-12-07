@@ -1,0 +1,12 @@
+{
+  "name": "Bevacizumab<->Sunitinib",
+  "Drug_A": "Bevacizumab",
+  "Drug_B": "Sunitinib",
+  "Level": "Major",
+  "Interaction_ID": "42996",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of bevacizumab and sunitinib in patients with solid tumors has been associated with microangiopathic hemolytic anemia (MAHA), a rare type of hemolytic anemia primarily caused by thrombotic lesions in the microvessels. The mechanism of interaction is unknown.",
+  "Management": "Based on existing data, the use of bevacizumab in combination with sunitinib is not recommended.",
+  "References": "[1] Barron H, Genentech, Inc \"Important Drug Warning. Subject: microangiopathic hemolytic anemia (MAHA) in patients treated with Avastin (bevacizumab) and sunitinib malate. Available from: URL: http://www.fda.gov/medwatch/safety/2008/MAHA_DHCP.pdf.\" ([2008 Jul]): | [2] \"Product Information. Avastin (bevacizumab).\" Genentech, South San Francisco, CA. | [3] Health Canada \"Notice to hospitals. Health Canada endorsed important safety information on AVASTIN(bevacizumab). Association of microangiopathic haemolytic anemia(MAHA) with the combined use of AVASTIN(bevacizumab) and sunitinib malate in metastatic renal cell carcinoma\" ([2008 Jul 11]): | [4] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

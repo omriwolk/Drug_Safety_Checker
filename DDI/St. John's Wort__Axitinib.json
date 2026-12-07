@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Axitinib",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Axitinib",
+  "Level": "Major",
+  "Interaction_ID": "36960",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of axitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of axitinib with potent CYP450 3A4 inducers such as carbamazepine, enzalutamide, lumacaftor, mitotane, phenobarbital, phenytoin, rifamycins, and St. John's wort should generally be avoided. Although pharmacokinetic data are lacking, the manufacturer recommends that moderate CYP450 3A4 inducers should also be avoided if possible, including but not limited to, bosentan, dabrafenib, dexamethasone, efavirenz, etravirine, modafinil, and nafcillin.",
+  "References": "[1] Pithavala YK, Tortorici M, Toh M, et al \"Effect of rifampin on the pharmacokinetics of axitinib (AG-013736) in Japanese and Caucasian healthy volunteers.\" Cancer Chemother Pharmacol 65 (2010): 563-70 | [2] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [6] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

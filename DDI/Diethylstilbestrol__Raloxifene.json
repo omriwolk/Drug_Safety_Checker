@@ -1,0 +1,12 @@
+{
+  "name": "Diethylstilbestrol<->Raloxifene",
+  "Drug_A": "Diethylstilbestrol",
+  "Drug_B": "Raloxifene",
+  "Level": "Moderate",
+  "Interaction_ID": "109688",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concurrent use of raloxifene and systemic estrogen or hormone replacement therapy has not been evaluated in prospective clinical trials. Safety and efficacy of this combination are unknown.",
+  "Management": "Due to the lack of clinical data, use of raloxifene with systemic estrogens is not recommended.",
+  "References": "[1] \"Product Information. Evista (raloxifene).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [3] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

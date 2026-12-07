@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Ketoconazole",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "123189",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "H2 antagonists may reduce the bioavailability of ketoconazole by 75% to 80% resulting in decreased plasma ketoconazole concentrations and possible therapeutic failure. The mechanism is related to an increase in gastric pH and a decrease in absorption of the antifungal agent.",
+  "Management": "Some manufacturers of ketoconazole suggest administering ketoconazole with an acidic beverage (e.g., non-diet cola, orange juice) if used concomitantly with H2 antagonists (US, GB, CA, BR). Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever H2 antagonists are added to or withdrawn from therapy with ketoconazole.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ketoconazole (ketoconazole).\" Mylan Pharmaceuticals Inc, Morgantown, WV. | [3] Chin TWF, Loeb M, Fong IW \"Effects of an acidic beverage (coca-cola) on absorption of ketoconazole.\" Antimicrob Agents Chemother 39 (1995): 1671-5 | [4] Adachi M, Hinatsu Y, et.al \"Improved dissolution and absorption of ketoconazole in the presence of organic acids as pH-modifiers.\" Eur J Pharm Sci 76 (2015): 225-30 | [5] Carlson JA, Mann HJ, Canafax DM \"Effect of pH on disintegration and dissolution of ketoconazole tablets.\" Am J Hosp Pharm 40 (1983): 1334-6 | [6] Piscitelli SC, Goss TF, Wilton JH, D'Andrea DT, Goldstein H, Schentag JJ \"Effects of ranitidine and sucralfate on ketoconazole bioavailability.\" Antimicrob Agents Chemother 35 (1991): 1765-71 | [7] Cerner Multum, Inc \"ANVISA Bulário Eletrônico. Available from: URL: http://www.anvisa.gov.br/datavisa/fila_bula/index.asp.\" O 0 (2015): | [8] Blum RA, D'Andrea DT, Florentino BM, et al \"Increased gastric pH and the bioavailability of fluconazole and ketoconazole.\" Ann Intern Med 114 (1991): 755-7 | [9] Van der Meer JW, Keuning JJ \"The influence of gastric acidity on the bio-availability of ketoconazole.\" J Antimicrob Chemother 6 (1980): 552-4 | [10] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015):"
+}

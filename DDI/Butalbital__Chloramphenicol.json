@@ -1,0 +1,12 @@
+{
+  "name": "Butalbital<->Chloramphenicol",
+  "Drug_A": "Butalbital",
+  "Drug_B": "Chloramphenicol",
+  "Level": "Moderate",
+  "Interaction_ID": "11505",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Barbiturates may increase the hepatic metabolism of chloramphenicol. Serum chloramphenicol levels and effectiveness may be decreased. Coadministration also may enhance the pharmacologic effect of barbiturates. The proposed mechanism is induction of chloramphenicol metabolism by barbiturates and inhibition of barbiturate metabolism by chloramphenicol.",
+  "Management": "The effectiveness of chloramphenicol should be monitored, and plasma levels should be checked as clinically appropriate. Dosage should be increased as needed. The patient also should be monitored for barbiturate toxicity.",
+  "References": "[1] Bloxham RA, Durbin GM, Johnson T, Winterborn MH \"Chloramphenicol and phenobarbitone--a drug interaction.\" Arch Dis Child 54 (1979): 76-7 | [2] Koup JR, Gibaldi M, McNamara P, et al \"Interaction of chloramphenicol with phenytoin and phenobarbital.\" Clin Pharmacol Ther 24 (1978): 571-5 | [3] Kearns GL, Bocchini JA, Brown RD, et al \"Absence of a pharmacokinetic interaction between chloramphenicol and acetaminophen in children.\" J Pediatr 107 (1985): 134-9 | [4] Krasinski K, Kusmiesz H, Nelson JD \"Pharmacologic interactions among chloramphenicol, phenytoin and phenobarbital.\" Pediatr Infect Dis 1 (1982): 232-5 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Ambrose PJ \"Clinical pharmacokinetics of chloramphenicol and chloramphenicol succinate.\" Clin Pharmacokinet 9 (1984): 222-38 | [7] Smith AL, Weber A \"Pharmacology of chloramphenicol.\" Pediatr Clin North Am 30 (1983): 209-36 | [8] Palmer DL, Despopoulos A, Rael ED \"Induction of chloramphenicol metabolism by phenobarbital.\" Antimicrob Agents Chemother 1 (1972): 112-5 | [9] Mulhall A, de Louvois J, Hurley R \"The pharmacokinetics of chloramphenicol in the neonate and young infant.\" J Antimicrob Chemother 12 (1983): 629-39"
+}

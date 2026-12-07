@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Fostamatinib",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Fostamatinib",
+  "Level": "Major",
+  "Interaction_ID": "123288",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fostamatinib with potent inducers of CYP450 3A4 may significantly decrease exposure to the active metabolite known as R406, the predominant moiety in the systemic circulation following fostamatinib administration.",
+  "Management": "Concomitant use of fostamatinib with potent CYP450 3A4 inducers is not recommended.",
+  "References": "[1] \"Product Information. Tavalisse (fostamatinib).\" Rigel Pharmaceuticals, South San Francisco, CA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sulfasalazine<->Varicella Zoster Vaccine (Recombinant)",
+  "Drug_A": "Sulfasalazine",
+  "Drug_B": "Varicella Zoster Vaccine (Recombinant)",
+  "Level": "Moderate",
+  "Interaction_ID": "102120",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "In pediatric patients, use of varicella virus vaccine during salicylate or salicylate-containing therapy may pose a theoretical risk of Reye's syndrome based on known association of the syndrome with salicylates and natural varicella infection.",
+  "Management": "Vaccine recipients less than 18 years of age should avoid the use of salicylates for six weeks after immunization with varicella virus vaccine.",
+  "References": "[1] \"Product Information. Dipentum (olsalazine).\" Meda Pharmaceuticals, Somerset, NJ. | [2] \"Product Information. Varivax (varicella virus vaccine live).\" Merck & Co, Inc, West Point, PA."
+}

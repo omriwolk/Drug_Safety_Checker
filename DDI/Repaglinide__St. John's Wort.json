@@ -1,0 +1,12 @@
+{
+  "name": "Repaglinide<->St. John's Wort",
+  "Drug_A": "Repaglinide",
+  "Drug_B": "St. John's Wort",
+  "Level": "Moderate",
+  "Interaction_ID": "302547",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of repaglinide, which is metabolized by the isoenzyme in the intestine and liver.",
+  "Management": "Because the antidiabetic effect of repaglinide is dose- and concentration-dependent, patients treated concomitantly with rifampin may require a higher dosage of repaglinide. Blood glucose should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy in patients stabilized on their existing antidiabetic regimen, and the repaglinide dosage adjusted as necessary. Patients should be advised to contact their physician if they experience loss of glycemic control.",
+  "References": "[1] \"Product Information. Prandin (repaglinide).\" Novo Nordisk Pharmaceuticals Inc (2001): | [2] Niemi M, Backman JT, Neuvonen M, Neuvonen PJ, Kivisto KT \"Rifampin decreases the plasma concentrations and effects of repaglinide.\" Clin Pharmacol Ther 68 (2000): 495-500 | [3] Bidstrup TB, Bjornsdottir I, Sidelmann UG, Thomsen MS, Hansen KT \"CYP2C8 and CYP3A4 are the principal enzymes involved in the human in vitro biotransformation of the insulin secretagogue repaglinide.\" Br J Clin Pharmacol 56 (2003): 305-14"
+}

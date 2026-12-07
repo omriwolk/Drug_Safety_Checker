@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Enasidenib",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Enasidenib",
+  "Level": "Moderate",
+  "Interaction_ID": "86660",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of enasidenib with digoxin may increase the plasma concentrations of digoxin. The proposed mechanism is decreased clearance of digoxin in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by enasidenib.",
+  "Management": "Caution is advised when enasidenib is used concurrently with digoxin. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for digoxin whenever enasidenib is added to or withdrawn from therapy. Patients should be advised to notify their physician if they experience nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeats.",
+  "References": "[1] \"Product Information. Idhifa (enasidenib).\" Celgene Corporation, Summit, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

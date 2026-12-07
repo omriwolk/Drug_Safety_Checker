@@ -1,0 +1,12 @@
+{
+  "name": "Griseofulvin<->Mifepristone",
+  "Drug_A": "Griseofulvin",
+  "Drug_B": "Mifepristone",
+  "Level": "Moderate",
+  "Interaction_ID": "140737",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of mifepristone, which is primarily metabolized by the isoenzyme.",
+  "Management": "When mifepristone is prescribed daily to control hyperglycemia secondary to hypercortisolism in patients with endogenous Cushing's syndrome, concomitant use with potent CYP450 3A4 inducers such as carbamazepine, phenobarbital, phenytoin, and rifamycins should generally be avoided. Other, less potent inducers such as aminoglutethimide, barbiturates, bexarotene, bosentan, dabrafenib, efavirenz, nafcillin, nevirapine, somatrem, somatropin, and various other anticonvulsants may also interact. Caution is advised if they are used with mifepristone.",
+  "References": "[1] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY. | [2] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [3] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [4] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY."
+}

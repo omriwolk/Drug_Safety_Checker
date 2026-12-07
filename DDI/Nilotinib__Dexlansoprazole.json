@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Dexlansoprazole",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Dexlansoprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "84797",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Chronic use of proton pump inhibitors may significantly decrease the oral bioavailability of nilotinib. The mechanism is decreased solubility of nilotinib due to increased gastric pH. Nilotinib's solubility is pH dependent and it is insoluble at a pH of 4.5 or higher.",
+  "Management": "The concomitant use of proton pump inhibitors should generally be avoided during therapy with nilotinib.",
+  "References": "[1] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Avanafil",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Avanafil",
+  "Level": "Moderate",
+  "Interaction_ID": "36284",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of avanafil, which is primarily metabolized by the isoenzyme.",
+  "Management": "The use of avanafil in combination with CYP450 3A4 inducers is not recommended.",
+  "References": "[1] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [7] \"Product Information. Levitra (vardenafil).\" Bayer, West Haven, CT. | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [10] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY."
+}

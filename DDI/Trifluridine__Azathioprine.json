@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Azathioprine",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Azathioprine",
+  "Level": "Moderate",
+  "Interaction_ID": "301447",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of azathioprine with other immunosuppressive or myelosuppressive agents may result in additive hematologic toxicities and increased risk of infections, particularly in transplant patients.Treatment with azathioprine alone or in combination with other immunosuppressants, particularly corticosteroids, has been associated with increased susceptibility to infections including severe or atypical infection and reactivation with varicella zoster virus, hepatitis B, cytomegalovirus, and other infectious agents.In addition, chronic use of azathioprine with other immunosuppressants may increase the risk of lymphoma, skin cancer, and other malignancies. Again, the risk is greatest in transplant patients, with the exception of hepatosplenic T-cell lymphoma (HSTCL), which has occurred primarily in patients with Crohn's disease or ulcerative colitis, especially adolescent and young adult males.",
+  "Management": "Concomitant use of azathioprine with other immunosuppressive or myelosuppressive agents should be avoided whenever possible. Close clinical and laboratory monitoring for hematologic toxicity is advised if coadministration is required. Since azathioprine is considered a slow-acting drug, delayed myelosuppression may occur, and effects may persist even after the drug has been discontinued. Prompt reduction in dosage or temporary withdrawal of azathioprine may be necessary if a persistently low or rapid decline in leucocyte count occurs, or if there is other evidence of bone marrow depression.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

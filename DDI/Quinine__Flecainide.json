@@ -1,0 +1,12 @@
+{
+  "name": "Quinine<->Flecainide",
+  "Drug_A": "Quinine",
+  "Drug_B": "Flecainide",
+  "Level": "Minor",
+  "Interaction_ID": "159126",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Quinine may decrease the systemic clearance and increase the elimination half-life of flecainide. In some patients an increased PR and QRS interval was slightly more prolonged than with flecainide alone. Theoretically, there is an increased risk of flecainide toxicity during coadministration; however, the clinical significance of this interaction is unknown.",
+  "Management": "-",
+  "References": "[1] Munafo A, Reymond-Michel G, Biollaz J \"Altered flecainide disposition in healthy volunteers taking quinine.\" Eur J Clin pharmacol 38 (1990): 269-73 | [2] \"Product Information. Qualaquin (quinine).\" AR Scientific Inc, Philadelphia, PA. | [3] Ho PC, Chalcroft SC, Coville PF, Wanwimolruk S \"Grapefruit juice has no effect on quinine pharmacokinetics.\" Eur J Clin Pharmacol 55 (1999): 393-8 | [4] Zhang H, Coville PF, Walker RJ, Miners JO, Birkett DJ, Wanwimolruk S \"Evidence for involvement of human CYP3A in the 3-hydroxylation of quinine.\" Br J Clin Pharmacol 43 (1997): 245-52 | [5] Hermans K, Stockman D, Van den Branden F \"Grapefruit and tonic: a deadly combination in a patient with the long QT syndrome.\" Am J Med 114 (2003): 511-2 | [6] Mirghani RA, Yasar U, Zheng T, et al \"Enzyme kinetics for the formation of 3-hydroxyquinine and three new metabolites of quinine in vitro; 3-hydroxylation by CYP3A4 is indeed the major metabolic pathway.\" Drug Metab Dispos 30 (2002): 1368-71"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Abatacept<->Sarilumab",
+  "Drug_A": "Abatacept",
+  "Drug_B": "Sarilumab",
+  "Level": "Major",
+  "Interaction_ID": "931",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of interleukin-6 (IL-6) inhibitors with other biologic disease-modifying antirheumatic drugs (DMARDs) may result in increased immunosuppression and a greater risk of infection. Treatment with IL-6 inhibitors has been associated with serious, potentially life-threatening and fatal infections, including tuberculosis, invasive fungal infections such as candidiasis, aspergillosis and pneumocystis, and other opportunistic infections.",
+  "Management": "Concomitant use of IL-6 inhibitors with other biologic DMARDs should be avoided.",
+  "References": "[1] \"Product Information. Simponi (golimumab).\" Centocor Inc, Malvern, PA. | [2] \"Product Information. Kevzara (sarilumab).\" sanofi-aventis, Bridgewater, NJ. | [3] \"Product Information. Remicade (infliximab).\" Centocor Inc, Malvern, PA. | [4] \"Product Information. Humira (adalimumab).\" Abbott Pharmaceutical, Abbott Park, IL. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Enbrel (etanercept).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] \"Product Information. Actemra (tocilizumab).\" Genentech, South San Francisco, CA. | [9] \"Product Information. Cimzia (certolizumab).\" UCB Pharma Inc, Smyrna, GA."
+}

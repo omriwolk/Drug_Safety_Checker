@@ -1,0 +1,12 @@
+{
+  "name": "Dolutegravir<->Zinc sulfate",
+  "Drug_A": "Dolutegravir",
+  "Drug_B": "Zinc sulfate",
+  "Level": "Major",
+  "Interaction_ID": "188716",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with medications or supplements containing polyvalent cations such as zinc may decrease the plasma concentrations of integrase strand transfer inhibitors (INSTIs). The proposed mechanism involves chelation of the INSTI by polyvalent cations, forming a complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "If concomitant use is required, monitor for virologic efficacy and administer the INSTI at least 2 hours before or 6 hours after products containing polyvalent cations such as zinc.",
+  "References": "[1] US National Library of Medicine \"Guidelines for the use of antiretroviral agents in adults and adolescents with HIV. Available from: URL: https://aidsinfo.nih.gov/guidelines/html/1/adult-and-adolescent-arv-guidelines/287/insti-drug-interactions.\" ([2019, Nov 6]): | [2] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC. | [3] \"Product Information. Biktarvy (bictegravir/emtricitabine/tenofovir).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

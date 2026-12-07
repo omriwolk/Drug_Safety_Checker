@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Cobicistat",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Cobicistat",
+  "Level": "Major",
+  "Interaction_ID": "34885",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cobicistat may significantly increase the plasma concentrations of rifabutin and its metabolite, 25-O-desacetylrifabutin. The proposed mechanism is cobicistat inhibition of rifabutin metabolism via CYP450 3A4.",
+  "Management": "Concomitant use of cobicistat-containing fixed combination antiretroviral products with rifabutin is not recommended. However, if concomitant use is needed, to minimize the risk of rifabutin toxicity including leucopenia, uveitis, arthralgias, and skin discoloration, some authorities recommend that the rifabutin dosage be reduced to 150 mg every other day or three times a week in patients treated with cobicistat. A further dosage reduction of rifabutin to 150 mg twice weekly may be necessary for patients in whom the 150 mg three times per week dose is not tolerated. A complete blood count should be performed at least weekly and as clinically indicated to monitor for development of neutropenia. Due to the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, close monitoring of antiretroviral response is also recommended. Current guidelines should be consulted for the appropriate treatment of tuberculosis in HIV-infected patients.",
+  "References": "[1] \"Product Information. Tybost (cobicistat).\" Gilead Sciences, Foster City, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Genvoya (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Evotaz (atazanavir-cobicistat).\" Bristol-Myers Squibb, Princeton, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] \"Product Information. Evotaz (atazanavir-cobicistat).\" Bristol-Myers Squibb, Princeton, NJ. | [9] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

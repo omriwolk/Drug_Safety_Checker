@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Nitrofurantoin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Nitrofurantoin",
+  "Level": "Moderate",
+  "Interaction_ID": "145245",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of nitrofurantoin and fluconazole may increase the risk of hepatic and pulmonary toxicity. The mechanism is unknown. Nitrofurantoin alone is known to cause pulmonary toxicity (usually pulmonary fibrosis or interstitial pneumonitis) and both drugs individually have been associated with hepatic toxicity.",
+  "Management": "Until more information is available it may be advisable to monitor patients for signs of adverse pulmonary and hepatic effects during concomitant administration. Patients should be advised to notify their physician if they develop cough, dyspnea, fatigue, or pain.",
+  "References": "[1] Linnebur SA, Parnes BL \"Pulmonary and hepatic toxicity due to nitrofurantoin and fluconazole treatment.\" Ann Pharmacother 38 (2004): 612-6"
+}

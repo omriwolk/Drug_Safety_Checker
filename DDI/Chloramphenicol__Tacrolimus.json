@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Tacrolimus",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "62479",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited clinical data suggest that chloramphenicol may significantly increase tacrolimus blood concentrations. Inhibition of tacrolimus metabolism by chloramphenicol may be the mechanism of this interaction.",
+  "Management": "Patients should be monitored for clinical and laboratory evidence of tacrolimus toxicity (nephrotoxicity and neurotoxicity) if chloramphenicol is to be added to or removed from the drug regimen. Patients should be advised to report symptoms such as tremors, headache, fatigue, or lethargy.",
+  "References": "[1] Taber DJ, Dupuis RE, Hollar KD, Strzalka AL, Johnson MW \"Drug-drug interaction between chloramphenicol and tacrolimus in a liver transplant recipient.\" Transplant Proc 32 (2000): 660-2 | [2] Schulman SL, Shaw LM, Jabs K, Leonard MB, Brayman KL \"Interaction between tacrolimus and chloramphenicol in a renal transplant recipient.\" Transplantation 65 (1998): 1397-8 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11"
+}

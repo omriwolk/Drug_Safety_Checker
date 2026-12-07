@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Ubrogepant",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Ubrogepant",
+  "Level": "Moderate",
+  "Interaction_ID": "174618",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate or weak inducers of CYP450 3A4 may decrease the plasma concentrations of ubrogepant, which is primarily metabolized by the isoenzyme. Dedicated drug interaction studies have not been conducted to assess concomitant use of ubrogepant with moderate or weak CYP450 3A4 inducers.",
+  "Management": "The manufacturer recommends an initial ubrogepant dose of 100 mg when coadministered with moderate or weak CYP450 3A4 inducers. If needed, a second 100 mg dose of ubrogepant may be administered at least 2 hours after the initial dose.",
+  "References": "[1] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA. | [2] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA."
+}

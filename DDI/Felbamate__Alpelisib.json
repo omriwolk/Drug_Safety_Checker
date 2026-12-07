@@ -1,0 +1,12 @@
+{
+  "name": "Felbamate<->Alpelisib",
+  "Drug_A": "Felbamate",
+  "Drug_B": "Alpelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "18844",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of alpelisib with inducers of CYP450 3A4 may reduce the plasma concentrations of alpelisib. The proposed mechanism, based on in vitro data, is increased clearance due to induction of CYP450 3A4, which is one of the routes of metabolism of alpelisib.",
+  "Management": "Caution is recommended when alpelisib is used with CYP450 3A4 inducers. Pharmacologic effects of alpelisib should be monitored more closely whenever the inducer is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

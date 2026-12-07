@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Acetylsalicylic acid",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "12434",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concurrent use of aspirin or nonsteroidal anti-inflammatory drugs (NSAIDs) and ethanol may lead to gastrointestinal (GI) blood loss. The mechanism may be due to a combined local effect as well as inhibition of prostaglandins leading to decreased integrity of the GI lining.",
+  "Management": "Patients should be counseled on this potential interaction and advised to refrain from alcohol consumption while taking aspirin or NSAIDs.",
+  "References": "[1] \"Product Information. Motrin (ibuprofen).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

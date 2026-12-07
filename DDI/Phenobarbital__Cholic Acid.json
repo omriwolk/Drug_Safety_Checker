@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Cholic Acid",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Cholic Acid",
+  "Level": "Moderate",
+  "Interaction_ID": "64837",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration of phenobarbital with cholic acid may decrease the therapeutic effects of cholic acid. The mechanism of this interaction has not been delineated.",
+  "Management": "The use of phenobarbital with cholic acid in patients with 3-beta-hydroxy delta-5 C27-steroid oxidoreductase deficiency or delta-4 3-oxosteroid 5-beta-reductase deficiency should generally be avoided. However, some authorities consider use of phenobarbital with cholic acid in this patient population as contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

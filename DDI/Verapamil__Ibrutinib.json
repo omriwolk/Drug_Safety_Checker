@@ -1,0 +1,12 @@
+{
+  "name": "Verapamil<->Ibrutinib",
+  "Drug_A": "Verapamil",
+  "Drug_B": "Ibrutinib",
+  "Level": "Major",
+  "Interaction_ID": "75403",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ibrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The dosage of ibrutinib should be adjusted according to the indication in the product labeling whenever it is used in combination with a moderate CYP450 3A4 inhibitor such as amprenavir, aprepitant, atazanavir, ciprofloxacin, crizotinib, darunavir, diltiazem, dronedarone, erythromycin, fluconazole, fosamprenavir, fosaprepitant, imatinib, or verapamil. All patients should be closely monitored for signs of ibrutinib toxicity such as myelosuppression, bleeding, infection, and renal impairment.",
+  "References": "[1] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

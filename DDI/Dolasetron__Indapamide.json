@@ -1,0 +1,12 @@
+{
+  "name": "Dolasetron<->Indapamide",
+  "Drug_A": "Dolasetron",
+  "Drug_B": "Indapamide",
+  "Level": "Major",
+  "Interaction_ID": "89966",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of arrhythmia may be increased in patients taking dolasetron and diuretics. Dolasetron induced ECG changes (PR and QTc prolongation; QRS widening) have been observed in healthy volunteers and in controlled clinical trials. Diuretics may further predispose the patient to arrhythmia by inducing electrolyte abnormalities.",
+  "Management": "Close clinical and laboratory monitoring for cardiac rhythm and electrolyte disturbances is recommended if this combination is used.",
+  "References": "[1] \"Product Information. Anzemet (dolasetron).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

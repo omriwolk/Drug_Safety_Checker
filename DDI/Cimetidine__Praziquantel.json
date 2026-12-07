@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Praziquantel",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Praziquantel",
+  "Level": "Minor",
+  "Interaction_ID": "65729",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Data from a single case report suggest that cimetidine may inhibit the hepatic metabolism of praziquantel.",
+  "Management": "-",
+  "References": "[1] Dachman WD, Adubofour KO, Bikin DS, Johnson CH, Mullin PD, Winograd M \"Cimetidine-induced rise in praziquantel levels in a patient with neurocysticercosis being treated with anticonvulsants.\" J Infect Dis 169 (1994): 689-91 | [2] Castro N, Medina R, Sotelo J, Jung H \"Bioavailability of praziquantel increases with concomitant administration of food.\" Antimicrob Agents Chemother 44 (2000): 2903-4 | [3] Castro N, Jung H, Medina R, Gonzalez-Esquivel D, Lopez M, Sotelo J \"Interaction between grapefruit juice and praziquantel in humans.\" Antimicrob Agents Chemother 46 (2002): 1614-6"
+}

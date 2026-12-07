@@ -1,0 +1,12 @@
+{
+  "name": "Dienogest<->Enasidenib",
+  "Drug_A": "Dienogest",
+  "Drug_B": "Enasidenib",
+  "Level": "Moderate",
+  "Interaction_ID": "298439",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with enasidenib may alter the plasma concentrations of hormonal contraceptives. In vitro, enasidenib has been found to both inhibit and induce CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of contraceptive hormones.",
+  "Management": "Because use of enasidenib may be associated with fetal harm, it is important that patients not become pregnant during treatment. It may be advisable to monitor patients for potentially altered effects of their hormonal contraceptive during and after treatment with enasidenib. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed. Intrauterine systems are unlikely to be significantly affected because of their local action.",
+  "References": "[1] \"Product Information. Idhifa (enasidenib).\" Celgene Corporation (2017):"
+}

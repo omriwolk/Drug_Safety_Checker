@@ -1,0 +1,12 @@
+{
+  "name": "Mexiletine<->Cobicistat",
+  "Drug_A": "Mexiletine",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "34856",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cobicistat may increase the plasma concentrations of mexiletine. The proposed mechanism involves cobicistat inhibition of CYP450 2D6-mediated metabolism of mexiletine. The interaction has not been specifically studied, but could conceivably lead to serious and/or life-threatening reactions including cardiac arrhythmias and other toxicities if levels are significantly increased.",
+  "Management": "Caution is advised if cobicistat must be used concomitantly with mexiletine. Pharmacologic response and plasma mexiletine levels should be monitored more closely whenever cobicistat is added to or withdrawn from therapy, and the mexiletine dosage adjusted as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Symtuza (cobicistat/darunavir/emtricitabine/tenof).\" Janssen Pharmaceuticals, Titusville, NJ. | [3] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Quinine<->Pancuronium",
+  "Drug_A": "Quinine",
+  "Drug_B": "Pancuronium",
+  "Level": "Moderate",
+  "Interaction_ID": "159182",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Quinine may enhance the effects of neuromuscular blockers. Dyspnea and recurarisation have been reported in a patient who received gentamicin and penicillin before surgery, succinylcholine and pancuronium intraoperatively, and intravenous quinine after reversal of neuromuscular blockade. The mechanism is not unknown; however, the neuromuscular blocking effects of gentamicin may have also been involved.",
+  "Management": "Patients should be closely monitored for prolonged or excessive neuromuscular blockade and treated appropriately.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Qualaquin (quinine).\" AR Scientific Inc, Philadelphia, PA. | [3] Ho PC, Chalcroft SC, Coville PF, Wanwimolruk S \"Grapefruit juice has no effect on quinine pharmacokinetics.\" Eur J Clin Pharmacol 55 (1999): 393-8 | [4] Zhang H, Coville PF, Walker RJ, Miners JO, Birkett DJ, Wanwimolruk S \"Evidence for involvement of human CYP3A in the 3-hydroxylation of quinine.\" Br J Clin Pharmacol 43 (1997): 245-52 | [5] Hermans K, Stockman D, Van den Branden F \"Grapefruit and tonic: a deadly combination in a patient with the long QT syndrome.\" Am J Med 114 (2003): 511-2 | [6] Mirghani RA, Yasar U, Zheng T, et al \"Enzyme kinetics for the formation of 3-hydroxyquinine and three new metabolites of quinine in vitro; 3-hydroxylation by CYP3A4 is indeed the major metabolic pathway.\" Drug Metab Dispos 30 (2002): 1368-71"
+}

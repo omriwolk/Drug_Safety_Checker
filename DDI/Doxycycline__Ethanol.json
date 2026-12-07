@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Ethanol",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Ethanol",
+  "Level": "Minor",
+  "Interaction_ID": "7866",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Chronic alcohol consumption may enhance the elimination of doxycycline. The mechanism is induction of hepatic microsomal enzymes by alcohol.",
+  "Management": "-",
+  "References": "[1] Neuvonen PJ, Penttila O, Roos M, Tirkkonen J \"Effect of long-term alcohol consumption on the half-life of tetracycline and doxycycline in man.\" Int J Clin Pharmacol Biopharm 14 (1976): 303-7"
+}

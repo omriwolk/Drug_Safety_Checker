@@ -1,0 +1,12 @@
+{
+  "name": "Griseofulvin<->Amobarbital",
+  "Drug_A": "Griseofulvin",
+  "Drug_B": "Amobarbital",
+  "Level": "Moderate",
+  "Interaction_ID": "23996",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Barbiturates may decrease serum griseofulvin levels. The mechanism may be related to decreased absorption of griseofulvin. Therapeutic failure has been reported. Phenobarbital and primidone are the only barbiturates specifically implicated in this interaction. However, other barbiturates may behave in a similar fashion.",
+  "Management": "Patients should be monitored for reduced antifungal efficacy. It may be necessary to increase griseofulvin doses or use alternative therapeutic agents.",
+  "References": "[1] Kraml M, Marton AV, Dvornik D, Chappel C, Garbaczewska L \"Effect of primidone (Mysoline) on tissular levels of griseofulvin in the rat.\" Proc Soc Exp Biol Med 120 (1965): 678-9 | [2] Busfield D, Child KJ, Atkinson RM, Tomich EG \"An effect of phenobarbitone on blood-levels of griseofulvin in man.\" Lancet 2 (1963): 1042-3 | [3] Riegelman S, Rowland M, Epstein WL \"Griseofulvin-phenobarbital interaction in man.\" JAMA 213 (1970): 426-31 | [4] \"Product Information. Fulvicin P/G (griseofulvin).\" Schering Laboratories, Kenilworth, NJ. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Grifulvin V (griseofulvan).\" Ortho Pharmaceuticals, Raritan, NJ. (1992):"
+}

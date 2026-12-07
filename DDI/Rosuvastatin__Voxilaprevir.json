@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Voxilaprevir",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Voxilaprevir",
+  "Level": "Major",
+  "Interaction_ID": "301873",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Distribution; Metabolism",
+  "Interaction": "Coadministration with sofosbuvir/velpatasvir/voxilaprevir may significantly increase the plasma concentrations of rosuvastatin. The proposed mechanism is inhibition of organic anion transporting polypeptide (OATP) 1B1-mediated hepatic uptake of rosuvastatin by velpatasvir and voxilaprevir. Inhibition of breast cancer resistance protein (BCRP)-mediated intestinal and hepatic transport of rosuvastatin may also contribute.",
+  "Management": "Concomitant use of rosuvastatin with sofosbuvir/velpatasvir/voxilaprevir is not recommended.",
+  "References": "[1] \"Product Information. Vosevi (sofosbuvir/velpatasvir/voxilaprevir).\" Gilead Sciences (2017):"
+}

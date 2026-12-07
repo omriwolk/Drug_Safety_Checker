@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Avatrombopag",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Avatrombopag",
+  "Level": "Major",
+  "Interaction_ID": "36795",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of avatrombopag with moderate to potent dual inhibitors of CYP450 2C9 and 3A4 may increase the systemic exposure (AUC) to avatrombopag. This may lead to an increased risk of avatrombopag toxicities including thromboembolic events such as portal vein thrombosis and septic thrombophlebitis. Metabolic clearance via CYP450 2C9 appears be more significant than CYP450 3A4. In addition, pooled pharmacogenomic analysis of avatrombopag studies suggests that CYP450 2C9 polymorphisms may also impact the clearance of avatrombopag.",
+  "Management": "For the treatment of patients with chronic immune thrombocytopenia, the manufacturer recommends a reduced starting dose of avatrombopag 20 mg orally three times a week when used concomitantly with a moderate to potent dual inhibitor of CYP450 2C9 and 3A4. In patients already receiving avatrombopag therapy, monitoring of platelet counts is recommended when a moderate to potent dual CYP450 2C9 and 3A4 inhibitor is added, and the avatrombopag dose adjusted according to the manufacturer's product labeling as necessary. Dosage adjustments are not available for poor metabolizers of CYP450 2C9. Dose adjustments are not recommended when prescribed for the treatment of thrombocytopenia in adult patients with chronic liver disease undergoing a procedure.",
+  "References": "[1] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC. | [2] Nomo, Zamora, Schuck, et al. \"Pharmacokinetic/pharmacodynamic drug-drug interactions of avatrombopag when coadministered with dual or selective CYP2C9 and CYP3A interacting.\" PubMed 84 (2018): 1 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC."
+}

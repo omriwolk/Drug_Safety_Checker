@@ -1,0 +1,12 @@
+{
+  "name": "Pancuronium<->Thiotepa",
+  "Drug_A": "Pancuronium",
+  "Drug_B": "Thiotepa",
+  "Level": "Moderate",
+  "Interaction_ID": "171050",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The neuromuscular blocking effects of pancuronium may be increased in patients concurrently receiving thiotepa, and apnea may occur. The mechanism is not known.",
+  "Management": "If these agents are to be used concurrently, close monitoring of neuromuscular function and respiration is recommended.",
+  "References": "[1] Rylett BJ, Colhoun EH \"Effects of acetylcholine mustard aziridinium ion and its choline analogue on choline transport into synaptosomes.\" Can J Physiol Pharmacol 55 (1977): 769-72 | [2] Bennett EJ, Schmidt GB, Patel KP, Grundy EM \"Muscle relaxants, myasthenia, and mustards?\" Anesthesiology 46 (1977): 220-1"
+}

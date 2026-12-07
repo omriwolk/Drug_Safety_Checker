@@ -1,0 +1,12 @@
+{
+  "name": "Succinylcholine<->Edrophonium",
+  "Drug_A": "Succinylcholine",
+  "Drug_B": "Edrophonium",
+  "Level": "Moderate",
+  "Interaction_ID": "109282",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Acetylcholinesterase inhibitors may prolong and/or enhance the muscle relaxation effects of succinylcholine by blocking the activity of plasma cholinesterase, the enzyme responsible for the hydrolysis of succinylcholine. Prolonged neuromuscular blockade and respiratory depression may occur.",
+  "Management": "It may be appropriate to discontinue acetylcholinesterase inhibitor therapy for a few days before the procedure depending on the needs of the patient. Otherwise, the patient should be monitored closely for increased pharmacologic effects of succinylcholine. Peripheral nerve stimulators are recommended for accurate assessment of neuromuscular blockade in patients who have been taking pyridostigmine.",
+  "References": "[1] Freeman SE, Dawson RM \"Tacrine: a pharmacological review.\" Prog Neurobiol 36 (1991): 257-77 | [2] Heath ML \"Donepezil and succinylcholine.\" Anaesthesia 58 (2003): 202 | [3] \"Product Information. Aricept (donepezil).\" Pfizer US Pharmaceuticals, New York, NY. | [4] Keeler JR \"Interactions between nerve agent pretreatment and drugs commonly used in combat anesthesia.\" Mil Med 155 (1990): 527-33 | [5] \"Product Information. Reminyl (galantamine)\" Janssen Pharmaceuticals, Titusville, NJ."
+}

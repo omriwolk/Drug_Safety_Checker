@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Amitriptyline",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Amitriptyline",
+  "Level": "Moderate",
+  "Interaction_ID": "22422",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with azole antifungal agents may increase the plasma concentrations of some tricyclic antidepressants (TCAs). Elevated TCA levels may result in CNS toxicity, anticholinergic symptoms, and QT interval prolongation. The mechanism is decreased TCA clearance due to azole-related inhibition of the CYP450 3A4 isoenzyme, which is partially responsible for the metabolism of TCAs like amitriptyline, clomipramine, imipramine, and possibly others.",
+  "Management": "During concomitant therapy with azole antifungal agents, patients stabilized on their TCA regimen should be observed for increased pharmacologic response to the TCA, and the dosage adjusted accordingly if necessary. Serum TCA levels should be monitored following initiation or discontinuation of azole antifungal therapy. Patients should be advised to notify their caregiver if they experience excessive dry mouth, visual disturbances, urinary retention, dizziness, syncope, fast or irregular heartbeat, constipation, or seizures.",
+  "References": "[1] Dorsey ST, Biblio LA \"Prolonged QT interval and torsades de pointes caused by the combination of fluconazole and amitriptyline.\" Am J Emerg Med 18 (2000): 227-9 | [2] Gannon RH \"Fluconazole-nortriptyline drug interaction.\" Ann Pharmacother 26 (1992): 1456 | [3] Spina E, Avenoso A, Campo GM, Scordo MG, Caputi AP, Perucca E \"Effect of ketoconazole on the pharmacokinetics of imipramine and desipramine in healthy subjects.\" Br J Clin Pharmacol 43 (1997): 315-8 | [4] Spina E, Avenoso A, Campo GM, Scordo MG, Caputi AP, Perucca E \"Effect of ketoconazole on the pharmacokinetics of imipramine and desipramine in healthy subjects.\" Br J Clin Pharmacol 43 (1997): 315-8 | [5] Robinson RF, Nahata MC, Olshefski RS \"Syncope associated with concurrent amitriptyline and fluconazole therapy.\" Ann Pharmacother 34 (2000): 1406-9 | [6] Newberry DL, Bass SN, Mbanefo CO \"A fluconazole/amitriptyline drug interaction in three male adults.\" Clin Infect Dis 24 (1997): 270-1"
+}

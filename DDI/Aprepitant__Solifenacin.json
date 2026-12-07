@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Solifenacin",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Solifenacin",
+  "Level": "Moderate",
+  "Interaction_ID": "29650",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of solifenacin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to solifenacin should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the solifenacin dosage adjusted if necessary. Patients should be advised to contact their physician if they experience undue adverse effects of solifenacin such as severe abdominal pain or constipation for 3 or more days. Patients should seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitations, irregular heartbeat, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. VESIcare (solifenacin).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

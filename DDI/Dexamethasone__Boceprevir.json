@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Boceprevir",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Boceprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "39027",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with dexamethasone may decrease the plasma concentrations of the hepatitis C virus NS3/4A protease inhibitors, boceprevir and telaprevir. The proposed mechanism is dexamethasone induction of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of these and other protease inhibitors. The interaction has not been specifically studied with dexamethasone, but has been reported with the potent CYP450 3A4 inducer, rifampin.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic drug levels, concomitant use of boceprevir or telaprevir with dexamethasone should be avoided if possible. Otherwise, close clinical monitoring of the virologic response is advised. In addition, patients may experience increased systemic glucocorticoid effects and should be monitored for signs and symptoms of hypercorticism such as acne, striae, thinning of the skin, easy bruising, moon facies, dorsocervical \"buffalo\" hump, truncal obesity, increased appetite, acute weight gain, edema, hypertension, hirsutism, hyperhidrosis, proximal muscle wasting and weakness, glucose intolerance, exacerbation of preexisting diabetes, depression, and menstrual disorders. Other systemic glucocorticoid effects may include adrenal suppression, immunosuppression, posterior subcapsular cataracts, glaucoma, and bone loss. Dosage reduction for dexamethasone may be required.",
+  "References": "[1] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ. | [2] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

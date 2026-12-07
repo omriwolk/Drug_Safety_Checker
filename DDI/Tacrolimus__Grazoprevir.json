@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Grazoprevir",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Grazoprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "299230",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with elbasvir-grazoprevir may increase the blood concentrations of tacrolimus. The proposed mechanism is inhibition of the CYP450 3A4-mediated metabolism of tacrolimus by grazoprevir, a weak inhibitor of the isoenzyme.",
+  "Management": "Given the narrow therapeutic index and the large interindividual variability in the pharmacokinetics of tacrolimus, caution is advised if the drug is used in combination with elbasvir-grazoprevir. Renal function and tacrolimus blood levels should be monitored more closely whenever elbasvir-grazoprevir is added to or discontinued from therapy, and the tacrolimus dosage adjusted as necessary. Patients should be advised to contact their doctor if they experience potential signs and symptoms of tacrolimus toxicity such as fever, infection, diarrhea, tremor, headache, fatigue, lethargy, and changes in motor function, mental status, or sensory function.",
+  "References": "[1] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Co., Inc (2016):"
+}

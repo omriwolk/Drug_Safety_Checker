@@ -1,0 +1,12 @@
+{
+  "name": "Valsartan<->Dabrafenib",
+  "Drug_A": "Valsartan",
+  "Drug_B": "Dabrafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "77878",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with inhibitors of the hepatic uptake transporter OATP 1B1 (e.g., rifampin, cyclosporine, paritaprevir) or the hepatic efflux transporter MRP2 (e.g., ritonavir) may increase the systemic exposure to valsartan, which is a substrate of both transporters.",
+  "Management": "Caution is advised if valsartan is used in combination with inhibitors of OATP 1B1 or MRP2. Pharmacologic response and blood pressure should be monitored more closely following the addition, discontinuation, or change of dosage of the transporter inhibitor, and the valsartan dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Viekira Pak (dasabuvir/ombitasvir/paritaprevir/ritonavir).\" AbbVie US LLC, North Chicago, IL. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [5] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI. | [6] \"Product Information. Exforge (amlodipine-valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [10] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [11] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA."
+}

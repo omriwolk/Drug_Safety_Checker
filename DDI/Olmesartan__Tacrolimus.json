@@ -1,0 +1,12 @@
+{
+  "name": "Olmesartan<->Tacrolimus",
+  "Drug_A": "Olmesartan",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "105362",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of tacrolimus with ACE inhibitors or angiotensin II receptor antagonists may increase the risk of hyperkalemia associated with the use of these drugs, particularly in patients with renal impairment.",
+  "Management": "Serum potassium levels and renal function should be monitored regularly when tacrolimus is used in combination with ACE inhibitors or angiotensin II receptor antagonists. Particular caution is warranted in patients with renal impairment, diabetes, old age, severe or worsening heart failure, or dehydration. Patients should be advised to seek medical attention if they experience signs and symptoms of hyperkalemia such as nausea, vomiting, weakness, listlessness, tingling of the extremities, paralysis, confusion, weak pulse, and a slow or irregular heartbeat.",
+  "References": "[1] Perazella MA \"Drug-induced hyperkalemia: old culprits and new offenders.\" Am J Med 109 (2000): 307-14 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [4] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [5] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [6] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [7] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

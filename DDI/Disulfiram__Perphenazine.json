@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Perphenazine",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Perphenazine",
+  "Level": "Minor",
+  "Interaction_ID": "89074",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Disulfiram may reduce the therapeutic action of orally administered perphenazine. The mechanism is unknown. A change to a parenteral form of perphenazine or to another agent may be necessary.",
+  "Management": "-",
+  "References": "[1] Hansen LB, Larsen N-E \"Metabolic interaction between perphenazine and disulfiram.\" Lancet 2 (1982): 1472"
+}

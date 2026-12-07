@@ -1,0 +1,12 @@
+{
+  "name": "Loperamide<->Cholestyramine",
+  "Drug_A": "Loperamide",
+  "Drug_B": "Cholestyramine",
+  "Level": "Minor",
+  "Interaction_ID": "26319",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Cholestyramine may bind to loperamide in the gastrointestinal tract. The efficacy of loperamide in treating diarrhea may be reduced. If concomitant use is necessary, loperamide should be administered at least two hours before cholestyramine.",
+  "Management": "-",
+  "References": "[1] Ti TY, Giles HG, Sellers EM \"Probable interaction of loperamide and cholestyramine.\" Can Med Assoc J 119 (1978): 607-8 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

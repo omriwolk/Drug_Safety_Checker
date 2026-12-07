@@ -1,0 +1,12 @@
+{
+  "name": "Acetylsalicylic acid<->Hydralazine",
+  "Drug_A": "Acetylsalicylic acid",
+  "Drug_B": "Hydralazine",
+  "Level": "Moderate",
+  "Interaction_ID": "33886",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Nonsteroidal anti-inflammatory drugs (NSAIDs) may attenuate the antihypertensive effect of hydralazine and dihydralazine. This interaction suggests that prostaglandins play a pivotal role in the vasodilatory effects of hydralazine.",
+  "Management": "Recommended management consists of monitoring the antihypertensive effectiveness of hydralazine or dihydralazine during therapy, increasing the dosage as necessary, or decreasing or substituting another drug for the NSAID.",
+  "References": "[1] Cinquegrani MP, Liang CS \"Indomethacin attenuates the hypotensive action of hydralazine.\" Clin Pharmacol Ther 39 (1986): 564-70"
+}

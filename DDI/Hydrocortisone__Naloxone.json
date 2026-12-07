@@ -1,0 +1,12 @@
+{
+  "name": "Hydrocortisone<->Naloxone",
+  "Drug_A": "Hydrocortisone",
+  "Drug_B": "Naloxone",
+  "Level": "Minor",
+  "Interaction_ID": "11333",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "possible synergy was noted in a patient given a normal dose of naloxone followed by a 200 mg dose of hydrocortisone. In this case, naloxone was given for obtundation with minimal effect. The hydrocortisone was given in the same intravenous line approximately two minutes after the naloxone. Immediately after the hydrocortisone was given, the patient became alert. It is not known whether this effect was truly the result of a drug interaction.",
+  "Management": "-",
+  "References": "[1] Hensher R \"A possible interaction between intravenous naloxone and hydrocortisone.\" Br J Clin Pract 37 (1983): 399-400"
+}

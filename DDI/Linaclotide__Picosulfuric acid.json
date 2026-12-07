@@ -1,0 +1,12 @@
+{
+  "name": "Linaclotide<->Picosulfuric acid",
+  "Drug_A": "Linaclotide",
+  "Drug_B": "Picosulfuric acid",
+  "Level": "Minor",
+  "Interaction_ID": "296640",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of linaclotide with proton pump inhibitors, laxatives, or nonsteroidal anti-inflammatory drugs may increase the risk of diarrhea.",
+  "Management": "Concurrent use of linaclotide with proton pump inhibitors, laxatives, or nonsteroidal anti-inflammatory drugs requires attention to whether the patient develops severe diarrhea.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid\" (2007):"
+}

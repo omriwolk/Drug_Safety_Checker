@@ -1,0 +1,12 @@
+{
+  "name": "Atorvastatin<->Ticagrelor",
+  "Drug_A": "Atorvastatin",
+  "Drug_B": "Ticagrelor",
+  "Level": "Minor",
+  "Interaction_ID": "35931",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of atorvastatin and ticagrelor increased the atorvastatin acid peak plasma concentration (Cmax) by 23% and systemic exposure (AUC) by 36%. Similar increases in Cmax and AUC were observed for all atorvastatin acid metabolites. The mechanism may involve inhibition of hepatic/intestinal CYP450 3A4 by ticagrelor. These increases are not considered clinically significant.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [4] \"Product Information. Lipitor (atorvastatin).\" Parke-Davis, Morris Plains, NJ. | [5] Boberg M, Angerbauer R, Fey P, Kanhai WK, Karl W, Kern A, Ploschke J, Radtke M \"Metabolism of cerivastatin by human liver microsomes in vitro. Characterization of primary metabolic pathways and of cytochrome P45 isozymes involved.\" Drug Metab Dispos 25 (1997): 321-31 | [6] McMillan K \"Considerations in the formulary selection of hydroxymethylglutaryl coenzyme a reductase inhibitors.\" Am J Health Syst Pharm 53 (1996): 2206-14 | [7] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [8] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [9] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice increases serum concentrations of atorvastatin and has no effect on pravastatin.\" Clin Pharmacol Ther 66 (1999): 118-27"
+}

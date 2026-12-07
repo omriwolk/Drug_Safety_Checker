@@ -1,0 +1,12 @@
+{
+  "name": "Fluvoxamine<->Triamcinolone",
+  "Drug_A": "Fluvoxamine",
+  "Drug_B": "Triamcinolone",
+  "Level": "Moderate",
+  "Interaction_ID": "30917",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluvoxamine may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme. The mechanism is decreased clearance due to competitive inhibition of CYP450 3A4 activity by fluvoxamine.",
+  "Management": "Caution is advised if fluvoxamine must be used concomitantly with medications that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever fluvoxamine is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Luvox (fluvoxamine).\" Solvay Pharmaceuticals Inc, Marietta, GA. | [2] Damkier P, Hansen LL, Brosen K \"Effect of fluvoxamine on the pharmacokinetics of quinidine.\" Eur J Clin Pharmacol 55 (1999): 451-6 | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

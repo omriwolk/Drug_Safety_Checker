@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Sodium aurothiomalate",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Sodium aurothiomalate",
+  "Level": "Major",
+  "Interaction_ID": "136270",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Gold salts and antimalarial agents have the potential to cause blood dyscrasias and other severe adverse effects.",
+  "Management": "Concomitant use is generally considered to be contraindicated. Caution should be exercised if these drugs must be used together.",
+  "References": "[1] \"Product Information. Myochrysine (gold sodium thiomaleate).\" Merck & Co, Inc, West Point, PA. | [2] \"Product Information. Solganal (aurothioglucose).\" Schering Laboratories, Kenilworth, NJ. | [3] \"Product Information. Ridaura (auranofin).\" SmithKline Beecham, Philadelphia, PA."
+}

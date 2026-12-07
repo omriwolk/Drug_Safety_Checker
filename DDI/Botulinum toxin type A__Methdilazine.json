@@ -1,0 +1,12 @@
+{
+  "name": "Botulinum toxin type A<->Methdilazine",
+  "Drug_A": "Botulinum toxin type A",
+  "Drug_B": "Methdilazine",
+  "Level": "Moderate",
+  "Interaction_ID": "1713",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of anticholinergic drugs after administration of botulinum toxin may potentiate systemic anticholinergic effects such as dry mouth, blurred vision, and urinary disorders. Botulinum toxin inhibits the release of acetylcholine from peripheral cholinergic nerve endings, thus additive or synergistic anticholinergic effects may occur when these agents are used together.",
+  "Management": "Patients should be advised that systemic anticholinergic side effects such as dry mouth, blurred vision, and urinary disorders may increase if agents with anticholinergic properties (e.g., sedating antihistamines; antispasmodics; neuroleptics; phenothiazines; skeletal muscle relaxants; tricyclic antidepressants; disopyramide) are used after administration of botulinum toxin.",
+  "References": "[1] \"Product Information. Botox (onabotulinumtoxin A).\" Allergan Inc, Irvine, CA. | [2] \"Product Information. Myobloc (botulinum toxin type B)\" Elan Pharmaceuticals, S. San Francisco, CA. | [3] \"Product Information. Xeomin (botulinum toxin type A (obsolete) (botulinum toxin type A)).\" Merz Pharmaceuticals, Greensboro, NC. | [4] \"Product Information. Jeuveau (prabotulinumtoxinA).\" Evolus, Inc., Santa Barbara, CA. | [5] \"Product Information. Dysport (abobotulinumtoxinA).\" Tercica Inc, Brisbane, CA. | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] \"Product Information. Sanctura (trospium chloride).\" Odyssey Pharmaceutical, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Repaglinide<->Eltrombopag",
+  "Drug_A": "Repaglinide",
+  "Drug_B": "Eltrombopag",
+  "Level": "Moderate",
+  "Interaction_ID": "97707",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with eltrombopag may increase the plasma concentrations of drugs that are substrates of the organic anion transporting polypeptide (OATP) 1B1 and/or breast cancer resistance protein (BCRP) transporters. The mechanism is decreased clearance due to inhibition of OATP1B1-mediated hepatic uptake and BCRP-mediated intestinal and hepatobiliary efflux by eltrombopag. The interaction has been demonstrated for rosuvastatin, a known substrate of both OATP 1B1 and BCRP.",
+  "Management": "Caution is advised during concomitant use of eltrombopag with drugs that are substrates of the OATP1B1 and/or BCRP transporters, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever eltrombopag is added to or withdrawn from therapy.",
+  "References": "[1] Allred AJ, Bowen CJ, Park JW, et al. \"Eltrombopag increases plasma rosuvastatin exposure in healthy volunteers.\" Br J Clin Pharmacol 72 (2011): 321-9 | [2] Kalliokoski A, Niemi M \"Impact of OATP transporters on pharmacokinetics.\" Br J Pharmacol 158 (2009): 693-705 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

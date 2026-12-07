@@ -1,0 +1,12 @@
+{
+  "name": "Nintedanib<->Selpercatinib",
+  "Drug_A": "Nintedanib",
+  "Drug_B": "Selpercatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "144741",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) and CYP450 3A4 may increase the plasma concentrations of nintedanib, which is a substrate of the efflux transporter and a minor substrate of the isoenzyme.",
+  "Management": "Caution is advised if nintedanib is prescribed in combination with P-gp and CYP450 3A4 inhibitors. Pharmacologic response to nintedanib should be monitored more closely whenever a CYP450 3A4/P-gp inhibitor is added to or withdrawn from therapy, and the nintedanib dosing adjusted or interrupted as necessary in accordance with the product labeling. Patients should be closely monitored for increased adverse effects such as liver enzyme and bilirubin elevations, diarrhea, nausea, vomiting, gastrointestinal perforation, bleeding, and arterial thromboembolic events (e.g., myocardial infarction).",
+  "References": "[1] \"Product Information. Ofev (nintedanib).\" Boehringer Ingelheim, Ridgefield, CT. | [2] \"Product Information. Ofev (nintedanib).\" Boehringer Ingelheim, Ridgefield, CT."
+}

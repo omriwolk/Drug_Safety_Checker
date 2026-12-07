@@ -1,0 +1,12 @@
+{
+  "name": "Lopinavir<->Lactitol",
+  "Drug_A": "Lopinavir",
+  "Drug_B": "Lactitol",
+  "Level": "Moderate",
+  "Interaction_ID": "288376",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Bowel cleansing as well as overuse of certain laxatives may cause electrolyte loss and increase the risk of torsade de pointes ventricular arrhythmia in patients treated with drugs that prolong the QT interval.",
+  "Management": "Patients treated with drugs that prolong the QT interval should exercise caution when self-medicating with laxatives. The recommended dosage and duration of use should not be exceeded. Patients treated with lactulose for more than six months should be monitored periodically for electrolyte imbalance. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Chin RL \"Laxative-induced hypokalemia.\" Ann Emerg Med 32 (1998): 517-8 | [2] Muller-Lissner SA \"Adverse effects of laxatives: fact and fiction.\" Pharmacology 47 (1993): 138-45 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Schaefer DC, Cheskin LJ \"Constipation in the elderly.\" Am Fam Physician 58 (1998): 907-14"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fludrocortisone<->Picosulfuric acid",
+  "Drug_A": "Fludrocortisone",
+  "Drug_B": "Picosulfuric acid",
+  "Level": "Moderate",
+  "Interaction_ID": "296569",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The overuse or abuse of laxatives can cause significant loss of electrolytes and potentiate the risk of hypokalemia associated with corticosteroid therapy. Corticosteroids promote the retention of sodium and water and the excretion of potassium. Although these effects are primarily associated with mineralocorticoids like fludrocortisone, they may also occur with higher dosages of glucocorticoids or adrenocorticotropic agents, particularly if given systemically for longer than brief periods.",
+  "Management": "In general, laxatives should only be used on a short-term, intermittent basis in recommended dosages. During concomitant therapy with corticosteroids, particularly if fludrocortisone or large doses of a glucocorticoid or adrenocorticotropic agent is given, patients should be counseled to recognize potential signs and symptoms of hypokalemia such as fatigue, myalgia, and muscle weakness. If maintenance of bowel regularity is required, patients should be advised to exercise and increase fiber in the diet and/or consider the use of bulk-forming laxatives.",
+  "References": "[1] Seale JP, Compton MR \"Side-effects of corticosteroid agents.\" Med J Aust 144 (1986): 139-42 | [2] Lieberman P, Patterson R, Kunske R \"Complications of long-term steroid therapy for asthma.\" J Allergy Clin Immunol 49 (1972): 329-36 | [3] Ramsahoye BH, Davies SV, el-Gaylani N, Sandeman D, Scanlon MF \"The mineralocorticoid effects of high dose hydrocortisone.\" BMJ 310 (1995): 656-7 | [4] Swartz SL, Dluhy RG \"Corticosteroids: clinical pharmacology and therapeutic use.\" Drugs 16 (1978): 238-55 | [5] Brinckmann J, Blumenthal M, eds., Goldberg A \"Herbal Medicine: Expanded Commission E Monographs.\" Newton, MA: Integrative Medicine Communications (2000): | [6] Chin RL \"Laxative-induced hypokalemia.\" Ann Emerg Med 32 (1998): 517-8 | [7] Muller-Lissner SA \"Adverse effects of laxatives: fact and fiction.\" Pharmacology 47 (1993): 138-45"
+}

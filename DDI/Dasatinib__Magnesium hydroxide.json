@@ -1,0 +1,12 @@
+{
+  "name": "Dasatinib<->Magnesium hydroxide",
+  "Drug_A": "Dasatinib",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "80256",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Nonclinical data indicate that the solubility of dasatinib is pH-dependent. Therefore, coadministration with antacids or agents with acid-neutralizing effects may reduce the oral bioavailability of dasatinib.",
+  "Management": "Patients treated with dasatinib should avoid taking antacids or oral medications that contain antacids (e.g., didanosine buffered tablets or paediatric oral solution) for at least two hours before and two hours after administration of dasatinib.",
+  "References": "[1] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

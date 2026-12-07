@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Lorlatinib",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Lorlatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "132786",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Imatinib is a substrate as well as a potent competitive inhibitor of the CYP450 3A4 enzymatic pathway. Theoretically, pharmacokinetic interactions may occur during the coadministration of imatinib with drugs that act as both inducer and substrate of the metabolic pathway. However, data are currently insufficient to predict the potential consequences and clinical significance of such interactions.",
+  "Management": "During concomitant therapy, the possibility of a diminished therapeutic response to imatinib should be considered. In addition, clinical and laboratory monitoring for potentially increased pharmacologic effects of concomitantly administered medications, particularly those with a narrow therapeutic range, may be appropriate.",
+  "References": "[1] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

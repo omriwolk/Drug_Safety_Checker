@@ -1,0 +1,12 @@
+{
+  "name": "Ibritumomab tiuxetan<->Zidovudine",
+  "Drug_A": "Ibritumomab tiuxetan",
+  "Drug_B": "Zidovudine",
+  "Level": "Moderate",
+  "Interaction_ID": "288147",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of zidovudine with other bone marrow depressive or cytotoxic agents may increase the risk and/or severity of zidovudine hematologic toxicity.",
+  "Management": "Hematological parameters should be closely monitored. Some authorities recommend dosages of one or both agents may be adjusted if necessary.",
+  "References": "[1] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Agencia Espa甯給la de Medicamentos y Productos Sanitarios Healthcare \"Centro de informaci璐竛 online de medicamentos de la AEMPS - CIMA. https://cima.aemps.es/cima/publico/home.html\" (2008):"
+}

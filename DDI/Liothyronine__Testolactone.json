@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Testolactone",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Testolactone",
+  "Level": "Moderate",
+  "Interaction_ID": "100563",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Androgens may induce reversible clinical hyperthyroidism in patients receiving thyroid hormone replacement therapy. The proposed mechanism is androgen-induced decrease in T4 binding globulin resulting in decreased serum T4, increased T3 uptake resin and free T4, and decreased TSH levels.",
+  "Management": "Clinical and laboratory monitoring of thyroid function may be necessary, as may a 25% to 50% reduction in thyroid hormone dosage.",
+  "References": "[1] Arafah BM \"Decreased levothyroxine requirement in women with hypothyroidism during androgen therapy for breast cancer.\" Ann Intern Med 121 (1994): 247-51 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [4] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

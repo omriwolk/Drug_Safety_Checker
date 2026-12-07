@@ -1,0 +1,12 @@
+{
+  "name": "Somatotropin<->Trabectedin",
+  "Drug_A": "Somatotropin",
+  "Drug_B": "Trabectedin",
+  "Level": "Moderate",
+  "Interaction_ID": "173280",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of trabectedin, which is primarily metabolized by the isoenzyme.",
+  "Management": "The possibility of diminished therapeutic effects should be considered when trabectedin is prescribed with CYP450 3A4 inducers. Close clinical and laboratory monitoring is recommended whenever a CYP450 3A4 inducer is added to or withdrawn from trabectedin therapy, and the dosage adjusted if necessary.",
+  "References": "[1] \"Product Information. Yondelis (trabectedin).\" Janssen Pharmaceuticals, Titusville, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Machiels JP, Staddon A, Herremans C, et al. \"Impact of cytochrome P450 3A4 inducer and inhibitor on the pharmacokinetics of trabectedin in patients with advanced malignancies: open-label, multicenter studies.\" Cancer Chemother Pharmacol 74 (2014): 729-37 | [4] \"Product Information. Yondelis (trabectedin).\" Janssen Pharmaceuticals, Titusville, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

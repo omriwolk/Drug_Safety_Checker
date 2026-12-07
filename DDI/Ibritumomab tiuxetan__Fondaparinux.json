@@ -1,0 +1,12 @@
+{
+  "name": "Ibritumomab tiuxetan<->Fondaparinux",
+  "Drug_A": "Ibritumomab tiuxetan",
+  "Drug_B": "Fondaparinux",
+  "Level": "Major",
+  "Interaction_ID": "184067",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of ibritumomab and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications.",
+  "Management": "Caution is advised if ibritumomab is used in combination with drugs that interfere with platelet function or coagulation. Close clinical and laboratory observation for bleeding complications is recommended during and after ibritumomab therapy.",
+  "References": "[1] \"Product Information. In-111 Zevalin (ibritumomab).\" IDEC Pharmaceuticals Corporation, San Diego, CA."
+}

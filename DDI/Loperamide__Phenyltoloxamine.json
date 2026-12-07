@@ -1,0 +1,12 @@
+{
+  "name": "Loperamide<->Phenyltoloxamine",
+  "Drug_A": "Loperamide",
+  "Drug_B": "Phenyltoloxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "289414",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with drugs that possess significant anticholinergic activity may potentiate the antimotility effect of loperamide.",
+  "Management": "Until further information is available, loperamide should be used with caution in combination with drugs that possess significant anticholinergic activity (e.g., antihistamines; antispasmodics; neuroleptics; phenothiazines; skeletal muscle relaxants; tricyclic antidepressants; class IA antiarrhythmics especially disopyramide). Ambulatory patients should also be made aware of the possibility of additive CNS effects (e.g., drowsiness, dizziness, lightheadedness, confusion) and counseled to avoid activities requiring mental alertness until they know how these agents affect them.",
+  "References": "[1] Eronen M, Putkonen H, Hallikainen T, Vartiainen H \"Lethal gastroenteritis associated with clozapine and loperamide.\" Am J Psychiatry 160 (2003): 2242-2243"
+}

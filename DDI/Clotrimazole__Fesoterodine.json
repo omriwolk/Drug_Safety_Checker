@@ -1,0 +1,12 @@
+{
+  "name": "Clotrimazole<->Fesoterodine",
+  "Drug_A": "Clotrimazole",
+  "Drug_B": "Fesoterodine",
+  "Level": "Moderate",
+  "Interaction_ID": "182233",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of fesoterodine's active metabolite, 5-hydroxymethyl tolterodine, which is partially metabolized by the isoenzyme. The possibility of prolonged and/or increased pharmacologic effects of fesoterodine should be considered. Because 5-hydroxymethyl tolterodine is also metabolized by CYP450 2D6, the clinical significance of the interaction may be greater in patients who are CYP450 2D6-deficient, or so-called poor metabolizers of CYP450 2D6 (approximately 7% of Caucasians and less than 2% of Asians and individuals of African descent) who may rely more on the 3A4 metabolic pathway for clearance of the drug.",
+  "Management": "Close clinical and laboratory monitoring is advised whenever a CYP450 3A4 inhibitor is added to or withdrawn from fesoterodine therapy, and the dosage adjusted if necessary. Patients should be advised to notify their physician if they experience potential adverse effects of fesoterodine such as irregular heartbeat, blurry vision, difficulty urinating, dry mouth, headache, drowsiness, dizziness, gastrointestinal upset, or constipation.",
+  "References": "[1] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

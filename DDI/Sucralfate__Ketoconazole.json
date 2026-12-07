@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Ketoconazole",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "167565",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Sucralfate may bind with ketoconazole in the stomach and decrease ketoconazole absorption by up to 20%. Patients should be advised to take ketoconazole at least 2 hours before or 6 hours after sucralfate and their clinical response should be monitored.",
+  "Management": "-",
+  "References": "[1] Hoeschele JD, Roy AK, Pecoraro VL, Carver PL \"In vitro analysis of the interaction between sucralfate and ketoconazole.\" Antimicrob Agents Chemother 38 (1994): 319-25 | [2] Carver PL, Berardi RR, Knapp MJ, Rider JM, Kauffman CA, Bradley SF, Atassi M \"In vivo interaction of ketoconazole and sucralfate in healthy volunteers.\" Antimicrob Agents Chemother 38 (1994): 326-9 | [3] Piscitelli SC, Goss TF, Wilton JH, D'Andrea DT, Goldstein H, Schentag JJ \"Effects of ranitidine and sucralfate on ketoconazole bioavailability.\" Antimicrob Agents Chemother 35 (1991): 1765-71 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

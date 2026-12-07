@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B<->Micafungin",
+  "Drug_A": "Amphotericin B",
+  "Drug_B": "Micafungin",
+  "Level": "Moderate",
+  "Interaction_ID": "20326",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant use of micafungin and amphotericin B may increase systemic exposure to amphotericin. The mechanism is unknown. Coadministration resulted in a 30% increase in amphotericin exposure. Micafungin pharmacokinetics were not affected.",
+  "Management": "The European manufacturers recommend that these drugs should only be coadministered if the potential benefits outweigh the risks. Patients should be monitored for amphotericin toxicity.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]):"
+}

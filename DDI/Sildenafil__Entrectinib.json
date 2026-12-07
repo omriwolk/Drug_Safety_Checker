@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Entrectinib",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Entrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "165778",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with entrectinib may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 3A4 by entrectinib. The interaction may be particularly important for sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index.",
+  "Management": "Caution may be advisable when entrectinib is used with sensitive CYP450 3A4 substrates or those that demonstrate a narrow therapeutic index (e.g., ergot alkaloids, colchicine, fentanyl, lovastatin, macrolide immunosuppressants, midazolam, sildenafil, simvastatin, triazolam, vardenafil, vinca alkaloids). Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever entrectinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Rozlytrek (entrectinib).\" Genentech, South San Francisco, CA."
+}

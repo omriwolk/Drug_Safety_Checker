@@ -1,0 +1,12 @@
+{
+  "name": "Proguanil<->Calcium carbonate",
+  "Drug_A": "Proguanil",
+  "Drug_B": "Calcium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "35988",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The concomitant administration of magnesium trisilicate may significantly reduce the bioavailability of proguanil by reducing its absorption. Therapeutic failure may result. Other antacids and absorbent antidiarrheals may also interact with proguanil.",
+  "Management": "Antacids or antidiarrheals and proguanil should be taken at least 2 to 3 hours apart.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [5] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

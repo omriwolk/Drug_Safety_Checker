@@ -1,0 +1,12 @@
+{
+  "name": "Prednisone<->Salicylic acid (sodium)",
+  "Drug_A": "Prednisone",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Moderate",
+  "Interaction_ID": "156831",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with corticosteroids may decrease the serum concentrations and therapeutic effects of salicylates. Likewise, serum salicylate levels may increase following withdrawal of corticosteroid therapy, potentially resulting in salicylate toxicity. Pharmacologically, the potential for increased gastrointestinal (GI) toxicity, including inflammation, bleeding, ulceration and perforation, should be considered due to additive ulcerogenic effects of these agents (especially aspirin) on the GI mucosa.",
+  "Management": "Patients treated concomitantly with a corticosteroid may require higher dosages of salicylates or salicylate-like drugs. Pharmacologic response to these agents should be monitored more closely whenever a corticosteroid is added to or withdrawn from therapy in patients stabilized on their existing salicylate regimen, and the salicylate dosage adjusted as necessary. During concomitant therapy, patients should be advised to take the medications with food and to immediately report signs and symptoms of GI ulceration and bleeding such as severe abdominal pain, dizziness, lightheadedness, and the appearance of black, tarry stools. The selective use of prophylactic anti-ulcer therapy (e.g., antacids, H2-antagonists) may be appropriate, particularly in patients with a prior history of peptic ulcer disease or GI bleeding and in elderly and debilitated patients.",
+  "References": "[1] Piper JM, Ray WA, Daugherty JR, Griffin MR \"Corticosteroid use and peptic ulcer disease: role of nonsteroidal ani-inflammatory drugs.\" Ann Intern Med 114 (1991): 735-40 | [2] Hansen RA, Tu W, Wang J, Ambuehl R, McDonald CJ, Murray MD \"Risk of adverse gastrointestinal events from inhaled corticosteroids.\" Pharmacotherapy 28 (2008): 1325-34 | [3] Koren G, Roifman C, Gelfand E, Lavi S, Suria D, Stein L \"Corticosteroids-salicylate interaction in a case of juvenile rheumatoid arthritis.\" Ther Drug Monit 9 (1987): 177-9 | [4] Edelman J, Potter JM, Hackett LP \"The effect of intra-articular steroids on plasma salicylate concentrations.\" Br J Clin Pharmacol 21 (1986): 301-7 | [5] Baer PA, Shore A, Ikeman RL \"Transient fall in serum salicylate levels following intraarticular injection of steroid in patients with rheumatoid arthritis.\" Arthritis Rheum 30 (1987): 345-7"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Argatroban<->Heparin (flush)",
+  "Drug_A": "Argatroban",
+  "Drug_B": "Heparin (flush)",
+  "Level": "Major",
+  "Interaction_ID": "189243",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of heparin and direct thrombin inhibitors may increase the risk of bleeding complications due to additive or synergistic effects on the clotting cascade. Moreover, since direct thrombin inhibitors are used for the treatment of thrombosis in patients with heparin-induced thrombocytopenia (HIT) and for anticoagulation in patients with or at risk for HIT, heparin would not be indicated in these patients.",
+  "Management": "Patients with known HIT should not receive any heparin. All formulations of heparin, including heparin lock flush, should be withdrawn prior to and during the treatment of heparin-induced thrombocytopenia. Clinicians should allow sufficient time for heparin's effect on the activated partial thromboplastin time (aPTT) to decrease prior to initiation of the thrombin inhibitor. Close clinical and laboratory observation for bleeding complications is recommended.",
+  "References": "[1] \"Product Information. Acova (argatroban)\" SmithKline Beecham, Philadelphia, PA. | [2] \"Product Information. Refludan (lepirudin).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

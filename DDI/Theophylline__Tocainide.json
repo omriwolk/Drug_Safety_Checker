@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Tocainide",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Tocainide",
+  "Level": "Minor",
+  "Interaction_ID": "97619",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Tocainide causes a decrease in theophylline clearance. The result is an increase in serum theophylline concentrations and a mild increase in the serum half-life of theophylline. The mechanism of this interaction is not known. Tocainide may interact in a similar way with other xanthines. Management consists of monitoring clinical status during therapy and checking serum theophylline levels as necessary. Patients should be advised to report any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physician.",
+  "Management": "-",
+  "References": "[1] Loi CM, Wei X, Parker BM, Korrapati MR, Vestal RE \"The effect of tocainide on theophylline metabolism.\" Br J Clin Pharmacol 35 (1993): 437-40 | [2] Loi C, Wei X, Parker B, Vestal R \"Effect of tocainide on theophylline elimination.\" Clin Pharmacol Ther 51 (1992): 155"
+}

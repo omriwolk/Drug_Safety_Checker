@@ -1,0 +1,12 @@
+{
+  "name": "Nifedipine<->Indacaterol",
+  "Drug_A": "Nifedipine",
+  "Drug_B": "Indacaterol",
+  "Level": "Minor",
+  "Interaction_ID": "8812",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein may increase the systemic exposure to indacaterol following oral inhalation, as it is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Ivabradine",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Ivabradine",
+  "Level": "Major",
+  "Interaction_ID": "29528",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ivabradine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ivabradine with moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, some authorities recommend initiating ivabradine at a dosage of 2.5 mg twice daily, provided the resting heart rate is at or above 70 beats per minute and heart rate is closely monitored.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] \"Product Information. Corlanor (ivabradine).\" Amgen USA, Thousand Oaks, CA. | [4] \"Product Information. Corlanor (ivabradine).\" Amgen USA, Thousand Oaks, CA. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [8] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [9] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR."
+}

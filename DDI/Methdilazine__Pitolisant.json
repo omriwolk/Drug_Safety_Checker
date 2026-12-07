@@ -1,0 +1,12 @@
+{
+  "name": "Methdilazine<->Pitolisant",
+  "Drug_A": "Methdilazine",
+  "Drug_B": "Pitolisant",
+  "Level": "Moderate",
+  "Interaction_ID": "155072",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Because pitolisant enhances the activity of histaminergic neurons in the brain, centrally acting histamine H1-receptor antagonists or medicines with H1-receptor antagonist properties (e.g., tri- and tetracyclic antidepressants) may impair the efficacy of pitolisant.",
+  "Management": "According to the manufacturer, coadministration of pitolisant with centrally acting H1-receptor antagonists or tri- and tetracyclic antidepressants should be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Wakix (pitolisant).\" Harmony Biosciences, LLC, Plymouth Meeting, PA. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

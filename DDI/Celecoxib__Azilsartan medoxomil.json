@@ -1,0 +1,12 @@
+{
+  "name": "Celecoxib<->Azilsartan medoxomil",
+  "Drug_A": "Celecoxib",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "291685",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Nonsteroidal anti-inflammatory drugs (NSAIDs) may attenuate the antihypertensive effects of angiotensin II receptor antagonists. The proposed mechanism is NSAID-induced inhibition of renal prostaglandin synthesis, which results in unopposed pressor activity producing hypertension. In addition, NSAIDs can cause fluid retention, which also affects blood pressure.",
+  "Management": "Patients receiving angiotensin II receptor antagonists who require prolonged (greater than 1 week) concomitant therapy with an NSAID should have blood pressure monitored more closely following initiation, discontinuation, or change of dosage of the NSAID. Renal function should also be evaluated periodically during prolonged coadministration. The interaction is not expected to occur with low doses (e.g., low-dose aspirin) or intermittent short-term administration of NSAIDs.",
+  "References": "[1] Radack KL, Deck CC, Bloomfield SS \"Ibuprofen interferes with the efficacy of antihypertensive drugs: a randomized, double-blind, placebo-controlled trial of ibuprofen compared with acetaminophen.\" Ann Intern Med 107 (1987): 628-35 | [2] \"Product Information. Toradol (ketorolac).\" Roche Laboratories (2002): | [3] \"Multum Information Services, Inc. Expert Review Panel\" | [4] \"Product Information. Celebrex (celecoxib).\" Searle (2001):"
+}

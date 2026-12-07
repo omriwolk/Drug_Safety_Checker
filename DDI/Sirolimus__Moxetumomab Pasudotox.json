@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Moxetumomab Pasudotox",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Moxetumomab Pasudotox",
+  "Level": "Major",
+  "Interaction_ID": "248241",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of macrolide immunosuppressants with other nephrotoxic agents may increase the risk and/or severity of renal impairment due to additive adverse effects on the kidney. No formal interaction studies have been performed. However, clinical experience in coadministration with cyclosporine indicates increased renal toxicity as evidenced by increased serum creatinine and decreased glomerular filtration rate.",
+  "Management": "Caution is advised when macrolide immunosuppressants is used in patients who have recently received or are receiving treatment with other potentially nephrotoxic drugs (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; tenofovir; foscarnet; cisplatin; cyclosporine; deferasirox; gallium nitrate; lithium; mesalamine; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents). Renal function should be closely monitored both during and after discontinuation of therapy. Patients should be advised to seek medical attention if they experience symptoms that may indicate nephrotoxicity such as decreased urine output, sudden weight gain, fluid retention, edema, or shortness of breath.",
+  "References": "[1] Sheiner PA, Mor E, Chodoff L, Glabman S, Emre S, Schwartz ME, Miller CM \"Acute renal, failure associated with the use of ibuprofen in two liver transplant recipients on FK506.\" Transplantation 57 (1994): 1132-3 | [2] \"Product Information. Prograf (tacrolimus).\" Fujisawa (2001): | [3] \"Product Information. Rapamune (sirolimus).\" Wyeth-Ayerst Laboratories (2001):"
+}

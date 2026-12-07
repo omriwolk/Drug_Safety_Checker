@@ -1,0 +1,12 @@
+{
+  "name": "Doxorubicin (liposomal)<->Rifapentine",
+  "Drug_A": "Doxorubicin (liposomal)",
+  "Drug_B": "Rifapentine",
+  "Level": "Moderate",
+  "Interaction_ID": "161598",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of doxorubicin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of doxorubicin with CYP450 3A4 inducers should generally be avoided, particularly potent ones like carbamazepine, enzalutamide, lumacaftor, mitotane, phenobarbital, phenytoin, primidone (partially metabolized to phenobarbital), rifamycins, and St. John's wort. Close monitoring for potentially reduced efficacy of doxorubicin is recommended if coadministration is required.",
+  "References": "[1] \"Product Information. Adriamycin PFS (doxorubicin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] Riggs CE Jr, Engel S, Wesley M, Wiernik PH, Bachur NR \"Doxorubicin pharmacokinetics: prochlorperazine and barbiturate effects.\" Clin Pharmacol Ther 31 (1982): 263 | [3] \"Product Information. Doxil (doxorubicin liposomal).\" Sequis Pharmaceuticals Inc, Menlo Park, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Protriptyline<->Vilanterol",
+  "Drug_A": "Protriptyline",
+  "Drug_B": "Vilanterol",
+  "Level": "Moderate",
+  "Interaction_ID": "292561",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of beta-2 adrenergic agonists with tricyclic antidepressants (TCAs) may increase the risk and/or severity of cardiovascular adverse effects such as hypertension, palpitation, chest pain, and arrhythmia. In addition, both classes of drugs have been reported to produce electrocardiographic changes including flattening of the T wave and prolongation of the QTc interval, and these effects may be additive during coadministration.",
+  "Management": "Caution is advised if beta-2 agonists are used with TCAs, or within two weeks of discontinuing the latter. Cardiovascular status should be closely monitored.",
+  "References": "[1] \"Product Information. Proventil (albuterol).\" Schering Corporation (2002): | [2] \"Product Information. Serevent (salmeterol).\" Glaxo Wellcome | [3] \"Product Information. Maxair (pirbuterol).\" 3M Pharmaceuticals (2001): | [4] \"Product Information. Alupent (metaproterenol).\" Boehringer-Ingelheim (2001): | [5] \"Product Information. Tornalate (bitolterol).\" Apothecon Inc (2022): | [6] \"Product Information. Xopenex (levalbuterol).\" Sepracor Inc (2001): | [7] \"Product Information. Foradil (formoterol).\" Novartis Pharmaceuticals (2001): | [8] \"Product Information. Brovana (arformoterol).\" Sepracor Inc (2006): | [9] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals (2011): | [10] \"Product Information. Breo Ellipta (fluticasone-vilanterol).\" GlaxoSmithKline (2013): | [11] \"Product Information. Striverdi Respimat (olodaterol).\" Boehringer Ingelheim (2014):"
+}

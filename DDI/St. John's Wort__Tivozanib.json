@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Tivozanib",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Tivozanib",
+  "Level": "Major",
+  "Interaction_ID": "193704",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of tivozanib with strong CYP450 3A4 inducers may decrease the plasma concentrations and therapeutic effects of tivozanib, which has been shown to be a substrate of the isoenzyme. The clinical effects of strong CYP450 3A4 inducers on repeated daily dosing of tivozanib has not been studied.",
+  "Management": "Due to the potential for reduced anti-tumor activity, concomitant use of tivozanib with a strong CYP450 3A4 inducer such as St. John's wort should be generally avoided. Some authorities consider the concomitant use of tivozanib with St. John's wort to be contraindicated. It should be noted that the inducing effect of St. John's wort might persist for at least 2 weeks following discontinuation of treatment.",
+  "References": "[1] \"Product Information. Fotivda (tivozanib).\" Aveo Pharmaceuticals, Inc., Boston, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

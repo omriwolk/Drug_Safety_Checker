@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Theophylline",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Theophylline",
+  "Level": "Minor",
+  "Interaction_ID": "97593",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Because sildenafil is a phosphodiesterase inhibitor, it is possible that the effects of other phosphodiesterase inhibitors, such as theophylline and dipyridamole can be altered. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] \"Viagra/theophylline, dipyridamole interaction study requested by EMEA.\" F-D-C Reports -- \"The Pink Sheet\" 60 (1998): 19 | [2] Sato J, Nakata H, Owada E, Kikuta T, Umetsu M, Ito K \"Influence of usual intake of dietary caffeine on single-dose kinetics of theophylline in healthy human subjects.\" Eur J Clin Pharmacol 44 (1993): 295-8 | [3] Jonkman JH, Sollie FA, Sauter R, Steinijans VW \"The influence of caffeine on the steady-state pharmacokinetics of theophylline.\" Clin Pharmacol Ther 49 (1991): 248-55 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Dalfopristin",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Dalfopristin",
+  "Level": "Moderate",
+  "Interaction_ID": "297411",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of aprepitant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if aprepitant is prescribed in combination with CYP450 3A4 inhibitors, particularly potent ones like itraconazole, ketoconazole, posaconazole, voriconazole, clarithromycin, conivaptan, idelalisib, nefazodone, telithromycin, cobicistat, delavirdine, and protease inhibitors. Pharmacologic response to aprepitant should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. In addition, many CYP450 3A4 inhibitors are also substrates of the isoenzyme, thus pharmacologic response to these agents should also be monitored during coadministration with aprepitant.",
+  "References": "[1] \"Product Information. Emend (aprepitant).\" Merck & Co., Inc (2003): | [2] \"Product Information. Emend for Injection (fosaprepitant).\" Merck & Co., Inc (2008):"
+}

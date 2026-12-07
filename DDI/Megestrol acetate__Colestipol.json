@@ -1,0 +1,12 @@
+{
+  "name": "Megestrol acetate<->Colestipol",
+  "Drug_A": "Megestrol acetate",
+  "Drug_B": "Colestipol",
+  "Level": "Moderate",
+  "Interaction_ID": "73634",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with bile-acid binding resins such as cholestyramine may decrease the plasma concentrations and therapeutic effects of estrogens and progestins. The proposed mechanism involves delaying or reducing the absorption of concomitant orally administered drugs by cholestyramine. In addition, it has also been suggested that bile-acid binding resins may interfere with the enterohepatic recycling of estrogens and therefore increase their elimination.",
+  "Management": "Estrogens and/or progestin-containing oral medications should be administered at least one hour before or four to six hours after bile-acid binding resins such as cholestyramine, colestipol, and colesevelam. Patients receiving this combination should be advised to closely follow dosing schedules to prevent loss of therapeutic effects.",
+  "References": "[1] Underhill KL, Rotter BA, Thompson BK, Prelusky DB, Trenholm HL \"Effectiveness of cholestyramine in the detoxification of zearalenone as determined in mice.\" Bull Environ Contam Toxicol 54 (1995): 128-34 | [2] \"Product Information. Questran (cholestyramine).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [6] Arts CJM, Govers CARL, van den Berg H, Wolters MGE, van Leeuwen P, Thijssen JHH \"In vitro binding of estrogens by dietary fiber and the in vivo apparent digestibility tested in pigs.\" J Steroid Biochem Mol Biol 38 (1991): 621-8 | [7] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [8] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

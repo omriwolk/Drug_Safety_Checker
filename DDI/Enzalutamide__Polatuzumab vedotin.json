@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Polatuzumab vedotin",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Polatuzumab vedotin",
+  "Level": "Minor",
+  "Interaction_ID": "178169",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease exposure to unconjugated monomethyl auristatin E (MMAE), the anti-mitotic and cytotoxic component of polatuzumab vedotin. Polatuzumab vedotin is an antibody-drug conjugate (ADC) that releases MMAE via proteolytic cleavage, and MMAE has been shown in vitro to be primarily metabolized by CYP450 3A4.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Polivy (polatuzumab vedotin).\" Genentech, South San Francisco, CA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

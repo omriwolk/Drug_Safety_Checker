@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Doxorubicin (liposomal)",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Minor",
+  "Interaction_ID": "3352",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited in vitro data have shown that the two local anesthetics, procaine and lidocaine, can act synergistically with doxorubicin to inhibit cell growth. Data suggest that clinically achievable concentrations of these drugs could enhance doxorubicin cytotoxicity. The clinical relevance of these data is unknown.",
+  "Management": "-",
+  "References": "[1] Chlebowski RT, Block JB, Cundiff D, Dietrich MF \"Doxorubicin cytotoxicity enhanced by local anesthetics in a human melanoma cell line.\" Cancer Treat Rep 66 (1982): 121-125"
+}

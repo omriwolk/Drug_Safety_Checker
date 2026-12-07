@@ -1,0 +1,12 @@
+{
+  "name": "Betaxolol (ophthalmic)<->Ticagrelor",
+  "Drug_A": "Betaxolol (ophthalmic)",
+  "Drug_B": "Ticagrelor",
+  "Level": "Minor",
+  "Interaction_ID": "42347",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Ventricular pauses and bradycardia, mostly asymptomatic, have been observed in clinical studies with ticagrelor.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

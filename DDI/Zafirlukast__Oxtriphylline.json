@@ -1,0 +1,12 @@
+{
+  "name": "Zafirlukast<->Oxtriphylline",
+  "Drug_A": "Zafirlukast",
+  "Drug_B": "Oxtriphylline",
+  "Level": "Moderate",
+  "Interaction_ID": "176793",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The coadministration of theophylline with zafirlukast may modestly reduce zafirlukast plasma concentrations. The mechanism is unknown.",
+  "Management": "If there is any change in either drug's regimen, the patient should be observed for altered theophylline and zafirlukast effect, and theophylline levels should be monitored closely. Other methylxanthines may interact with zafirlukast in a similar manner.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Katial RK, Stelzle RC, Bonner MW, Marino M, Cantilena LR, Smith LJ \"A drug interaction between zafirlukast and theophylline.\" Arch Intern Med 158 (1998): 1713-5 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [5] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

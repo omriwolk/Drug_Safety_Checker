@@ -1,0 +1,12 @@
+{
+  "name": "Isavuconazonium<->Apalutamide",
+  "Drug_A": "Isavuconazonium",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27609",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of isavuconazole, which is primarily metabolized by CYP450 3A4 and 3A5 and subsequently by uridine diphosphate glucuronosyltransferases (UGT).",
+  "Management": "Concomitant use of isavuconazonium sulfate with potent CYP450 3A4 inducers is considered contraindicated.",
+  "References": "[1] \"Product Information. Cresemba (isavuconazonium).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

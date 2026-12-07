@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Raltegravir",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Raltegravir",
+  "Level": "Minor",
+  "Interaction_ID": "144226",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of uridine diphosphate glucuronosyltransferase (UGT) 1A1 such as atazanavir, nilotinib, or sorafenib may increase the plasma concentrations of raltegravir, which is primarily metabolized by UGT1A1-mediated glucuronidation. However, concurrent use of atazanavir/ritonavir in clinical trials did not result in meaningful differences in the safety of raltegravir. Based on these data, no dosage adjustment of raltegravir is necessary when used together with atazanavir/ritonavir or other UGT1A1 inhibitors.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Isentress (raltegravir).\" Merck & Company Inc, West Point, PA. | [2] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

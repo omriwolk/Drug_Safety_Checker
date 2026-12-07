@@ -1,0 +1,12 @@
+{
+  "name": "Lapatinib<->Gilteritinib",
+  "Drug_A": "Lapatinib",
+  "Drug_B": "Gilteritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127347",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein (P-gp) may increase the plasma concentrations of gilteritinib, which is a substrate of both the isoenzyme and the efflux transporter.",
+  "Management": "Caution is advised when gilteritinib is used with CYP450 3A4 and/or P-gp inhibitors. Patients should be monitored for adverse effects such as QT interval prolongation, pancreatitis, liver transaminase and bilirubin elevations, edema, infections and stomatitis, and the gilteritinib dosage adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Xospata (gilteritinib).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Xospata (gilteritinib).\" Astellas Pharma US, Inc, Deerfield, IL. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

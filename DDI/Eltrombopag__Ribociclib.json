@@ -1,0 +1,12 @@
+{
+  "name": "Eltrombopag<->Ribociclib",
+  "Drug_A": "Eltrombopag",
+  "Drug_B": "Ribociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "97709",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with ribociclib may increase the plasma concentrations and pharmacologic effects of drugs that are substrates of breast cancer resistance protein (BCRP), organic cation transporter-2 (OCT-2), multidrug and toxin extrusion 1 (MATE1), and/or bile salt efflux pump (BSEP) transporters. The proposed mechanism, based on in vitro data, is decreased clearance due to ribociclib-mediated inhibition of these transport proteins at clinically relevant concentrations.",
+  "Management": "Caution is advised if ribociclib is used concomitantly with drugs that are substrates of BCRP, OCT-2, MATE1, and/or BSEP transport proteins, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever ribociclib is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Kisqali (ribociclib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Kisqali (ribociclib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

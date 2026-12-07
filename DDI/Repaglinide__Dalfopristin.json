@@ -1,0 +1,12 @@
+{
+  "name": "Repaglinide<->Dalfopristin",
+  "Drug_A": "Repaglinide",
+  "Drug_B": "Dalfopristin",
+  "Level": "Moderate",
+  "Interaction_ID": "297640",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of repaglinide, which is partially metabolized by the isoenzyme.",
+  "Management": "Because the antidiabetic effect of repaglinide is dose- and concentration-dependent, pharmacologic response to repaglinide should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to regularly monitor their blood sugar and counseled on how to recognize and treat hypoglycemia, which may include symptoms such as headache, dizziness, drowsiness, nervousness, confusion, tremor, hunger, weakness, perspiration, and palpitations. The repaglinide dosage may require adjustment if an interaction is suspected.",
+  "References": "[1] \"Product Information. Prandin (repaglinide).\" Novo Nordisk Pharmaceuticals Inc (2001): | [2] Niemi M, Neuvonen PJ, Kivisto KT \"The cytochrome P4503A4 inhibitor clarithromycin increases the plasma concentrations and effects of repaglinide.\" Clin Pharmacol Ther 70 (2001): 58-65 | [3] Niemi M, Backman JT, Neuvonen M, Neuvonen PJ \"Effects of gemfibrozil, itraconazole, and their combination on the pharmacokinetics and pharmacodynamics of repaglinide: potentially hazardous interaction between gemfibrozil and repaglinide.\" Diabetologia 46 (2003): 347-51 | [4] Hatorp V, Hansen KT, Thomsen MS \"Influence of drugs interacting with CYP3A4 on the pharmacokinetics, pharmacodynamics, and safety of the prandial glucose regulator repaglinide.\" J Clin Pharmacol 43 (2003): 649-60 | [5] Bidstrup TB, Bjornsdottir I, Sidelmann UG, Thomsen MS, Hansen KT \"CYP2C8 and CYP3A4 are the principal enzymes involved in the human in vitro biotransformation of the insulin secretagogue repaglinide.\" Br J Clin Pharmacol 56 (2003): 305-14 | [6] Tornio A, Niemi M, Neuvonen M, et al. \"The effect of gemfibrozil on repaglinide pharmacokinetics persists for at least 12 h after the dose: evidence for mechanism-based inhibition of CYP2C8 in vivo.\" Clin Pharmacol Ther 84 (2008): 403-11 | [7] Khamaisi M, Leitersdorf E \"Severe hypoglycemia from clarithromycin-repaglinide drug interaction.\" Pharmacotherapy 28 (2008): 682-4"
+}

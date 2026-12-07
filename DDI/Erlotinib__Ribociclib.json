@@ -1,0 +1,12 @@
+{
+  "name": "Erlotinib<->Ribociclib",
+  "Drug_A": "Erlotinib",
+  "Drug_B": "Ribociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "161159",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ribociclib may increase the plasma concentrations and pharmacologic effects of drugs that are substrates of CYP450 3A4. The proposed mechanism is decreased clearance due to ribociclib-mediated inhibition of CYP450 3A4 metabolism.",
+  "Management": "Caution is advised when ribociclib is used concomitantly with drugs that undergo metabolism by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ribociclib is added to or withdrawn from therapy.",
+  "References": "[1] Rawden HC, Kokwaro GO, Ward SA, Edwards G \"Relative contribution of cytochromes P-450 and flavin-containing monoxygenases to the metabolism of albendazole by human liver microsomes.\" Br J Clin Pharmacol 49 (2000): 313-22 | [2] Trivier JM, Libersa C, Belloc C, Lhermitte M \"Amiodarone N-deethylation in human liver microsomes: involvement of cytochrome P450 3A enzymes (first report).\" Life Sci 52 (1993): pl91-6 | [3] Kane GC, Lipsky JJ \"Drug-grapefruit juice interactions.\" Mayo Clin Proc 75 (2000): 933-42 | [4] Katoh M, Nakajima M, Yamazaki H, Yokoi T \"Inhibitory effects of CYP3A4 substrates and their metabolites on P-glycoprotein-mediated transport.\" Eur J Pharm Sci 12 (2001): 505-13 | [5] DSouza DL, Levasseur LM, Nezamis J, Robbins DK, Simms L, Koch KM \"Effect of alosetron on the pharmacokinetics of alprazolam.\" J Clin Pharmacol 41 (2001): 452-4 | [6] \"Product Information. Kisqali (ribociclib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [7] Yu DK \"The contribution of P-glycoprotein to pharmacokinetic drug-drug interactions.\" J Clin Pharmacol 39 (1999): 1203-11 | [8] Zhou XJ, Zhou-Pan XR, Gauthier T, Placidi M, Maurel P, Rahmani R \"Human liver microsomal cytochrome P450 3A isozymes mediated vindesine biotransformation. Metabolic drug interactions.\" Biochem Pharmacol 45 (1993): 853-61 | [9] Nagy J, Schipper HG, Koopmans RP, Butter JJ, van Boxtel CJ, Kager PA \"Effect of grapefruit juice or cimetidine coadministration on albendazole bioavailability.\" Am J Trop Med Hyg 66 (2002): 260-3 | [10] \"Product Information. Kisqali (ribociclib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

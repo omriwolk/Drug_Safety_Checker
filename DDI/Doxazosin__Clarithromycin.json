@@ -1,0 +1,12 @@
+{
+  "name": "Doxazosin<->Clarithromycin",
+  "Drug_A": "Doxazosin",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "67753",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations and effects of doxazosin. In vitro studies suggest that the primary pathway for elimination of doxazosin is via CYP450 3A4.",
+  "Management": "Caution is advised if doxazosin is used concomitantly with potent CYP450 3A4 inhibitors. Blood pressure and pharmacologic response to doxazosin should be monitored closely whenever a potent CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the doxazosin dosage adjusted if necessary. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their physician if they experience dizziness, lightheadedness, orthostasis, syncope, or tachycardia. Patients should also avoid driving or operating hazardous machinery until they know how the medication affects them.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] \"Product Information. Cardura (doxazosin).\" Pfizer US Pharmaceuticals, New York, NY. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

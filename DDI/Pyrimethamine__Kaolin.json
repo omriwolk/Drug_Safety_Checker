@@ -1,0 +1,12 @@
+{
+  "name": "Pyrimethamine<->Kaolin",
+  "Drug_A": "Pyrimethamine",
+  "Drug_B": "Kaolin",
+  "Level": "Moderate",
+  "Interaction_ID": "158491",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The concomitant administration of antacids or absorbent antidiarrheals may significantly reduce the bioavailability of pyrimethamine by reducing its absorption. Therapeutic failure may result.",
+  "Management": "Antacids and antidiarrheals should be taken at least 2 to 3 hours apart from pyrimethamine.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Multum Information Services, Inc. Expert Review Panel\""
+}

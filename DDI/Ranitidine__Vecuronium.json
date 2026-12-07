@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine<->Vecuronium",
+  "Drug_A": "Ranitidine",
+  "Drug_B": "Vecuronium",
+  "Level": "Minor",
+  "Interaction_ID": "6903",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Ranitidine may or may not decrease the effectiveness of neuromuscular blocking agents. Until more information is available, the clinician should be aware of the possibility of an interaction.",
+  "Management": "-",
+  "References": "[1] Woodworth GE, Sears DH, Grove TM, et al \"The effect of cimetidine and ranitidine on the duration of action of succinylcholine.\" Anesth Analg 68 (1989): 295-7 | [2] Katende RS, Dimich I \"Resistance to nondepolarizing muscle relaxants in a patient treated with ranitidine.\" Mt Sinai J Med 54 (1987): 330-1 | [3] McCarthy G, Mirakhur RK, Elliott P, Wright J \"Effect of H2-receptor antagonist pretreatment on vecuronium- and atracurium-induced neuromuscular block.\" Br J Anaesth 66 (1991): 713-5"
+}

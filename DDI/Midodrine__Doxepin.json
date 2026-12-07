@@ -1,0 +1,12 @@
+{
+  "name": "Midodrine<->Doxepin",
+  "Drug_A": "Midodrine",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "91219",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Midodrine, an alpha-1 adrenergic agent may lead to bradycardia if administered concomitantly with any agent that directly or indirectly reduces heart rate. This may be most important for beta blockers and tricyclic antidepressants.",
+  "Management": "Patients should be advised to discontinue midodrine if they experience signs or symptoms of decreased heart rate (i.e., slow pulse, dizziness, syncope, cardiac awareness) and to contact their provider for reevaluation.",
+  "References": "[1] \"Product Information. ProAmatine (midodrine).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

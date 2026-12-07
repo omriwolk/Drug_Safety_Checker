@@ -1,0 +1,12 @@
+{
+  "name": "Lorlatinib<->Benzhydrocodone",
+  "Drug_A": "Lorlatinib",
+  "Drug_B": "Benzhydrocodone",
+  "Level": "Major",
+  "Interaction_ID": "288934",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of opioids that are primarily metabolized by the isoenzyme such as butorphanol, fentanyl, hydrocodone, and oxycodone. Reduced efficacy or withdrawal symptoms may occur in patients maintained on their narcotic pain regimen following the addition of a CYP450 3A4 inducer. Conversely, discontinuation of the inducer may increase opioid plasma concentrations and potentiate the risk of overdose and fatal respiratory depression.",
+  "Management": "Pharmacologic response to the opioid should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the opioid dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Mycobutin (rifabutin).\" Pharmacia and Upjohn (2001): | [2] \"Product Information. Rifadin (rifampin).\" Hoechst Marion Roussel (2001): | [3] \"Product Information. Duragesic Transdermal System (fentanyl).\" Janssen Pharmaceutica, Titusville, NJ. | [4] \"Product Information. OxyContin (oxycodone).\" Purdue Frederick Company (2001): | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Ionsys (fentanyl).\" Ortho McNeil Pharmaceutical (2006): | [7] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] \"Product Information. Zohydro ER (hydrocodone).\" Zogenix, Inc (2013): | [10] \"Product Information. Butorphanol Tartrate (butorphanol).\" Apotex Corporation (2017):"
+}

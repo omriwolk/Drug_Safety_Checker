@@ -1,0 +1,12 @@
+{
+  "name": "Minoxidil<->Guanethidine",
+  "Drug_A": "Minoxidil",
+  "Drug_B": "Guanethidine",
+  "Level": "Major",
+  "Interaction_ID": "102735",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Guanethidine blocks the reflex sympathetic response to minoxidil-induced hypotension. Profound hypotension or syncope will result. A similar reaction may occur with guanadrel.",
+  "Management": "This combination should be avoided, and guanethidine or guanadrel should be discontinued, if possible, at least a week before minoxidil is started. If coadministration is necessary, the patient should be hospitalized or carefully monitored during the first week until there are no signs or symptoms of orthostasis or hypotension.",
+  "References": "[1] \"Product Information. Loniten (minoxidil).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] Miller DD, Love DW \"Drug therapy reviews: evaluation of minoxidil.\" Am J Hosp Pharm 37 (1980): 808-14"
+}

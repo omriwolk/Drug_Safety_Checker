@@ -1,0 +1,12 @@
+{
+  "name": "Efalizumab<->Nilotinib",
+  "Drug_A": "Efalizumab",
+  "Drug_B": "Nilotinib",
+  "Level": "Moderate",
+  "Interaction_ID": "144054",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of efalizumab with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Efalizumab alone can cause serious infections requiring hospitalization, and the risk may theoretically increase when coadministered with other immunosuppressive therapy. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids.",
+  "Management": "The safety and efficacy of efalizumab in combination with other immunosuppressive agents or phototherapy have not been evaluated. Patients receiving other immunosuppressive agents should not be treated with efalizumab because of the possibility of excessive immunosuppression. The duration of the period following treatment with efalizumab before one should consider starting other immunosuppressive therapy has not been evaluated.",
+  "References": "[1] \"Product Information. Raptiva (efalizumab).\" Genentech, South San Francisco, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Dolasetron",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Dolasetron",
+  "Level": "Minor",
+  "Interaction_ID": "90080",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Blood levels of hydrodolasetron, the major active metabolite of dolasetron, were decreased 28% when dolasetron was given concomitantly for seven days with rifampin. The mechanism is thought to be induction of the metabolism of hydrodolasetron by rifampin via cytochrome P450 enzymes. The clinician may consider monitoring the patient more closely for decreased dolasetron effect if this combination is used. A similar interaction may occur with rifabutin, however, data are lacking.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Anzemet (dolasetron).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

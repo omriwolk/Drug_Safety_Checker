@@ -1,0 +1,12 @@
+{
+  "name": "Brimonidine (ophthalmic)<->Fospropofol",
+  "Drug_A": "Brimonidine (ophthalmic)",
+  "Drug_B": "Fospropofol",
+  "Level": "Moderate",
+  "Interaction_ID": "48480",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topically administered alpha-2 adrenergic receptor agonists such as apraclonidine and brimonidine are systemically absorbed, with the potential for producing rare but clinically significant systemic effects. Although the interaction has not been specifically studied, the possibility of an additive or potentiating effect with central nervous system (CNS) depressants such as alcohol, barbiturates, opiates, anxiolytics, sedatives, and anesthetics should be considered.",
+  "Management": "Patients receiving topical alpha-2 adrenergic receptor agonists in combination with agents that can cause CNS depression should be made aware of the potential for increased adverse effects such as drowsiness, dizziness, lightheadedness and confusion, and counseled to avoid activities requiring mental alertness. Patients should also avoid rising abruptly from a sitting or recumbent position and notify their physician if they experience orthostasis or tachycardia.",
+  "References": "[1] \"Product Information. Mirvaso (brimonidine topical).\" Galderma Laboratories Inc, Cranbury, NJ. | [2] \"Product Information. Alphagan (brimonidine ophthalmic).\" Allergan Inc, Irvine, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Iopidine (apraclonidine).\" Alcon Laboratories Inc, Fort Worth, TX. | [5] Pekdemir M, Yanturali S, Karakus G \"More than just an ocular solution.\" Emerg Med J 22 (2005): 753-4 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

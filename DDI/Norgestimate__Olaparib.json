@@ -1,0 +1,12 @@
+{
+  "name": "Norgestimate<->Olaparib",
+  "Drug_A": "Norgestimate",
+  "Drug_B": "Olaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "292818",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with olaparib may decrease the plasma concentrations and efficacy of contraceptive hormones. The proposed mechanism is olaparib induction of CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of sex hormones.",
+  "Management": "Some authorities recommend that women avoid pregnancy during olaparib treatment due to its potential teratogenic effects. In women of childbearing potential, alternative or additional non-hormonal methods of birth control should be considered during treatment and for one month after receiving the last dose of olaparib. Regular pregnancy tests are also recommended. Intrauterine systems are unlikely to be significantly affected because of their local action. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Faculty of Sexual & Reproductive Healthcare \"FSRH Clinical Guidance: Drug Interactions with Hormonal Contraception. file:///C:/Users/df033684/Downloads/ceuguidancedruginteractionshormonal.pdf\" (2016):"
+}

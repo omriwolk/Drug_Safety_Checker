@@ -1,0 +1,12 @@
+{
+  "name": "Fluoxetine<->Gilteritinib",
+  "Drug_A": "Fluoxetine",
+  "Drug_B": "Gilteritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "183435",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with gilteritinib may reduce the pharmacologic effects of drugs that target the 5-HT2B receptor or the sigma nonspecific receptor, such as selective serotonin reuptake inhibitors. In vitro studies indicate that gilteritinib inhibits human 5-HT2B and sigma nonspecific receptors; however, clinical data are lacking.",
+  "Management": "Concomitant use of gilteritinib with drugs that target the 5-HT2B receptor or the sigma nonspecific receptor should generally be avoided unless their use is considered essential to the care of the patient.",
+  "References": "[1] \"Product Information. Xospata (gilteritinib).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

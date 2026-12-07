@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Deflazacort",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Deflazacort",
+  "Level": "Major",
+  "Interaction_ID": "29442",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of 21-desdeflazacort, the active metabolite of deflazacort that is formed by esterases after oral administration and further metabolized by CYP450 3A4 to several inactive metabolites.",
+  "Management": "The manufacturer suggests using one-third of the recommended dosage of deflazacort when coadministered with potent or moderate CYP450 3A4 inhibitors. Some authorities recommend avoiding concomitant use of deflazacort and CYP450 3A inhibitors unless the benefit outweighs the risk, in which case patients should be monitored for systemic corticosteroid side effects.",
+  "References": "[1] \"Product Information. Emflaza (deflazacort).\" Marathon Pharmaceuticals, Deerfield, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Cholestyramine",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Cholestyramine",
+  "Level": "Minor",
+  "Interaction_ID": "64818",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Cholestyramine may decrease the absorption of tetracycline. The clinical significance is unknown. Tetracycline should be administered at least one hour before or four to six hours after cholestyramine.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Questran (cholestyramine).\" Par Pharmaceutical Inc, Chestnut Ridge, NY. | [2] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [3] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

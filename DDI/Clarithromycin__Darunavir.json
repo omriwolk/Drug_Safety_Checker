@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Darunavir",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Darunavir",
+  "Level": "Moderate",
+  "Interaction_ID": "67725",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with darunavir/ritonavir may increase the plasma concentrations of clarithromycin. The mechanism is inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of clarithromycin.Clarithromycin had no significant effect on the pharmacokinetics of darunavir.",
+  "Management": "No dosage adjustment of clarithromycin or darunavir is required during coadministration in patients with normal renal function. However, clarithromycin dosage should be reduced by 50% in patients with moderate renal impairment (CrCl 30 to 60 mL/min) and 75% in patients with more severe renal impairment (CrCl below 30 mL/min).",
+  "References": "[1] \"Product Information. Prezista (darunavir).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Prezista (darunavir).\" Ortho Biotech Inc, Bridgewater, NJ. | [3] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

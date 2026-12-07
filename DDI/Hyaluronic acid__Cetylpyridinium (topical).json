@@ -1,0 +1,12 @@
+{
+  "name": "Hyaluronic acid<->Cetylpyridinium (topical)",
+  "Drug_A": "Hyaluronic acid",
+  "Drug_B": "Cetylpyridinium (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "191748",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Disinfectants containing quaternary ammonium salts should not be used for skin preparation before injections of viscoelastic solutions. Hyaluronic acid will precipitate in the presence of these salts.",
+  "Management": "Povidone iodine (Betadine), other iodinated skin disinfectants, or alcohol skin preparations are safe for use and are recommended by the manufacturers.",
+  "References": "[1] \"Product Information. Orthovisc (hyaluronan).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Hyalgan (hyaluronidate sodium).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [3] \"Product Information. Synvisc (viscoelastic solution).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

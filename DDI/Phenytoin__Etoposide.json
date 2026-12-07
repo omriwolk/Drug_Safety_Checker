@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Etoposide",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Etoposide",
+  "Level": "Moderate",
+  "Interaction_ID": "153785",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Some anticonvulsants such as carbamazepine, phenobarbital, phenytoin, and primidone may reduce the systemic exposure of etoposide. The proposed mechanism is accelerated clearance of etoposide due to induction of hepatic CYP450 enzymes by these anticonvulsants.",
+  "Management": "During concomitant therapy with certain anticonvulsants, patients should be observed for potentially inadequate or altered response to etoposide, and the dosage adjusted accordingly as necessary.",
+  "References": "[1] Rodman JH, Murry DJ, Madden T, Santana VM \"Pharmacokinetics of high doses of etoposide and the influence of anticonvulsants in pediatric cancer patients.\" Clin Pharmacol Ther 51 (1992): 156 | [2] Rodman JH, Murry DJ, Madden T, Santana VM \"Altered etoposide pharmacokinetics and time to engraftment in pediatric patients undergoing autologous bone marrow transplantation.\" J Clin Oncol 12 (1994): 2390-7"
+}

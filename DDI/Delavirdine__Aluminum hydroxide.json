@@ -1,0 +1,12 @@
+{
+  "name": "Delavirdine<->Aluminum hydroxide",
+  "Drug_A": "Delavirdine",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "82731",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Aluminum and magnesium containing antacids have been reported to decrease the bioavailability of delavirdine by an average of 41%. The mechanism may be related to decreased absorption of delavirdine. Other antacids may also interact.",
+  "Management": "Delavirdine administration should be separated by at least 1 hour from one of these preparations.",
+  "References": "[1] \"Product Information. Rescriptor (delavirdine).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

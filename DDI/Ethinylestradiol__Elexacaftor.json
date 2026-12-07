@@ -1,0 +1,12 @@
+{
+  "name": "Ethinylestradiol<->Elexacaftor",
+  "Drug_A": "Ethinylestradiol",
+  "Drug_B": "Elexacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "299276",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of hormonal contraceptives and ivacaftor/tezacaftor/elexacaftor (IVA/TEZ/ELX) may increase the risk for rash events.",
+  "Management": "Monitor for rash in patients taking both medications. Consider interrupting IVA/TEZ/ELX and hormonal contraceptives in patients who develop rash. Once the rash clears, IVA/TEZ/ELX may be restarted without the hormonal contraceptives. If rash does not recur, resumption of hormonal contraceptives can be considered.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals (2019):"
+}

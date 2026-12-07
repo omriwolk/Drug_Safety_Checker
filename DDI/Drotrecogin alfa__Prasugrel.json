@@ -1,0 +1,12 @@
+{
+  "name": "Drotrecogin alfa<->Prasugrel",
+  "Drug_A": "Drotrecogin alfa",
+  "Drug_B": "Prasugrel",
+  "Level": "Major",
+  "Interaction_ID": "156414",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of drotrecogin alfa and other drugs that interfere with coagulation or platelet function may potentiate the risk of bleeding complications. Drotrecogin alfa inactivates blood clotting factors Va and VIIIa and may prolong the activated partial thromboplastin time (APTT). Treatment with drotrecogin alfa alone has been associated with serious and life-threatening bleeding episodes, including gastrointestinal, intracranial and retroperitoneal hemorrhage, although most severely ill septic patients are already at a high risk of bleeding because of coagulopathies associated with prolonged APTT and prothrombin time (PT).",
+  "Management": "The potentially increased risk of bleeding versus the benefits of drotrecogin alfa therapy should be carefully considered in seriously ill septic patients who have recently (within 7 days) received oral anticoagulants, platelet inhibitors, or aspirin (more than 650 mg/day). Close clinical and laboratory monitoring for bleeding complications is recommended if concurrent therapy is required. Drotrecogin alfa should be discontinued immediately if clinically significant bleeding occurs. Continued use of other agents that may have contributed to the bleeding should be carefully assessed. Once adequate hemostasis is attained, drotrecogin alfa may be resumed if necessary.",
+  "References": "[1] \"Product Information. Xigris (drotrecogin alfa).\" Lilly, Eli and Company, Indianapolis, IN."
+}

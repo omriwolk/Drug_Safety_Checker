@@ -1,0 +1,12 @@
+{
+  "name": "Desmopressin<->Methylprednisolone",
+  "Drug_A": "Desmopressin",
+  "Drug_B": "Methylprednisolone",
+  "Level": "Major",
+  "Interaction_ID": "104222",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of desmopressin with loop diuretics or systemic or inhaled corticosteroids may increase the risk of severe hyponatremia. Loop diuretics and corticosteroids can potentiate the antidiuretic response to desmopressin by causing loss of sodium and water retention, respectively, thus coadministration may increase the risk of water intoxication and hyponatremia. Elderly patients may be particularly susceptible.",
+  "Management": "Concomitant use of certain desmopressin products with loop diuretics or systemic or inhaled corticosteroids is considered contraindicated. Please consult individual product labeling for specific recommendations. Caution is advised when coadministration is required. Serum electrolytes, especially sodium, as well as BUN and creatinine should be monitored regularly and as often as clinically appropriate based on individual risk factors. Patients should be advised to seek medical attention if they develop signs and symptoms of water intoxication or hyponatremia such as anorexia, nausea, vomiting, headache, malaise, lethargy, irritability, difficulty concentrating, memory impairment, confusion, weakness, muscle spasm, unsteadiness (which may lead to falls), anuria, and weight gain. Severe hyponatremia can be life-threatening if it is not promptly diagnosed and treated; therefore, early treatment is important to help prevent progression to seizures, coma, respiratory arrest, and death.",
+  "References": "[1] \"Product Information. Stimate (desmopressin).\" Forest Pharmaceuticals, St. Louis, MO. | [2] \"Product Information. Nocdurna (desmopressin).\" Ferring Inc, North York, ON. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Noctiva (desmopressin).\" Avadel Pharmaceuticals, Chesterfield, MO. | [6] \"Product Information. DDAVP (desmopressin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] \"Product Information. DDAVP (desmopressin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [9] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

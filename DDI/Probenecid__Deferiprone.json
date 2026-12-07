@@ -1,0 +1,12 @@
+{
+  "name": "Probenecid<->Deferiprone",
+  "Drug_A": "Probenecid",
+  "Drug_B": "Deferiprone",
+  "Level": "Moderate",
+  "Interaction_ID": "81916",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of deferiprone with uridine diphosphate glucuronosyltransferase (UGT) 1A6 inhibitors may increase the plasma concentrations of deferiprone, which is metabolized by the enzyme.",
+  "Management": "The use of deferiprone with UGT1A6 inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Ferriprox (deferiprone).\" ApoPharma USA Inc, Rockville, MD."
+}

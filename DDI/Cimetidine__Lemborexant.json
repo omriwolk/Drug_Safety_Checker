@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Lemborexant",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Lemborexant",
+  "Level": "Major",
+  "Interaction_ID": "65635",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with weak inhibitors of CYP450 3A4 may increase the plasma concentrations of lemborexant, which is primarily metabolized by the isoenzyme. Concomitant use of a weak CYP450 3A4 inhibitor is predicted to increase lemborexant exposure by less than 2-fold. Increased exposure to lemborexant may increase the risk of adverse reactions such as central nervous system (CNS) depression, sleep paralysis, hallucinations, complex sleep behaviors, worsening of depression or suicidal ideation, nightmares, palpitations, or headache.",
+  "Management": "The lemborexant dose should be limited to 5 mg no more than once per night when coadministered with weak CYP450 3A4 inhibitors.",
+  "References": "[1] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ. | [2] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ. | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

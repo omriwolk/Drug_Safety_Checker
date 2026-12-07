@@ -1,0 +1,12 @@
+{
+  "name": "Ponatinib<->Larotrectinib",
+  "Drug_A": "Ponatinib",
+  "Drug_B": "Larotrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127757",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Based on in vitro inhibition data, coadministration with ponatinib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by ponatinib.",
+  "Management": "Caution is advised when ponatinib is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ponatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cariprazine<->Ceritinib",
+  "Drug_A": "Cariprazine",
+  "Drug_B": "Ceritinib",
+  "Level": "Major",
+  "Interaction_ID": "58395",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of cariprazine and its major active metabolite, didesmethyl cariprazine (DDCAR), both of which are primarily metabolized by the isoenzyme.",
+  "Management": "The dosage of cariprazine should be reduced in the presence of a potent CYP450 3A4 inhibitor. When initiating a potent CYP450 3A4 inhibitor during stable treatment with cariprazine, the manufacturer recommends reducing the current dosage of cariprazine by one-half. For patients taking 4.5 mg daily, the dosage should be reduced to 1.5 mg or 3 mg daily. For patients taking 1.5 mg daily, the dosing interval should be adjusted to every other day. Conversely, if cariprazine therapy is initiated during treatment with a potent CYP450 3A4 inhibitor, the recommended starting dosage of cariprazine is 1.5 mg on day 1 and day 3, with no dose administered on day 2. From day 4 onward, the dosage should be 1.5 mg daily, then increased to a maximum dosage of 3 mg daily. Following withdrawal of the CYP450 3A4 inhibitor, the dosage of cariprazine may need to be increased.",
+  "References": "[1] \"Product Information. Vraylar (cariprazine).\" Actavis Pharma, Inc., Parsippany, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Vraylar (cariprazine).\" Actavis Pharma, Inc., Parsippany, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

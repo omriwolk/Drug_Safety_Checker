@@ -1,0 +1,12 @@
+{
+  "name": "Succinylcholine<->Dyphylline",
+  "Drug_A": "Succinylcholine",
+  "Drug_B": "Dyphylline",
+  "Level": "Moderate",
+  "Interaction_ID": "95143",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Methylxanthines may antagonize the effects of neuromuscular blockers. The mechanism is unknown. In patients stabilized on aminophylline, resistance to pancuronium has been reported.",
+  "Management": "The patient should be monitored for adequate neuromuscular blockade and the dosage adjusted, if necessary.",
+  "References": "[1] Doll DC, Rosenberg H \"Antagonism of neuromuscular blockage by theophylline.\" Anesth Analg 58 (1979): 139-40 | [2] Azar I, Kumar D, Betcher AM \"Resistance to pancuronium in an asthmatic patient treated with aminophylline and steroids.\" Can Anaesth Soc J 29 (1982): 280-2 | [3] Daller JA, Erstad B, Rosado L, Otto C, Putnam CW \"Aminophylline antagonizes the neuromuscular blockade of pancuronium but not vecuronium.\" Crit Care Med 19 (1991): 983-5"
+}

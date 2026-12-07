@@ -1,0 +1,12 @@
+{
+  "name": "Mitomycin<->Doxorubicin (liposomal)",
+  "Drug_A": "Mitomycin",
+  "Drug_B": "Doxorubicin (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "141517",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that mitomycin C and doxorubicin have synergistic cardiotoxicity.",
+  "Management": "Until more data are available, careful monitoring of heart function (noninvasive testing with echocardiography and/or multigated blood pool scanning and ECG) is recommended when these drugs are given together or sequentially.",
+  "References": "[1] Buzdar AU, Legha SS, Tashima CK, et al \"Adriamycin and mitomycin C: possible synergistic cardiotoxicity.\" Cancer Treat Rep 62 (1978): 1005-8"
+}

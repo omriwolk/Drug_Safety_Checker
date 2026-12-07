@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan (liposomal)<->Lomitapide",
+  "Drug_A": "Irinotecan (liposomal)",
+  "Drug_B": "Lomitapide",
+  "Level": "Moderate",
+  "Interaction_ID": "191910",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or UGT1A1 may increase the plasma concentrations of irinotecan and its active metabolite, SN-38. CYP450 3A4 and UGT1A1 are the isoenzymes responsible for the metabolic conversion of irinotecan to its inactive metabolite, APC. Inhibition of APC formation results in more irinotecan metabolism to SN-38, an active and toxic metabolite. High plasma levels of irinotecan and SN-38 may increase the risk of potentially fatal toxicities such as severe diarrhea, neutropenia, sepsis, and thromboembolism.",
+  "Management": "Caution is advised when irinotecan is prescribed with CYP450 3A4 or UGT1A1 inhibitors. Patients should be monitored for toxicities such as diarrhea, myelosuppression, thromboembolism, and interstitial lung disease, and the irinotecan dosage adjusted accordingly or treatment discontinued as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Corona G, Vaccher E, Sandron S, et al. \"Lopinavir-ritonavir dramatically affects the pharmacokinetics of irinotecan in HIV patients with Kaposi's sarcoma.\" Clin Pharmacol Ther 83 (2008): 601-6 | [4] \"Product Information. Onivyde (irinotecan liposomal).\" Merrimack Pharmaceuticals, Cambridge, MA. | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] Phansalker S, Desai AA, Bell D, et al \"High-priority drug-drug interactions for use in electronic health records.\" J Am Med Inform Assoc 19 (2012): 735-43 | [7] \"Product Information. Camptosar (irinotecan).\" Pharmacia and Upjohn, Kalamazoo, MI. | [8] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA."
+}

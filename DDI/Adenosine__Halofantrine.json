@@ -1,0 +1,12 @@
+{
+  "name": "Adenosine<->Halofantrine",
+  "Drug_A": "Adenosine",
+  "Drug_B": "Halofantrine",
+  "Level": "Major",
+  "Interaction_ID": "9512",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Adenosine has induced torsade de pointes arrhythmia in patients with preexisting long QT syndrome. Theoretically, coadministration of adenosine with agents that can prolong the QT interval may increase that risk as well.",
+  "Management": "Adenosine should be used with caution in patients receiving drugs that are known to prolong the QT interval. Adenosine should be discontinued immediately if severe bradycardia occurs.",
+  "References": "[1] Mallet ML \"Proarrhythmic effects of adenosine: a review of the literature.\" Emerg Med J 21 (2004): 408-10 | [2] Drescher MJ, Mendelssohn R \"Transient torsades de pointes after adenosine.\" Isr J Trauma Intensive Care Emerg Med 2 (2002): 15-7 | [3] Wesley RC Jr, Turnquest P \"Torsades de pointe after intravenous adenosine in the presence of prolonged QT syndrome.\" Am Heart J 123 (1992): 794-6 | [4] Celiker A, Tokel K, Cil E, Ozkutlu S, Ozme S \"Adenosine induced torsades de pointes in a child with congenital long QT syndrome.\" Pacing Clin Electrophysiol 17 (1994): 1814-7 | [5] Harrington GR, Froelich EG \"Adenosine-induced torsades de pointes.\" Chest 103 (1993): 1299-1301 | [6] Tachakra SS, Robinson S \"Adenosine and cardiac arrhythmias.\" BMJ 305 (1992): 422 | [7] Michalets EL, Williams CR \"Drug interactions with cisapride: clinical implications.\" Clin Pharmacokinet 39 (2000): 49-75 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Minton NA, Henry JA \"Pharmacodynamic interactions between infused adenosine and oral theophylline.\" Hum Exp Toxicol 10 (1991): 411-8 | [10] \"Product Information. Adenoscan (adenosine).\" Fujisawa, Deerfield, IL. | [11] \"Product Information. Adenocard (adenosine).\" Fujisawa, Deerfield, IL. | [12] Smits P, Schouten J, Thien T \"Respiratory stimulant effects of adenosine in man after caffeine and enprofylline.\" Br J Clin Pharmacol 24 (1987): 816-9 | [13] Conti CR \"Adenosine: clinical pharmacology and applications.\" Clin Cardiol 14 (1991): 91-3 | [14] \"Multum Information Services, Inc. Expert Review Panel\" | [15] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [16] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [17] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

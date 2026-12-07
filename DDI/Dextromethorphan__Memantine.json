@@ -1,0 +1,12 @@
+{
+  "name": "Dextromethorphan<->Memantine",
+  "Drug_A": "Dextromethorphan",
+  "Drug_B": "Memantine",
+  "Level": "Minor",
+  "Interaction_ID": "44121",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The manufacturer recommends caution if other NMDA antagonists are used concomitantly with memantine. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Namenda (memantine).\" Forest Pharmaceuticals, St. Louis, MO. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Ketalar (ketamine).\" JHP Pharmaceuticals, Saddle River, NJ. | [4] Peltoniemi MA, Saari TI, Hagelberg NM, Laine K, Neuvonen PJ, Olkkola KT \"S-ketamine concentrations are greatly increased by grapefruit juice.\" Eur J Clin Pharmacol 68 (2012): 979-86 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

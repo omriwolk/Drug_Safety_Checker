@@ -1,0 +1,12 @@
+{
+  "name": "Nifedipine<->Venetoclax",
+  "Drug_A": "Nifedipine",
+  "Drug_B": "Venetoclax",
+  "Level": "Major",
+  "Interaction_ID": "9074",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of venetoclax, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of venetoclax with moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends that venetoclax dosage be reduced by at least 50%. The dosage used prior to initiating the CYP450 3A4 inhibitor may be resumed 2 to 3 days after discontinuation of the inhibitor.",
+  "References": "[1] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL."
+}

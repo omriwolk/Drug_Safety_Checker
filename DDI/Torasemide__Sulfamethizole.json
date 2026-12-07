@@ -1,0 +1,12 @@
+{
+  "name": "Torasemide<->Sulfamethizole",
+  "Drug_A": "Torasemide",
+  "Drug_B": "Sulfamethizole",
+  "Level": "Moderate",
+  "Interaction_ID": "173136",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 may increase the plasma concentrations of torsemide. The interaction has not been evaluated in pharmacokinetic studies; however, torsemide has been shown to undergo metabolism by CYP450 2C9.",
+  "Management": "Caution is advised when torsemide is prescribed with CYP450 2C9 inhibitors. Patients should be monitored for potentially increased adverse effects such as dehydration, hypotension, electrolyte imbalances, hyperglycemia, tinnitus, and hearing loss.",
+  "References": "[1] Vormfelde SV, Engelhardt S, Zirk A, et al. \"CYP2C9 polymorphisms and the interindividual variability in pharmacokinetics and pharmacodynamics of the loop diuretic drug torsemide.\" Clin Pharmacol Ther 76 (2004): 557-66 | [2] Miners JO, Rees DLP, Valente L, Veronese ME, Birkett DJ \"Human hepatic cytochrome p450 2c9 catalyzes the rate-limiting pathway of torsemide metabolism.\" J Pharmacol Exp Ther 272 (1995): 1076-81 | [3] \"Product Information. Demedex (torsemide).\" Boehringer Mannheim, Gaithersburg, MD. | [4] Miners JO, Birkett DJ \"Cytochrome P4502C9: an enzyme of major importance in human drug metabolism.\" Br J Clin Pharmacol 45 (1998): 525-38 | [5] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

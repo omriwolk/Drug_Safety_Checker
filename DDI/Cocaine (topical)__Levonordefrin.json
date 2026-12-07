@@ -1,0 +1,12 @@
+{
+  "name": "Cocaine (topical)<->Levonordefrin",
+  "Drug_A": "Cocaine (topical)",
+  "Drug_B": "Levonordefrin",
+  "Level": "Major",
+  "Interaction_ID": "296204",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of cocaine with sympathomimetic agents such as epinephrine and phenylephrine may lead to additive cardiovascular effects.",
+  "Management": "Concomitant use of cocaine with sympathomimetic agents should be avoided. If coadministration is required, prolonged vital sign and ECG monitoring may be necessary.",
+  "References": "[1] \"Product Information. Adrenalin (EPINEPHrine).\" Apothecon Inc (2022): | [2] Nicholson K, Rogers J \"Cocaine and adrenaline paste: a fatal combination?\" Br Med J 311 (1995): 250-1 | [3] \"Product Information. Cocaine Hydrochloride (cocaine topical).\" Mallinckrodt Medical Inc (2003): | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Cocaine Hydrochloride Nasal (cocaine nasal).\" Genus Lifesciences Inc. (2018): | [6] Thevasagyam M, Jindal M, Allsop P, Oates J \"Does epinephrine infiltration in septoplasty make any difference?\" Eur Arch Otorhinolaryngol 264 (2007): 1175-8 | [7] Kara CO, Kaftan A, Atalay H, Pinar HS, Ogmen G \"Cardiovascular safety of cocaine anaesthesia in the presence of adrenaline during septal surger.\" J Otolaryngol 30 (2001): 145-8"
+}

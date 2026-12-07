@@ -1,0 +1,12 @@
+{
+  "name": "Acetylsalicylic acid<->Tiludronic acid",
+  "Drug_A": "Acetylsalicylic acid",
+  "Drug_B": "Tiludronic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "34027",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Aspirin has been reported to decrease the bioavailability of tiludronate by up to 50% when taken two hours after tiludronate. The mechanism of the interaction is unknown.",
+  "Management": "Aspirin should be taken two hours before or two hours after tiludronate.",
+  "References": "[1] \"Product Information. Skelid (tilundronate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [3] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6 | [5] \"Product Information. Skelid (tilundronate).\" Sanofi Winthrop Pharmaceuticals, New York, NY."
+}

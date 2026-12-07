@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Eluxadoline",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Eluxadoline",
+  "Level": "Major",
+  "Interaction_ID": "12547",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Consumption of more than 3 alcoholic beverages per day may increase the risk of acute pancreatitis during treatment with eluxadoline. Pancreatitis has been reported rarely during clinical trials of eluxadoline, and may or may not be related to sphincter of Oddi spasm.",
+  "Management": "Chronic or acute excessive use of alcohol should be avoided during treatment with eluxadoline. Alcoholism, alcohol abuse, alcohol addiction, and consumption of more than 3 alcoholic beverages per day are considered contraindications to the use of eluxadoline. Patients should be advised to stop taking eluxadoline and seek medical attention if they experience potential symptoms of pancreatitis such as persistent nausea, vomiting, abdominal tenderness, and upper abdominal pain, especially that which is made worse after eating or radiates to the back or shoulders.",
+  "References": "[1] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [2] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ."
+}

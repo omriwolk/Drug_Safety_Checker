@@ -1,0 +1,12 @@
+{
+  "name": "Teriflunomide<->Darolutamide",
+  "Drug_A": "Teriflunomide",
+  "Drug_B": "Darolutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "79718",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with darolutamide may increase the plasma concentrations of drugs that are substrates of the breast cancer resistance protein (BCRP) transporter. The proposed mechanism is decreased clearance due to inhibition of BCRP-mediated intestinal and hepatobiliary efflux by darolutamide.",
+  "Management": "Concomitant use of darolutamide with drugs that are BCRP substrates should be avoided when possible. If coadministration is required, patients should be monitored carefully for increased adverse reactions of these drugs and dosing adjusted as necessary.",
+  "References": "[1] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ. | [2] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [3] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Entacapone<->Ferrous gluconate",
+  "Drug_A": "Entacapone",
+  "Drug_B": "Ferrous gluconate",
+  "Level": "Moderate",
+  "Interaction_ID": "177840",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The oral bioavailability of entacapone and iron salts may be decreased during concurrent administration. The proposed mechanism is chelation of iron by entacapone, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract. Entacapone has been shown to be a chelator of iron.",
+  "Management": "Patients receiving entacapone concomitantly with iron-containing products should be advised to separate the times of administration by 2 to 3 hours.",
+  "References": "[1] \"Product Information. Comtan (entacapone)\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

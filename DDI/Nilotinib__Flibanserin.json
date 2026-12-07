@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Flibanserin",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Flibanserin",
+  "Level": "Moderate",
+  "Interaction_ID": "144087",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with weak inhibitors of CYP450 3A4 may increase the plasma concentrations of flibanserin, which is primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C19.",
+  "Management": "Caution is advised when flibanserin is used with multiple weak CYP450 3A4 inhibitors. Patients should be monitored for signs and symptoms of hypotension, syncope, and central nervous system depression.",
+  "References": "[1] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [3] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Darolutamide",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Darolutamide",
+  "Level": "Major",
+  "Interaction_ID": "79697",
+  "DDInter_Level": "Major",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with darolutamide may significantly increase the plasma concentrations of rosuvastatin. The proposed mechanism is darolutamide inhibition of intestinal and hepatobiliary efflux of rosuvastatin via breast cancer resistance protein (BCRP).",
+  "Management": "The daily dosage of rosuvastatin should not exceed 5 mg when used in combination with darolutamide. Patients should be advised to promptly report any unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever. Alternatively, a different HMG-CoA reductase inhibitor that is not a substrate for BCRP may be considered. All patients receiving statin therapy should be advised to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by fever, malaise and/or dark colored urine. Therapy should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Crestor (rosuvastatin).\" AstraZeneca Pharma Inc, Mississauga, ON. | [3] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ. | [4] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [5] \"Product Information. Nubeqa (darolutamide).\" Bayer HealthCare Pharmaceuticals Inc., Whippany, NJ."
+}

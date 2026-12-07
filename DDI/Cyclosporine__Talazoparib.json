@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Talazoparib",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Talazoparib",
+  "Level": "Moderate",
+  "Interaction_ID": "77258",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with inhibitors of breast cancer resistance protein (BCRP) may increase the plasma concentrations of talazoparib, which has been shown in vitro to be a substrate of this efflux membrane transporter. However, the effect of BCRP inhibitors on the pharmacokinetics of talazoparib has not been studied in vivo.",
+  "Management": "Caution is recommended when talazoparib is coadministered with inhibitors of BCRP. Some authorities advise that concomitant use of talazoparib with potent BCRP inhibitors such as cyclosporine should be avoided (UK). Patients should be closely monitored for adverse effects such as myelosuppression and myelodysplastic syndrome/acute myeloid leukemia, and dosage adjustments made or treatment withheld as needed in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Talzenna (talazoparib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

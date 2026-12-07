@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolate mofetil<->Acyclovir",
+  "Drug_A": "Mycophenolate mofetil",
+  "Drug_B": "Acyclovir",
+  "Level": "Minor",
+  "Interaction_ID": "8382",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with mycophenolic acid may increase the plasma concentrations of acyclovir. The mechanism of interaction has not been described. However, because both MPAG and acyclovir plasma concentrations are increased in the presence of renal impairment, the potential exists for the two drugs to compete for active tubular secretion, further increasing the concentrations of both drugs. Caution may be appropriate in patients with decreased renal function.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [3] Gimenez F, Foeillet E, Bourdon O, et al. \"Evaluation of pharmacokinetic interactions after oral administration of mycophenolate mofetil and valaciclovir or aciclovir to healthy subjects.\" Clin Pharmacokinet 43 (2004): 685-92 | [4] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

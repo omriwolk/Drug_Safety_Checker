@@ -1,0 +1,12 @@
+{
+  "name": "Edoxaban<->Velpatasvir",
+  "Drug_A": "Edoxaban",
+  "Drug_B": "Velpatasvir",
+  "Level": "Major",
+  "Interaction_ID": "299455",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of edoxaban, which is a substrate of the efflux transporter.",
+  "Management": "When used for the treatment of deep vein thrombosis and pulmonary embolism, the manufacturer recommends that edoxaban dosage be reduced to 30 mg once daily in patients receiving concomitant treatment with certain P-gp inhibitors including azithromycin, clarithromycin, erythromycin, oral itraconazole, oral ketoconazole, quinidine, and verapamil. This dosage recommendation is based on data from a clinical study, the Hokusai VTE study, and is limited to use with the specific P-gp inhibitors mentioned. Other P-gp inhibitors were not permitted in the study, and patients on antiretroviral therapy (ritonavir, nelfinavir, indinavir, saquinavir) as well as cyclosporine were excluded from the study. Following discontinuation of the P-gp inhibitor, edoxaban dosage should be returned to the regular dosage of 60 mg once daily. No dosage adjustment is recommended for edoxaban when used in the treatment of nonvalvular atrial fibrillation.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Mendell J, Zahir H, Matsushima N, et al. \"Drug-Drug Interaction Studies of Cardiovascular Drugs Involving P-Glycoprotein, an Efflux Transporter, on the Pharmacokinetics of Edoxaban, an Oral Factor Xa Inhibitor.\" Am J Cardiovasc Drugs (2013): | [3] \"Product Information. Savaysa (edoxaban).\" Daiichi Sankyo, Inc. (2015): | [4] Parasrampuria DA, Mendell J, Shi M, Matsushima N, Zahir H, Truitt K \"Edoxaban drug閳ユ徆rug interactions with ketoconazole, erythromycin, and cyclosporine.\" Br J Clin Pharmacol 0 (2016): epub"
+}

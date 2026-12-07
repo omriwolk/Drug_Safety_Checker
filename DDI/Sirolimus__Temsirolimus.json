@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Temsirolimus",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Temsirolimus",
+  "Level": "Major",
+  "Interaction_ID": "160037",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with temsirolimus may potentiate the toxicities of sirolimus. Temsirolimus is metabolized primarily to sirolimus in vivo, thus concomitant administration may result in additive adverse effects, including immunosuppression, renal impairment, and pulmonary toxicity.",
+  "Management": "Concurrent use of temsirolimus and sirolimus should be avoided.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

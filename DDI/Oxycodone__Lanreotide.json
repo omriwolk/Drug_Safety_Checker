@@ -1,0 +1,12 @@
+{
+  "name": "Oxycodone<->Lanreotide",
+  "Drug_A": "Oxycodone",
+  "Drug_B": "Lanreotide",
+  "Level": "Moderate",
+  "Interaction_ID": "99274",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of oxycodone, which is primarily metabolized by the isoenzyme. Increased oxycodone concentrations could increase or prolong adverse drug effects and may cause potentially fatal respiratory depression. Itraconazole, telithromycin and voriconazole are considered potent inhibitors of CYP450 3A4.",
+  "Management": "Caution may be advisable when oxycodone is prescribed with weak CYP450 3A4 inhibitors. The risk of overdose may be increased following the initiation of a CYP450 3A4 inhibitor in patients already receiving oxycodone. Patients should be closely monitored for signs and symptoms of sedation, respiratory depression, and hypotension. Following discontinuation of the CYP450 3A4 inhibitor, patients should be monitored for reduced efficacy of oxycodone or development of withdrawal symptoms due to reduced plasma oxycodone levels.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. OxyContin (oxycodone).\" Purdue Frederick Company, Norwalk, CT. | [4] Nieminen TH, Hagelberg NM, Saari TI, et al \"Grapefruit juice enhances the exposure to oral oxycodone.\" Basic Clin Pharmacol Toxicol 107 (2010): 782-8"
+}

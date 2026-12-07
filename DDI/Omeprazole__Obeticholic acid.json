@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Obeticholic acid",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Obeticholic acid",
+  "Level": "Minor",
+  "Interaction_ID": "104575",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with obeticholic acid may increase the plasma concentrations of omeprazole. The mechanism of interaction has not been described. Omeprazole is primarily metabolized by CYP450 2C19 and 3A4; however, obeticholic acid is not expected to significantly inhibit these pathways at recommended dosages.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ocaliva (obeticholic acid).\" Intercept Pharmaceuticals, Inc., New York, NY."
+}

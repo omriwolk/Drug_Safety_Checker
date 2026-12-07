@@ -1,0 +1,12 @@
+{
+  "name": "Medroxyprogesterone acetate<->Ulipristal",
+  "Drug_A": "Medroxyprogesterone acetate",
+  "Drug_B": "Ulipristal",
+  "Level": "Moderate",
+  "Interaction_ID": "136025",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "RECOMMENDED: Coadministration of ulipristal with combination hormonal contraceptives may reduce the efficacy of both treatments for the prevention of pregnancy. Ulipristal and the progestin component of hormonal contraceptives both bind to the progesterone receptor. Theoretically, competitive inhibition of the receptor may occur, which may diminish the effects of each on ovulation.",
+  "Management": "Concomitant use of ulipristal with combination hormonal contraceptives should be avoided. After emergency contraception with ulipristal, routine contraception should be continued or initiated as soon as possible to ensure ongoing prevention of pregnancy. Patients who wish to use progestogen-containing contraceptives should do so no sooner than 5 days after taking ulipristal, and they should use a reliable barrier method of contraception until their next menstrual period.",
+  "References": "[1] \"Product Information. ella (ulipristal).\" Afaxys Inc., Charleston, SC. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [4] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

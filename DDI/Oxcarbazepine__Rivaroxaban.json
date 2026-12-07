@@ -1,0 +1,12 @@
+{
+  "name": "Oxcarbazepine<->Rivaroxaban",
+  "Drug_A": "Oxcarbazepine",
+  "Drug_B": "Rivaroxaban",
+  "Level": "Moderate",
+  "Interaction_ID": "149211",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may decrease the plasma concentrations of rivaroxaban, which is a substrate of the isoenzyme as well as the efflux transporter.",
+  "Management": "Caution is advised if rivaroxaban is used in combination with inducers of CYP450 3A4 and/or P-glycoprotein. Pharmacologic effects of rivaroxaban should be monitored more closely whenever the inducer is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Xarelto (rivaroxaban).\" Bayer Inc, Toronto, IA."
+}

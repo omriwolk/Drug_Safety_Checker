@@ -1,0 +1,12 @@
+{
+  "name": "Aluminum hydroxide<->Velpatasvir",
+  "Drug_A": "Aluminum hydroxide",
+  "Drug_B": "Velpatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "299421",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent administration of velpatasvir with drugs that elevate gastric pH such as antacids may reduce its gastrointestinal absorption. Velpatasvir exhibits pH-dependent solubility, with increased solubility at lower pH. Drugs that increase gastric pH are expected to decrease the plasma concentration of velpatasvir.",
+  "Management": "If an antacid is required, the antacid should be taken 4 hours before or 4 hours after administration of sofosbuvir-velpatasvir. The same precaution may be applicable to other drugs with antacid effects.",
+  "References": "[1] \"Product Information. Epclusa (sofosbuvir-velpatasvir).\" Gilead Sciences (2016):"
+}

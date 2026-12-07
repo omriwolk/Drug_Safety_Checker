@@ -1,0 +1,12 @@
+{
+  "name": "Nitroglycerin<->Mepenzolate",
+  "Drug_A": "Nitroglycerin",
+  "Drug_B": "Mepenzolate",
+  "Level": "Minor",
+  "Interaction_ID": "136971",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Theoretically, anticholinergic agents and other agents with significant anticholinergic activity may decrease the dissolution of sublingual nitroglycerin by inducing dry mouth and decreased salivation. The potential clinical significance is unknown. If an interaction is suspected, artificial saliva or chewing gum may be helpful.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Nitrostat (nitroglycerin).\" Parke-Davis, Morris Plains, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Naloxone<->Diamorphine",
+  "Drug_A": "Naloxone",
+  "Drug_B": "Diamorphine",
+  "Level": "Moderate",
+  "Interaction_ID": "296097",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "This warning does not apply to the naloxone component in non-injectable formulations of naloxone-containing combination medicines. Naloxone injection is an antagonist that will reverse the actions of opiates. This reversal can occur when the opiate drug is being used clinically and when it is being abused. Physically dependent patients may experience withdrawal symptoms. Abrupt postoperative opioid reversal has resulted in hypotension, ventricular tachycardia and fibrillation, pulmonary edema, cardiac arrest, encephalopathy, and death.",
+  "Management": "Patients receiving naloxone injection should be monitored for changes in vital signs, nausea, vomiting, diarrhea, aches, fever, runny nose, sneezing, nervousness, irritability, shivering, abdominal cramps.",
+  "References": "[1] Gilman AG, eds., Nies AS, Rall TW, Taylor P \"Goodman and Gilman's the Pharmacological Basis of Therapeutics.\" New York, NY: Pergamon Press Inc. (1990): | [2] \"Product Information. Narcan (naloxone).\" DuPont Pharmaceuticals (2001): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

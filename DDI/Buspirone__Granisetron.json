@@ -1,0 +1,12 @@
+{
+  "name": "Buspirone<->Granisetron",
+  "Drug_A": "Buspirone",
+  "Drug_B": "Granisetron",
+  "Level": "Major",
+  "Interaction_ID": "51575",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of 5-HT3 receptor antagonists with agents that possess or enhance serotonergic activity such as selective serotonin reuptake inhibitors (SSRIs), selective serotonin-norepinephrine reuptake inhibitors (SNRIs), monoamine oxidase inhibitors (MAOIs), tricyclic antidepressants (TCAs), 5-HT1 receptor agonists (triptans), ergot alkaloids, phenylpiperidine opioids, bupropion, dextromethorphan, linezolid, lithium, St. John's wort, tramadol, and tryptophan may potentiate the risk of serotonin syndrome.",
+  "Management": "Caution is advised if 5-HT3 receptor antagonists are prescribed with other agents that affect the serotonergic neurotransmitter system. Patients should be closely monitored for symptoms of the serotonin syndrome during treatment. Particular caution is warranted when initiating or increasing the dosages of these agents. The potential risk for serotonin syndrome should be considered even when administering serotonergic agents sequentially, as some agents may demonstrate a prolonged elimination half-life. For example, a 5-week washout period is typically recommended following use of fluoxetine and 2 weeks following use of MAOIs before administering another serotonergic agent. If serotonin syndrome develops or is suspected during the course of therapy, all serotonergic agents should be discontinued immediately and supportive care rendered as necessary.",
+  "References": "[1] \"Product Information. Akynzeo (netupitant-palonosetron).\" Eisai Inc, Woodcliff Lake, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] \"Product Information. Sancuso (granisetron).\" ProStrakan Group, Bedminster, NJ. | [6] \"Product Information. Aloxi (palonosetron).\" MGI Pharma Inc, Minnetonka, MN. | [7] \"Product Information. Anzemet (dolasetron).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

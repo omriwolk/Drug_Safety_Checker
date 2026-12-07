@@ -1,0 +1,12 @@
+{
+  "name": "Thiopental<->Doxepin (topical)",
+  "Drug_A": "Thiopental",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "91763",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Tricyclic antidepressants may counteract the anticonvulsive effects of barbiturates by lowering the seizure threshold. Barbiturates may decrease the serum levels and effects of tricyclic antidepressants by induction of hepatic metabolism.",
+  "Management": "If the barbiturate is being taken for a seizure disorder, patients should be closely monitored for loss of seizure control. Dose adjustments may be required. Monitoring for clinical evidence of additive toxicity and for clinical and/or laboratory evidence of reduced antidepressant effect is also advisable.",
+  "References": "[1] Garey KW, Amsden GW, Johns CA \"Possible interaction between imipramine and butalbital.\" Pharmacotherapy 17 (1997): 1041-2 | [2] Burrows GD, Davies B \"Antidepressants and barbiturates.\" Br Med J 4 (1971): 113 | [3] Silverman G, Braithwaite R \"Interaction of benzodiazepines with tricyclic antidepressants.\" Br Med J 4 (1972): 111 | [4] Spina E, Avenoso A, Campo GM, Caputi AP, Perucca E \"Phenobarbital induces the 2-hydroxylation of desipramine.\" Ther Drug Monit 18 (1996): 60-4 | [5] Crocker J, Morton B \"Tricyclic (antidepressant) drug toxicity.\" Clin Toxicol 2 (1969): 397-402"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Megestrol acetate<->Letermovir",
+  "Drug_A": "Megestrol acetate",
+  "Drug_B": "Letermovir",
+  "Level": "Moderate",
+  "Interaction_ID": "129310",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with letermovir may increase the plasma concentrations of drugs that are substrates of CYP450 3A4. In vitro and in vivo studies have shown that both estrogens and progestins are partially metabolized by CYP450 3A4. Studies of letermovir with midazolam, a CYP450 3A4 probe substrate, have shown the net effect of letermovir on the CYP450 3A4 isoenzyme is moderate inhibition.",
+  "Management": "Monitor estrogen/progestin therapy for altered pharmacologic response and adjust dosage(s) accordingly whenever letermovir is added to or withdrawn from therapy. When choosing an oral contraceptive, consider choosing an ethinyl estradiol-levonorgestrel product as this combination has been studied with letermovir and no clinically significant interaction has been found.",
+  "References": "[1] \"Product Information. Prevymis (letermovir).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

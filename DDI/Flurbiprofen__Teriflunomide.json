@@ -1,0 +1,12 @@
+{
+  "name": "Flurbiprofen<->Teriflunomide",
+  "Drug_A": "Flurbiprofen",
+  "Drug_B": "Teriflunomide",
+  "Level": "Major",
+  "Interaction_ID": "170292",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The recent, concomitant, or subsequent use (without the recommended leflunomide washout period or procedure) of other agents known to induce hepatotoxicity including NSAIDs and salicylates may potentiate the risk of liver injury associated with leflunomide. The risk is thought to extend to teriflunomide, its principal active metabolite, because recommended dosages of both result in a similar range of plasma concentrations of teriflunomide. Pharmacokinetically, the active metabolite of leflunomide has been shown to cause increases of 13% to 50% in the free fraction of diclofenac and ibuprofen. Additionally, in vitro studies indicate that the metabolite inhibits hepatic microsomal enzyme CYP450 2C9, which participates in the metabolism of many NSAIDs.",
+  "Management": "Patients receiving leflunomide or teriflunomide in combination with NSAIDs should be closely monitored for hepatotoxicity. Liver enzymes and bilirubin should be measured prior to initiation of leflunomide/teriflunomide therapy and at least monthly for the first six months of treatment and every 6 to 8 weeks thereafter. Patients with preexisting liver disease or elevated baseline liver enzymes (i.e., ALT greater than two times the upper limit of normal) should not receive leflunomide or teriflunomide. Patients who develop elevated serum ALT greater than three times ULN while receiving these medications should discontinue treatment and be given washout procedures with cholestyramine or activated charcoal to accelerate elimination of leflunomide's active metabolite from plasma, which otherwise may take up to two years.",
+  "References": "[1] \"Product Information. Arava (leflunomide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] \"Product Information. Aubagio (teriflunomide).\" Genzyme Corporation, Cambridge, MA. | [3] EMEA \"EMEA public statement on leflunomide (ARAVA) - severe and serious hepatic reactions. Available from URL: http://www.eudra.org/emea.html.\" ([1999 Sept 2]):"
+}

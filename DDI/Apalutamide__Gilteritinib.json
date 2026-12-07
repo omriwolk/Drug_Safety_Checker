@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Gilteritinib",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Gilteritinib",
+  "Level": "Major",
+  "Interaction_ID": "15992",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 that also induce P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of gilteritinib, which is a substrate of both the isoenzyme and the efflux transporter.",
+  "Management": "Concomitant use of gilteritinib with combined P-gp and potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Xospata (gilteritinib).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

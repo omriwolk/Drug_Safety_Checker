@@ -1,0 +1,12 @@
+{
+  "name": "Vincristine<->Vinblastine",
+  "Drug_A": "Vincristine",
+  "Drug_B": "Vinblastine",
+  "Level": "Minor",
+  "Interaction_ID": "135381",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "An in vitro test has shown vincristine to have inhibitory effects on the biotransformation of vinblastine. Similarly, it is likely that vinblastine would inhibit the biotransformation of vincristine. Both drugs are believed to be metabolized by the liver cytochrome P-450. These drugs may also have many overlapping side effects. The clinical significance of this interaction has not been established. If vincristine and vinblastine are used concomitantly, caution and close observation are advised.",
+  "Management": "-",
+  "References": "[1] Zhou-Pan XR, Seree E, Zhou XJ, et al \"Involvement of human liver cytochrome P450 3A in vinblastine metabolism: drug interactions.\" Cancer Res 53 (1993): 5121-6"
+}

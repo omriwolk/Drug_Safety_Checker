@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone (topical)<->Oxcarbazepine",
+  "Drug_A": "Dapsone (topical)",
+  "Drug_B": "Oxcarbazepine",
+  "Level": "Minor",
+  "Interaction_ID": "79200",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration of dapsone with inducers of CYP450 3A4 such as rifamycins, anticonvulsants, barbiturates, and St. John's wort may increase the formation of dapsone hydroxylamine, a metabolite associated with hemolysis. Dose-related hemolysis is the most common adverse event associated with oral dapsone in both patients with or without glucose-6-phosphate dehydrogenase (G6PD) deficiency.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Aczone (dapsone topical).\" QLT USA, Inc, Fort Collins, CO. | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

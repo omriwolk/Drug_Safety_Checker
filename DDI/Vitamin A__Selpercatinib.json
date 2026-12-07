@@ -1,0 +1,12 @@
+{
+  "name": "Vitamin A<->Selpercatinib",
+  "Drug_A": "Vitamin A",
+  "Drug_B": "Selpercatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "115038",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with selpercatinib may increase the plasma concentrations of drugs that are primarily metabolized by the CYP450 2C8 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 2C8 by selpercatinib.",
+  "Management": "Caution is advised when selpercatinib is used concomitantly with drugs that are substrates of CYP450 2C8, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever selpercatinib is added to or withdrawn from therapy. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dutasteride<->Entrectinib",
+  "Drug_A": "Dutasteride",
+  "Drug_B": "Entrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "94137",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Based on in vitro data, coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of dutasteride, which is metabolized by the isoenzyme.",
+  "Management": "The possibility of prolonged and/or increased pharmacologic effects of dutasteride should be considered during concomitant therapy with CYP450 3A4 inhibitors, particularly potent ones like itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, nefazodone, cobicistat, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics.",
+  "References": "[1] \"Product Information. Duagen (dutasteride).\" GlaxoSmithKline Healthcare, Pittsburgh, PA."
+}

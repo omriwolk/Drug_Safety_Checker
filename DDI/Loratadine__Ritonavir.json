@@ -1,0 +1,12 @@
+{
+  "name": "Loratadine<->Ritonavir",
+  "Drug_A": "Loratadine",
+  "Drug_B": "Ritonavir",
+  "Level": "Moderate",
+  "Interaction_ID": "11662",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ritonavir may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme. The mechanism is decreased clearance due to competitive inhibition of CYP450 2D6 activity by ritonavir.",
+  "Management": "Caution is advised if ritonavir must be used concurrently with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ritonavir is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Viekira Pak (dasabuvir/ombitasvir/paritaprevir/ritonavir).\" AbbVie US LLC, North Chicago, IL."
+}

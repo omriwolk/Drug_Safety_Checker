@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Isavuconazonium",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Isavuconazonium",
+  "Level": "Moderate",
+  "Interaction_ID": "119574",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with isavuconazonium sulfate (prodrug of isavuconazole) may increase the bioavailability of mycophenolic acid. The proposed mechanism is isavuconazole inhibition of the UGT-mediated metabolism of mycophenolic acid.",
+  "Management": "Caution is advised when mycophenolic acid is prescribed with isavuconazonium sulfate. Clinical and laboratory monitoring are recommended following the addition or withdrawal of isavuconazonium sulfate, and the mycophenolic acid dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Cresemba (isavuconazonium).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

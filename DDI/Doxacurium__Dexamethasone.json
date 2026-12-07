@@ -1,0 +1,12 @@
+{
+  "name": "Doxacurium<->Dexamethasone",
+  "Drug_A": "Doxacurium",
+  "Drug_B": "Dexamethasone",
+  "Level": "Moderate",
+  "Interaction_ID": "39122",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Corticosteroids may inhibit or enhance the action of nondepolarizing skeletal muscle relaxants. The mechanism is unknown. In addition, the risk of myopathy may be increased after long-term use of neuromuscular blocking agents and corticosteroids.",
+  "Management": "Patients should be closely monitored for altered neuromuscular blockade and signs of myopathy. Dose adjustments of the muscle relaxant may be required. The benefit-to-risk ratio should be considered and the duration of administration of the neuromuscular blocking agent should be limited as much as clinically feasible.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] \"Product Information. Norcuron (vecuronium).\" Organon, West Orange, NJ. | [3] Laflin MJ \"Interaction of pancuronium and corticosteroids.\" Anesthesiology 47 (1977): 471-2 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Parr SM, Galletly DC, Robinson BJ \"Betamethasone-induced resistance to vercuronium: a potential problem in neurosurgery.\" Anaesth Intensive Care 19 (1991): 103-5 | [6] \"Product Information. Zemuron (rocuronium).\" Organon, West Orange, NJ. | [7] Meyers EF \"Partial recovery from pancuronium neuromuscular blockade following hydrocortosone administration.\" Anesthesiology 46 (1977): 148-50"
+}

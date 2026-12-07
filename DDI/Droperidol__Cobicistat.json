@@ -1,0 +1,12 @@
+{
+  "name": "Droperidol<->Cobicistat",
+  "Drug_A": "Droperidol",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "72758",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are potent inhibitors of CYP450 3A4 and/or 1A2 may increase the plasma concentrations of droperidol, which is predicted to be metabolized by these isoenzymes. While clinical data are lacking, the possibility of prolonged pharmacological action and adverse effects such as central nervous system depression, extrapyramidal reactions, tardive dyskinesia, hypotension, and prolongation of the QT interval should be considered.",
+  "Management": "The possibility of prolonged and/or increased pharmacologic effects of droperidol should be considered during coadministration of potent inhibitors of CYP450 3A4 and/or 1A2. Some manufacturers advise that to minimize the risk of ventricular arrhythmia, an ECG should be performed in all patients prior to initiating therapy with droperidol and periodically thereafter. Therapeutic response to droperidol should be monitored more closely following initiation, discontinuation, or dosing change of the concomitant inhibitor, and the droperidol dosage adjusted as necessary.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] Lemma GL, Desta Z, Jones DR, Gorski JC, Hall SD \"Droperidol is predominantly metabolized by human CYP3A enzymes.\" Clin Pharmacol Ther 73 (2003): 16 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Droperidol (droperidol).\" Abbott Pharmaceutical, Abbott Park, IL. | [5] Cerner Multum, Inc \"ANVISA Bulário Eletrônico. Available from: URL: http://www.anvisa.gov.br/datavisa/fila_bula/index.asp.\" O 0 (2015): | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Inapsine (droperidol).\" Janssen Pharmaceutica, Titusville, NJ."
+}

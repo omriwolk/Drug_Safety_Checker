@@ -1,0 +1,12 @@
+{
+  "name": "Budesonide<->Telbivudine",
+  "Drug_A": "Budesonide",
+  "Drug_B": "Telbivudine",
+  "Level": "Moderate",
+  "Interaction_ID": "50268",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Prolonged use of certain nucleoside reverse transcriptase inhibitors may commonly cause myopathy, including rare cases of rhabdomyolysis. It is not known if the risk of myopathy is increased during concurrent administration of other agents associated with myopathy, including corticosteroids, fibric acid derivatives, HMG-CoA reductase inhibitors, chloroquine, hydroxychloroquine, penicillamine, and lipid-lowering doses of niacin.",
+  "Management": "Clinicians should carefully consider the benefits versus risks prior to prescribing these agents together. Patients should be advised to promptly report any unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever.",
+  "References": "[1] \"Product Information. Tyzeka (telbivudine).\" IDEC Pharmaceuticals Corporation, San Diego, CA. | [2] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

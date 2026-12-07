@@ -1,0 +1,12 @@
+{
+  "name": "Methyldopa<->Ferrous gluconate",
+  "Drug_A": "Methyldopa",
+  "Drug_B": "Ferrous gluconate",
+  "Level": "Moderate",
+  "Interaction_ID": "102298",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The oral bioavailability and pharmacologic effects of methyldopa may be decreased during concurrent administration with iron-containing products. The proposed mechanism is chelation of methyldopa by the iron cation, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Until more information is available, patients receiving methyldopa in combination with iron-containing products should be advised to separate the times of administration by as much as possible. Patients should be monitored closely for altered hypertensive effect and methyldopa dosage increased as necessary. Selection of an alternative antihypertensive therapy may be necessary.",
+  "References": "[1] Campbell N, Paddock V, Sundaram R \"Alteration of methyldopa absorption, metabolism, and blood pressure control caused by ferrous sulfate and ferrous gluconate.\" Clin Pharmacol Ther 43 (1988): 381-6 | [2] Campbell NR, Campbell RR, Hasinoff BB \"Ferrous sulfate reduces methyldopa absorption: methyldopa: iron complex formation as a likely mechanism.\" Clin Invest Med 6 (1990): 329-32 | [3] Campbell NR, Hasinoff BB \"Iron supplements: a common cause of drug interactions.\" Br J Clin Pharmacol 31 (1991): 251-5"
+}

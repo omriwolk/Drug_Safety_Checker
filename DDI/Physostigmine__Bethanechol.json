@@ -1,0 +1,12 @@
+{
+  "name": "Physostigmine<->Bethanechol",
+  "Drug_A": "Physostigmine",
+  "Drug_B": "Bethanechol",
+  "Level": "Moderate",
+  "Interaction_ID": "42751",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "A synergistic effect may be expected when acetylcholinesterase inhibitors are administered concurrently with other cholinesterase inhibitors or cholinergic agonists.",
+  "Management": "Monitoring for excessive cholinergic effects and seizure activity is recommended. Patients should be advised to notify their physician if they experience nausea, vomiting, diarrhea, abdominal pain, increased salivation, cold sweats, slow or irregular heartbeat, muscle weakness or cramps, dizziness, headache, seizures, or respiratory distress.",
+  "References": "[1] \"Product Information. Aricept (donepezil).\" Pfizer US Pharmaceuticals, New York, NY. | [2] \"Product Information. Reminyl (galantamine)\" Janssen Pharmaceuticals, Titusville, NJ. | [3] \"Product Information. Cognex (tacrine).\" Parke-Davis, Morris Plains, NJ."
+}

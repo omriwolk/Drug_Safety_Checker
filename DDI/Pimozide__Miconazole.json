@@ -1,0 +1,12 @@
+{
+  "name": "Pimozide<->Miconazole",
+  "Drug_A": "Pimozide",
+  "Drug_B": "Miconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "139979",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 including azole antifungal agents may significantly increase the plasma concentrations of pimozide, which is partially metabolized by the isoenzyme. The use of pimozide has been associated with dose-related prolongation of the QT interval, thus elevated plasma levels of the drug may potentiate the risk of ventricular arrhythmias such as ventricular tachycardia and torsade de pointes as well as cardiac arrest and sudden death. The interaction has not been studied with clotrimazole troches or miconazole buccal tablets. Although systemic absorption following mucous membrane exposure is limited, the potential for interaction with drugs metabolized by CYP450 3A4 such as pimozide cannot be ruled out.",
+  "Management": "Given the potential for serious and life-threatening adverse cardiac events associated with increased plasma levels of pimozide, the concomitant use with clotrimazole or miconazole mucous membrane preparations should be avoided if possible. Otherwise, patients should be cautioned about the potential for interaction and advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA. | [2] Krahenbuhl S, Sauter B, Kupferschmidt H, Krause M, Wyss PA, Meier PJ \"Case report: reversible QT prolongation with torsades de pointes in a patient with pimozide intoxication.\" Am J Med Sci 309 (1995): 315-6 | [3] \"Product Information. ORAVIG (miconazole).\" Strativa Pharmaceuticals, a Division of Par Pharmaceuticals, Inc., Woodcliff Lake, NJ. | [4] Glassman AH, Bigger JT Jr \"Antipsychotic drugs: prolonged QTc interval, torsade de pointes, and sudden death.\" Am J Psychiatry 158 (2001): 1774-82 | [5] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [6] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [7] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA."
+}

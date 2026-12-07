@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Isoniazid",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Isoniazid",
+  "Level": "Moderate",
+  "Interaction_ID": "97499",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theophylline serum concentrations may be gradually increased by concomitant isoniazid administration. The mechanism is thought to involve isoniazid-induced inhibition of the CYP450 3A4 and 1A2 hepatic metabolism of theophylline.",
+  "Management": "Clinical monitoring of patient response and tolerance and serum theophylline levels is recommended when isoniazid is added. Patients should be advised to report any signs of theophylline toxicity to their caregiver, including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat.",
+  "References": "[1] Dal Negro R, Turco P, Trevisan F, De Conti F \"Rifampicin-isoniazid and delayed elimination of theophylline: a case report.\" Int J Clin Pharmacol Res 8 (1988): 275-7 | [2] Hoglund P, Nilsson LG, Paulson O \"Interaction between isoniazid and theophylline.\" Eur J Respir Dis 70 (1987): 110-6 | [3] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part I).\" Clin Pharmacokinet 20 (1991): 66-80 | [4] Torrent J, Izquierdo I, Cabezas R, Jane F \"Theophylline-isoniazid interaction.\" DICP 23 (1989): 143-5 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [7] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [8] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [9] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1 | [10] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mephenytoin<->Chloroquine",
+  "Drug_A": "Mephenytoin",
+  "Drug_B": "Chloroquine",
+  "Level": "Moderate",
+  "Interaction_ID": "63109",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Chloroquine or hydroxychloroquine may lower the convulsive threshold, which may antagonize the action of antiepileptic medications. Seizures have been rarely reported in patients on chloroquine or hydroxychloroquine therapy. The mechanism is unknown.",
+  "Management": "The potential risks and benefits should be evaluated prior to initiating chloroquine or hydroxychloroquine in patients on anticonvulsant therapy. In addition, patients with a history of epilepsy should be advised about the risk of chloroquine/hydroxychloroquine-induced seizures. Alternative anti-malarial agents may be required. Local treatment guidelines should be consulted.",
+  "References": "[1] \"Product Information. Plaquenil (R). (hydroxychloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] \"Product Information. Hydroxychloroquine Sulfate (hydroxychloroquine).\" Prasco Laboratories, Cincinnati, OH. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Aralen (chloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [8] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [9] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [10] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

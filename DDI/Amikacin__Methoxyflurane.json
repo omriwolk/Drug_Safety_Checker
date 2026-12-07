@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin<->Methoxyflurane",
+  "Drug_A": "Amikacin",
+  "Drug_B": "Methoxyflurane",
+  "Level": "Moderate",
+  "Interaction_ID": "20856",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of methoxyflurane with other nephrotoxic agents may increase the risk of renal impairment. The precise mechanism has not been delineated.",
+  "Management": "Concomitant use of methoxyflurane with other potentially nephrotoxic agents should generally be avoided. Patients should be advised to seek medical attention if they experience symptoms that may indicate nephrotoxicity such as decreased urine output, sudden weight gain, fluid retention, edema, or shortness of breath.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

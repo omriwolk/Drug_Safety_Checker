@@ -1,0 +1,12 @@
+{
+  "name": "Etravirine<->Brigatinib",
+  "Drug_A": "Etravirine",
+  "Drug_B": "Brigatinib",
+  "Level": "Major",
+  "Interaction_ID": "48099",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of brigatinib with moderate inducers of CYP450 3A4 such as etravirine may decrease the plasma concentrations of brigatinib, which is partially metabolized by the isoenzyme. Additionally, brigatinib has been shown in vitro to induce CYP450 3A4 at clinically relevant plasma concentrations and therefore may induce the metabolism of etravirine, a CYP450 3A4 substrate, and increase the risk of viral resistance associated with subtherapeutic antiretroviral drug levels.",
+  "Management": "Concomitant use of a moderate CYP450 3A4 inducer, such as etravirine should generally be avoided during brigatinib therapy due to the potential for diminished pharmacologic effects of brigatinib. According to product labeling for etravirine, caution is advised if a CYP450 3A4 inducer such as brigatinib, is coadministered with etravirine due to the risk of reduced etravirine drug levels which increases the risk of viral resistance. If coadministration cannot be avoided, close clinical and laboratory monitoring for potential diminished pharmacologic effect of both brigatinib and etravirine is recommended. If concomitant use of brigatinib and moderate CYP450 3A4 inducers cannot be avoided, the manufacturer labeling recommends increasing the dose of brigatinib in 30 mg increments as tolerated every 7 days up to a maximum of twice the brigatinib dose that was tolerated prior to initiating the moderate CYP450 3A4 inducer. After discontinuation of the moderate CYP450 3A4 inducer, the brigatinib dose tolerated prior to initiating the moderate CYP450 3A4 inducer should be resumed.",
+  "References": "[1] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [6] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

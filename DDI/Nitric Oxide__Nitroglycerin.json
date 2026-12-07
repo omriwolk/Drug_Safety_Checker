@@ -1,0 +1,12 @@
+{
+  "name": "Nitric Oxide<->Nitroglycerin",
+  "Drug_A": "Nitric Oxide",
+  "Drug_B": "Nitroglycerin",
+  "Level": "Moderate",
+  "Interaction_ID": "104065",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Nitric oxide and other nitric oxide donor compounds (e.g., nitroprusside or nitroglycerin) may theoretically increase the risk of developing methemoglobinemia. The clinical significance is unknown. In addition, additive hypotensive effects may occur.",
+  "Management": "Until more data are available, it may be advisable to monitor methemoglobin levels, especially in patients with respiratory insufficiency, anemia, or cardiovascular disease. Patients should also be monitored for hypotension.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

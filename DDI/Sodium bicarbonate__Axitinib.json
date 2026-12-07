@@ -1,0 +1,12 @@
+{
+  "name": "Sodium bicarbonate<->Axitinib",
+  "Drug_A": "Sodium bicarbonate",
+  "Drug_B": "Axitinib",
+  "Level": "Minor",
+  "Interaction_ID": "36956",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Since the aqueous solubility of axitinib is pH-dependent, with higher pH resulting in lower solubility, drugs that increase the pH of the upper gastrointestinal tract may reduce the oral bioavailability of axitinib. The interaction has been studied with rabeprazole. No dosage adjustment for axitinib is recommended during coadministration with proton pump inhibitors, H2-receptor antagonists, or antacids.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

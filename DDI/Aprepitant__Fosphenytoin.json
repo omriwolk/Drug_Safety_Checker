@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Fosphenytoin",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Fosphenytoin",
+  "Level": "Moderate",
+  "Interaction_ID": "15109",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration of phenytoin and aprepitant may result in decreased plasma concentrations of both drugs. The mechanism is phenytoin induction of CYP450 3A4, of which aprepitant is a substrate, and aprepitant induction of CYP450 2C9, of which phenytoin is a substrate.",
+  "Management": "During coadministration of aprepitant and phenytoin, the possibility of a diminished therapeutic response to both drugs should be considered. Pharmacologic response should be monitored more closely whenever one or the other drug is added to or withdrawn from therapy, and the dosage(s) adjusted as necessary.",
+  "References": "[1] \"Product Information. Emend for Injection (fosaprepitant).\" Merck & Company Inc, West Point, PA. | [2] \"Product Information. Emend (aprepitant).\" Merck & Company Inc, West Point, PA."
+}

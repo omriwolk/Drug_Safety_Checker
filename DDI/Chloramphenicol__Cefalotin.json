@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Cefalotin",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Cefalotin",
+  "Level": "Moderate",
+  "Interaction_ID": "62214",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Limited, primarily in vitro, data suggest that chloramphenicol may antagonize the bactericidal activity of cephalosporins against certain clinical isolates of gram-negative rods, group B streptococci, and Staphylococcus aureus. This antagonism appears to occur against strains for which chloramphenicol is bacteriostatic, and has been demonstrated with cefoperazone, cefotaxime, and ceftriaxone. The proposed mechanism is inhibition of protein synthesis by chloramphenicol, resulting in less protein substrate for cephalosporins to act on as inhibitors of bacterial cell wall synthesis.",
+  "Management": "The manufacturers recommend to avoid concomitant use . However, if concurrent administration cannot be avoided, the possibility of antagonism should be considered, and patients should be monitored for altered therapeutic effect.",
+  "References": "[1] Brown TH, Alford RH \"Antagonism by chloramphenicol of broad-spectrum beta-lactam antibiotics against Klebsiella pneumoniae.\" Antimicrob Agents Chemother 25 (1984): 405-7 | [2] Asmar BI, Prainito M, Dajani AS \"Antagonistic effect of chloramphenicol in combination with cefotaxime or ceftriaxone.\" Antimicrob Agents Chemother 32 (1988): 1375-8 | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [4] Brown TH, Alford RH \"Failure of chloramphenicol and cefotaxime therapy in Klebsiella meningitis: possible role of antibiotic antagonism.\" South Med J 78 (1985): 869-71 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] French GL, Ling TK, Davies DP, Leung DT \"Antagonism of ceftazidime by chloramphenicol in vitro and in vivo during treatment of gram negative meningitis.\" Br Med J (Clin Res Ed) 291 (1985): 636-7 | [8] \"Product Information. Lorabid (loracarbef).\" Lilly, Eli and Company, Indianapolis, IN."
+}

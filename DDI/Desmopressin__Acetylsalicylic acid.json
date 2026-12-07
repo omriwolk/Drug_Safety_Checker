@@ -1,0 +1,12 @@
+{
+  "name": "Desmopressin<->Acetylsalicylic acid",
+  "Drug_A": "Desmopressin",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Minor",
+  "Interaction_ID": "33828",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Limited data have shown that desmopressin (DDAVP) can significantly reduce aspirin-induced increases in bleeding times. The DDAVP effect on bleeding time correlates closely with increases in the plasma concentration of von Willebrand factor. The clinical consequences of this interaction are not known.",
+  "Management": "-",
+  "References": "[1] Beck KH, Mohr P, Bleckmann U, Schweer H, Kretschmer V \"Desmopressin effect on acetylsalicylic acid impaired platelet function.\" Semin Thromb Hemost 21 Suppl (1995): 32-9 | [2] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [3] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. DDAVP (desmopressin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [7] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

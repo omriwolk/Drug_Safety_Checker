@@ -1,0 +1,12 @@
+{
+  "name": "Dexlansoprazole<->Prasugrel",
+  "Drug_A": "Dexlansoprazole",
+  "Drug_B": "Prasugrel",
+  "Level": "Minor",
+  "Interaction_ID": "84809",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors or H2-receptor antagonists may modestly affect the pharmacokinetics of prasugrel, but does not appear to alter its antiplatelet effects. The proposed mechanism is delayed prasugrel dissolution due to increased gastric pH.",
+  "Management": "-",
+  "References": "[1] Small DS, Farid NA, Payne CD, et al. \"Effects of the proton pump inhibitor lansoprazole on the pharmacokinetics and pharmacodynamics of prasugrel and clopidogrel.\" J Clin Pharmacol 48 (2008): 475-84 | [2] \"Product Information. Effient (prasugrel).\" Lilly, Eli and Company, Indianapolis, IN."
+}

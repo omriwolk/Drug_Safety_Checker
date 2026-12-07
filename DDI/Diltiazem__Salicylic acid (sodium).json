@@ -1,0 +1,12 @@
+{
+  "name": "Diltiazem<->Salicylic acid (sodium)",
+  "Drug_A": "Diltiazem",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Minor",
+  "Interaction_ID": "58101",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Diltiazem may enhance the antiplatelet effect of salicylates. The mechanism is unknown. If occult bleeding occurs, consider discontinuing or adjusting the dosage of one or both agents.",
+  "Management": "-",
+  "References": "[1] Altman R, Scazziota A, Dujovne C \"Diltiazem potentiates the inhibitory effect of aspirin on platelet aggregation.\" Clin Pharmacol Ther 44 (1988): 320-5 | [2] Cremer KF, Pieper JA, Joyal M, Mehta J \"Effects of diltiazem, dipyridamole, and their combination on hemostasis.\" Clin Pharmacol Ther 36 (1984): 641-4 | [3] Ring ME, Corrigan JJ, Fenster PE \"Effects of oral diltiazem on platelet function: alone and in combination with \"low dose\" aspirin.\" Thromb Res 44 (1986): 391-400 | [4] Sigusch H, Henschel L, Kraul H, Merkel U, Hoffmann A \"Lack of effect of grapefruit juice on diltiazem bioavailability in normal subjects.\" Pharmazie 49 (1994): 675-9 | [5] Christensen H, Asberg A, Holmboe AB, Berg KJ \"Coadministration of grapefruit juice increases systemic exposure of diltiazem in healthy volunteers.\" Eur J Clin Pharmacol 58 (2002): 515-520 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Bailey DG, Arnold JMO, Spence JD \"Grapefruit juice and drugs - how significant is the interaction.\" Clin Pharmacokinet 26 (1994): 91-8 | [8] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10"
+}

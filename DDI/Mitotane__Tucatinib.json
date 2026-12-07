@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Tucatinib",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Tucatinib",
+  "Level": "Major",
+  "Interaction_ID": "123408",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent CYP450 3A4 or moderate CYP450 2C8 inducers may decrease the plasma concentrations of tucatinib, which is primarily metabolized by CYP450 2C8 and to a lesser extent by CYP450 3A4.",
+  "Management": "Concomitant use of tucatinib with potent CYP450 3A4 or moderate CYP450 2C8 inducers should be avoided.",
+  "References": "[1] \"Product Information. Tukysa (tucatinib).\" Seattle Genetics Inc, Bothell, WA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

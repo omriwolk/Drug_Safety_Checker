@@ -1,0 +1,12 @@
+{
+  "name": "Maraviroc<->Alpelisib",
+  "Drug_A": "Maraviroc",
+  "Drug_B": "Alpelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "18902",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of the CYP450 3A4 isoenzyme and/or P-glycoprotein efflux transporter may increase the plasma concentrations of maraviroc, which is a substrate of both.",
+  "Management": "Caution is advised when maraviroc is used with inhibitors of CYP450 3A4 and/or P-glycoprotein. Dosage adjustment for maraviroc may be necessary if an interaction is suspected.",
+  "References": "[1] \"Product Information. Selzentry (maraviroc).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Selzentry (maraviroc).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

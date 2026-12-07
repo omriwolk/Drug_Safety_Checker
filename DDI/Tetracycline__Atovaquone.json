@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Atovaquone",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Atovaquone",
+  "Level": "Moderate",
+  "Interaction_ID": "35979",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant treatment with tetracycline has been shown to reduce atovaquone plasma concentrations by approximately 40%. The mechanism of interaction is unknown. Therapeutic failure may result.",
+  "Management": "Clinical response to atovaquone and parasitemia should be closely monitored in patients receiving tetracycline.",
+  "References": "[1] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [3] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [6] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

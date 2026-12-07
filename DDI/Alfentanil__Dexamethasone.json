@@ -1,0 +1,12 @@
+{
+  "name": "Alfentanil<->Dexamethasone",
+  "Drug_A": "Alfentanil",
+  "Drug_B": "Dexamethasone",
+  "Level": "Moderate",
+  "Interaction_ID": "14210",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of alfentanil, which appears to be extensively metabolized by the isoenzyme.",
+  "Management": "Patients who are currently receiving or have recently received drugs that induce CYP450 3A4 should be monitored for potentially decreased response to alfentanil, and the dosage adjusted as necessary.",
+  "References": "[1] Labroo RB, Thummel KE, Kunze KL, Podoll T, Trager WF, Kharasch ED \"Catalytic role of cytochrome P4503A4 in multiple pathways of alfentanil metabolism.\" Drug Metab Dispos 23 (1995): 490-6 | [2] Koehntop DE, Noormohamed SE, Fletcher CV \"Effects of long-term drugs on alfentanil clearance in patients undergoing renal transplantation.\" Pharmacotherapy 14 (1994): 592-9 | [3] Kharasch ED, Thummel KE \"Human alfentanil metabolism by cytochrome P450 3A3/4. An explanation for the interindividual variability in alfentanil clearance?\" Anesth Analg 76 (1993): 1033-9 | [4] Kharasch ED, Russell M, Mautz D, Thummel KE, Kunze KL, Bowdle A, Cox K \"The role of cytochrome P450 3A4 in alfentanil clearance. Implications for interindividual variability in disposition and perioperative drug interactions.\" Anesthesiology 87 (1997): 36-50"
+}

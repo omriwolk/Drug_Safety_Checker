@@ -1,0 +1,12 @@
+{
+  "name": "Palifermin<->Altretamine",
+  "Drug_A": "Palifermin",
+  "Drug_B": "Altretamine",
+  "Level": "Moderate",
+  "Interaction_ID": "19810",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: In a clinical trial, administration of palifermin within 24 hours of chemotherapy resulted in increased severity and duration of oral mucositis, presumably due to increased sensitivity of the rapidly dividing epithelial cells in the immediate post-chemotherapy period.",
+  "Management": "Palifermin should not be administered within 24 hours before, during infusion of, or within 24 hours after administration of myelotoxic chemotherapy.",
+  "References": "[1] \"Product Information. Kepivance (palifermin).\" Shire US Inc, Florence, KY."
+}

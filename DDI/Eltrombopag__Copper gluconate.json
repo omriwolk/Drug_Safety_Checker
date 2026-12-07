@@ -1,0 +1,12 @@
+{
+  "name": "Eltrombopag<->Copper gluconate",
+  "Drug_A": "Eltrombopag",
+  "Drug_B": "Copper gluconate",
+  "Level": "Moderate",
+  "Interaction_ID": "97645",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Products containing aluminum, calcium, iron, magnesium, zinc and other polyvalent cations such as antacids or mineral supplements can significantly reduce the gastrointestinal absorption of eltrombopag due to chelation.",
+  "Management": "Eltrombopag should be taken on an empty stomach at least 2 hours before or 4 hours after oral medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution), aluminum, calcium, iron, magnesium, zinc or other polyvalent cations.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

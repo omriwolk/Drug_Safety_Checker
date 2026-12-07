@@ -1,0 +1,12 @@
+{
+  "name": "Fluorouracil<->Hydroflumethiazide",
+  "Drug_A": "Fluorouracil",
+  "Drug_B": "Hydroflumethiazide",
+  "Level": "Moderate",
+  "Interaction_ID": "183385",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Antineoplastic-induced bone marrow suppression may be prolonged with concomitant thiazide administration. The mechanism is unknown. Thiazides have been associated with blood dyscrasias.",
+  "Management": "Alternative antihypertensive therapy may be advisable. Hematological status should be closely monitored in patients receiving this combination.",
+  "References": "[1] Kristensen LO, Weismann K, Hutters L \"Renal function and the rate of disappearance of methotrexate from serum.\" Eur J Clin Pharmacol 8 (1975): 439-44 | [2] Hardman JG, Gilman AG, Limbird LE eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 9th ed.\" New York, NY: McGraw-Hill (1995): | [3] Orr LE \"Potentiation of myelosuppression from cancer chemotherapy and thiazide diuretics.\" Drug Intell Clin Pharm 15 (1981): 967-70"
+}

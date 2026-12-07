@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Artesunate",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Artesunate",
+  "Level": "Moderate",
+  "Interaction_ID": "187953",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with potent inhibitors of uridine diphosphate glucuronosyltransferase (UGT) may increase the peak plasma concentration (Cmax) and systemic exposure (AUC) of dihydroartemisinin (DHA), an active metabolite of artesunate and substrate of UGT 1A9 or 2B7. Increased exposure to artesunate may increase the risk of adverse effects such as anemia, increased liver transaminases, thrombocytopenia, hyperbilirubinemia, acute renal failure, and leukocytosis.",
+  "Management": "Monitoring for adverse reactions is recommended if artesunate is coadministered with potent UGT inhibitors. Dosage adjustments or alternative treatments may be required based on clinical response and tolerance.",
+  "References": "[1] \"Product Information. Artesunate (artesunate).\" Amivas, Frederick, MD. | [2] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [3] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [4] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8"
+}

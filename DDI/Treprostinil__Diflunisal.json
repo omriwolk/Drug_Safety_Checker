@@ -1,0 +1,12 @@
+{
+  "name": "Treprostinil<->Diflunisal",
+  "Drug_A": "Treprostinil",
+  "Drug_B": "Diflunisal",
+  "Level": "Moderate",
+  "Interaction_ID": "173572",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Prostacyclin/prostacyclin analogs (e.g., epoprostenol, iloprost, treprostinil) inhibit platelet aggregation and may theoretically potentiate the risk of bleeding in patients treated with other agents that affect hemostasis such as anticoagulants, platelet inhibitors, thrombin inhibitors, thrombolytic agents, or agents that commonly cause thrombocytopenia.",
+  "Management": "Caution is advised if prostacyclin and prostacyclin analogs are used in combination with other drugs that affect hemostasis. Close clinical and laboratory observation for hemorrhagic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] \"Product Information. Ventavis (iloprost).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA. | [2] \"Product Information. Flolan (epoprostenol).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Product Information. Remodulin (treprostinil).\" United Therapeutics Corp, Silver Spring, MD."
+}

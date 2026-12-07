@@ -1,0 +1,12 @@
+{
+  "name": "Erlotinib<->Boceprevir",
+  "Drug_A": "Erlotinib",
+  "Drug_B": "Boceprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "179008",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of erlotinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if erlotinib must be used with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, voriconazole, nefazodone, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics. A dosage reduction or temporary interruption of therapy should be considered in patients who experience undue adverse effects of erlotinib such as severe diarrhea (i.e., that which is unresponsive to loperamide or results in dehydration), severe skin reactions, or severe liver function test abnormalities.",
+  "References": "[1] Li J, Zhao M, He P, Hidalgo M, Baker SD \"Differential metabolism of gefitinib and erlotinib by human cytochrome p450 enzymes.\" Clin Cancer Res 13 (2007): 3731-7 | [2] \"Product Information. Tarceva (erlotinib).\" Genentech, South San Francisco, CA. | [3] Li J, Zhao M, He P, Hidalgo M, Baker SD \"Differential metabolism of gefitinib and erlotinib by human cytochrome p450 enzymes.\" Clin Cancer Res 13 (2007): 3731-7 | [4] \"Product Information. Tarceva (erlotinib).\" Genentech, South San Francisco, CA. | [5] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ."
+}

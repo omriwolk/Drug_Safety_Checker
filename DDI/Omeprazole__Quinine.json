@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Quinine",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Quinine",
+  "Level": "Minor",
+  "Interaction_ID": "105748",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Some drugs that inhibit cytochrome P450 enzymes may increase the plasma concentration of quinine. Clinical monitoring of patient response and tolerance is recommended.",
+  "Management": "-",
+  "References": "[1] Zhao XJ, Ishizaki T \"A further interaction study of quinine with clinically important drugs by human liver microsomes: determinations of inhibition constant (K-i) and type of inhibition.\" Eur J Drug Metab Pharm 24 (1999): 272-8 | [2] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [3] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [4] \"Product Information. Qualaquin (quinine).\" AR Scientific Inc, Philadelphia, PA. | [5] Ho PC, Chalcroft SC, Coville PF, Wanwimolruk S \"Grapefruit juice has no effect on quinine pharmacokinetics.\" Eur J Clin Pharmacol 55 (1999): 393-8 | [6] Zhang H, Coville PF, Walker RJ, Miners JO, Birkett DJ, Wanwimolruk S \"Evidence for involvement of human CYP3A in the 3-hydroxylation of quinine.\" Br J Clin Pharmacol 43 (1997): 245-52 | [7] Mirghani RA, Yasar U, Zheng T, et al \"Enzyme kinetics for the formation of 3-hydroxyquinine and three new metabolites of quinine in vitro; 3-hydroxylation by CYP3A4 is indeed the major metabolic pathway.\" Drug Metab Dispos 30 (2002): 1368-71 | [8] Hermans K, Stockman D, Van den Branden F \"Grapefruit and tonic: a deadly combination in a patient with the long QT syndrome.\" Am J Med 114 (2003): 511-2"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Medroxyprogesterone acetate<->Tivozanib",
+  "Drug_A": "Medroxyprogesterone acetate",
+  "Drug_B": "Tivozanib",
+  "Level": "Moderate",
+  "Interaction_ID": "190751",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "RECOMMENDED: Coadministration with tivozanib may decrease the efficacy of contraceptive hormones. However, the nature of the interaction has not been confirmed and clinical data are lacking.",
+  "Management": "Until more information is known, caution is advised when tivozanib is prescribed concomitantly with hormonal contraceptives. Some authorities recommend that female patients of childbearing potential use an additional method of contraception. An acceptable barrier method (e.g., diaphragm with spermicide, cervical cap with spermicide, contraceptive sponge, male condom, female condom) in addition to the hormonal contraceptive of choice may be advisable during the duration of tivozanib therapy and for at least one month after completing therapy.",
+  "References": "[1] \"Product Information. Fotivda (tivozanib).\" Aveo Pharmaceuticals, Inc., Boston, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [4] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

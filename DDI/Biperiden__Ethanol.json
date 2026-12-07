@@ -1,0 +1,12 @@
+{
+  "name": "Biperiden<->Ethanol",
+  "Drug_A": "Biperiden",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12453",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of anticholinergic agents with alcohol may result in sufficient impairment of attention so as to render driving and operating machinery more hazardous. In addition, the potential for abuse may be increased with the combination. The mechanism of interaction is not established but may involve additive depressant effects on the central nervous system.",
+  "Management": "Alcohol should generally be avoided during therapy with anticholinergic agents. Patients should be counseled to avoid activities requiring mental alertness until they know how these agents affect them.",
+  "References": "[1] Linnoila M \"Drug effects on psychomotor skills related to driving: interaction of atropine, glycopyrrhonium and alcohol.\" Eur J Clin Pharmacol 6 (1973): 107-12 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Sanctura (trospium chloride).\" Odyssey Pharmaceutical, East Hanover, NJ."
+}

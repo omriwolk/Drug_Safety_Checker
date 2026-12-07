@@ -1,0 +1,12 @@
+{
+  "name": "Ephedrine (nasal)<->Esketamine",
+  "Drug_A": "Ephedrine (nasal)",
+  "Drug_B": "Esketamine",
+  "Level": "Moderate",
+  "Interaction_ID": "179380",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Data are limited with respect to any potential interaction between intranasal esketamine and other nasal products during concomitant administration. In pharmacokinetic studies, mometasone furoate and oxymetazoline hydrochloride administered intranasally one hour before esketamine demonstrated no clinically significant effects on esketamine peak plasma concentration and exposure.",
+  "Management": "To minimize the risk of interaction, patients who require a nasal corticosteroid or nasal decongestant on a day when esketamine dosing is scheduled should administer these medications at least one hour before esketamine.",
+  "References": "[1] \"Product Information. Spravato (esketamine).\" Janssen Pharmaceuticals, Titusville, NJ."
+}

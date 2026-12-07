@@ -1,0 +1,12 @@
+{
+  "name": "Simvastatin<->Ezetimibe",
+  "Drug_A": "Simvastatin",
+  "Drug_B": "Ezetimibe",
+  "Level": "Moderate",
+  "Interaction_ID": "166117",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with ezetimibe may rarely increase the risk of myopathy and serum transaminase elevations associated with HMG-CoA reductase inhibitors (i.e., statins). The mechanism of interaction is unknown.",
+  "Management": "Until further information is available, use of a statin in combination with ezetimibe should be approached with caution. Patients should be advised to promptly report to their physician any unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever. The drugs should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed. In addition, liver function tests should be performed at initiation of therapy and according to the recommendations of the HMG-CoA reductase inhibitor.",
+  "References": "[1] Fux R, Morike K, Gundel UF, Hartmann R, Gleiter CH \"Ezetimibe and statin-associated myopathy.\" Ann Intern Med 140 (2004): 671-2 | [2] Gagne C, Gaudet D, Bruckert E \"Efficacy and safety of ezetimibe coadministered with atorvastatin or simvastatin in patients with homozygous familial hypercholesterolemia.\" Circulation 105 (2002): 2469-75 | [3] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [4] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [5] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice-simvastatin interaction: Effect on serum concentrations of simvastatin, simvastatin acid, and HMG-CoA reductase inhibitors.\" Clin Pharmacol Ther 64 (1998): 477-83 | [6] \"Product Information. Mevacor (lovastatin).\" Merck & Co, Inc, West Point, PA. | [7] Thompson PD, Clarkson P, Karas RH \"Statin-associated myopathy.\" JAMA 289 (2003): 1681-90 | [8] \"Product Information. Zocor (simvastatin).\" Merck & Co, Inc, West Point, PA. | [9] Kantola T, Kivisto KT, Neuvonen PJ \"Grapefruit juice greatly increases serum concentrations of lovastatin and lovastatin acid.\" Clin Pharmacol Ther 63 (1998): 397-402 | [10] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10"
+}

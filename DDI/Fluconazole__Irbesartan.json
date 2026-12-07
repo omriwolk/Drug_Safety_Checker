@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Irbesartan",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Irbesartan",
+  "Level": "Minor",
+  "Interaction_ID": "183031",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of fluconazole may modestly increase irbesartan concentrations.",
+  "Management": "-",
+  "References": "[1] Marino MR, Vachharajani NN \"Drug interactions with irbesartan.\" Clin Pharmacokinet 40 (2001): 605-14 | [2] Kovacs SJ, Wilton JH, Blum RA \"Steady state (SS) pharmacokinetics (PK) of irbesartan alone and in combination with fluconazole.\" Clin Pharmacol Ther 65 (1999): 132 | [3] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA."
+}

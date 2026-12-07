@@ -1,0 +1,12 @@
+{
+  "name": "Vinorelbine<->Eliglustat",
+  "Drug_A": "Vinorelbine",
+  "Drug_B": "Eliglustat",
+  "Level": "Moderate",
+  "Interaction_ID": "97443",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with eliglustat may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by eliglustat.",
+  "Management": "Caution is advised when eliglustat is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever eliglustat is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA. | [2] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA."
+}

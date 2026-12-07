@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Pexidartinib",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Pexidartinib",
+  "Level": "Major",
+  "Interaction_ID": "123351",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of pexidartinib with strong CYP450 3A4 inducers may decrease the plasma concentrations and therapeutic effects of pexidartinib. The proposed mechanism is induction of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of pexidartinib.",
+  "Management": "The use of pexidartinib with strong CYP450 3A4 inducers is not recommended.",
+  "References": "[1] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ."
+}

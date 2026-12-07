@@ -1,0 +1,12 @@
+{
+  "name": "Guanadrel<->Promethazine",
+  "Drug_A": "Guanadrel",
+  "Drug_B": "Promethazine",
+  "Level": "Moderate",
+  "Interaction_ID": "157696",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Phenothiazines may inhibit the antihypertensive effect of guanethidine, probably through inhibition of guanethidine neuronal uptake. No data are available for guanadrel, but a similar interaction is suspected. Other adrenergic neurone blockers may also interact.",
+  "Management": "This combination should generally be avoided. An alternative antihypertensive regimen may be necessary for patients who must take phenothiazine antipsychotics. If patients do receive a phenothiazine with an adrenergic neurone blocker, their blood pressure should be monitored closely. The dosage of the antihypertensive may require adjustment.",
+  "References": "[1] Gilder DA, Fain W, Simpson LL \"A comparison of the abilities of chlorpromazine and molindone to interact adversely with guanethidine.\" J Pharmacol Exp Ther 198 (1976): 255-63 | [2] Markowitz JS, Wells BG, Carson WH \"Interactions between antipsychotic and antihypertensive drugs.\" Ann Pharmacother 29 (1995): 603-9 | [3] Fann WE, Janowsky DS, Davis JM, Oates JA \"Chlorpromazine reversal of the antihypertensive action of guanethidine.\" Lancet 2 (1971): 436-7 | [4] Janowsky DS, El-Yousef MK, Davis JM, Fann WE \"Antagonism of guanethidine by chlorpromazine.\" Am J Psychiatry 130 (1973): 808-12"
+}

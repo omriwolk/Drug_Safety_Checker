@@ -1,0 +1,12 @@
+{
+  "name": "Urokinase<->Chamomile",
+  "Drug_A": "Urokinase",
+  "Drug_B": "Chamomile",
+  "Level": "Minor",
+  "Interaction_ID": "189974",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Some herbs such as chamomile and fenugreek have coumarin constituents. Theoretically, ingesting large quantities of these herbs may potentiate the risk of bleeding in patients treated with agents that affect hemostasis such as anticoagulants, platelet inhibitors, thrombin inhibitors, thrombolytic agents, or agents that commonly cause thrombocytopenia. However, their effects on the coagulation system have not been studied, and bleeding complications have not been reported in humans. Patients should consult a healthcare provider before taking any herbal or alternative medicine. In patients who have used chamomile or fenugreek extensively prior to receiving anticoagulation, antiplatelet or thrombolytic therapy, the potential for an interaction should be considered. Close clinical and laboratory observation for hematologic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their physician, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "Management": "-",
+  "References": "[1] Heck AM, DeWitt BA, Lukes AL \"Potential interactions between alternative therapies and warfarin.\" Am J Health Syst Pharm 57 (2000): 1221-7; quiz 1228-30 | [2] Miller LG \"Herbal medicinals: selected clinical considerations focusing on known or potential drug-herb interactions.\" Arch Intern Med 158 (1998): 2200-11 | [3] Lambert JP, Cormier J \"Potential interaction between warfarin and boldo-fenugreek.\" Pharmacotherapy 21 (2001): 509-12"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Methoxyflurane",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Methoxyflurane",
+  "Level": "Major",
+  "Interaction_ID": "44782",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of tetracycline or oxytetracycline with methoxyflurane has enhanced renal toxicity. The mechanism is not known.",
+  "Management": "This combination should be avoided if possible.",
+  "References": "[1] Proctor EA, Barton FL \"Polyuric acute renal failure after methoxyflurane and tetracycline.\" Br Med J 4 (1971): 661-2 | [2] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [3] Cousins MJ, Mazze RI \"Methoxyfluranne nephrotoxicity. A study of dose response in man.\" JAMA 225 (1973): 1611-6 | [4] Albers DD, Leverett CL, Sandin JH \"Renal failure following prostatovesiculectomy related to methoxyflurane anesthesia and tetracycline-complicated by candida infection.\" J Urol 106 (1971): 348-50 | [5] Kuzucu EY \"Methoxyflurane, tetracycline, and renal failure.\" JAMA 211 (1970): 1162-4 | [6] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [7] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

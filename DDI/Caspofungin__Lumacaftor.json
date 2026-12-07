@@ -1,0 +1,12 @@
+{
+  "name": "Caspofungin<->Lumacaftor",
+  "Drug_A": "Caspofungin",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301097",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers or mixed inducer/inhibitors of certain metabolic pathways may produce clinically meaningful reductions in the plasma concentrations of caspofungin.",
+  "Management": "Caspofungin product labeling recommends that during coadministration with efavirenz, nelfinavir, nevirapine, phenytoin, rifampin, dexamethasone or carbamazepine, an increase in the daily dosage to 70 mg (following the usual 70 mg loading dose) should be considered in patients who are not clinically responding. While data are lacking for other drugs that are known to induce hepatic enzymes, the possibility of a similar interaction should be considered.",
+  "References": "[1] \"Product Information. Cancidas (caspofungin).\" Merck & Co., Inc (2001):"
+}

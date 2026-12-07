@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan (liposomal)<->Sacituzumab govitecan",
+  "Drug_A": "Irinotecan (liposomal)",
+  "Drug_B": "Sacituzumab govitecan",
+  "Level": "Major",
+  "Interaction_ID": "163782",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of sacituzumab govitecan with irinotecan may increase the risk of adverse effects, such as severe neutropenia, nausea, vomiting, and diarrhea. The proposed mechanism involves increased exposure to SN-38, a potent topoisomerase I inhibitor. SN-38 is the pharmacologically active metabolite of irinotecan, and considered to be approximately 1000 times more potent than irinotecan. However, SN-38 is also delivered to Trop-2-expressing cancer cells via the Trop-2-directed antibody drug conjugate sacituzumab govitecan-hziy. SN-38 is covalently attached to sacituzumab govitecan, which binds to Trop-2-expressing cancer cells and allows for internalization of SN-38 into these cells to interact with topoisomerase I.",
+  "Management": "Sacituzumab govitecan should not be substituted for or used with other drugs containing irinotecan or the active metabolite SN-38.",
+  "References": "[1] \"Product Information. Trodelvy (sacituzumab govitecan).\" Immunomedics, Morris Plains, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Oxymetazoline (topical)<->Deserpidine",
+  "Drug_A": "Oxymetazoline (topical)",
+  "Drug_B": "Deserpidine",
+  "Level": "Moderate",
+  "Interaction_ID": "149462",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Postganglionic adrenergic blocking agents may potentiate the pharmacologic effects of direct-acting sympathomimetic amines, while the hypotensive effect of the former may be diminished. Postganglionic adrenergic blocking agents such as guanadrel, guanethidine, and rauwolfia alkaloids work by depleting catecholamine stores from adrenergic nerve endings, thus they may sensitize adrenergic receptors to direct-acting sympathomimetics.",
+  "Management": "Due to their pressor effect, sympathomimetic amines should be used cautiously in patients with hypertension. Conversely, alternatives to postganglionic adrenergic blocking agents should be considered in patients treated with sympathomimetic amines. If the combination is used, blood pressure and heart rate should be closely monitored.",
+  "References": "[1] Hardman JG, Gilman AG, Limbird LE eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 9th ed.\" New York, NY: McGraw-Hill (1995): | [2] Muelheims GH, Entrup RW, Paiewonsky D, Mierzwiak DS \"Increased sensitivity of the heart to catecholamine-induced arrhythmias following guanethidine.\" Clin Pharmacol Ther 6 (1965): 757-62 | [3] Spiers AS, Calne DB \"Action of dopamine on the human iris.\" Br Med J 4 (1969): 333-5"
+}

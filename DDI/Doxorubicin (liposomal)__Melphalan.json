@@ -1,0 +1,12 @@
+{
+  "name": "Doxorubicin (liposomal)<->Melphalan",
+  "Drug_A": "Doxorubicin (liposomal)",
+  "Drug_B": "Melphalan",
+  "Level": "Minor",
+  "Interaction_ID": "136694",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited anecdotal data suggest an increased risk of doxorubicin-induced cardiomyopathy in patients who have previously received melphalan. The mechanism of this suspected interaction is unknown. Although conclusive proof that melphalan sensitizes the myocardium is lacking, anthracyclines should be administered cautiously to patients who have had extensive melphalan therapy.",
+  "Management": "-",
+  "References": "[1] Bitran JD \"Doxorubicin cardiotoxicity and melphalan\" Ann Intern Med 95 (1981): 243-4"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Temsirolimus<->Azilsartan medoxomil",
+  "Drug_A": "Temsirolimus",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "294323",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of mTOR (mammalian target of rapamycin) inhibitors has been associated with the development of angioedema, and coadministration with other drugs that are also known to cause angioedema such as ACE inhibitors, angiotensin II receptor antagonists, and renin inhibitors may increase the risk.",
+  "Management": "Clinicians and patients should be aware of the potential for increased risk of angioedema when mTOR inhibitors are prescribed with other drugs that are also known to cause angioedema. Patients should be advised to promptly discontinue these medications and seek medical attention if they develop signs or symptoms suggestive of angioedema such as swelling of the face, extremities, eyes, lips, or tongue, and difficulty swallowing or breathing.",
+  "References": "[1] \"Product Information. Rapamune (sirolimus).\" Wyeth-Ayerst Laboratories (2001): | [2] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories (2007): | [3] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals (2009):"
+}

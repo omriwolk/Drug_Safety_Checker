@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Losartan",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Losartan",
+  "Level": "Moderate",
+  "Interaction_ID": "101275",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluconazole may increase the plasma concentration of losartan but decrease that of its active carboxylic acid metabolite. The mechanism is fluconazole inhibition of CYP450 2C9, the isoenzyme that mediates the conversion of losartan to the metabolite.However, since the active metabolite is 10 to 40 times more potent by weight than losartan and is responsible for most of the angiotensin II receptor antagonism that follows losartan treatment, the potential for diminished pharmacologic effect should be considered. Fluconazole had no effect on the pharmacokinetics of eprosartan, another angiotensin II receptor antagonist.",
+  "Management": "If fluconazole is to be given for more than a few doses, patients should consider having blood pressure monitored more closely following initiation, discontinuation or change of dosage of fluconazole. Use of an alternative antifungal agent which does not inhibit CYP450 2C9 (e.g., itraconazole, ketoconazole, terbinafine) or another angiotensin II receptor antagonist such as eprosartan may be considered.",
+  "References": "[1] Kazierad DJ, Martin DE, Tenero D, et al. \"Fluconazole significantly alters the pharmacokinetics of losartan but not eprosartan.\" Clin Pharmacol Ther 61 (1997): 203 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Diflucan (fluconazole).\" Roerig Division, New York, NY. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [6] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA. | [7] Zaidenstein R, Soback S, Gips M, Avni B, Dishi V, Weissgarten Y, Golik A, Scapa E \"Effect of grapefruit juice on the pharmacokinetics of losartan and its active metabolite E3174 in healthy volunteers.\" Ther Drug Monit 23 (2001): 369-73"
+}

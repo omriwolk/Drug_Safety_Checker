@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Ledipasvir",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Ledipasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "300219",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of ledipasvir with H2-receptor antagonists may reduce its gastrointestinal absorption. Ledipasvir exhibits pH-dependent solubility, with increased solubility at lower pH.",
+  "Management": "H2-receptor antagonists may be administered simultaneously with or 12 hours apart from ledipasvir-sofosbuvir at a dose that does not exceed the equivalent of famotidine 40 mg twice daily.",
+  "References": "[1] \"Product Information. Harvoni (ledipasvir-sofosbuvir).\" Gilead Sciences (2014):"
+}

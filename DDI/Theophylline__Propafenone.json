@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Propafenone",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Propafenone",
+  "Level": "Moderate",
+  "Interaction_ID": "97568",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Propafenone may inhibit the clearance of theophyllines. The exact mechanism is not known. Serum theophylline concentration and the risk of toxicity may be increased. Patients with chronic obstructive pulmonary disease, congestive heart failure, or cirrhosis may have slower theophylline clearance rates; therefore, they may be at greater risk of developing theophylline toxicity. Also, the clinician should be aware of the risk that bronchospasm may be induced or exacerbated by propafenone. These drugs may have antagonistic pharmacologic effects on the patient's airways.",
+  "Management": "If these drugs are given concurrently, close clinical and laboratory monitoring of response and tolerance is recommended. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms or any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, or irregular heartbeats. It may be necessary to reduce theophylline dosage.",
+  "References": "[1] Lee BL, Dohrmann ML \"Theophylline toxicity after propafenone treatment: evidence for drug interaction.\" Clin Pharmacol Ther 51 (1992): 353-5 | [2] Spinler SA, Gammaitoni A, Charland SL, Hurwitz J \"Propafenone-theophylline interaction.\" Pharmacotherapy 13 (1993): 68-71"
+}

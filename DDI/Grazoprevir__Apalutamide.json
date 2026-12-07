@@ -1,0 +1,12 @@
+{
+  "name": "Grazoprevir<->Apalutamide",
+  "Drug_A": "Grazoprevir",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "298955",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of elbasvir and grazoprevir, both of which are substrates of the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiviral drug levels, concomitant use of elbasvir-grazoprevir with efavirenz or potent CYP450 3A4 inducers is considered contraindicated.",
+  "References": "[1] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Co., Inc (2016):"
+}

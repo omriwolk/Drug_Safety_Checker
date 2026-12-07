@@ -1,0 +1,12 @@
+{
+  "name": "Misoprostol<->Calcium carbonate",
+  "Drug_A": "Misoprostol",
+  "Drug_B": "Calcium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "86051",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Concomitant administration of antacids can reduce the bioavailability of misoprostol acid, the active metabolite of misoprostol. The mechanism of interaction is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Arthrotec (diclofenac-misoprostol).\" Searle, Skokie, IL. | [2] Karim A, Rozek LF, Smith ME, Kowalski KG \"Effects of food and antacid on oral absorption of misoprostol, a synthetic prostaglandin E1 analog.\" J Clin Pharmacol 29 (1989): 439-43"
+}

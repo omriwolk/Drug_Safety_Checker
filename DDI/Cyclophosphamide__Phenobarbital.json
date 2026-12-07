@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Phenobarbital",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "76789",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Phenobarbital may enhance the metabolism of cyclophosphamide (and its metabolites) by increasing the rate of biotransformation of cyclophosphamide to its active metabolites. The clinical significance of this interaction appears to be minimal.",
+  "Management": "-",
+  "References": "[1] Jao JY, Jusko WJ, Cohen JL \"Phenobarbital effects on cyclophosphamide pharmacokinetics in man.\" Cancer Res 32 (1972): 2761-4 | [2] Garattini S, Spreafico F \"Some examples of interactions between drugs in cancer chemotherapy.\" Antibiot Chemother 23 (1978): 283-94"
+}

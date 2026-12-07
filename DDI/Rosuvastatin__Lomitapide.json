@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Lomitapide",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Lomitapide",
+  "Level": "Major",
+  "Interaction_ID": "162970",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of lomitapide with other agents known to induce hepatotoxicity such as statins may potentiate the risk of liver injury. Coadministration with lomitapide has been shown to modestly increase the plasma concentrations of rosuvastatin. The mechanism of interaction has not been described.",
+  "Management": "Caution is advised if lomitapide must be used in patients who are currently receiving or have recently received treatment with other hepatotoxic agents, and vice versa. Patients treated with lomitapide should have serum ALT, AST, alkaline phosphatase, and total bilirubin monitored prior to initiation of treatment and regularly during treatment in accordance with the product labeling, and the dosing adjusted or interrupted as necessary. Since alcohol may increase levels of hepatic fat and induce or exacerbate liver injury, the manufacturer recommends that patients taking lomitapide not consume more than one alcoholic drink per day. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, malaise, right upper quadrant pain, dark urine, pale stools, and jaundice.",
+  "References": "[1] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA."
+}

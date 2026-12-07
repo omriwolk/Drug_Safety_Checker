@@ -1,0 +1,12 @@
+{
+  "name": "Bupropion<->Deutetrabenazine",
+  "Drug_A": "Bupropion",
+  "Drug_B": "Deutetrabenazine",
+  "Level": "Major",
+  "Interaction_ID": "28248",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Deutetrabenazine has been associated with modest QT prolongation. Coadministration with a strong CYP450 2D6 inhibitor may increase the plasma concentrations of the pharmacologically active dihydro-metabolites of deutetrabenazine, alfa- and beta-HTBZ (dihydrotetrabenazine), which may increase the risk of adverse effects, including somnolence, clinically relevant QT interval prolongation, parkinsonism, akathisia, neuroleptic malignant syndrome, depression, and suicidality.",
+  "Management": "Pharmacologic response to deutetrabenazine should be monitored more closely whenever a strong CYP450 2D6 inhibitor (e.g.,fluoxetine, paroxetine, or quinidine) is added to or withdrawn from therapy. Deutetrabenazine is not recommended for use in patients with congenital long QT syndrome or with arrhythmias associated with a prolonged QT interval. Assessment of baseline QT interval and periodic monitoring during therapy may be considered. The maximum recommended dosage of deutetrabenazine is 18 mg per dose and 36 mg per day during coadministration with a potent CYP450 2D6 inhibitor or in patients who are poor metabolizers of CYP450 2D6. Patients and their caregivers should be advised to notify their physician if they experience new or worsening depression, suicidal thoughts, parkinsonism, restlessness, agitation, dysphagia, and/or excessive sedation while taking deutetrabenazine. Patients should also be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Austedo (deutetrabenazine).\" Teva Pharmaceuticals USA, North Wales, PA. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

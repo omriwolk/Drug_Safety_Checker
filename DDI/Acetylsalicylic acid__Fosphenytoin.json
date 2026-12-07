@@ -1,0 +1,12 @@
+{
+  "name": "Acetylsalicylic acid<->Fosphenytoin",
+  "Drug_A": "Acetylsalicylic acid",
+  "Drug_B": "Fosphenytoin",
+  "Level": "Minor",
+  "Interaction_ID": "15115",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "Salicylates may increase the potential for phenytoin toxicity (the active metabolite of fosphenytoin). The mechanism is competitive displacement of phenytoin from plasma protein binding sites. Caution is recommended if these drugs must be used together. Additionally, total plasma concentrations of phenytoin should be interpreted cautiously if a patient is taking aspirin, or other salicylates, because a greater amount of free drug may be present.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Cerebyx (fosphenytoin).\" Parke-Davis, Morris Plains, NJ."
+}

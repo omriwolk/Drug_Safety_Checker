@@ -1,0 +1,12 @@
+{
+  "name": "Calcitriol<->Digoxin",
+  "Drug_A": "Calcitriol",
+  "Drug_B": "Digoxin",
+  "Level": "Moderate",
+  "Interaction_ID": "53755",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Excessive dosing of vitamin D can induce hypercalcemia, which may increase the risk of digitalis toxicity and serious arrhythmias due to additive inotropic effects.",
+  "Management": "Caution is advised if digitalis compounds are used concomitantly with vitamin D or vitamin D analogs. Serum digoxin, calcium, and phosphorus levels should be closely monitored, especially early in treatment during dosage adjustment. The serum calcium X phosphorus product should be maintained at less than 55 in patients with chronic kidney disease and should not be allowed to exceed 70 in any patient. An estimate of daily dietary calcium intake should be made and the intake adjusted when indicated. Patients should be advised to avoid an abrupt increase in dietary calcium intake, as it may trigger hypercalcemia, and to contact their physician if they experience early symptoms of vitamin D intoxication associated with hypercalcemia such as weakness, fatigue, headache, somnolence, vertigo, tinnitus, anorexia, nausea, vomiting, constipation, dry mouth, metallic taste, muscle pain, bone pain, ataxia, and hypotonia.",
+  "References": "[1] \"Product Information. Zemplar (paricalcitol).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. One-Alpha (alfacalcidol).\" Pharmel Inc, Montreal, IN. | [5] \"Product Information. Rocaltrol (calcitriol).\" Roche Laboratories, Nutley, NJ. | [6] \"Product Information. Hectorol (doxercalciferol).\" Genzyme Corporation, Cambridge, MA."
+}

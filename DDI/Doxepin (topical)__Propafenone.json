@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin (topical)<->Propafenone",
+  "Drug_A": "Doxepin (topical)",
+  "Drug_B": "Propafenone",
+  "Level": "Moderate",
+  "Interaction_ID": "91697",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration with Class IC antiarrhythmic agents may increase the plasma concentrations of some tricyclic antidepressants (TCAs). The proposed mechanism is inhibition of CYP450 2D6, the isoenzyme primarily or partially responsible for the metabolism of most TCAs. Class IC antiarrhythmic agents can cause prolongation of the QT interval. Theoretically, coadministration with other agents such as TCAs that can prolong the QT interval may increase the risk of ventricular arrhythmias, including ventricular tachycardia and torsade de pointes, because of additive arrhythmogenic potential related to their effects on cardiac conduction.",
+  "Management": "Caution and clinical monitoring are recommended if a class IC antiarrhythmic agent is prescribed in combination with a tricyclic antidepressant. Pharmacologic response and serum TCA levels should be monitored more closely whenever a class IC antiarrhythmic agent is added to or withdrawn from therapy, and the TCA dosage adjusted as necessary. Patients should be advised to notify their physician if they experience possible signs and symptoms of TCA toxicity such as excessive sedation, dry mouth, blurred vision, urinary retention, constipation, tachycardia, arrhythmia, and seizures. Patients should seek medical attention if they experience symptoms that could indicate the occurrence of torsades de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] \"Product Information. Sinequan (doxepin).\" Roerig Division, New York, NY. | [2] Katz MR \"Raised serum levels of desipramine with the antiarrhythmic propafenone .\" J Clin Psychiatry 52 (1991): 432-3 | [3] Witchel HJ, Hancox JC, Nutt DJ \"Psychotropic drugs, cardiac arrhythmia, and sudden death.\" J Clin Psychopharmacol 23 (2003): 58-77"
+}

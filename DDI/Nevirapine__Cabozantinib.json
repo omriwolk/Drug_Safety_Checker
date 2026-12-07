@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Cabozantinib",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Cabozantinib",
+  "Level": "Moderate",
+  "Interaction_ID": "53199",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of nevirapine with cabozantinib may increase or decrease cabozantinib plasma concentrations. The proposed mechanism is multidrug resistance-associated protein (MRP2) inhibition and CYP450 3A4 induction of cabozantinib (an MRP2 and CYP450 3A4 substrate) by nevirapine.",
+  "Management": "Use caution with coadministration of nevirapine and cabozantinib as there is a potential for both diminished and increased pharmacologic effects of cabozantinib. Monitor for reduced cabozantinib efficacy and increased cabozantinib toxicity, including diarrhea, hypertension, palmar-plantar erythrodysesthesia, hemorrhage, thrombotic events, or gastrointestinal perforation. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Cabometyx (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA."
+}

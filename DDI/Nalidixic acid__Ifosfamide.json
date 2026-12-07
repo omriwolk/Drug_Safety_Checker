@@ -1,0 +1,12 @@
+{
+  "name": "Nalidixic acid<->Ifosfamide",
+  "Drug_A": "Nalidixic acid",
+  "Drug_B": "Ifosfamide",
+  "Level": "Major",
+  "Interaction_ID": "187728",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Serious gastrointestinal toxicity such as hemorrhagic ulcerative colitis and intestinal necrosis has been reported with the concomitant use of nalidixic acid and melphalan.",
+  "Management": "The concomitant use of nalidixic acid in patients undergoing therapy with melphalan or other related cancer chemotherapeutic alkylating agents is considered contraindicated.",
+  "References": "[1] \"Product Information. NegGram (nalidixic acid).\" Sanofi Winthrop Pharmaceuticals, New York, NY."
+}

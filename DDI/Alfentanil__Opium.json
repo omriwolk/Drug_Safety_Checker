@@ -1,0 +1,12 @@
+{
+  "name": "Alfentanil<->Opium",
+  "Drug_A": "Alfentanil",
+  "Drug_B": "Opium",
+  "Level": "Moderate",
+  "Interaction_ID": "14419",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Potent narcotics, when used as an adjuvant in patients receiving alfentanil, remifentanil, or sufentanil for anesthesia or conscious sedation, may further decrease cardiac output and respiratory drive.",
+  "Management": "The dosage of alfentanil, remifentanil, or sufentanil may need to be decreased in patients who have received large doses of narcotics.",
+  "References": "[1] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

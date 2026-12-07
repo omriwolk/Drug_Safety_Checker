@@ -1,0 +1,12 @@
+{
+  "name": "Nabumetone<->Diclofenac (topical)",
+  "Drug_A": "Nabumetone",
+  "Drug_B": "Diclofenac (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "20165",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Nonsteroidal anti-inflammatory drugs may be absorbed systemically following topical administration. Concomitant use with systemic nonsteroidal anti-inflammatory drugs may result in increased adverse effects such as gastrointestinal toxicity (inflammation, bleeding, ulceration, perforation), cardiovascular thrombotic events, hepatotoxicity (liver enzyme elevations), renal toxicity, fluid retention, edema, hypertension, and inhibition of platelet aggregation.",
+  "Management": "Patients treated with topical preparations of nonsteroidal anti-inflammatory drugs should avoid or limit the use of systemic nonsteroidal anti-inflammatory drugs. Although systemic exposure is generally low following topical administration, absorption may be increased with frequent applications; use of large quantities or over large areas of skin; use on compromised or diseased skin or open wounds; and use of occlusive dressings or heating pads over application areas.",
+  "References": "[1] \"Product Information. Solaraze (diclofenac topical).\" Doak Dermatologics Division, Fairfield, NJ."
+}

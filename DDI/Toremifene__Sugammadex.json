@@ -1,0 +1,12 @@
+{
+  "name": "Toremifene<->Sugammadex",
+  "Drug_A": "Toremifene",
+  "Drug_B": "Sugammadex",
+  "Level": "Moderate",
+  "Interaction_ID": "167603",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Based on studies that demonstrate a relatively high binding affinity of toremifene for sugammadex, theoretical concerns exist that toremifene may displace rocuronium or vecuronium from their complex with sugammadex.",
+  "Management": "Clinicians should be aware that toremifene may delay the reversal of neuromuscular blockade in patients receiving sugammadex. Patients should be closely monitored for signs of recurrence of neuromuscular blockade, and appropriate steps taken to provide adequate ventilation as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Bridion (sugammadex).\" Merck & Company Inc, Whitehouse Station, NJ. | [3] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ. | [4] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Etravirine",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Etravirine",
+  "Level": "Moderate",
+  "Interaction_ID": "181050",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 isoenzymes may decrease the plasma concentrations of etravirine, which is a substrate of CYP450 2C19, 2C9, and 3A4.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, caution is advised if etravirine is used with CYP450 inducers. Close clinical and laboratory monitoring of antiretroviral response is recommended.",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ."
+}

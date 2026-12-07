@@ -1,0 +1,12 @@
+{
+  "name": "Urokinase<->Drotrecogin alfa",
+  "Drug_A": "Urokinase",
+  "Drug_B": "Drotrecogin alfa",
+  "Level": "Major",
+  "Interaction_ID": "194396",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concurrent administration of thrombolytic agents and drotrecogin alfa may increase the risk of serious or life-threatening bleeding complications due to additive or synergistic effects on the clotting cascade. Drotrecogin alfa inactivates blood clotting Factors Va and VIIIa and may prolong the activated partial thromboplastin time (APTT). Most severely ill septic patients are already at a high risk of bleeding because of coagulopathies associated with prolonged APTT and prothrombin times (PT).",
+  "Management": "When making the decision to administer drotrecogin alfa, the increased risk of bleeding versus the benefits of therapy should be carefully considered in seriously ill sepsis patients who have recently (within 3 days) received thrombolytic agents. Close clinical and laboratory observation for bleeding complications is recommended if concurrent therapy is necessary.",
+  "References": "[1] \"Product Information. Xigris (drotrecogin alfa).\" Lilly, Eli and Company, Indianapolis, IN."
+}

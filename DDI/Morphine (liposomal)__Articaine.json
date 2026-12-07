@@ -1,0 +1,12 @@
+{
+  "name": "Morphine (liposomal)<->Articaine",
+  "Drug_A": "Morphine (liposomal)",
+  "Drug_B": "Articaine",
+  "Level": "Moderate",
+  "Interaction_ID": "32123",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Concomitant epidural administration of local anesthetics may affect the release of morphine sulfate from the liposomal formulation. The mechanism of interaction is unknown. The use of liposomal morphine with anesthetics other than lidocaine with epinephrine (test dose) and bupivacaine (analgesic dose) has not been evaluated. In vitro studies suggest a similar interaction with other amide local anesthetics. No data are available for ester-type local anesthetics.",
+  "Management": "To minimize the potential for interaction between liposomal morphine and lidocaine-epinephrine test dose (1.5%-1:200,000, 3 mL), flush the epidural catheter with 1 mL of preservative-free 0.9% normal saline and wait at least 15 minutes after the test dose before administering the morphine. Following administration of an analgesic dose of bupivacaine (0.25%, 20 mL), flush the epidural catheter with 1 mL of preservative-free 0.9% normal saline and wait at least 30 minutes before administering the morphine. Liposomal morphine should not be mixed with any other medications. Once it has been administered, no other medication should be administered into the epidural space for at least 48 hours.",
+  "References": "[1] \"Product Information. DepoDur (morphine liposomal).\" Endo Laboratories LLC, Chadds Ford, PA."
+}

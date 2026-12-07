@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Polatuzumab vedotin",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Polatuzumab vedotin",
+  "Level": "Major",
+  "Interaction_ID": "68008",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase exposure to unconjugated monomethyl auristatin E (MMAE), the anti-mitotic and cytotoxic component of polatuzumab vedotin. Polatuzumab vedotin is an antibody-drug conjugate (ADC) that releases MMAE via proteolytic cleavage, and MMAE has been shown in vitro to be primarily metabolized by CYP450 3A4.",
+  "Management": "Caution is advised when polatuzumab vedotin is used concomitantly with potent CYP450 3A4 inhibitors. Patients should be closely monitored for development or exacerbation of toxicities such as peripheral neuropathy, myelosuppression, opportunistic infections, tumor lysis syndrome and hepatotoxicity, and the dosing of polatuzumab vedotin adjusted or withheld as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Polivy (polatuzumab vedotin).\" Genentech, South San Francisco, CA."
+}

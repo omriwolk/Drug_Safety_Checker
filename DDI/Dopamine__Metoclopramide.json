@@ -1,0 +1,12 @@
+{
+  "name": "Dopamine<->Metoclopramide",
+  "Drug_A": "Dopamine",
+  "Drug_B": "Metoclopramide",
+  "Level": "Minor",
+  "Interaction_ID": "90557",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Metoclopramide may attenuate the pressor and antikaliuretic effects of dopamine. The mechanism is not known. Management consists of discontinuing metoclopramide if necessary.",
+  "Management": "-",
+  "References": "[1] MacDonald TM \"Metoclopramide, domperidone and dopamine in man: actions and interactions.\" Eur J Clin Pharmacol 40 (1991): 225-30 | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

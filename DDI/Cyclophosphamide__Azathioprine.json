@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Azathioprine",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Azathioprine",
+  "Level": "Moderate",
+  "Interaction_ID": "37227",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant administration of azathioprine and cyclophosphamide may cause hepatotoxicity, in some cases associated with hepatocellular necrosis. The mechanism is unknown. In addition, the risk of bone marrow suppression may be increased when azathioprine and cyclophosphamide are coadministered.",
+  "Management": "If concomitant therapy is needed patients should be monitored for signs and symptoms of hepatotoxicity and myelotoxicity. Patients should be advised to promptly notify their physician if they experience fever, chills, sore throat, mouth sores, unusual fatigue, bleeding, bruising, abdominal pain, darkened urine, or pale stools.",
+  "References": "[1] Shaunak S, Munro JM, Weinbren K, Walport MJ, Cox TM \"Cyclophosphamide-induced liver necrosis: a possible interaction with azathioprine.\" Q J Med 67 (1988): 309-17"
+}

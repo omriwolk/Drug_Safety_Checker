@@ -1,0 +1,12 @@
+{
+  "name": "Dalfopristin<->Sonidegib",
+  "Drug_A": "Dalfopristin",
+  "Drug_B": "Sonidegib",
+  "Level": "Major",
+  "Interaction_ID": "297666",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of sonidegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of sonidegib with moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends limiting use of the moderate CYP450 3A4 inhibitor to less than 14 days and monitoring for adverse reactions, particularly musculoskeletal toxicity.",
+  "References": "[1] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals (2015):"
+}

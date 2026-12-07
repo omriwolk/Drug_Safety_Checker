@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Ixabepilone",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Ixabepilone",
+  "Level": "Moderate",
+  "Interaction_ID": "121794",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ixabepilone, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when ixabepilone is prescribed with CYP450 3A4 inhibitors. Pharmacologic response to ixabepilone should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the ixabepilone dosage adjusted as necessary. Frequent monitoring of peripheral blood counts between treatment cycles is recommended, and patients should be advised to contact their physician if they experience signs and symptoms of ixabepilone toxicities such as infection or burning, tingling, or numbness in the hands and feet.",
+  "References": "[1] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ."
+}

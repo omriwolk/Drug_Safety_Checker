@@ -1,0 +1,12 @@
+{
+  "name": "Drospirenone<->Lumacaftor",
+  "Drug_A": "Drospirenone",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301144",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lumacaftor may significantly decrease the plasma concentrations of contraceptive hormones. The proposed mechanism is lumacaftor induction of the CYP450 3A4-mediated metabolism of estrogens and progestins.",
+  "Management": "Hormonal contraceptives, including oral, injectable, transdermal, and implantable forms, should not be relied upon as an effective method of contraception when coadministered with lumacaftor/ivacaftor. Female patients of childbearing potential should use an alternative or additional method of contraception. Intrauterine systems are unlikely to be significantly affected because of their local action. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals (2015): | [3] Faculty of Sexual & Reproductive Healthcare \"FSRH Clinical Guidance: Drug Interactions with Hormonal Contraception. file:///C:/Users/df033684/Downloads/ceuguidancedruginteractionshormonal.pdf\" (2016):"
+}

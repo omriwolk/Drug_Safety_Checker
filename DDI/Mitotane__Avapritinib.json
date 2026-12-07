@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Avapritinib",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Avapritinib",
+  "Level": "Major",
+  "Interaction_ID": "36655",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of avapritinib, which has been shown in vitro to be primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C9.",
+  "Management": "Concomitant use of avapritinib with potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [5] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [6] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

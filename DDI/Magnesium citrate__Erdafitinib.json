@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium citrate<->Erdafitinib",
+  "Drug_A": "Magnesium citrate",
+  "Drug_B": "Erdafitinib",
+  "Level": "Major",
+  "Interaction_ID": "178782",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with agents that can alter serum phosphate levels may affect the initial dosage determination of erdafitinib. The mechanism appears to be related to the pharmacodynamic effects of fibroblast growth factor receptor (FGFR) inhibition by erdafitinib. Inhibition of the FGFR receptor has been shown to lead to an increase in serum phosphate levels.",
+  "Management": "The manufacturer recommends that concomitant use of erdafitinib with agents that may alter serum phosphate levels be avoided before its initial dose increase period, which is between days 14 to 21 of starting erdafitinib therapy and is based on serum phosphate levels. After the initial dose increase period, an oral phosphate binder may be appropriate in the management of patients with serum phosphate levels greater than 7 mg/dL. If concomitant use with agents known to increase serum phosphate levels is required after this initial dose increase period, close monitoring of patient tolerability and serum phosphate levels is recommended.",
+  "References": "[1] \"Product Information. Balversa (erdafitinib).\" Janssen Products, LP, Horsham, PA."
+}

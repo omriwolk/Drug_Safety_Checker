@@ -1,0 +1,12 @@
+{
+  "name": "Naltrexone<->Bremelanotide",
+  "Drug_A": "Naltrexone",
+  "Drug_B": "Bremelanotide",
+  "Level": "Major",
+  "Interaction_ID": "46917",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Bremelanotide may significantly decrease the bioavailability of orally administered naltrexone. Because bremelanotide can slow gastric motility, it may reduce the rate and extent of absorption of concomitantly administered oral medications. In clinical pharmacology studies, bremelanotide 1.75 mg given subcutaneously did not affect the absorption of most of the tested oral medications to any clinically relevant degree.",
+  "Management": "The prescribing information for bremelanotide recommends avoiding concomitant use with orally administered naltrexone-containing products that are intended for the treatment of alcohol or opioid addiction. When naltrexone is used for other indications, monitor for potentially reduced therapeutic efficacy when coadministered with bremelanotide.",
+  "References": "[1] \"Product Information. Vyleesi (bremelanotide).\" AMAG Pharmaceuticals Inc, Lexington, MA. | [2] \"Product Information. Vyleesi (bremelanotide).\" AMAG Pharmaceuticals Inc, Lexington, MA."
+}

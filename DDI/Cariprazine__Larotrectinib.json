@@ -1,0 +1,12 @@
+{
+  "name": "Cariprazine<->Larotrectinib",
+  "Drug_A": "Cariprazine",
+  "Drug_B": "Larotrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "58559",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of cariprazine and its major active metabolite, didesmethyl cariprazine (DDCAR), both of which are primarily metabolized by the isoenzyme. The extent to which other, less potent inhibitors of CYP450 3A4 may interact with cariprazine and its metabolites is unknown.",
+  "Management": "Caution is advised when cariprazine is prescribed with CYP450 3A4 inhibitors. Patients should be monitored for adverse effects such as extrapyramidal symptoms, cognitive and motor impairment, hyperglycemia, dyslipidemia, weight gain, orthostatic hypotension, leucopenia, neutropenia, seizures and dysphagia, and the dosage of cariprazine adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Vraylar (cariprazine).\" Actavis Pharma, Inc., Parsippany, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Vraylar (cariprazine).\" Actavis Pharma, Inc., Parsippany, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

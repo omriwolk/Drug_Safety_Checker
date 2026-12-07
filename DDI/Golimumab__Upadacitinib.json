@@ -1,0 +1,12 @@
+{
+  "name": "Golimumab<->Upadacitinib",
+  "Drug_A": "Golimumab",
+  "Drug_B": "Upadacitinib",
+  "Level": "Major",
+  "Interaction_ID": "174767",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of upadacitinib with other immunosuppressive agents may potentiate the risk of infections as well as lymphoma and other malignancies. The most common serious infections reported with upadacitinib treatment include pneumonia and cellulitis. Opportunistic infections include tuberculosis, multidermatomal herpes zoster, oral/esophageal candidiasis, and cryptococcosis. Lymphoma and other malignancies, including non-melanoma skin cancers, have also been observed with the use of upadacitinib and other Janus kinase (JAK) inhibitors.",
+  "Management": "Concomitant use of upadacitinib with other JAK inhibitors, biologic disease-modifying antirheumatic drugs (bDMARDs), or potent immunosuppressants (e.g., azathioprine, cyclosporine) is not recommended. Patients receiving upadacitinib should be closely monitored for the development of signs and symptoms of infection during and after treatment, including the possible development of tuberculosis in patients who tested negative for latent tuberculosis infection prior to initiating therapy. If a serious or opportunistic infection develops, upadacitinib should be interrupted until the infection is controlled.",
+  "References": "[1] \"Product Information. Rinvoq (upadacitinib).\" AbbVie US LLC, North Chicago, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

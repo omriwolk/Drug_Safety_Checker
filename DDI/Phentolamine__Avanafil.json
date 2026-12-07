@@ -1,0 +1,12 @@
+{
+  "name": "Phentolamine<->Avanafil",
+  "Drug_A": "Phentolamine",
+  "Drug_B": "Avanafil",
+  "Level": "Moderate",
+  "Interaction_ID": "36426",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Avanafil may potentiate the hypotensive effect of alpha blockers, resulting in symptomatic hypotension in some patients. Avanafil inhibits phosphodiesterase-5-mediated degradation of cyclic guanosine monophosphate (cGMP), which in vascular smooth muscles can cause peripheral vasodilation that may be additive with that induced by alpha blockers.",
+  "Management": "Caution is advised if avanafil is used in combination with alpha blockers. Patients who demonstrate hemodynamic instability on alpha blocker therapy alone are at increased risk of symptomatic hypotension with concomitant use of avanafil. Therefore, patients should be stable on alpha blocker therapy prior to initiating avanafil, and avanafil should be initiated at the lowest recommended dosage of 50 mg. In those patients already on an optimized dosage of avanafil, alpha blocker therapy should be initiated at the lowest dosage. The safety of avanafil in combination with alpha blockers may also be affected by other variables such as intravascular volume depletion and use of other antihypertensive medications.",
+  "References": "[1] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [2] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [3] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [4] \"Product Information. Levitra (vardenafil).\" Bayer, West Haven, CT. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY."
+}

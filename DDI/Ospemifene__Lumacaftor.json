@@ -1,0 +1,12 @@
+{
+  "name": "Ospemifene<->Lumacaftor",
+  "Drug_A": "Ospemifene",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301289",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4, 2C9, and/or 2C19 may decrease the plasma concentrations of ospemifene, which is metabolized by these isoenzymes. The interaction has been studied with rifampin, a potent CYP450 3A4/moderate CYP450 2C9/moderate CYP450 2C19 inducer.",
+  "Management": "The potential for reduced therapeutic effects of ospemifene should be considered when used in combination with potent inducers of CYP450 3A4, 2C9, and/or 2C19.",
+  "References": "[1] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc (2013):"
+}

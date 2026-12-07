@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Atazanavir",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Atazanavir",
+  "Level": "Moderate",
+  "Interaction_ID": "3304",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with atazanavir may increase the plasma concentrations of amiodarone, systemic lidocaine, and quinidine. The proposed mechanism is atazanavir inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of these antiarrhythmic agents. The interaction has not been studied but could conceivably lead to serious and/or life-threatening reactions including cardiac arrhythmias and other toxicities.",
+  "Management": "Caution is advised if atazanavir must be used with amiodarone, systemic lidocaine, or quinidine. Pharmacologic response and plasma antiarrhythmic drug levels should be monitored more closely whenever atazanavir is added to or withdrawn from therapy, and the antiarrhythmic dosage adjusted as necessary. According to some authorities, use of the fixed combination atazanavir-cobicistat with these antiarrhythmic agents is considered contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [3] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [4] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [6] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71 | [7] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76"
+}

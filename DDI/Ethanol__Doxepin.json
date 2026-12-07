@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Doxepin",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "12539",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of ethanol and a tricyclic antidepressant (TCA) may result altered TCA plasma levels and efficacy, and additive impairment of motor skills, especially driving skills. Acute ethanol ingestion may inhibit TCA metabolism, while chronic ingestion of large amounts of ethanol may induce hepatic TCA metabolism.",
+  "Management": "Patients should be advised to avoid alcohol during TCA therapy. Alcoholics who have undergone detoxification should be monitored for decreased TCA efficacy. Dosage adjustments may be required.",
+  "References": "[1] Seppala T, Linnoila M, Elonen E, Mattila MJ, Makl M \"Effect of tricyclic antidepressants and alcohol on psychomotor skills related to driving.\" Clin Pharmacol Ther 17 (1975): 515-22 | [2] Ciraulo DA, Alderson LM, Chapron DJ, Jaffe JH, Subbarao B, Kramer PA \"Imipramine disposition in alcoholics.\" J Clin Psychopharmacol 2 (1982): 2-7 | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] Ciraulo DA, Barnhill JG, Jaffe JH \"Clinical pharmacokinetics of imipramine and desipramine in alcoholics and normal volunteers.\" Clin Pharmacol Ther 43 (1988): 509-18 | [5] Sandoz M, Vandel S, Vandel B, Bonin B, Allers G, Volmat R \"Biotransformation of amitriptyline in alcoholic depressive patients.\" Eur J Clin Pharmacol 24 (1983): 615-21 | [6] Ciraulo DA, Barnhill JG, Jaffe JH, Ciraulo AM, Tarmey MF \"Intravenous pharmacokinetics of 2-hydroxyimipramine in alcoholics and normal controls.\" J Stud Alcohol 51 (1990): 366-72 | [7] Dorian P, Sellers EM, Reed KL, et al \"Amitriptyline and ethanol: pharmacokinetic and pharmacodynamic interaction.\" Eur J Clin Pharmacol 25 (1983): 325-31"
+}

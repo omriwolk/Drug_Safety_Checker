@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Netupitant",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Netupitant",
+  "Level": "Major",
+  "Interaction_ID": "103787",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of netupitant.",
+  "Management": "Concomitant use of netupitant or its prodrug, fosnetupitant, should generally be avoided during chronic administration of potent CYP450 3A4 inducers due to the potential for reduced efficacy of netupitant.",
+  "References": "[1] \"Product Information. Akynzeo for Injection (fosnetupitant-palonosetron).\" Helsinn Therapeutics Inc, Woodbridge Township, NJ. | [2] \"Product Information. Akynzeo (netupitant-palonosetron).\" Eisai Inc, Woodcliff Lake, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

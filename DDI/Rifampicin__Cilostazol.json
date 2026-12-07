@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Cilostazol",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Cilostazol",
+  "Level": "Moderate",
+  "Interaction_ID": "65422",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 2C19 and/or 3A4, such as rifampin and St. John's wort, may significantly decrease the plasma concentrations of drugs which are primarily metabolized by these isoenzymes.",
+  "Management": "Caution is advised when potent inducers of CYP450 2C19 and/or 3A4 are used concomitantly with medications that are substrates of these CYP450 isoenzymes. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever St. John's wort or rifampin is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

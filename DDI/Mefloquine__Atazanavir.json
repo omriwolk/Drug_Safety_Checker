@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Atazanavir",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Atazanavir",
+  "Level": "Major",
+  "Interaction_ID": "34603",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Atazanavir has been shown to prolong the PR interval of the electrocardiogram in some patients. Theoretically, coadministration with other agents that prolong the PR interval (e.g., beta blockers, digoxin, lacosamide, mefloquine, verapamil) may result in elevated risk of conduction disturbances and atrioventricular block.",
+  "Management": "Caution is advised if atazanavir is used concomitantly with other agents that prolong the PR interval, particularly those that are metabolized by CYP450 3A4 (e.g., verapamil), since atazanavir is an inhibitor of that isoenzyme.",
+  "References": "[1] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [3] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

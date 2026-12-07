@@ -1,0 +1,12 @@
+{
+  "name": "Somatotropin<->Bortezomib",
+  "Drug_A": "Somatotropin",
+  "Drug_B": "Bortezomib",
+  "Level": "Minor",
+  "Interaction_ID": "46108",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of bortezomib, which is primarily metabolized by the isoenzyme with secondary contribution from CYP450 2C19.",
+  "Management": "-",
+  "References": "[1] Uttamsingh V, Lu C, Miwa GT, Gan LS \"Relative contributions of the five major human cytochromes P450, 1A2, 2C9, 2C19, 2D6, and 3A4 to the hepatic metabolism of teh protosome inhibitor bortezomib.\" Drug Metab Dispos 33 (2005): 1723-8 | [2] Hellmann A, Rule S, Walewski J, et al. \"Effect of cytochrome P450 3A4 inducers on the pharmacokinetic, pharmacodynamic and safety profiles of bortezomib in patients with multiple myeloma or Non-Hodgkin's lymphoma.\" Clin Pharmacokinet 50 (2011): 781-91 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Velcade (bortezomib).\" Millennium Pharmaceuticals Inc, Cambridge, MA. | [5] Pekol T, Daniels JS, Labutti J, et al \"Human metabolism of the proteasome inhibitor bortezomib: identification of circulating metabolites.\" Drug Metab Dispos 33 (2005): 771-7"
+}

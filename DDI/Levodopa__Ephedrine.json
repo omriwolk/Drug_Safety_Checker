@@ -1,0 +1,12 @@
+{
+  "name": "Levodopa<->Ephedrine",
+  "Drug_A": "Levodopa",
+  "Drug_B": "Ephedrine",
+  "Level": "Moderate",
+  "Interaction_ID": "56810",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with levodopa may potentiate the cardiovascular effects of sympathomimetic agents (e.g., epinephrine, norepinephrine, isoproterenol, amphetamine). Additive increases in blood pressure and heart rate may occur due to enhanced sympathetic activity. However, data evaluating the interaction are not available.",
+  "Management": "The use of levodopa with sympathomimetic agents should generally be avoided. If concomitant use is required, close monitoring of the cardiovascular system is recommended and the dose of the sympathomimetic agent may need to be reduced.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] Mendelson J, Jones RT, Upton R, Jacob P 3rd \"Methamphetamine and ethanol interactions in humans.\" Clin Pharmacol Ther 57 (1995): 559-68 | [5] \"Product Information. Didrex (benzphetamine)\" Pharmacia and Upjohn, Kalamazoo, MI. | [6] \"Product Information. Suprenza (phentermine).\" Akrimax Pharmaceuticals, Cranford, NJ."
+}

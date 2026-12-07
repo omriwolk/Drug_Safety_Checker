@@ -1,0 +1,12 @@
+{
+  "name": "Amyl Nitrite<->Tetrofosmin",
+  "Drug_A": "Amyl Nitrite",
+  "Drug_B": "Tetrofosmin",
+  "Level": "Moderate",
+  "Interaction_ID": "113592",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs such as beta-blockers, calcium channel blockers, and nitrates may influence myocardial function and blood flow.",
+  "Management": "Clinicians should consider concomitant medications that may influence myocardial function and blood flow when assessing images.",
+  "References": "[1] \"Product Information. Myoview (tetrofosmin).\" GE Healthcare, Princeton, NJ."
+}

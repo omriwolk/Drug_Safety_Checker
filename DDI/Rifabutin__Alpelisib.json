@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Alpelisib",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Alpelisib",
+  "Level": "Major",
+  "Interaction_ID": "18959",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of alpelisib with potent inducers of CYP450 3A4 may significantly reduce the plasma concentrations of alpelisib. The proposed mechanism, based on in vitro data, is increased clearance due to induction of CYP450 3A4, which is one of the routes of metabolism of alpelisib.",
+  "Management": "According to the manufacturer, concomitant use of alpelisib with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with less enzyme induction potential should be considered.",
+  "References": "[1] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Piqray (alpelisib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

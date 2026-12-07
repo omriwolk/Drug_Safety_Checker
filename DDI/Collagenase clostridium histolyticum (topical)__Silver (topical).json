@@ -1,0 +1,12 @@
+{
+  "name": "Collagenase clostridium histolyticum (topical)<->Silver (topical)",
+  "Drug_A": "Collagenase clostridium histolyticum (topical)",
+  "Drug_B": "Silver (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "73723",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The enzymatic activity of collagenase may be adversely affected by heavy metal ions such as mercury and silver, which are found in some antiseptics. The mechanism of interaction has not been described.",
+  "Management": "Topical preparations containing heavy metals such as silver and mercury should not be used on wounds treated with collagenase. When it is suspected such products have been used, the site should be carefully cleansed by repeated washings with normal saline before application of collagenase.",
+  "References": "[1] \"Product Information. Santyl (collagenase topical).\" Knoll Pharmaceutical Company, Mount Olive, NJ."
+}

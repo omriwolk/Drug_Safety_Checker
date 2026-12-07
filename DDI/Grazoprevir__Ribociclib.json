@@ -1,0 +1,12 @@
+{
+  "name": "Grazoprevir<->Ribociclib",
+  "Drug_A": "Grazoprevir",
+  "Drug_B": "Ribociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "299189",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of grazoprevir, which is a substrate of the isoenzyme.",
+  "Management": "Caution is advised if elbasvir-grazoprevir is prescribed in combination with CYP450 3A4 inhibitors. Patients should be monitored for increased adverse effects such as nausea, vomiting, and ALT elevations.",
+  "References": "[1] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Co., Inc (2016):"
+}

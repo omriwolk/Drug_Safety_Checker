@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Ritonavir",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Ritonavir",
+  "Level": "Minor",
+  "Interaction_ID": "105451",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The coadministration with mefloquine may decrease the steady-state, but not single-dose, plasma concentrations of ritonavir. The mechanism is unknown but may be due to reduction of bile production by mefloquine, which may interfere with the solubility and absorption of ritonavir in the small intestine.",
+  "Management": "-",
+  "References": "[1] Khaliq Y, Gallicano K, Tisdale C, Carignan, Cooper C, McCarthy A \"Pharmacokinetic interaction between mefloquine and ritonavir in healthy volunteers.\" Br J Clin Pharmacol 51 (2001): 591-600 | [2] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502 | [3] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ. | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [5] \"Product Information. Viekira Pak (dasabuvir/ombitasvir/paritaprevir/ritonavir).\" AbbVie US LLC, North Chicago, IL."
+}

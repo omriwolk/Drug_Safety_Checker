@@ -1,0 +1,12 @@
+{
+  "name": "Bortezomib<->Carfilzomib",
+  "Drug_A": "Bortezomib",
+  "Drug_B": "Carfilzomib",
+  "Level": "Moderate",
+  "Interaction_ID": "45890",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Bortezomib can cause peripheral neuropathy, and concurrent use of other agents that are also associated with this adverse effect can potentiate the risk and/or severity of nerve damage. Bortezomib treatment causes a peripheral neuropathy that is predominantly sensory, although cases of mixed sensorimotor neuropathy have also been reported.",
+  "Management": "Caution is advised if bortezomib is used with other neurotoxic agents. Patients should be closely monitored for symptoms of neuropathy such as visual disturbances or burning, tingling, pain, numbness, and/or weakness in the extremities. Patients experiencing new or worsening peripheral neuropathy may require an adjustment in the dosage and schedule of bortezomib in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Velcade (bortezomib).\" Millennium Pharmaceuticals Inc, Cambridge, MA. | [2] Argov Z, Mastaglia FL \"Drug-induced peripheral neuropathies.\" Br Med J 1 (1979): 663-6 | [3] Cavaletti G, Jakubowiak AJ \"Peripheral neuropathy during bortezomib treatment of multiple myeloma: a review of recent studies.\" Leuk Lymphoma 51 (2010): 1178-87 | [4] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

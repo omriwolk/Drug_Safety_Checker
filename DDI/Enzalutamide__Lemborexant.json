@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Lemborexant",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Lemborexant",
+  "Level": "Moderate",
+  "Interaction_ID": "128750",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may decrease the plasma concentrations of lemborexant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of lemborexant with potent or moderate CYP450 3A4 inducers should be avoided.",
+  "References": "[1] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ. | [2] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

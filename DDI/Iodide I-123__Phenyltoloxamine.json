@@ -1,0 +1,12 @@
+{
+  "name": "Iodide I-123<->Phenyltoloxamine",
+  "Drug_A": "Iodide I-123",
+  "Drug_B": "Phenyltoloxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "289506",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Certain drugs may affect the pharmacokinetics, pharmacodynamics, and/or diagnostic results of radioiodides.",
+  "Management": "Antithyroid agents such as carbimazole or propylthiouracil should generally be withheld for 1 week before administration of sodium iodide I-131 or I-123, and for a few days afterward. Salicylates, steroids, anticoagulants, antihistamines, antiparasitics, penicillins, sulfonamides, tolbutamide, thiopental, and nitroprusside should generally be withheld for 1 week. Amiodarone, lithium, and benzodiazepines should be withheld for at least 4 weeks.",
+  "References": "[1] \"Product Information. Sodium Iodide I-123 (sodium iodide I-123).\" GE Healthcare (2022):"
+}

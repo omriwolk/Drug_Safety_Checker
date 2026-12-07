@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->Riociguat",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "Riociguat",
+  "Level": "Moderate",
+  "Interaction_ID": "127211",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of riociguat with proton pump inhibitors may reduce its gastrointestinal absorption. Riociguat exhibits pH-dependent solubility, with increased solubility at lower pH.",
+  "Management": "No dosage adjustment for riociguat is recommended when coadministered with proton pump inhibitors. However, patients should be monitored for potentially diminished therapeutic effects of riociguat.",
+  "References": "[1] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

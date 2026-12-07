@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Roflumilast",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Roflumilast",
+  "Level": "Moderate",
+  "Interaction_ID": "162460",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent CYP450 inducers may significantly reduce the systemic exposure to roflumilast and its pharmacologically active N-oxide metabolite, the former of which is metabolized by CYP450 1A2 and 3A4, and the latter of which is metabolized by CYP450 2C19 and 3A4.",
+  "Management": "Due to the potential for reduced therapeutic effectiveness of roflumilast, concomitant use with potent CYP450 enzyme inducers such as carbamazepine, phenobarbital, phenytoin, rifampin, and St. John's wort is not recommended.",
+  "References": "[1] Nassr N, Huennemeyer A, Herzog R, et al. \"Effects of rifampicin on the pharmacokinetics of roflumilast and roflumilast N-oxide in healthy subjects.\" Br J Clin Pharmacol 68 (2009): 580-7 | [2] \"Product Information. Daliresp (roflumilast).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Daxas (roflumilast).\" Nycomed Inc, Princeton, NJ. | [6] \"Product Information. Daliresp (roflumilast).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

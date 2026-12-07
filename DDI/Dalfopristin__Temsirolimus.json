@@ -1,0 +1,12 @@
+{
+  "name": "Dalfopristin<->Temsirolimus",
+  "Drug_A": "Dalfopristin",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "297677",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of temsirolimus with inhibitors of CYP450 3A4 may increase the plasma concentrations of sirolimus, a major active metabolite of temsirolimus and known substrate of CYP450 3A4.",
+  "Management": "Caution is advised if temsirolimus is prescribed in combination with CYP450 3A4 inhibitors. Pharmacologic response to temsirolimus should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the temsirolimus dosage adjusted as necessary. Patients should be advised to contact their physician if they experience increased adverse effects of temsirolimus such as hyperglycemia (e.g., excessive thirst; increased volume and/or frequency of urination), infections, fever, dyspnea, abdominal pain, diarrhea, and bloody stools.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories (2007):"
+}

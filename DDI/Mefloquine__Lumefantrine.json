@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Lumefantrine",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Lumefantrine",
+  "Level": "Major",
+  "Interaction_ID": "293341",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Artemether-lumefantrine and mefloquine may have additive prolonging effects on the QT interval. Theoretically, coadministration may increase the risk of ventricular arrhythmias including ventricular tachycardia and torsade de pointes, which can lead to cardiac arrest and sudden death in some cases.",
+  "Management": "Coadministration of artemether-lumefantrine with other drugs that can prolong the QT interval should be avoided. Moreover, artemether-lumefantrine should generally not be used in combination with other antimalarial agents due to limited safety data. Caution and close monitoring of the ECG are advised when QT-prolonging antimalarial agents are used following treatment with artemether-lumefantrine because of the long elimination half-life of lumefantrine (3 to 6 days). Patients should be monitored for reduced antimalarial efficacy if artemether-lumefantrine is prescribed immediately after mefloquine treatment, and food consumption should be encouraged at dosing times to compensate for the decrease in lumefantrine bioavailability. Patients should also be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals (2009):"
+}

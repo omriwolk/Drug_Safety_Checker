@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Ripretinib",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Ripretinib",
+  "Level": "Major",
+  "Interaction_ID": "301337",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong inducers of CYP450 3A4 may decrease the plasma concentrations and anti-tumor activities of ripretinib and its active metabolite (DP-5439). The proposed mechanism is induction of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of ripretinib and DP-5439.",
+  "Management": "Concomitant use of ripretinib with a strong CYP450 3A4 inducer is not recommended. Loss of anti-tumor activity may occur.",
+  "References": "[1] \"Product Information. Qinlock (ripretinib).\" Deciphera Pharmaceuticals (2020):"
+}

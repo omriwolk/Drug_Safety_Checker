@@ -1,0 +1,12 @@
+{
+  "name": "Potassium Iodide<->Macimorelin",
+  "Drug_A": "Potassium Iodide",
+  "Drug_B": "Macimorelin",
+  "Level": "Moderate",
+  "Interaction_ID": "134471",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs that may blunt the growth hormone response to macimorelin such as muscarinic antagonists (e.g., atropine), anti-thyroid agents (e.g., propylthiouracil), and growth hormone products may impact the accuracy of the macimorelin diagnostic test.",
+  "Management": "Concomitant use of drugs that can blunt the response to macimorelin should generally be avoided. A sufficient washout period following discontinuation of these drugs is recommended prior to macimorelin administration. The prescribing information recommends discontinuing growth hormone products for at least one week before administering the macimorelin diagnostic test.",
+  "References": "[1] \"Product Information. Macrilen (macimorelin).\" Aeterna Zentaris, Charleston, SC. | [2] \"Product Information. Macrilen (macimorelin).\" Aeterna Zentaris, Charleston, SC."
+}

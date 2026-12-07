@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolate mofetil<->Temsirolimus",
+  "Drug_A": "Mycophenolate mofetil",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "124979",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with sirolimus may increase the plasma concentrations of mycophenolic acid. The mechanism of interaction is unknown.",
+  "Management": "Mycophenolic acid plasma levels should be monitored more closely following initiation, discontinuation, or change of dosage of sirolimus or temsirolimus.",
+  "References": "[1] Buchler M, Lebranchu Y, Beneton M, et al. \"Higher exposure to mycophenolic acid with sirolimus than with cyclosporine cotreatment.\" Clin Pharmacol Ther 78 (2005): 34-42 | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

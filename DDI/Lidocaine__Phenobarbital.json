@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Phenobarbital",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "3441",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with barbiturates may decrease the plasma concentrations of lidocaine. The proposed mechanism is induction of lidocaine metabolism via CYP450 3A4. These changes were not statistically significant. Because lidocaine is not available commercially for oral administration, the interaction may be of limited clinical relevance.",
+  "Management": "-",
+  "References": "[1] Heinonen J, Takki S, Jarho L \"Plasma lidocaine levels in patients treated with potential inducers of microsomal enzymes.\" Acta Anaesthesiol Scand 14 (1970): 89-95 | [2] Perucca E, Richens A \"Reduction of oral bioavailability of lignocaine by induction of first pass metabolism in epileptic patients.\" Br J Clin Pharmacol 8 (1979): 21-31 | [3] Perucca E, Ruprah M, Richens A, Park BK, Betteridge DJ, Hedges AM \"Effect of low-dose phenobarbitone on five indirect indices of hepatic microsomal enzyme induction and plasma lipoproteins in normal subjects.\" Br J Clin Pharmacol 12 (1981): 592-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Daptomycin<->Ibuprofen",
+  "Drug_A": "Daptomycin",
+  "Drug_B": "Ibuprofen",
+  "Level": "Moderate",
+  "Interaction_ID": "10214",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant administration of daptomycin and other nephrotoxic drugs or drugs that reduce renal filtration may result in additive renal effects and/or increased plasma levels of daptomycin. Daptomycin has been associated with renal impairment, although causality has not been determined. Increased plasma concentrations of daptomycin may increase the risk of myopathy. The risk may be increased in patients with pre-existing renal dysfunction.",
+  "Management": "Serum drug concentrations and renal function, including serum creatinine, should be carefully monitored during concurrent administration. In addition, all patients receiving daptomycin should be monitored for the development of muscle pain or weakness, particularly of the distal extremities. CPK levels should be monitored weekly, and patients who develop unexplained elevations in CPK should be monitored more frequently. Daptomycin should be discontinued in patients with unexplained signs and symptoms of myopathy in conjunction with CPK levels exceeding 1000 U/L (approximately 5 times the upper limit of normal), or in patients without reported symptoms who have marked elevations in CPK (10 times the upper limit of normal, or more).",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Quinidine<->Miconazole",
+  "Drug_A": "Quinidine",
+  "Drug_B": "Miconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "139987",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 including azole antifungal agents may significantly increase the plasma concentrations of quinidine, which is primarily metabolized by the isoenzyme. The use of quinidine has been associated with dose-related prolongation of the QT interval, thus elevated plasma levels of the drug may potentiate the risk of ventricular arrhythmias such as ventricular tachycardia and torsade de pointes as well as cardiac arrest and sudden death. The interaction has not been studied with clotrimazole troches or miconazole buccal tablets. Although systemic absorption following mucous membrane exposure is limited, the potential for interaction with drugs metabolized by CYP450 3A4 such as quinidine cannot be ruled out.",
+  "Management": "Given the potential for serious and life-threatening adverse cardiac events associated with increased plasma levels of quinidine, the concomitant use with clotrimazole or miconazole mucous membrane preparations should be avoided if possible. Otherwise, patients should be cautioned about the potential for interaction and advised to seek medical attention if they experience signs and symptoms that could indicate quinidine toxicity such as tinnitus, hearing loss, visual disturbances, diarrhea, dizziness, weakness, headache, syncope, and rapid or irregular heartbeats.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. ORAVIG (miconazole).\" Strativa Pharmaceuticals, a Division of Par Pharmaceuticals, Inc., Woodcliff Lake, NJ. | [3] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [4] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [6] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

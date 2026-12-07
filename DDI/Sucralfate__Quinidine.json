@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Quinidine",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Quinidine",
+  "Level": "Minor",
+  "Interaction_ID": "167579",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited clinical data suggest that sucralfate may decrease the gastrointestinal absorption of quinidine. Serum quinidine levels and quinidine effect may be decreased. The mechanism is not known. Close observation for clinical and laboratory evidence of altered quinidine effect is recommended if these drugs must be used together. Patients should be advised to take quinidine at least 2 hours before or 6 hours after sucralfate to minimize a potential interaction.",
+  "Management": "-",
+  "References": "[1] Rey AM, Gums JG \"Altered absorption if digoxin, sustained-release quinidine, and warfarin with sucralfate administration.\" Ann Pharmacother 25 (1991): 745-6 | [2] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [3] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71 | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

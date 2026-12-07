@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Neratinib",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Neratinib",
+  "Level": "Major",
+  "Interaction_ID": "100992",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 such as ritonavir may significantly increase the plasma concentrations and risk of toxicity of of neratinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the potential for increased risk of toxicity, concomitant use of neratinib with potent inhibitors of CYP450 3A4 such as ritonavir should generally be avoided. According to some authorities, if the CYP450 3A4 inhibitor cannot be avoided, the dose of neratinib should be reduced to 40 mg once daily with a strong CYP450 3A4 inhibitor and 200 mg once daily with a moderate CYP450 3A4 inhibitor. The previous dose of neratinib may be resumed following discontinuation of a strong or moderate CYP450 3A4 inhibitor.",
+  "References": "[1] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [2] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [7] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [8] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [9] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

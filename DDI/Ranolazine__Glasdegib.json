@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Glasdegib",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Glasdegib",
+  "Level": "Moderate",
+  "Interaction_ID": "159720",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of glasdegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when glasdegib is used with CYP450 3A4 inhibitors. Patients should be monitored for adverse effects such as QT interval prolongation, anemia, febrile neutropenia, thrombocytopenia, hemorrhage, edema and mucositis, and the glasdegib dosage adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [3] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

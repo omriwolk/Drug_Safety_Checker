@@ -1,0 +1,12 @@
+{
+  "name": "Metyrosine<->Ethanol",
+  "Drug_A": "Metyrosine",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12686",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Metyrosine, when coadministered with other CNS depressants including alcoholic beverages, may lead to excessive somnolence and other forms of nervous system depression.",
+  "Management": "The patient should be informed to use caution if these agents are coadministered, especially if performing hazardous tasks such as driving or operating machinery.",
+  "References": "[1] \"Product Information. Demser (metyrosine).\" Merck & Co, Inc, West Point, PA."
+}

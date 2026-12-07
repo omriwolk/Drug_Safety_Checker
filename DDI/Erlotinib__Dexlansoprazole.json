@@ -1,0 +1,12 @@
+{
+  "name": "Erlotinib<->Dexlansoprazole",
+  "Drug_A": "Erlotinib",
+  "Drug_B": "Dexlansoprazole",
+  "Level": "Major",
+  "Interaction_ID": "84766",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent administration of agents that increase gastric pH such as proton pump inhibitors may decrease the oral bioavailability of erlotinib and reduce its concentrations in plasma. The solubility of erlotinib decreases when the pH is over 5, resulting in reduced absorption. Moreover, since proton pump inhibitors affect pH of the upper gastrointestinal tract for an extended period, separation of doses may not eliminate the interaction.",
+  "Management": "The concomitant use of erlotinib with proton pump inhibitors should generally be avoided. If acid-suppression therapy is required during erlotinib treatment, an H2-receptor antagonist such as ranitidine may be considered. Available pharmacokinetic data suggest that erlotinib should be administered once a day, at least 2 hours before or 10 hours after dosing of the H2-receptor antagonist. Additionally, the lowest effective dosage of the H2-receptor antagonist should be prescribed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Tarceva (erlotinib).\" Genentech, South San Francisco, CA. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Duong S, Leung M \"Should the concomitant use of erlotinib and acid-reducing agents be avoided? The drug interaction between erlotinib and acid-reducing agents.\" J Oncol Pharm Pract 17 (2011): 448-52 | [5] Li J, Zhao M, He P, Hidalgo M, Baker SD \"Differential metabolism of gefitinib and erlotinib by human cytochrome p450 enzymes.\" Clin Cancer Res 13 (2007): 3731-7 | [6] \"Product Information. Tarceva (erlotinib).\" Genentech, South San Francisco, CA."
+}

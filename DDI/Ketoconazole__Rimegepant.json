@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Rimegepant",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Rimegepant",
+  "Level": "Moderate",
+  "Interaction_ID": "161928",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of rimegepant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Coadministration of rimegepant with strong inhibitors of CYP450 3A4 should be avoided.",
+  "References": "[1] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Nurtec ODT (rimegepant).\" Biohaven Pharmaceuticals, New Haven, CT."
+}

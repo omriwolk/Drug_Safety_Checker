@@ -1,0 +1,12 @@
+{
+  "name": "Strontium chloride Sr-89<->Calcium Phosphate",
+  "Drug_A": "Strontium chloride Sr-89",
+  "Drug_B": "Calcium Phosphate",
+  "Level": "Moderate",
+  "Interaction_ID": "45718",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "INTERVAL: Saturation of bone-binding sites by calcium may reduce uptake of strontium-89 chloride.",
+  "Management": "Calcium-containing preparations should be withheld for 2 weeks before until 2 weeks after administration of strontium-89 chloride.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Davies NT \"Anti-nutrient factors affecting mineral utilization.\" Proc Nutr Soc 38 (1979): 121-8 | [4] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] Mangels AR \"Bone nutrients for vegetarians.\" Am J Clin Nutr 100 (2014): epub | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

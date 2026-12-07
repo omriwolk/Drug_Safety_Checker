@@ -1,0 +1,12 @@
+{
+  "name": "Rivaroxaban<->Coagulation factor X human",
+  "Drug_A": "Rivaroxaban",
+  "Drug_B": "Coagulation factor X human",
+  "Level": "Moderate",
+  "Interaction_ID": "162048",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Based on their mechanisms of action, the pharmacologic activity of coagulation factor X is likely to be counteracted by direct and indirect factor Xa inhibitors. In vivo, factor X is converted from its inactive form to the active form, factor Xa, by the cleavage of a 52-residue peptide from the heavy chain.",
+  "Management": "Concomitant use of coagulation factor X with direct and indirect factor Xa inhibitors should be avoided.",
+  "References": "[1] \"Product Information. Coagadex (coagulation factor X).\" Bio Products Laboratory, Raleigh, NC."
+}

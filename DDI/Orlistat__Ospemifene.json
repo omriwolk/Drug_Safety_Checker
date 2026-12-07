@@ -1,0 +1,12 @@
+{
+  "name": "Orlistat<->Ospemifene",
+  "Drug_A": "Orlistat",
+  "Drug_B": "Ospemifene",
+  "Level": "Moderate",
+  "Interaction_ID": "148262",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of orlistat with ospemifene may result in a reduction in the bioavailability and therapeutic effects of ospemifene. By partially inhibiting the absorption of dietary fat, orlistat may indirectly reduce the gastrointestinal absorption of ospemifene, which is lipophilic in nature.",
+  "Management": "Caution is advised if orlistat and ospemifene are used in combination. Patients should be monitored for clinical evidence of altered ospemifene efficacy. Separating the doses of orlistat and ospemifene by at least 2 hours may help minimize the potential for an interaction.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ."
+}

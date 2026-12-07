@@ -1,0 +1,12 @@
+{
+  "name": "Granisetron<->Ketoconazole",
+  "Drug_A": "Granisetron",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "123092",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "In vitro human hepatic microsomal studies indicate that ketoconazole inhibits ring oxidation of granisetron. However, the clinical significance in vivo is unknown, particularly given the wide margin of safety of granisetron.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Kytril (granisetron).\" SmithKline Beecham, Philadelphia, PA."
+}

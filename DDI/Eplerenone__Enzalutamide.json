@@ -1,0 +1,12 @@
+{
+  "name": "Eplerenone<->Enzalutamide",
+  "Drug_A": "Eplerenone",
+  "Drug_B": "Enzalutamide",
+  "Level": "Minor",
+  "Interaction_ID": "178073",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of eplerenone, which is metabolized by the isoenzyme.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Casodex (bicalutamide).\" Zeneca Pharmaceuticals, Wilmington, DE. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Multum Information Services, Inc. Expert Review Panel\" | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [6] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

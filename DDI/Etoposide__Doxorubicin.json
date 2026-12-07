@@ -1,0 +1,12 @@
+{
+  "name": "Etoposide<->Doxorubicin",
+  "Drug_A": "Etoposide",
+  "Drug_B": "Doxorubicin",
+  "Level": "Minor",
+  "Interaction_ID": "91899",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited data have shown that etoposide (VP-16) can increase the plasma clearance and urinary excretion of doxorubicin. The half-life of doxorubicin is unaffected. The clinical significance of these data is unknown.",
+  "Management": "-",
+  "References": "[1] Cummings J, Forrest GJ, Cunningham D, Gilchrist NL, Soukop M \"Influence of polysorbate 80 (tween 80) and etoposide (VP-16-213 on the pharmacokinetics and urinary excretion of adriamycin and its metabolites in cancer patients.\" Cancer Chemother Pharmacol 17 (1987): 80-4"
+}

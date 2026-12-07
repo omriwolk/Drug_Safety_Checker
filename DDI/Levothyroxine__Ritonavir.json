@@ -1,0 +1,12 @@
+{
+  "name": "Levothyroxine<->Ritonavir",
+  "Drug_A": "Levothyroxine",
+  "Drug_B": "Ritonavir",
+  "Level": "Moderate",
+  "Interaction_ID": "100172",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of ritonavir with levothyroxine may reduce serum thyroxine concentrations. The proposed mechanism is ritonavir induction of glucuronosyltransferase, which is partially responsible for the metabolic clearance of thyroxine.",
+  "Management": "During coadministration with ritonavir, the possibility of a diminished therapeutic response to levothyroxine should be considered. Dosage adjustment as well as clinical and laboratory monitoring may be appropriate whenever ritonavir is added to or withdrawn from therapy.",
+  "References": "[1] Touzot M, Beller CL, Touzot F, Louet AL, Piketty C \"Dramatic interaction between levothyroxine and lopinavir/ritonavir in a HIV-infected patient.\" AIDS 20 (2006): 1210-2 | [2] Tseng A, Fletcher D \"Interaction between ritonavir and levothyroxine.\" AIDS 12 (1998): 2235-6 | [3] Sahajpal R, Ahmed RA, Hughes CA, Foisy MM \"Probable interaction between levothyroxine and ritonavir: Case report and literature review.\" Am J Health Syst Pharm 74 (2017): 587-592 | [4] Berger JL, Nguyen Y, et. al \"Early neuropsychological adverse events after switching from PI/r to dolutegravir could be related to hyperthyroidism in patients under levothyroxine.\" Antivir Ther 22 (2017): 271-2 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [7] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [8] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

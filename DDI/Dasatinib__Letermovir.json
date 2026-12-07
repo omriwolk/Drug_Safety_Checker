@@ -1,0 +1,12 @@
+{
+  "name": "Dasatinib<->Letermovir",
+  "Drug_A": "Dasatinib",
+  "Drug_B": "Letermovir",
+  "Level": "Moderate",
+  "Interaction_ID": "80232",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations and pharmacologic effects of dasatinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if dasatinib is used in combination with moderate CYP450 3A4 inhibitors. Close monitoring for toxicity (e.g., myelosuppression, bleeding complications, fluid retention) is recommended, and the dasatinib dosage adjusted as necessary. Patients should also be monitored for altered efficacy and safety of the concomitant administered drug.",
+  "References": "[1] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

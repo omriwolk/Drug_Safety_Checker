@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Carbamazepine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Carbamazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "56242",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may increase carbamazepine levels by inhibiting its CYP450 3A4 hepatic metabolism. Carbamazepine toxicity is possible.",
+  "Management": "If these drugs must be used together, close observation for clinical and laboratory evidence of carbamazepine toxicity is recommended. Patients should be advised to report possible symptoms of carbamazepine toxicity (nausea, visual disturbances, dizziness, or ataxia). Dose reductions may be required. Famotidine, nizatidine and ranitidine are not expected to inhibit hepatic metabolism and may be considered as alternatives.",
+  "References": "[1] Dalton MJ, Powell JR, Messenheimer JA Jr, Clark J \"Cimetidine and carbamazepine: a complex drug interaction.\" Epilepsia 27 (1986): 553-8 | [2] Telerman-Toppet N, Duret ME, Coers C \"Cimetidine interaction with carbamazepine.\" Ann Intern Med 94 (1981): 544 | [3] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [4] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

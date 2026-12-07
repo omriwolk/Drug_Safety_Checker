@@ -1,0 +1,12 @@
+{
+  "name": "Armodafinil<->Abemaciclib",
+  "Drug_A": "Armodafinil",
+  "Drug_B": "Abemaciclib",
+  "Level": "Moderate",
+  "Interaction_ID": "1097",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of abemaciclib and its pharmacologically active metabolites, all of which are substrates of the isoenzyme.",
+  "Management": "Concomitant use of abemaciclib with moderate CYP450 3A4 inducers should generally be avoided. Alternative agents without CYP450 3A4 induction potential should be considered.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

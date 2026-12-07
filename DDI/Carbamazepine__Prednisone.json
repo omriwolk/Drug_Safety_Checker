@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Prednisone",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Prednisone",
+  "Level": "Moderate",
+  "Interaction_ID": "56573",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Carbamazepine may decrease the plasma concentrations and systemic effects of both endogenous and exogenous corticosteroids. The mechanism is accelerated corticosteroid metabolism due to induction of the CYP450 3A4 enzymatic pathway by carbamazepine.",
+  "Management": "Patients treated concomitantly with carbamazepine may require higher dosages of corticosteroids or adrenocorticotropic agents. Pharmacologic response to these agents should be monitored more closely whenever carbamazepine is added to or withdrawn from therapy in patients stabilized on their existing corticosteroid or adrenocorticotropic regimen, and the dosage(s) adjusted as necessary.",
+  "References": "[1] Privitera MR, Greden JF, Gardner RW, Ritchie JC, Calrroll BJ \"Interference by carbamazepine with the dexamethasone suppresion test.\" Biol Psychiatry 17 (1982): 611-20 | [2] Levy RH \"Cytochrome P450 isozymes and antiepileptic drug interactions.\" Epilepsia 36 Suppl 5 (1995): s8-13 | [3] Keitner GI, Fruzzetti AE, Miller IW, Norman WH, Brown WA \"The effect of anticonvulsants on the dexamethasone suppression test.\" Can J Psychiatry 34 (1989): 441-3 | [4] Spina E, Pisani F, Perucca E \"Clinically significant pharmacokinetic drug interactions with carbamazepine - an update.\" Clin Pharmacokinet 31 (1996): 198-214 | [5] Olivesi A \"Modified elimination of prednisolone in epileptic patients on carbamazepine monotherapy, and in women using low-dose oral contraceptives.\" Biomed Pharmacother 40 (1986): 301-8 | [6] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [7] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [8] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

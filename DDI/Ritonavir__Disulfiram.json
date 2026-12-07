@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Disulfiram",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Disulfiram",
+  "Level": "Major",
+  "Interaction_ID": "89090",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Ritonavir capsules, ritonavir oral solution, and lopinavir-ritonavir oral solution contain alcohol, which can produce severe reactions when coadministered with disulfiram. The mechanism is inhibition of aldehyde dehydrogenase (ALDH) by disulfiram. Following ingestion of alcohol, inhibition of ALDH results in increased concentration of acetaldehyde, the accumulation of which produces an unpleasant physiologic response referred to as the 'disulfiram reaction'. Symptoms include flushing, throbbing in head and neck, throbbing headache, respiratory difficulty, nausea, vomiting, sweating, thirst, chest pain, palpitation, dyspnea, hyperventilation, tachycardia, hypotension, syncope, weakness, vertigo, blurred vision, and confusion. Severe reactions may result in respiratory depression, cardiovascular collapse, arrhythmias, myocardial infarction, acute congestive heart failure, unconsciousness, convulsions, and death.",
+  "Management": "Use of ritonavir capsules, ritonavir oral solution, or lopinavir-ritonavir oral solution with disulfiram should be avoided.",
+  "References": "[1] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Stoll D, King LE \"Disulfiram-alcohol skin reaction to beer-containing shampoo.\" JAMA 244 (1980): 2045 | [3] \"Product Information. Antabuse (disulfiram).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [4] van Ieperen L \"Sudden death during disulfiram-ethanol reaction.\" S Afr Med J 66 (1984): 165 | [5] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [6] Elenbaas RM \"Drug therapy reviews: management of the disulfiram-alcohol reaction.\" Am J Hosp Pharm 34 (1977): 827-31 | [7] Jones RO \"Death following the ingestion of alcohol in an antabuse treated patient.\" Can Med Assoc J 60 (1949): 609-12 | [8] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

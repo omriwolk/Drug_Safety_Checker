@@ -1,0 +1,12 @@
+{
+  "name": "Glucagon<->Indomethacin",
+  "Drug_A": "Glucagon",
+  "Drug_B": "Indomethacin",
+  "Level": "Moderate",
+  "Interaction_ID": "185897",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Indomethacin may blunt the hyperglycemic reaction to glucagon, or hypoglycemia may paradoxically result.",
+  "Management": "Caution is recommended if glucagon must be administered to patients on indomethacin therapy.",
+  "References": "[1] \"Product Information. Indocin (indomethacin).\" Merck & Co, Inc, West Point, PA. | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]):"
+}

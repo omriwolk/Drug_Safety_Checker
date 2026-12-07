@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Gemifloxacin",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Gemifloxacin",
+  "Level": "Minor",
+  "Interaction_ID": "105518",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with omeprazole has been shown to slightly increase the plasma concentrations of gemifloxacin. These increases are not considered clinically significant.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Factive (gemifloxacin).\" GeneSoft Inc, San Francisco, CA."
+}

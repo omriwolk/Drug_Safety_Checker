@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Ritonavir",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Ritonavir",
+  "Level": "Minor",
+  "Interaction_ID": "105443",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with fluconazole may slightly increase the plasma concentrations of ritonavir. The proposed mechanism is fluconazole inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of ritonavir. Other azole antifungal agents are expected to affect ritonavir in a similar fashion but possibly to a greater extent, since fluconazole is a relatively weak inhibitor of CYP450 3A4. No special precautions are necessary when fluconazole is given with ritonavir.",
+  "Management": "-",
+  "References": "[1] Koks CH, Crommentuyn KM, Hoetelmans RM, et al. \"The effect of fluconazole on ritonavir and saquinavir pharmacokinetics in HIV-1-infected individuals.\" Br J Clin Pharmacol 51 (2001): 631-5 | [2] Cato A 3rd, Cao G, Hsu A, Cavanaugh J, Leonard J, Granneman R \"Evaluation of the effect of fluconazole on the pharmacokinetics of ritonavir.\" Drug Metab Dispos 25 (1997): 1104-6 | [3] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [4] \"Product Information. Viekira Pak (dasabuvir/ombitasvir/paritaprevir/ritonavir).\" AbbVie US LLC, North Chicago, IL."
+}

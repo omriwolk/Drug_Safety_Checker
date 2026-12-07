@@ -1,0 +1,12 @@
+{
+  "name": "Dextropropoxyphene<->Ethanol",
+  "Drug_A": "Dextropropoxyphene",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "12766",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sedatives, tranquilizers, muscle relaxants, antidepressants, and other central nervous system (CNS) depressants may have additive CNS- and/or respiratory-depressant effects with propoxyphene. Misuse of propoxyphene, either alone or in combination with other CNS depressants, has been a major cause of drug-related deaths, particularly in patients with a history of emotional disturbances, suicidal ideation, or alcohol and drug abuse.",
+  "Management": "Caution is advised if propoxyphene is used with sedatives, tranquilizers, muscle relaxants, antidepressants, and other CNS depressants, particularly in the elderly and in patients with a history of emotional disturbances, suicidal ideation, or alcohol and drug abuse. Dosage reductions may be appropriate. Patients should be monitored for potentially excessive or prolonged CNS and respiratory depression and other CNS adverse effects. Patients should be warned not to exceed recommended dosages, to avoid alcohol, and to avoid activities requiring mental alertness until they know how these agents affect them.",
+  "References": "[1] \"Product Information. Darvon (propoxyphene).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Darvon (propoxyphene).\" Lilly, Eli and Company, Indianapolis, IN."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (liposomal)<->Dronedarone",
+  "Drug_A": "Amphotericin B (liposomal)",
+  "Drug_B": "Dronedarone",
+  "Level": "Major",
+  "Interaction_ID": "92434",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Dronedarone may cause dose-related prolongation of the QT interval. Since hypokalemia and hypomagnesemia are known risk factors for arrhythmia associated with QT prolongation, coadministration of dronedarone with agents that can cause significant potassium and/or magnesium loss (e.g., potassium-wasting diuretics, amphotericin B, cation exchange resins) may increase the risk of ventricular arrhythmias such as torsade de pointes and sudden death.",
+  "Management": "Caution is advised if dronedarone must be used concomitantly with medications that can cause significant potassium and/or magnesium loss. Serum electrolytes should be evaluated at baseline and at regular intervals throughout the duration of therapy. Any abnormalities should be corrected prior to initiating therapy, and levels should be maintained within the normal range during treatment. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope. Dronedarone should be discontinued if QTc Bazett interval increases to 500 ms or greater.",
+  "References": "[1] \"Product Information. Multaq (dronedarone).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Multaq (dronedarone).\" sanofi-aventis , Bridgewater, NJ."
+}

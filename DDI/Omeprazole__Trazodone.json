@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Trazodone",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Trazodone",
+  "Level": "Minor",
+  "Interaction_ID": "105170",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "An interaction with omeprazole was suggested as the cause of trazodone toxicity in a patient who experienced lightheadedness and syncope while receiving the combination. Trazodone is primarily metabolized by CYP450 3A4, yet omeprazole is not known to be a significant in vivo inhibitor of the isoenzyme.",
+  "Management": "-",
+  "References": "[1] Tateishi T, Graham SG, Krivoruk Y, Wood AJ \"Omeprazole does not affect measured CYP3A4 activity using the erythromycin breath test\" Br J Clin Pharmacol 40 (1995): 411-2 | [2] \"Product Information. Oleptro (traZODone).\" Labopharm Inc, Laval, AL. | [3] Akinseye OA, Alfishawy M, Radparvar F, Bakshi S \"Trazodone and omeprazole interaction causing frequent second-degree Mobitz type 1 atrioventricular (AV) block (Wenckebach phenomenon) and syncope: a case report and literature review.\" Am J Case Rep 16 (2015): 319-21 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

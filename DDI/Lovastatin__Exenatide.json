@@ -1,0 +1,12 @@
+{
+  "name": "Lovastatin<->Exenatide",
+  "Drug_A": "Lovastatin",
+  "Drug_B": "Exenatide",
+  "Level": "Minor",
+  "Interaction_ID": "133107",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with exenatide may decrease the plasma concentrations of lovastatin. The mechanism of interaction has not been described. In 30-week controlled clinical trials of exenatide, the use of exenatide in patients receiving HMG-CoA reductase inhibitors was not associated with consistent changes in lipid profiles compared to baseline.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA. | [2] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [3] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [4] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice-simvastatin interaction: Effect on serum concentrations of simvastatin, simvastatin acid, and HMG-CoA reductase inhibitors.\" Clin Pharmacol Ther 64 (1998): 477-83 | [5] \"Product Information. Mevacor (lovastatin).\" Merck & Co, Inc, West Point, PA. | [6] Thompson PD, Clarkson P, Karas RH \"Statin-associated myopathy.\" JAMA 289 (2003): 1681-90 | [7] \"Product Information. Zocor (simvastatin).\" Merck & Co, Inc, West Point, PA. | [8] Kantola T, Kivisto KT, Neuvonen PJ \"Grapefruit juice greatly increases serum concentrations of lovastatin and lovastatin acid.\" Clin Pharmacol Ther 63 (1998): 397-402 | [9] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [10] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA."
+}

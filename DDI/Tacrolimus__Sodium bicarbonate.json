@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Sodium bicarbonate",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Sodium bicarbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "166566",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Sodium bicarbonate has been reported to cause widely variable trough plasma levels and reduced blood concentrations of tacrolimus when given close to the time of administration of tacrolimus. No other details were available in the report. Based on in vitro data, the mechanism appears to involve a pH-mediated degradation of tacrolimus. A 75% loss of tacrolimus was observed within 24 hours when tacrolimus was incubated in simulated gastric fluid with sodium bicarbonate. Other antacids tested (aluminum-magnesium hydroxide, magnesium oxide, calcium carbonate) also led to loss of tacrolimus.",
+  "Management": "Until more data are available, it may be prudent to separate the times of administration of tacrolimus and sodium bicarbonate by at least two hours.",
+  "References": "[1] Venkataramanan R, Swaminathan A, Prasad T, et al \"Clinical pharmacokinetics of tacrolimus.\" Clin Pharmacokinet 29 (1995): 404-30 | [2] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [3] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [4] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

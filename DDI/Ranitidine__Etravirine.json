@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine<->Etravirine",
+  "Drug_A": "Ranitidine",
+  "Drug_B": "Etravirine",
+  "Level": "Minor",
+  "Interaction_ID": "6818",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with ranitidine may slightly reduce the plasma concentrations of etravirine. The mechanism of interaction has not been described. These changes are not considered clinically significant. Etravirine and ranitidine may be coadministered without any dosage adjustments.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ."
+}

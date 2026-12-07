@@ -1,0 +1,12 @@
+{
+  "name": "Tolvaptan<->Sodium chloride",
+  "Drug_A": "Tolvaptan",
+  "Drug_B": "Sodium chloride",
+  "Level": "Moderate",
+  "Interaction_ID": "111094",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of tolvaptan with other treatments for hyponatremia or medications that increase serum sodium concentration may increase the risk of rapid correction of sodium levels due to additive effects. Other products with high sodium content such as oral sodium, effervescent analgesic preparations,or treatments for dyspepsia may also increase serum sodium concentration.",
+  "Management": "The concomitant use of tolvaptan with hypertonic saline is not recommended. Caution and monitoring are recommended for patients who have received other medications that increase serum sodium levels.",
+  "References": "[1] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

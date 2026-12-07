@@ -1,0 +1,12 @@
+{
+  "name": "Amoxicillin<->Typhoid vaccine (live)",
+  "Drug_A": "Amoxicillin",
+  "Drug_B": "Typhoid vaccine (live)",
+  "Level": "Major",
+  "Interaction_ID": "244160",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The use of live, attenuated oral typhoid vaccine with antibacterial sulfonamides or other antibiotics may result in a diminished immunologic response to the vaccine. Some antibiotics may be active against the vaccine strain of Salmonella typhi (Ty21a), thereby preventing a sufficient degree of multiplication to occur in order to induce a protective immune response.",
+  "Management": "Live, attenuated oral typhoid vaccine should not be administered during and for at least 3 days before and after treatment with antibacterial sulfonamides or other antibiotics. A longer interval should be considered following treatment with long-acting antibiotics (e.g., azithromycin). If malaria prophylaxis is needed, the same 3-day interval at the minimum should be observed between antimalarials and the vaccine. However, chloroquine, mefloquine, and pyrimethamine-sulfadoxine may be given concomitantly with the vaccine. Alternatively, parenteral typhoid vaccine (typhoid Vi polysaccharide vaccine) may be considered if coadministration with antibacterial agents is required.",
+  "References": "[1] American Medical Association, Division of Drugs and Toxicology \"Drug evaluations annual 1994.\" Chicago, IL: American Medical Association; (1994): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] UK government \"Typhoid. https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/148512/Green-Book-Chapter-33-dh_125348.pdf\" (2014): | [4] CDC. Centers for Disease Control and Prevention \"Typhoid & Paratyphoid Fever. http://wwwnc.cdc.gov/travel/yellowbook/2014/chapter-3-infectious-diseases-related-to-travel/typhoid-and-paratyphoid-fever\" (2014):"
+}

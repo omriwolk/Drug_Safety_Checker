@@ -1,0 +1,12 @@
+{
+  "name": "Abciximab<->Choline salicylate",
+  "Drug_A": "Abciximab",
+  "Drug_B": "Choline salicylate",
+  "Level": "Moderate",
+  "Interaction_ID": "976",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although aspirin is routinely given with glycoprotein IIb/IIIa inhibitors, be cognizant of the increased risk of bleeding associated with this combination due to the additive inhibitory effects of salicylates on platelet function.",
+  "Management": "It is recommended that these drugs be used together only when indicated by skilled personnel who are qualified and equipped to detect and treat bleeding complications. Patients should be closely monitored for signs of bleeding, especially at arterial puncture sites. Therapy should be discontinued immediately if serious or uncontrollable bleeding or thrombocytopenia occurs.",
+  "References": "[1] Hirsch J, Dalen J, Guyatt G, American College of Chest Physicians \"The sixth (2000) ACCP guidelines for antithrombotic therapy for prevention and treatment of thrombosis. American College of Physicians.\" Chest 119(1 Suppl) (2001): 1S-2S | [2] Klinkhardt U, Kirchmaier CM, Westrup D, Graff J, Mahnel R, Breddin HK, Harder S \"Ex vivo-in vitro interaction between aspirin, clopidogrel, and the glycoprotein IIb/IIIa inhibitors abciximab and SR121566A.\" Clin Pharmacol Ther 67 (2000): 305-13 | [3] \"Product Information. Integrilin (eptifibatide).\" Schering Laboratories, Kenilworth, NJ. | [4] \"Product Information. ReoPro (abciximab).\" Lilly, Eli and Company, Indianapolis, IN."
+}

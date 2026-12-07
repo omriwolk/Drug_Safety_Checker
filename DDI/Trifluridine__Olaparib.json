@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Olaparib",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Olaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "301531",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other myelosuppressive agents may potentiate and prolong the bone marrow toxicity associated with olaparib.",
+  "Management": "Caution is advised if olaparib is prescribed with other myelosuppressive agents. Complete blood counts should be performed at baseline and monthly thereafter. Do not start olaparib until patients have recovered from hematologic toxicity caused by previous chemotherapy. For prolonged hematologic toxicities, olaparib should be interrupted and blood counts monitored weekly until recovery. If the levels have not recovered to CTCAE Grade 1 or less after 4 weeks, a haematologist should be consulted for further investigations, including bone marrow analysis and blood sample for cytogenetics. If MDS/AML is confirmed, discontinue olaparib. Patients should be advised to contact their physician if they experience weakness, fatigue, fever, weight loss, infections, shortness of breath, unusual bleeding or bruising, or blood in urine or stool.",
+  "References": "[1] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals (2014):"
+}

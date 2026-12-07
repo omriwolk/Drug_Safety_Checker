@@ -1,0 +1,12 @@
+{
+  "name": "Verteporfin<->Polymyxin B",
+  "Drug_A": "Verteporfin",
+  "Drug_B": "Polymyxin B",
+  "Level": "Minor",
+  "Interaction_ID": "175973",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Drugs that enhance the uptake of verteporfin into the vascular epithelium may increase the therapeutic effect of this drug. If clinically appropriate, the morning dose of calcium channel blocker may be skipped on the day of the procedure to minimize the effect.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Visudyne (verteporfin)\" Valeant Pharmaceuticals, Costa Mesa, CA."
+}

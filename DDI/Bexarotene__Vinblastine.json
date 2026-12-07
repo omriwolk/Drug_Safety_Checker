@@ -1,0 +1,12 @@
+{
+  "name": "Bexarotene<->Vinblastine",
+  "Drug_A": "Bexarotene",
+  "Drug_B": "Vinblastine",
+  "Level": "Moderate",
+  "Interaction_ID": "43400",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with bexarotene may decrease the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4. The proposed mechanism is increased clearance due to induction of CYP450 3A4 activity by bexarotene.",
+  "Management": "Caution is advised if bexarotene is prescribed concomitantly with medications that are primarily metabolized by CYP450 3A4, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever bexarotene is added to or withdrawn from therapy.",
+  "References": "[1] Wakelee HA, Takimoto CH, Lopez-Anaya A, et al. \"The effect of bexarotene on atorvastatin pharmacokinetics: results from a phase I trial of bexarotene plus chemotherapy in patients with advanced non-small cell lung cancer.\" Cancer Chemother Pharmacol 69 (2012): 563-71 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Warfarin<->Givosiran",
+  "Drug_A": "Warfarin",
+  "Drug_B": "Givosiran",
+  "Level": "Moderate",
+  "Interaction_ID": "122426",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with givosiran may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of CYP450 1A2 and/or CYP450 2D6. The proposed mechanism is decreased clearance due to givosiran-mediated inhibition of CYP450 1A2 and 2D6 isoenzymes.",
+  "Management": "Caution and monitoring are recommended when givosiran is given with drugs that are substrates of CYP450 1A2 and/or 2D6. Concomitant use should generally be avoided with CYP450 1A2 or 2D6 substrates that have a narrow therapeutic range where minimal concentration changes may lead to serious or life-threatening toxicities. If concomitant use is unavoidable, the dosage of the CYP450 1A2 or 2D6 substrate should be reduced according to approved product labeling or clinical response and tolerance. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever givosiran is added to or withdrawn from therapy with these drugs.",
+  "References": "[1] \"Product Information. Givlaari (givosiran).\" Alnylam Pharmaceuticals, Cambridge, MA."
+}

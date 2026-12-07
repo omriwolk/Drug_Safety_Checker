@@ -1,0 +1,12 @@
+{
+  "name": "Eltrombopag<->Boceprevir",
+  "Drug_A": "Eltrombopag",
+  "Drug_B": "Boceprevir",
+  "Level": "Minor",
+  "Interaction_ID": "97635",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with eltrombopag may alter the pharmacokinetics of boceprevir. The clinical significance is unknown, although the potential for more substantial changes during multiple dosing of eltrombopag cannot be ruled out. Boceprevir did not have an effect on the plasma concentrations of eltrombopag.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC. | [5] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Flurbiprofen<->Ibrutinib",
+  "Drug_A": "Flurbiprofen",
+  "Drug_B": "Ibrutinib",
+  "Level": "Major",
+  "Interaction_ID": "183696",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of ibrutinib and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications.",
+  "Management": "Concomitant use of other medications that interfere with platelet function or coagulation should be considered cautiously in patients treated with ibrutinib. Close clinical and laboratory observation for bleeding complications is recommended during therapy. The INR should be monitored more frequently during coadministration of warfarin.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [4] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA."
+}

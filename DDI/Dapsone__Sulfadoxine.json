@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Sulfadoxine",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Sulfadoxine",
+  "Level": "Moderate",
+  "Interaction_ID": "190431",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of oral or topical dapsone with other agents associated with methemoglobinemia may have additive effects and theoretically increase the risk of drug-induced methemoglobinemia. Oral and topical dapsone have been associated with methemoglobinemia, and the risk is increased in patients with glucose-6-phosphate dehydrogenase (G6PD) deficiency or congenital or idiopathic methemoglobinemia.",
+  "Management": "Concurrent use of oral or topical dapsone with other methemoglobinemia-inducing medications should be followed with monitoring for signs and symptoms of methemoglobinemia (e.g., cyanosis, hypoxia).",
+  "References": "[1] \"Product Information. Aczone (dapsone topical).\" QLT USA, Inc, Fort Collins, CO. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

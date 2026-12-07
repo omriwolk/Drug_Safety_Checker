@@ -1,0 +1,12 @@
+{
+  "name": "Oxytetracycline<->Lithium carbonate",
+  "Drug_A": "Oxytetracycline",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "131844",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with tetracyclines may increase the plasma concentrations of lithium and the risk of toxicity. In addition, cases of pseudotumor cerebri have been reported following administration of minocycline with lithium. The mechanism is unknown; however, a proposed mechanism suggests that tetracyclines may adversely affect the renal clearance of lithium. The clinical relevance of this interaction has not been determined. A dosage adjustment for lithium may be required in patients who must take both drugs concomitantly and patients should be monitored for clinical and laboratory evidence of lithium toxicity. Patients should be advised to notify their doctor if they experience symptoms of possible lithium toxicity such as drowsiness, dizziness, weakness, ataxia, vomiting, diarrhea, thirst, blurry vision, tinnitus, tremor, or increased urination.",
+  "Management": "-",
+  "References": "[1] McGennis AJ \"Lithium Carbonate and tetracycline interaction.\" Br Med J 1 (1978): 1183 | [2] Jonnalagadda J, Saito E, Kafantaris V \"Lithium, minocycline, and pseudotumor cerebri.\" J Am Acad Child Adolesc Psychiatry 44 (2005): 209 | [3] Miller SC \"Doxycycline-induced lithium toxicity.\" J Clin Psychopharmacol 17 (1997): 545 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Fankhauser MP, Lindon JL, Connolly B, Healey WJ \"Evaluation of lithium-tetracycline interaction.\" Clin Pharm 7 (1988): 314-7 | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

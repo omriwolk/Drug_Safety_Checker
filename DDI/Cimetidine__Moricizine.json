@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Moricizine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Moricizine",
+  "Level": "Moderate",
+  "Interaction_ID": "65676",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited data suggest that cimetidine may inhibit the hepatic metabolism of moricizine. Bioavailability, plasma concentrations, and half-life of moricizine may be increased and may increase the risk of ECG changes (e.g., QRS and PR interval prolongation).",
+  "Management": "The patient should be monitored for clinical and laboratory evidence of moricizine toxicity during coadministration. Patients should be advised to immediately report any chest pain, palpitations, or irregular heartbeat. A decreased dose of moricizine may be necessary. Ranitidine is not expected to interact and may be considered as an alternative to cimetidine.",
+  "References": "[1] Clyne CA, Estes NA, Wang PJ \"Moricizine.\" N Engl J Med 327 (1992): 255-60"
+}

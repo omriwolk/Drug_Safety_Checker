@@ -1,0 +1,12 @@
+{
+  "name": "Amlodipine<->Gadoxetic acid",
+  "Drug_A": "Amlodipine",
+  "Drug_B": "Gadoxetic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "291311",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of calcium channel blockers may increase the cardiovascular effects of ionic X-ray contrast media. The mechanism is unknown.",
+  "Management": "Patients taking calcium channel blockers should be closely monitored for increased cardiovascular effects of ionic X-ray contrast media, such as hypotension. Use of a nonionic contrast agent, such as iopamidol, may be considered instead of ionic contrast where clinically appropriate.",
+  "References": "[1] Morris DL, Wisneski JA, Gertz EW, et al. \"Potentiation by nifedipine and diltiazem of the hypotensive response after contrast angiography.\" J Am Coll Cardiol 6 (1985): 785-91 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

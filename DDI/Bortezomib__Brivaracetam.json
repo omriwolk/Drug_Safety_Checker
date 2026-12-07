@@ -1,0 +1,12 @@
+{
+  "name": "Bortezomib<->Brivaracetam",
+  "Drug_A": "Bortezomib",
+  "Drug_B": "Brivaracetam",
+  "Level": "Minor",
+  "Interaction_ID": "45879",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C19 may increase the plasma concentrations of brivaracetam, which is partially metabolized by the isoenzyme. The risk of a clinically relevant CYP450 2C19-mediated interaction is considered to be low according to the manufacturer.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Briviact (brivaracetam).\" UCB Pharma Inc, Smyrna, GA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

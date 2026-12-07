@@ -1,0 +1,12 @@
+{
+  "name": "Artesunate<->Revefenacin",
+  "Drug_A": "Artesunate",
+  "Drug_B": "Revefenacin",
+  "Level": "Moderate",
+  "Interaction_ID": "161032",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of revefenacin with inhibitors of organic anion transporting polypeptide (OATP) 1B1 and/or 1B3 may increase systemic exposure to its active metabolite, which has been reported to be a substrate of the hepatic uptake transporters.",
+  "Management": "Concomitant use of revefenacin with OATP 1B1 and/or 1B3 inhibitors is not recommended.",
+  "References": "[1] \"Product Information. Yupelri (revefenacin).\" Mylan Specialty, Morgantown, WV. | [2] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [3] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI. | [4] \"Product Information. Yupelri (revefenacin).\" Mylan Specialty, Morgantown, WV. | [5] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [6] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI. | [7] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

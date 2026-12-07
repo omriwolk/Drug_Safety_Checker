@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Enasidenib",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Enasidenib",
+  "Level": "Major",
+  "Interaction_ID": "98850",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of enasidenib with rosuvastatin may increase the blood concentrations of rosuvastatin leading to signs and symptoms of myopathy and rhabdomyolysis. The proposed mechanism is decreased rosuvastatin clearance due to enasidenib -mediated inhibition of organic anion transporting polypeptides (OATP) 1B1/1B3 and breast cancer resistance protein (BCRP) transporters.",
+  "Management": "Patients coadministered enasidenib and rosuvastatin should be closely monitored for myopathy and rhabdomyolysis. Patients should be advised to promptly report unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever. If symptoms occur, the rosuvastatin dose should be adjusted as recommended in the rosuvastatin product labeling.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Idhifa (enasidenib).\" Celgene Corporation, Summit, NJ."
+}

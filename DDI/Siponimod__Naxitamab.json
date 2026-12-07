@@ -1,0 +1,12 @@
+{
+  "name": "Siponimod<->Naxitamab",
+  "Drug_A": "Siponimod",
+  "Drug_B": "Naxitamab",
+  "Level": "Major",
+  "Interaction_ID": "166310",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of siponimod with antineoplastic, immunosuppressive, or other immune-modulating therapies may increase the risk of unintended additive immunosuppressive effects.",
+  "Management": "The safety and efficacy of siponimod in combination with antineoplastic, immunosuppressive, or immune-modulating agents have not been evaluated. Caution is advised during coadministration and for 3 to 4 weeks after the last dose of siponimod. When switching from drugs with prolonged immune effects to siponimod, the half-life and mode of action of these drugs must be considered to avoid unintended additive immunosuppressive effects while at the same time minimizing risk of disease reactivation.",
+  "References": "[1] \"Product Information. Mayzent (siponimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

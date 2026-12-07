@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Oxtriphylline",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Oxtriphylline",
+  "Level": "Moderate",
+  "Interaction_ID": "171501",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "In one study, theophylline clearance was reduced by 37% and theophylline half-life increased by 42% during concomitant ticlopidine therapy. The exact mechanism of this interaction is not known, but ticlopidine probably interferes with theophylline metabolism.",
+  "Management": "Theophylline levels and clinical response should be monitored when ticlopidine therapy is initiated or discontinued. Patients should be advised to report any signs of theophylline toxicity during concurrent therapy, including nausea, vomiting, diarrhea, headache, restlessness, insomnia, or irregular heartbeat to their physician.",
+  "References": "[1] Colli A, Buccino G, Cocciolo M, Parravicini R, Elli GM, Scaltrini G \"Ticlopidine-theophylline interaction.\" Clin Pharmacol Ther 41 (1987): 358-62 | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

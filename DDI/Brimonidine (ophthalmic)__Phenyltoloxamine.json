@@ -1,0 +1,12 @@
+{
+  "name": "Brimonidine (ophthalmic)<->Phenyltoloxamine",
+  "Drug_A": "Brimonidine (ophthalmic)",
+  "Drug_B": "Phenyltoloxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "289291",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topically administered alpha-2 adrenergic receptor agonists such as apraclonidine and brimonidine are systemically absorbed, with the potential for producing rare but clinically significant systemic effects. Although the interaction has not been specifically studied, the possibility of an additive or potentiating effect with central nervous system (CNS) depressants such as alcohol, barbiturates, opiates, anxiolytics, sedatives, and anesthetics should be considered. Additive hypotensive effects and orthostasis may also occur with some CNS depressants and other agents that have these effects, particularly during initial dosing and/or parenteral administration.",
+  "Management": "Patients receiving topical alpha-2 adrenergic receptor agonists in combination with agents that can cause CNS depression should be made aware of the potential for increased adverse effects such as drowsiness, dizziness, lightheadedness and confusion, and counseled to avoid activities requiring mental alertness until they know how these agents affect them. Patients should also avoid rising abruptly from a sitting or recumbent position and notify their physician if they experience orthostasis or tachycardia.",
+  "References": "[1] \"Product Information. Iopidine (apraclonidine ophthalmic).\" Alcon Laboratories Inc | [2] \"Product Information. Alphagan (brimonidine ophthalmic).\" Allergan Inc (2001): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Pekdemir M, Yanturali S, Karakus G \"More than just an ocular solution.\" Emerg Med J 22 (2005): 753-4 | [5] \"Product Information. Mirvaso (brimonidine topical).\" Galderma Laboratories Inc (2013):"
+}

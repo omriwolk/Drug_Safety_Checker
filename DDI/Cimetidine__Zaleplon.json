@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Zaleplon",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Zaleplon",
+  "Level": "Moderate",
+  "Interaction_ID": "65823",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant administration of zaleplon and cimetidine resulted in an 85% increase in the area under the plasma concentration versus time curve for zaleplon. Cimetidine inhibits both aldehyde oxidase and CYP450 3A4, the primary enzymes responsible for metabolism of zaleplon.",
+  "Management": "If these drugs are used concurrently, the initial dose of zaleplon should be reduced to 5 mg. Patients should be monitored for excessive CNS depression, memory impairment, loss of coordination, and dizziness.",
+  "References": "[1] \"Product Information. Sonata (zaleplon)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Sonata (zaleplon)\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

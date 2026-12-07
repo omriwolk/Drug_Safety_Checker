@@ -1,0 +1,12 @@
+{
+  "name": "Edrophonium<->Homatropine",
+  "Drug_A": "Edrophonium",
+  "Drug_B": "Homatropine",
+  "Level": "Moderate",
+  "Interaction_ID": "300424",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Anticholinergic agents and other agents with significant anticholinergic activity (e.g., clozapine, class IA antiarrhythmics especially disopyramide) may antagonize the effects of cholinergic skeletal muscle stimulants (e.g., ambenonium, edrophonium, guanidine, neostigmine, pyridostigmine). Although this interaction may be desirable in some situations, such as when atropine is used to treat excessive muscarinic side effects and cholinergic crisis induced by anticholinesterase overdose, unintentional or indiscriminate use of anticholinergic agents in the treatment of myasthenia gravis may exacerbate symptoms. In addition, such use may mask the less serious, gastrointestinal signs of cholinergic overdose and lead to inadvertent induction of cholinergic crisis, which can produce respiratory paralysis and death.",
+  "Management": "Agents with potent anticholinergic activity should preferably be avoided in patients receiving cholinergic skeletal muscle stimulants. If concurrent use is necessary, patients treated for myasthenia gravis should be monitored for potential exacerbation of symptoms. Caution is advised not only because anticholinergic agents may mask the signs of a cholinergic overdose, but also because increasing muscle weakness associated with disease aggravation may be difficult to distinguish from that due to cholinergic crisis.",
+  "References": "[1] \"Product Information. Mestinon (pyridostigmine).\" ICN Pharmaceuticals Inc (2001):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Desflurane",
+  "Drug_A": "Morphine",
+  "Drug_B": "Desflurane",
+  "Level": "Moderate",
+  "Interaction_ID": "32208",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Opioids may be expected to decrease the minimum alveolar concentration required for inhalation anesthetics. When these agents are used concomitantly, less inhalation anesthetic may be required.",
+  "Management": "In general, anesthesia should be titrated to clinical effect by those experienced in anesthesia technique and in the care of patients receiving opioids.",
+  "References": "[1] \"Product Information. Ultane (sevoflurane).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Inagaki Y, Kuzukawa A \"Effects of epidural and intravenous buprenorphine on halothane minimum alveolar anesthetic concentration and hemodynamic responses.\" Anesth Analg 84 (1997): 100-5 | [3] \"Product Information. Orlaam (levomethadyl acetate)\" Roxanne Laboratories Inc, Columbus, OH."
+}

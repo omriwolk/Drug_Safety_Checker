@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan (liposomal)<->Ketoconazole",
+  "Drug_A": "Irinotecan (liposomal)",
+  "Drug_B": "Ketoconazole",
+  "Level": "Major",
+  "Interaction_ID": "123111",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with certain azole antifungal agents may significantly increase the plasma concentrations of irinotecan and its active metabolite, SN-38. CYP450 3A4 is the isoenzyme responsible for the metabolic conversion of irinotecan to its inactive metabolite, APC. Inhibition of APC formation results in more irinotecan metabolism to SN-38, an active and toxic metabolite. High plasma levels of irinotecan and SN-38 may increase the risk of potentially fatal toxicities such as severe diarrhea, neutropenia, sepsis, and thromboembolism.",
+  "Management": "Concomitant use of irinotecan with ketoconazole or itraconazole is considered contraindicated. Ketoconazole should be discontinued for at least one week before initiation of treatment with irinotecan, and itraconazole should be discontinued for up to two weeks before. Some authorities consider concomitant administration of irinotecan to be contraindicated during and for 2 weeks after treatment with itraconazole.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] \"Product Information. Onivyde (irinotecan liposomal).\" Merrimack Pharmaceuticals, Cambridge, MA. | [3] Phansalker S, Desai AA, Bell D, et al \"High-priority drug-drug interactions for use in electronic health records.\" J Am Med Inform Assoc 19 (2012): 735-43 | [4] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Nizoral (ketoconazole).\" Janssen Pharmaceutica, Titusville, NJ. (1992): | [8] \"Product Information. Camptosar (irinotecan).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

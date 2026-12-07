@@ -1,0 +1,12 @@
+{
+  "name": "Ganciclovir<->Mycophenolic acid",
+  "Drug_A": "Ganciclovir",
+  "Drug_B": "Mycophenolic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "125040",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Data from a single-dose study do not suggest the potential for a clinically significant pharmacokinetic interaction between mycophenolic acid and ganciclovir in patients with normal renal function. However, since ganciclovir and the glucuronide metabolite of mycophenolic acid are both eliminated primarily by the kidney, plasma levels of both may increase in renal impairment due to competition for renal tubular secretion. In addition, use of mycophenolic acid and ganciclovir may increase the risk and severity of hematologic toxicity due to additive myelosuppressive effects.",
+  "Management": "Caution is advised if ganciclovir or its prodrug, valganciclovir, must be used concomitantly with mycophenolic acid products in patients with impaired renal function. Close monitoring for toxicities such as myelo- and immunosuppression is recommended.",
+  "References": "[1] \"Product Information. Valcyte (valganciclovir)\" Roche Laboratories, Nutley, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Wolfe EJ, Mathur V, Tomlanovich S, Jung D, Wong R, Griffy K, Aweeka FT \"Pharmacokinetics of mycophenolate mofetil and intravenous ganciclovir alone and in combination in renal transplant recipients.\" Pharmacotherapy 17 (1997): 591-8 | [4] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [7] Brown F, Banken L, Saywell K, Arum I \"Pharmacokinetics of valganciclovir and ganciclovir following multiple oral dosages of valganciclovir in HIV- and CMV-seropositiv volunteers.\" Clin Pharmacokinet 37 (1999): 167-76 | [8] \"Product Information. Valcyte (valganciclovir)\" Roche Laboratories, Nutley, NJ. | [9] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

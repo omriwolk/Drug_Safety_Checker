@@ -1,0 +1,12 @@
+{
+  "name": "Succinylcholine<->Irinotecan (liposomal)",
+  "Drug_A": "Succinylcholine",
+  "Drug_B": "Irinotecan (liposomal)",
+  "Level": "Minor",
+  "Interaction_ID": "109301",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretically, irinotecan may augment the pharmacologic effect of depolarizing neuromuscular blocking agents due to its anticholinesterase activity. Depolarizing neuromuscular blocking agents are rapidly hydrolyzed by plasma cholinesterase, thus inhibitors of cholinesterase may reduce their clearance from plasma and prolong their effect. However, the interaction has not been studied or reported in a clinical setting.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Anectine (succinylcholine).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] \"Product Information. Camptosar (irinotecan).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

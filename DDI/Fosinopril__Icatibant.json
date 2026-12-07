@@ -1,0 +1,12 @@
+{
+  "name": "Fosinopril<->Icatibant",
+  "Drug_A": "Fosinopril",
+  "Drug_B": "Icatibant",
+  "Level": "Moderate",
+  "Interaction_ID": "184353",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Icatibant and angiotensin-converting enzyme (ACE) inhibitors may antagonize the pharmacological effects of one another. Icatibant is a competitive bradykinin B2 receptor antagonist. In contrast, ACE inhibitors enhance the levels of bradykinin, which is a vasodilator thought to be responsible for the characteristic symptoms of hereditary angioedema including localized swelling, inflammation, and pain. Following bradykinin challenge, intravenous administration of icatibant inhibited the development of bradykinin-induced hypotension, vasodilation, and reflex tachycardia in a dose- and time-dependent manner in healthy young subjects. Icatibant may, therefore, attenuate the antihypertensive effect of ACE inhibitors.",
+  "Management": "Concomitant use of icatibant and ACE inhibitors should be avoided. Patients with hereditary angioedema (HAE) should generally not take ACE inhibitors because they may precipitate or exacerbate acute attacks of HAE.",
+  "References": "[1] \"Product Information. Firazyr (icatibant).\" Shire US Inc, Florence, KY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [6] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [7] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

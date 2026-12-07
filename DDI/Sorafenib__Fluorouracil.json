@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Fluorouracil",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Fluorouracil",
+  "Level": "Moderate",
+  "Interaction_ID": "166864",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with sorafenib may alter the plasma concentrations of fluorouracil. The mechanism of interaction has not been described.",
+  "Management": "Caution is advised if fluorouracil is prescribed in combination with sorafenib. Patients should be monitored closely for altered efficacy or potential toxicities of fluorouracil such as leukopenia, thrombocytopenia, stomatitis, esophagopharyngitis, gastrointestinal ulceration or bleeding, and diarrhea.",
+  "References": "[1] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Fluorouracil injection (fluorouracil).\" Roche Laboratories, Nutley, NJ. | [3] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

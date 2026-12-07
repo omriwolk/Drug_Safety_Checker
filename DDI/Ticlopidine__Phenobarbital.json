@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Phenobarbital",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "171502",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C19 may theoretically increase the plasma concentrations of phenobarbital, which is a substrate of the isoenzyme. No precautions appear to be necessary during coadministration of phenobarbital with CYP450 2C19 inhibitors. However, dosage adjustments may be necessary if an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] Klotz U \"The role of pharmacogenetics in the metabolism of antiepileptic drugs: pharmacokinetic and therapeutic implications.\" Clin Pharmacokinet 46 (2007): 271-9 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [4] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [5] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [6] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1 | [7] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8"
+}

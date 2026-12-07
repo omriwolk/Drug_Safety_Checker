@@ -1,0 +1,12 @@
+{
+  "name": "Cholestyramine<->Teriflunomide",
+  "Drug_A": "Cholestyramine",
+  "Drug_B": "Teriflunomide",
+  "Level": "Major",
+  "Interaction_ID": "64817",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with bile acid sequestrants may decrease the plasma concentrations of teriflunomide. The proposed mechanism involves an interruption of enterohepatic recycling and/or gastrointestinal dialysis of teriflunomide.",
+  "Management": "Concomitant administration of these drugs is not recommended unless an accelerated elimination is desired. An alternative to bile acid sequestrants should be considered as separating drug administration times is unlikely to be effective at avoiding the interaction.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

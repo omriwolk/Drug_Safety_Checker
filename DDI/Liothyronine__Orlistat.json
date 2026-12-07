@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Orlistat",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Orlistat",
+  "Level": "Moderate",
+  "Interaction_ID": "100525",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Orlistat may interfere with the gastrointestinal absorption of levothyroxine and other thyroid hormones. The exact mechanism of interaction is unknown.",
+  "Management": "Orlistat and oral thyroid hormone preparations should be administered at least 4 hours apart. Close clinical and laboratory monitoring of thyroid function is recommended. Patients should be advised to contact their physician if they experience symptoms of hypothyroidism such as fatigue, muscle weakness or pain, joint stiffness, depression, constipation, hoarseness, weight gain, hair loss, brittle nails, pale or dry skin, cold intolerance, memory problems, confusion, or menstrual irregularities.",
+  "References": "[1] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Madhava K, Hartley A \"Hypothyroidism in thyroid carcinama follow-up: orlistat may inhibit the absorption of thyroxine.\" Clin Oncol 17 (2005): 492 | [3] \"Product Information. Xenical (orlistat).\" Roche Laboratories, Nutley, NJ. | [4] Filippatos TD, Derdemezis CS, Gazi IF, Nakou ES, Mikhailidis DP, Elisaf MS \"Orlistat-associated adverse effects and drug interactions: a critical review.\" Drug Saf 31 (2008): 53-65 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [7] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

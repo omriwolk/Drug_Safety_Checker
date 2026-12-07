@@ -1,0 +1,12 @@
+{
+  "name": "Octreotide<->Nifedipine",
+  "Drug_A": "Octreotide",
+  "Drug_B": "Nifedipine",
+  "Level": "Moderate",
+  "Interaction_ID": "8912",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Somatostatin analogs (e.g., octreotide, lanreotide) can decrease heart rate and may potentiate the bradycardic effects of drugs like beta-blockers, calcium channel blockers, digitalis glycosides, and certain antiarrhythmic agents (e.g., class I antiarrhythmics, adenosine, amiodarone).",
+  "Management": "Caution is advised if somatostatin analogs are prescribed with agents that exhibit bradycardic effects, including ophthalmic formulations of beta-blockers. Heart rate and blood pressure should be monitored.",
+  "References": "[1] \"Product Information. Sandostatin (octreotide).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [2] \"Product Information. Somatuline Depot (lanreotide).\" Ipsen Inc, Milford, MA. | [3] \"Product Information. Sandostatin (octreotide).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [4] \"Product Information. Somatuline Depot (lanreotide).\" Ipsen Inc, Milford, MA. | [5] Katz MD, Erstad BL \"Octreotide, a new somatostatin analogue.\" Clin Pharm 8 (1989): 255-73 | [6] Ho PJ, Boyajy LD, Greenstein E, Barkan AL \"Effect of chronic octreotide treatment on intestinal absorption in patients with acromegaly.\" Dig Dis Sci 38 (1993): 309-15 | [7] Landgraf R, Landgraf-Leurs MM, Nusser J, et al \"Effect of somatostatin analogue (SMS201-995) on cyclosporine levels.\" Transplantation 44 (1987): 724-5"
+}

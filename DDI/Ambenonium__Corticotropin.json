@@ -1,0 +1,12 @@
+{
+  "name": "Ambenonium<->Corticotropin",
+  "Drug_A": "Ambenonium",
+  "Drug_B": "Corticotropin",
+  "Level": "Moderate",
+  "Interaction_ID": "74641",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Corticosteroids and adrenocorticotropic agents may diminish the therapeutic effects of acetylcholinesterase inhibitors in myasthenia gravis. The mechanism of interaction is unknown. Marked deterioration in muscle strength has been reported in patients with myasthenia gravis shortly after the initiation of corticosteroid therapy, particularly when high dosages were used.",
+  "Management": "Corticosteroid therapy should be instituted at relatively low dosages (15 to 25 mg/day of prednisone or equivalent) and in a controlled setting in patients with myasthenia gravis. Respiratory support should be available, and the dosage should be increased stepwise as tolerated (approximately 5 mg/day of prednisone or equivalent at 2- to 3-day intervals until marked clinical improvement or a dosage of 50 mg/day is reached). Dose reductions of the acetylcholinesterase inhibitor may be required as symptoms improve, which often may be delayed and gradual.",
+  "References": "[1] Patten BM, Oliver KL, Engel WK \"Adverse interaction between steroid hormones and anticholinesterase drugs.\" Neurology 24 (1974): 442-9 | [2] Brunner NG, Namba T, Grob D \"Corticosteroids in management of severe, generalized myasthenia gravis.\" Neurology 22 (1972): 603-10 | [3] Namba T \"Corticotropin therapy in patients with myasthenia gravis.\" Arch Neurol 26 (1972): 144-50 | [4] Fauci AS, Braunwald E, Isselbacher KJ, Wilson JD, Martin JB, Kasper DL, Hauser SL, Longo DL, eds. \"Harrison's Principles of Internal Medicine. 14th ed.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [5] Millikan CH, Eaton LM \"Clinical evaluation of ACTH and cortisone in myasthenia gravis.\" Neurology 1 (1951): 145-52"
+}

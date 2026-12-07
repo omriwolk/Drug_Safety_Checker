@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine (bismuth citrate)<->Dasatinib",
+  "Drug_A": "Ranitidine (bismuth citrate)",
+  "Drug_B": "Dasatinib",
+  "Level": "Major",
+  "Interaction_ID": "80382",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Nonclinical data indicate that the solubility of dasatinib is pH-dependent. Therefore, long-term suppression of gastric acid secretion by H2-receptor antagonists or proton pump inhibitors is likely to reduce dasatinib systemic exposure.",
+  "Management": "Concomitant use of dasatinib with H2-receptor antagonists or proton pump inhibitors is not recommended. If gastric acidity management is necessary, antacids should be considered in place of these agents. However, patients treated with dasatinib should avoid taking antacids or oral medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution) for at least two hours before and two hours after administration of dasatinib.",
+  "References": "[1] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

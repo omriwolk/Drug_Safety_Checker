@@ -1,0 +1,12 @@
+{
+  "name": "Acitretin<->Methotrexate",
+  "Drug_A": "Acitretin",
+  "Drug_B": "Methotrexate",
+  "Level": "Major",
+  "Interaction_ID": "7064",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of etretinate (of which acitretin is the active metabolite) in combination with methotrexate has been associated with an increased risk of hepatitis. The exact mechanism of interaction is unknown but does not appear to be pharmacokinetically related. These agents individually have been associated with the development of hepatotoxicity and may have additive effects during coadministration.",
+  "Management": "The use of acitretin in combination with methotrexate is considered contraindicated.",
+  "References": "[1] \"Product Information. Soriatane (acitretin).\" Roche Laboratories, Nutley, NJ. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Larsen FG, Nielsen-Kudsk F, Jakobsen P, Schroder H, Kragballe K \"Interaction of etretinate with methotrexate pharmacokinetics in psoriatic patients.\" J Clin Pharmacol 30 (1990): 802-7 | [5] Zachariae H \"Dangers of methotrexate/etretinate combination therapy.\" Lancet 1 (1988): 422 | [6] Zachariae H \"Methotrexate and etretinate as concurrent therapies in the treatment of psoriasis.\" Arch Dermatol 120 (1984): 155 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] \"Product Information. Soriatane (acitretin).\" Roche Laboratories, Nutley, NJ. | [10] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [11] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [12] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

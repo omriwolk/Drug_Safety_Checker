@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Tolterodine",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Tolterodine",
+  "Level": "Moderate",
+  "Interaction_ID": "62497",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are inhibitors of CYP450 3A4 may increase the plasma concentrations of tolterodine, which is partially metabolized by the isoenzyme. The possibility of prolonged and/or increased pharmacologic effects of tolterodine should be considered. Although tolterodine is primarily metabolized by CYP450 2D6, there is some evidence that CYP450 3A4 may play a minor role, thus any alteration in its activity levels could conceivably affect the metabolism of tolterodine.",
+  "Management": "The manufacturer recommends a maximum tolterodine dosage of 1 mg twice daily in patients receiving concomitant CYP450 3A4 inhibitors. Close clinical and laboratory monitoring is advised whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to notify their physician if they experience an irregular heartbeat, severe blurry vision, difficulty urinating, dry mouth, headache, drowsiness, dizziness, or GI upset.",
+  "References": "[1] \"Product Information. Detrol (tolterodine).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] Brynne N, Forslund C, Hallen B, Gustafsson LL, Bertilsson L \"Ketoconazole inhibits the metabolism of tolterodine in subjects with deficient CYP2D6 activity.\" Br J Clin Pharmacol 48 (1999): 564-72"
+}

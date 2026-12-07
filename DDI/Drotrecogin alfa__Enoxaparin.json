@@ -1,0 +1,12 @@
+{
+  "name": "Drotrecogin alfa<->Enoxaparin",
+  "Drug_A": "Drotrecogin alfa",
+  "Drug_B": "Enoxaparin",
+  "Level": "Major",
+  "Interaction_ID": "177776",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Drugs that can affect hemostasis such as dextran, platelet inhibitors, thrombin inhibitors, thrombolytic agents, or other anticoagulants may potentiate the risk of bleeding complications associated with the use of a low molecular weight heparin (LMWH), heparinoid, or fondaparinux. In patients receiving neuraxial anesthesia or spinal puncture, the risk of developing an epidural or spinal hematoma during LMWH, heparinoid, or fondaparinux therapy may also be increased by the concomitant use of other drugs that affect coagulation. The development of epidural and spinal hematoma can lead to long-term or permanent paralysis.",
+  "Management": "In general, any agent that can enhance the risk of hemorrhage including other anticoagulants should be discontinued prior to initiation of LMWH, heparinoid, or fondaparinux therapy. If coadministration is necessary, it should be undertaken with caution and only after thorough assessment of risks and benefits. Close clinical and laboratory observation for bleeding complications is recommended. Patients undergoing neuraxial intervention and treated with these agents should also be monitored frequently for signs and symptoms of neurologic impairment such as midline back pain, sensory and motor deficits (numbness or weakness in lower limbs), and bowel or bladder dysfunction. The optimal timing between the administration of anticoagulants and neuraxial procedures is not known.",
+  "References": "[1] \"Product Information. Fragmin (dalteparin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. Normiflo (ardeparin).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] \"Product Information. Lovenox (enoxaparin).\" Rhone-Poulenc Rorer, Collegeville, PA. | [4] \"Product Information. Innohep (tinzaparin)\" DuPont Pharmaceuticals, Wilmington, DE. | [5] \"Product Information. Arixtra (fondaparinux).\" Organon, West Orange, NJ. | [6] \"Product Information. Orgaran (danaparoid).\" Organon, West Orange, NJ. | [7] Price AJ, Frcpath DO \"Is there a clinical interaction between low molecular weight heparin and non-steroidal analgesics after total hip replacement?\" Ann R Coll Surg Engl 77 (1995): 395"
+}

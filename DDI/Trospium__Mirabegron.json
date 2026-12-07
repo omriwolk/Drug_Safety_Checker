@@ -1,0 +1,12 @@
+{
+  "name": "Trospium<->Mirabegron",
+  "Drug_A": "Trospium",
+  "Drug_B": "Mirabegron",
+  "Level": "Moderate",
+  "Interaction_ID": "111188",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Urinary retention has been reported during postmarketing use of mirabegron in patients receiving antimuscarinic medications for the treatment of overactive bladder.",
+  "Management": "Caution is advised if mirabegron is prescribed in combination with antimuscarinic medications used for the treatment of overactive bladder.",
+  "References": "[1] \"Product Information. Myrbetriq (mirabegron).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] \"Product Information. Myrbetriq (mirabegron).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

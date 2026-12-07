@@ -1,0 +1,12 @@
+{
+  "name": "Pimecrolimus (topical)<->Netupitant",
+  "Drug_A": "Pimecrolimus (topical)",
+  "Drug_B": "Netupitant",
+  "Level": "Minor",
+  "Interaction_ID": "290727",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of mirabegron, which has been shown in vitro to be a substrate of the isoenzyme.",
+  "Management": "No dosage adjustment is recommended when mirabegron is administered in combination with ketoconazole and probably other CYP450 3A4 inhibitors.",
+  "References": "[1] \"Product Information. Elidel (pimecrolimus topical).\" Novartis Pharmaceuticals (2002):"
+}

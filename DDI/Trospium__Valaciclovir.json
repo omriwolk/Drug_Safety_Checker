@@ -1,0 +1,12 @@
+{
+  "name": "Trospium<->Valaciclovir",
+  "Drug_A": "Trospium",
+  "Drug_B": "Valaciclovir",
+  "Level": "Moderate",
+  "Interaction_ID": "111252",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Theoretically, coadministration of trospium chloride with other drugs that are eliminated by active tubular secretion may result in increased plasma concentrations of trospium and/or the coadministered drug(s). The mechanism is competitive inhibition of renal excretion. Drugs that are thought to undergo active tubular secretion include acyclovir/valacyclovir, cidofovir, cimetidine, digoxin, flecainide, ganciclovir/valganciclovir, metformin, midodrine, morphine, pancuronium, procainamide, quinidine, ranitidine, tenofovir, triamterene, and vancomycin.",
+  "Management": "Patients receiving trospium chloride in combination with other drugs that undergo active tubular secretion should be monitored for excessive pharmacologic effects of one or both drugs, and the dosages of the drugs adjusted if necessary.",
+  "References": "[1] \"Product Information. Sanctura (trospium chloride).\" Odyssey Pharmaceutical, East Hanover, NJ. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Sanctura (trospium chloride).\" Odyssey Pharmaceutical, East Hanover, NJ."
+}

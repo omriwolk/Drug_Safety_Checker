@@ -1,0 +1,12 @@
+{
+  "name": "Rufinamide<->Ceritinib",
+  "Drug_A": "Rufinamide",
+  "Drug_B": "Ceritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "61421",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of ceritinib, which is a substrate of the isoenzyme.",
+  "Management": "Patients receiving ceritinib with CYP450 3A4 inducers should be monitored for potentially diminished pharmacologic response to ceritinib. Concomitant use should be avoided if an interaction is suspected.",
+  "References": "[1] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

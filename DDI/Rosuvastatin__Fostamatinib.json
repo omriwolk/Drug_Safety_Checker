@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Fostamatinib",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Fostamatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "162954",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with fostamatinib may increase the plasma concentrations of rosuvastatin. The proposed mechanism is decreased clearance due to inhibition of the breast cancer resistance protein (BCRP) transporter by fostamatinib.",
+  "Management": "Caution is advised when fostamatinib is used concurrently with rosuvastatin or other drugs that are known substrates of BCRP, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever fostamatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Tavalisse (fostamatinib).\" Rigel Pharmaceuticals, South San Francisco, CA."
+}

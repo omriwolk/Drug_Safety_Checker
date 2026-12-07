@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Disulfiram",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Disulfiram",
+  "Level": "Minor",
+  "Interaction_ID": "4684",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Disulfiram may increase the cardiovascular and CNS-stimulant effects of caffeine. The mechanism may be related to inhibition of caffeine metabolism in liver microsomes. Patients should be advised to limit their caffeine intake while they are taking disulfiram, particularly if they are experiencing excessive irritability, nervousness or insomnia.",
+  "Management": "-",
+  "References": "[1] Beach CA, Mays DC, Guiler RC, et al \"Inhibition of elimination of caffeine by disulfiram in normal subjects and recovering alcoholics.\" Clin Pharmacol Ther 39 (1986): 265-70 | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

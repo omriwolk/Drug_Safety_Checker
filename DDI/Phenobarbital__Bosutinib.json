@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Bosutinib",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Bosutinib",
+  "Level": "Major",
+  "Interaction_ID": "39751",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of bosutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of bosutinib with potent and moderate CYP450 3A4 inducers should be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [4] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

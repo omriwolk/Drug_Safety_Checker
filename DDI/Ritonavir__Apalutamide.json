@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Apalutamide",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27785",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with apalutamide may decrease the plasma concentrations of ritonavir and result in a potential loss of virologic response. The proposed mechanism is increased clearance due to apalutamide-mediated induction of CYP450 3A4, which is the isoenzyme primarily responsible for the metabolism of ritonavir. In addition, concomitant use of ritonavir may increase the plasma levels of apalutamide and risk of adverse effects, including seizures and fracture. The proposed mechanism is ritonavir-mediated inhibition of CYP450 3A4.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of ritonavir with apalutamide is considered contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [4] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [5] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

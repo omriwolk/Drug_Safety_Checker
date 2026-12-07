@@ -1,0 +1,12 @@
+{
+  "name": "Nortriptyline<->Dacomitinib",
+  "Drug_A": "Nortriptyline",
+  "Drug_B": "Dacomitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "78062",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with dacomitinib may increase the plasma concentrations of drugs that are substrates of the CYP450 2D6 isoenzyme. The mechanism is reduced clearance due to inhibition of CYP450 2D6 by dacomitinib.",
+  "Management": "Caution is advised if dacomitinib is used in combination with CYP450 2D6 substrates. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever dacomitinib is added to or withdrawn from therapy. Avoid concomitant use with dacomitinib where minimal increases in concentration of the CYP450 2D6 substrate may lead to serious or life-threatening toxicities.",
+  "References": "[1] \"Product Information. Vizimpro (dacomitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Ixabepilone",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Ixabepilone",
+  "Level": "Moderate",
+  "Interaction_ID": "121823",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ixabepilone, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ixabepilone with potent CYP450 3A4 inhibitors should generally be avoided. If coadministration is necessary, a reduction of the ixabepilone dosage to 20 mg/m2 should be considered. Based on pharmacokinetic studies, this dosage is predicted to adjust the ixabepilone systemic exposure (AUC) to the range observed without inhibitors. However, clinical data are lacking. Following discontinuation of the potent CYP450 3A4 inhibitor, a washout period of approximately one week should be allowed before the ixabepilone dosage is adjusted upward to the indicated dosage.",
+  "References": "[1] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ."
+}

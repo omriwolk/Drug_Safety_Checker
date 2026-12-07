@@ -1,0 +1,12 @@
+{
+  "name": "Aliskiren<->Potassium gluconate",
+  "Drug_A": "Aliskiren",
+  "Drug_B": "Potassium gluconate",
+  "Level": "Moderate",
+  "Interaction_ID": "16882",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of aliskiren with potassium-sparing diuretics or potassium salts may increase the risk of hyperkalemia. All drugs inhibiting the renin-angiotensin system (RAS) including aliskiren can increase serum potassium and cause hyperkalemia. Increases in serum potassium to greater than 5.5 mEq/L were infrequent with aliskiren alone (0.9% compared to 0.6% with placebo). However, when used in combination with an ACE inhibitor in a diabetic population, increases in serum potassium were more frequent (5.5%).",
+  "Management": "Caution is advised if aliskiren is used in combination with potassium-sparing diuretics or potassium salts. Routine monitoring of electrolytes and renal function may be indicated, particularly in patients with renal impairment, diabetes, old age, worsening heart failure, or a risk for dehydration. Patients should be advised to seek medical attention if they experience signs and symptoms of hyperkalemia such as weakness, listlessness, confusion, tingling of the extremities, and irregular heartbeat.",
+  "References": "[1] \"Product Information. Tekturna (aliskiren).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Tapaninen T, Neuvonen PJ, Niemi M \"Grapefruit juice greatly reduces the plasma concentrations of the OATP2B1 and CYP3A4 substrate aliskiren.\" Clin Pharmacol Ther 88 (2010): 339-42 | [3] Vaidyanathan S, Jarugula V, Dieterich HA, Howard D, Dole WP \"Clinical pharmacokinetics and pharmacodynamics of aliskiren.\" Clin Pharmacokinet 47 (2008): 515-31 | [4] Tapaninen T, Neuvonen PJ, Niemi M \"Orange and apple juices greatly reduce the plasma concentrations of the OATP2B1 substrate aliskiren.\" Br J Clin Pharmacol 71 (2010): 718-26 | [5] \"Product Information. Tekturna (aliskiren).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

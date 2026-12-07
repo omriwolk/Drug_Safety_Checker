@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Edoxaban",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Edoxaban",
+  "Level": "Major",
+  "Interaction_ID": "95409",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with rifampin may reduce the bioavailability of edoxaban. The proposed mechanism is rifampin induction of the P-glycoprotein efflux transporter, of which edoxaban is a substrate.",
+  "Management": "Concomitant use of edoxaban with rifampin should generally be avoided.",
+  "References": "[1] \"Product Information. Savaysa (edoxaban).\" Daiichi Sankyo, Inc., Parsippany, NJ."
+}

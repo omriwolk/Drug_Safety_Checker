@@ -1,0 +1,12 @@
+{
+  "name": "Pazopanib<->Pemigatinib",
+  "Drug_A": "Pazopanib",
+  "Drug_B": "Pemigatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "151277",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of pemigatinib, which is primarily metabolized by the isoenzyme in vitro. Increased exposure to pemigatinib may increase the incidence and severity of serious adverse reactions such as abdominal pain, acute kidney injury, cholangitis, cholangitis infective, diarrhea, failure to thrive, hypercalcemia, hyponatremia, pleural effusion, pyrexia, small intestinal obstruction, and urinary tract infection.",
+  "Management": "Caution is advised if pemigatinib is coadministered with CYP450 3A4 inhibitors. Dosage adjustments may be required based on clinical response and tolerance.",
+  "References": "[1] \"Product Information. Pemazyre (pemigatinib).\" Incyte Corporation, Wilmington, DE. | [2] \"Product Information. Pemazyre (pemigatinib).\" Incyte Corporation, Wilmington, DE. | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

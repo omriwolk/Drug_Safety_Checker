@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Dabrafenib",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Dabrafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "77825",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with drugs that are inducers of CYP450 3A4 may decrease the plasma concentrations of sildenafil, which is primarily metabolized by the isoenzyme. The possibility of a diminished therapeutic response to sildenafil should be considered.",
+  "Management": "Pharmacologic response to sildenafil should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the sildenafil dosage adjusted if necessary.",
+  "References": "[1] \"Product Information. Revatio (sildenafil).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Hyland R, Roe GH, Jones BC, Smith DA \"Identification of the cytochrome P450 enzymes involved in the N-demethylation of sildenafil.\" Br J Clin Pharmaacol 51 (2001): 239-48 | [3] Warrington JS, Shader RI, vonMoltke LL, Greenblatt DJ \"In vitro biotransformation of sildenafil (Viagra): Identification of human cytochromes and potential drug interactions.\" Drug Metab Disposition 28 (2000): 392-7 | [4] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [5] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

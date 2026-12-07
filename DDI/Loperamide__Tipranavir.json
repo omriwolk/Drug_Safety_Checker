@@ -1,0 +1,12 @@
+{
+  "name": "Loperamide<->Tipranavir",
+  "Drug_A": "Loperamide",
+  "Drug_B": "Tipranavir",
+  "Level": "Moderate",
+  "Interaction_ID": "26542",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with tipranavir in combination with low-dose ritonavir may decrease the plasma concentrations of loperamide. The mechanism probably involves reduced absorption and increased first-pass clearance of loperamide due to induction of the intestinal P-glycoprotein drug efflux pump by tipranavir.",
+  "Management": "Clinicians and patients should be aware that pharmacologic effects of loperamide may be reduced during coadministration with tipranavir/ritonavir.",
+  "References": "[1] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [7] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

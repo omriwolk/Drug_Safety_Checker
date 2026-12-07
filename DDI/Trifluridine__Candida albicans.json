@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Candida albicans",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Candida albicans",
+  "Level": "Moderate",
+  "Interaction_ID": "301455",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Immunosuppressed patients may have diminished response to diagnostic skin test antigens due to suppression of cell-mediated, delayed-type hypersensitivity. Falsely insignificant or false-negative results may occur in such patients, which may include those who have recently received or are receiving immunosuppressive agents, antilymphocyte globulins, alkylating agents, antimetabolites, radiation, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents (e.g., greater than or equal to 2 mg/kg/day or 20 mg/day of prednisone or equivalent for 14 consecutive days or more), or long-term topical or inhaled corticosteroids.",
+  "Management": "Clinicians should be aware of the potential for falsely insignificant or false-negative results when administering diagnostic skin test antigens to patients treated with immunosuppressive agents.",
+  "References": "[1] \"Product Information. Candin (candida albicans extract).\" Nielsen Biosciences Inc (2001): | [2] \"Product Information. Histolyn-Cyl (histoplasmin).\" ALK Laboratories Inc (2001): | [3] \"Product Information. Spherulin (coccidioidin skin test).\" ALK Laboratories Inc (2001): | [4] \"Product Information. MSTA Mumps Skin Test Antigen (mumps skin test antigen).\" Aventis Pharmaceuticals (2001): | [5] \"Product Information. Multitest CMI (skin test antigens, multiple).\" Aventis Pharmaceuticals (2001): | [6] \"Product Information. Tuberculin Tine Test (tuberculin purified protein derivative).\" Connaught Laboratories Inc"
+}

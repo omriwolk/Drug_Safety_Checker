@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Tacrolimus",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "165841",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with tacrolimus may increase the plasma concentrations of sildenafil and its active metabolite due to competitive inhibition of CYP450 3A4 metabolism by tacrolimus.",
+  "Management": "A starting dose of 25 mg sildenafil may be appropriate during concomitant therapy with tacrolimus. Patients should be advised to promptly notify their physician if they experience severe adverse effects of sildenafil such as pain or tightness in the chest or jaw, irregular heartbeat, nausea, shortness of breath, visual disturbances, syncope, or prolonged erection (greater than 4 hours).",
+  "References": "[1] Christ B, Brockmeier D, Hauck EW, Friemann S \"Interactions of sildenafil and tacrolimus in men with erectile dysfunction after kidney transplantation.\" Urology 58 (2001): 589-93 | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

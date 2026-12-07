@@ -1,0 +1,12 @@
+{
+  "name": "Acetaminophen<->Busulfan",
+  "Drug_A": "Acetaminophen",
+  "Drug_B": "Busulfan",
+  "Level": "Moderate",
+  "Interaction_ID": "4459",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Theoretically, coadministration with acetaminophen may increase the plasma concentrations of busulfan. The proposed mechanism is decreased busulfan clearance via conjugation due to reduced levels of glutathione in blood and tissues caused by acetaminophen.",
+  "Management": "Patients receiving busulfan therapy should be monitored more closely for toxicity (e.g., myelosuppression, seizures) if acetaminophen is administered concurrently. When busulfan is administered intravenously, acetaminophen should preferably be avoided within 72 hours prior to and during infusion of busulfan to minimize risk of an interaction.",
+  "References": "[1] \"Product Information. Busulfex (busulfan).\" ESP Pharma Inc, Edison, NJ."
+}

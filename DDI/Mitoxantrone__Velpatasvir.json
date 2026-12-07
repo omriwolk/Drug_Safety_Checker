@@ -1,0 +1,12 @@
+{
+  "name": "Mitoxantrone<->Velpatasvir",
+  "Drug_A": "Mitoxantrone",
+  "Drug_B": "Velpatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "299507",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of mitoxantrone, which is a substrate of the efflux transporter also known as ABCB1 or MDR1.",
+  "Management": "Caution is advised if mitoxantrone is prescribed in combination with a P-gp inhibitor. Patients should be closely monitored for increased adverse effects including cardiotoxicity and myelosuppression.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] \"Product Information. Novantrone (mitoxantrone).\" Immunex Corporation (2001):"
+}

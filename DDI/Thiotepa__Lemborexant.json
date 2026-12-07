@@ -1,0 +1,12 @@
+{
+  "name": "Thiotepa<->Lemborexant",
+  "Drug_A": "Thiotepa",
+  "Drug_B": "Lemborexant",
+  "Level": "Moderate",
+  "Interaction_ID": "128971",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lemborexant may decrease the plasma concentrations and pharmacologic effects of CYP450 2B6 substrates. The proposed mechanism is lemborexant-mediated induction of the CYP450 2B6 isoenzyme.",
+  "Management": "Caution is advised if lemborexant is used concomitantly with drugs that are substrates of CYP450 2B6. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever lemborexant is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ. | [2] \"Product Information. Dayvigo (lemborexant).\" Eisai Inc, Woodcliff Lake, NJ."
+}

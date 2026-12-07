@@ -1,0 +1,12 @@
+{
+  "name": "Oxytocin<->Dinoprostone (topical)",
+  "Drug_A": "Oxytocin",
+  "Drug_B": "Dinoprostone (topical)",
+  "Level": "Major",
+  "Interaction_ID": "87317",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "INTERVAL: Prostaglandins, especially those of the E type, may potentiate the uterine response to oxytocin and increase the risk of uterine hyperstimulation and rupture. The mechanism of interaction is unknown.",
+  "Management": "Infusion of oxytocin should not be started until at least 6 to 12 hours after the use of dinoprostone vaginal gel (6 to 12 hours recommended for Prepidil Gel and 12 to 24 hours for Prostin E2 Vaginal Gel) or at least 30 minutes after the removal of dinoprostone vaginal insert.",
+  "References": "[1] \"Product Information. Prepidil (dinoprostone topical)\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. Prostin E2 (dinoprostone topical).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] \"Product Information. Cervidil (dinoprostone topical).\" Forest Pharmaceuticals, St. Louis, MO."
+}

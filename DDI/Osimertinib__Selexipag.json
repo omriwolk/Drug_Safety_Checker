@@ -1,0 +1,12 @@
+{
+  "name": "Osimertinib<->Selexipag",
+  "Drug_A": "Osimertinib",
+  "Drug_B": "Selexipag",
+  "Level": "Moderate",
+  "Interaction_ID": "148674",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with osimertinib may increase the exposure of breast cancer resistance protein (BCRP) transporter substrates. In vitro studies have shown that osimertinib is a competitive inhibitor of BCRP.",
+  "Management": "Caution is recommended if osimertinib is used in combination with drugs that are substrates of the BCRP transporter, particularly those with a narrow therapeutic index. Monitoring for signs and symptoms of increased exposure to the BCRP substrate should be considered whenever osimertinib is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Tagrisso (osimertinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

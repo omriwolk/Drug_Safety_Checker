@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Linagliptin",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Linagliptin",
+  "Level": "Moderate",
+  "Interaction_ID": "299329",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of the CYP450 3A4 isoenzyme and/or P-glycoprotein efflux transporter may significantly decrease the plasma concentrations of linagliptin, which is a substrate for both.",
+  "Management": "Due to the potential for reduced efficacy of linagliptin, coadministration with potent CYP450 3A4 and/or P-glycoprotein inducers such as carbamazepine, dexamethasone, enzalutamide, phenobarbital, phenytoin, rifamycins, and St. John's wort should generally be avoided. For patients requiring use of such drugs, an alternative to linagliptin is strongly recommended. Other known inducers of CYP450 3A4 include aminoglutethimide, barbiturates, bexarotene, bosentan, dabrafenib, efavirenz, modafinil, nafcillin, nevirapine, and various other anticonvulsants, although the extent to which they interact with linagliptin is unknown. If concomitant use with these agents is necessary, glycemic control should be closely monitored.",
+  "References": "[1] \"Product Information. Tradjenta (linagliptin).\" Boehringer Ingelheim (2011):"
+}

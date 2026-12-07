@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Ketoconazole",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "56412",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with carbamazepine may result in decreased plasma concentrations of the azole antifungal agents, itraconazole and ketoconazole. The mechanism is accelerated azole clearance due to induction of the CYP450 3A4 enzymatic pathway by carbamazepine.",
+  "Management": "Because of these mutual effects, concomitant use of itraconazole or ketoconazole with carbamazepine is not recommended. In addition, some authorities recommend avoiding concomitant therapy from 2 weeks before, during, and for 2 weeks after treatment with itraconazole. Patients should be monitored for carbamazepine toxicity and antifungal treatment failure and dose adjustments may be required. Alternatively, other antifungal agents which are less likely to interact may be considered (e.g., terbinafine or fluconazole). Patients should be advised to report signs of carbamazepine toxicity (nausea, visual disturbances, dizziness, or ataxia) to their physicians.",
+  "References": "[1] Spina E, Arena D, Scordo MG, Fazio A, Pisani F, Perucca E \"Elevation of plasma carbamazepine concentrations by ketoconazole in patients with epilepsy.\" Ther Drug Monit 19 (1997): 535-8 | [2] Schaferkorting M \"Pharmacokinetic optimisation of oral antifungal therapy.\" Clin Pharmacokinet 25 (1993): 329-41 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Tucker RM, Denning DW, Hanson LH, et al \"Interaction of azoles with rifampin, phenytoin, and carbamazepine: in vitro and clinical observations.\" Clin Infect Dis 14 (1992): 165-74 | [5] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [6] Albengres E, Le Louet H, Tillement JP \"Systemic antifungal agents. Drug interactions of clinical significance.\" Drug Saf 18 (1998): 83-97 | [7] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [8] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [9] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Alendronic acid<->Parathyroid hormone",
+  "Drug_A": "Alendronic acid",
+  "Drug_B": "Parathyroid hormone",
+  "Level": "Moderate",
+  "Interaction_ID": "14008",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Alendronate may reduce the therapeutic effects of parathyroid hormone. Coadministration of alendronate and parathyroid hormone leads to reduction in the calcium-sparing effect, which can interfere with the normalization of serum calcium.",
+  "Management": "Concomitant use of parathyroid hormone with alendronate is not recommended.",
+  "References": "[1] \"Product Information. Natpara (parathyroid hormone).\" NPS Pharmaceuticals, Bedminster, NJ. | [2] \"Product Information. Fosamax (alendronate).\" Merck & Co, Inc, West Point, PA."
+}

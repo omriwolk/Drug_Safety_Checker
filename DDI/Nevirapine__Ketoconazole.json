@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Ketoconazole",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "123180",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant use of ketoconazole and nevirapine may significantly decrease plasma concentrations of ketoconazole and increase concentrations of nevirapine. Metabolic induction of CYP450 3A4 by nevirapine and inhibition of CYP450 3A4 by ketoconazole may be involved. The antifungal efficacy of ketoconazole may be reduced.",
+  "Management": "Coadministration should generally be avoided.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

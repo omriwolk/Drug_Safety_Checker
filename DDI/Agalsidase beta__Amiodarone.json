@@ -1,0 +1,12 @@
+{
+  "name": "Agalsidase beta<->Amiodarone",
+  "Drug_A": "Agalsidase beta",
+  "Drug_B": "Amiodarone",
+  "Level": "Major",
+  "Interaction_ID": "11041",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Amiodarone, chloroquine, and gentamicin may have the potential to inhibit intracellular alpha-galactosidase activity, thereby reducing the pharmacologic effects of agalsidase alfa and agalsidase beta. Clinical data have not been reported.",
+  "Management": "Agalsidase should not be coadministered with amiodarone, chloroquine, or gentamicin.",
+  "References": "[1] \"Product Information. Replagal (agalsidase alfa).\" Transkaryotic Therapies Inc, Cambridge, MA."
+}

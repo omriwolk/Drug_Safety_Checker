@@ -1,0 +1,12 @@
+{
+  "name": "Calcifediol<->Orlistat",
+  "Drug_A": "Calcifediol",
+  "Drug_B": "Orlistat",
+  "Level": "Minor",
+  "Interaction_ID": "53680",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Orlistat decreases the absorption of fat-soluble vitamins. Vitamin supplements should be taken at least two hours before or after orlistat administration.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Xenical (orlistat).\" Roche Laboratories, Nutley, NJ."
+}

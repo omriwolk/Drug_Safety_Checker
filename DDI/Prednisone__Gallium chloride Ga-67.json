@@ -1,0 +1,12 @@
+{
+  "name": "Prednisone<->Gallium chloride Ga-67",
+  "Drug_A": "Prednisone",
+  "Drug_B": "Gallium chloride Ga-67",
+  "Level": "Moderate",
+  "Interaction_ID": "156740",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "The concomitant use of glucocorticoids may interfere with uptake of gallium citrate Ga-67 by brain tumors or abscesses. In addition, prednisone may cause thymic uptake of Ga-67.",
+  "Management": "Clinicians should be aware of possible interference with diagnostic tests in patients who are taking these medications.",
+  "References": "[1] \"Product Information. Gallium Citrate Ga-67 (gallium citrate 67 Ga (gallium citrate 67Ga)).\" Bristol-Myers Squibb, Princeton, NJ."
+}

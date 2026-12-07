@@ -1,0 +1,12 @@
+{
+  "name": "Delavirdine<->Clarithromycin",
+  "Drug_A": "Delavirdine",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "67732",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant administration of delavirdine and clarithromycin has been shown to increase the area under the plasma concentration-time curve (AUC) of clarithromycin by 100%. The mechanism may be related to inhibition of CYP450 3A4 hepatic metabolism.",
+  "Management": "Close clinical monitoring for toxicity is recommended if this combination is used. The manufacturer recommends dose adjustments for clarithromycin in patients with renal insufficiency: Reduce the dose by 50% for patients with a creatinine clearance of 30 to 60 mL/min, and reduce by 75% for patients with creatinine clearance less than 30 mL/min.",
+  "References": "[1] \"Product Information. Rescriptor (delavirdine).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

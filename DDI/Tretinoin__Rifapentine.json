@@ -1,0 +1,12 @@
+{
+  "name": "Tretinoin<->Rifapentine",
+  "Drug_A": "Tretinoin",
+  "Drug_B": "Rifapentine",
+  "Level": "Moderate",
+  "Interaction_ID": "161714",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with rifapentine may decrease the plasma concentrations of drugs that are substrates of the CYP450 2C8, 2C9, and/or 3A4 isoenzymes. The mechanism is accelerated clearance due to induction of these isoenzymes by rifapentine. Enzyme activities may be induced within 4 days of the first dose and return to normal 14 days after discontinuation of rifapentine.",
+  "Management": "The possibility of a diminished therapeutic response to drugs that are known substrates of CYP450 2C8, 2C9, and/or 3A4 should be considered during coadministration with rifapentine. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs, particularly those with a narrow therapeutic range, whenever rifapentine is added to or withdrawn from therapy.",
+  "References": "[1] Thijssen HH, Flin ois JP, Beaune PH \"Cytochrome P4502C9 is the principal catalyst of racemic acenocoumarol hydroxylation reactions in human liver microsomes.\" Drug Metab Dispos 28 (2000): 1284-90 | [2] \"Product Information. Priftin (rifapentine).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

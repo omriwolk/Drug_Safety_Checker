@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan<->Sodium phosphate, monobasic (p32)",
+  "Drug_A": "Irinotecan",
+  "Drug_B": "Sodium phosphate, monobasic (p32)",
+  "Level": "Moderate",
+  "Interaction_ID": "119292",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of bone marrow depressants and sodium phosphate P-32 may have additive myelosuppressive effects.",
+  "Management": "Patients should be monitored for excessive bone marrow suppression during treatment with sodium phosphate P-32. Dose reductions of the other bone marrow depressants may be necessary. Patients should be advised to contact their physician if they develop signs and symptoms of myelosuppression such as pallor, dizziness, fatigue, lethargy, fainting, easy bruising or bleeding, or signs of infection such as fever, chills, sore throat, body aches, and other influenza-like symptoms.",
+  "References": "[1] AnazaoHealth Corporation \"P32 Sodium Phosphate. Available from: URL: http://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=735f92e3-cc92-4d9b-afe8-f935a685ee78\" ([2012 Jun]):"
+}

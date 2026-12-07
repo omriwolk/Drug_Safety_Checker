@@ -1,0 +1,12 @@
+{
+  "name": "Pancrelipase<->Magnesium hydroxide",
+  "Drug_A": "Pancrelipase",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "75702",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: By increasing gastric pH, antacids may reduce the resistance of the enteric coating of some formulations of pancreatic enzymes, resulting in earlier release and destruction of enzymatic activity.",
+  "Management": "The administration of antacids and enteric-coated pancreatic enzyme products should be separated by at least one hour.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

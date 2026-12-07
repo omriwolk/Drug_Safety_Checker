@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Ibrutinib",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Ibrutinib",
+  "Level": "Major",
+  "Interaction_ID": "187391",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with St. John's wort, an inducer of CYP450 3A4, may significantly decrease the plasma concentrations of ibrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Use of ibrutinib in combination with St. John's wort should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [5] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

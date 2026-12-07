@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Glecaprevir",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Glecaprevir",
+  "Level": "Major",
+  "Interaction_ID": "300140",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Distribution; Metabolism",
+  "Interaction": "Coadministration with glecaprevir-pibrentasvir may significantly increase the plasma concentrations of rosuvastatin. The proposed mechanism is inhibition of organic anion transporting polypeptide (OATP) 1B1-mediated hepatic uptake of rosuvastatin by glecaprevir and pibrentasvir. Inhibition of breast cancer resistance protein (BCRP)-mediated intestinal and hepatic transport of rosuvastatin may also contribute.",
+  "Management": "The dosage of rosuvastatin should be limited to 10 mg when coadministered with glecaprevir-pibrentasvir.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Apremilast<->Sarecycline",
+  "Drug_A": "Apremilast",
+  "Drug_B": "Sarecycline",
+  "Level": "Moderate",
+  "Interaction_ID": "29354",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with sarecycline may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, kidney, and/or liver due to inhibition of P-gp-mediated efflux by sarecycline.",
+  "Management": "Caution is advised when sarecycline is used concurrently with drugs that are P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever sarecycline is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA."
+}

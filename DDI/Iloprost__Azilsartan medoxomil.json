@@ -1,0 +1,12 @@
+{
+  "name": "Iloprost<->Azilsartan medoxomil",
+  "Drug_A": "Iloprost",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "294206",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of medicines targeting the prostacyclin pathway (e.g., prostacyclin (PGI2), PGI2 analogs, or selective non-prostanoid prostacyclin IP receptor agonists) with diuretics, antihypertensive agents, or other vasodilators may potentiate the hypotensive effects of these agents.",
+  "Management": "While therapies that target the prostacyclin pathway have been used in combination with diuretics, antihypertensives, or other vasodilators in the management of pulmonary arterial hypertension, caution is recommended if they must be administered concurrently. If these drugs are used together, it is generally recommended that blood pressure be measured more frequently until a stable blood pressure pattern is observed. Patients should be advised to avoid rising abruptly from a sitting or recumbent position and to notify their doctor if they experience dizziness, lightheadedness, syncope, orthostatic hypotension, or tachycardia. Treatment guidelines should be consulted for the optimum management of pulmonary arterial hypertension.",
+  "References": "[1] Buchdahl RM, Taylor P, Warner JD \"Nebulised ribavirin for adenovirus pneumonia.\" Lancet 2 (1985): 1070-1 | [2] \"Product Information. Flolan (epoprostenol).\" Glaxo Wellcome (2001): | [3] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc (2002): | [4] \"Product Information. Remodulin (treprostinil).\" United Therapeutics Corporation (2002): | [5] \"Product Information. Ventavis (iloprost).\" Actelion Pharmaceuticals US Inc (2005): | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

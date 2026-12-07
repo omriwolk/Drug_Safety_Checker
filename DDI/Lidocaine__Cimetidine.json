@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Cimetidine",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "3328",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution; Metabolism",
+  "Interaction": "Cimetidine may decrease the clearance of lidocaine. The proposed mechanism is inhibition of hepatic CYP450 metabolism and reduced hepatic blood flow. Serum lidocaine concentrations and risk of toxicity may be increased.",
+  "Management": "Patients receiving concomitant therapy should be monitored for clinical (tremor, nystagmus, lightheadedness) and laboratory evidence of lidocaine toxicity. A reduction in the lidocaine infusion rate may be necessary. Nizatidine and famotidine are not expected to interact and may be considered as alternatives.",
+  "References": "[1] Jackson JE, Bentley JB, Glass SJ, et al \"Effects of histamine-2 receptor blockade on lidocaine kinetics.\" Clin Pharmacol Ther 37 (1985): 544-8 | [2] Knapp AB, Maguire W, Keren G, et al. \"The cimetidine-lidocaine interaction.\" Ann Intern Med 98 (1983): 174-7 | [3] Wing LM, Miners JO, Birkett DJ, et al \"Lidocaine disposition: sex differences and effects of cimetidine.\" Clin Pharmacol Ther 35 (1984): 695-701 | [4] Feely J, Wilkinson GR, McAllister CB, Wood AJ \"Increased toxicity and reduced clearance of lidocaine by cimetidine.\" Ann Intern Med 96 (1982): 592-4 | [5] Berk SI, Gal P, Bauman JL, et al \"The effect of oral cimetidine on total and unbound serum lidocaine concentrations in patients with suspected myocardial infarction.\" Int J Cardiol 14 (1987): 91-4 | [6] Robson RA, Wing LMH, Miners JO, Lillywhite KJ, Birkett DJ \"The effect of ranitidine on the disposition of lignocaine.\" Br J Clin Pharmacol 20 (1985): 170-3 | [7] Powell JR, Foster J, Patterson JH, Cross R, Wargin W \"Effect of duration of lidocaine infusion and route of cimetidine administration on lidocaine pharmacokinetics.\" Clin Pharm 5 (1986): 993-8"
+}

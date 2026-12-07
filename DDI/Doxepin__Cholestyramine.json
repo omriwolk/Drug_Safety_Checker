@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Cholestyramine",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Cholestyramine",
+  "Level": "Minor",
+  "Interaction_ID": "64762",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Cholestyramine and colestipol may interfere with the absorption of oral tricyclic antidepressants, resulting in a moderate reduction of antidepressant serum concentrations. The clinical significance is unknown. The effectiveness of tricyclic antidepressants may be reduced. Monitoring the patient for altered therapeutic effects may be advisable. If an interaction is suspected, tricyclic antidepressants should be administered at least two hours before or four to six hours after cholestyramine or colestipol.",
+  "Management": "-",
+  "References": "[1] Spina E, Avenoso A, Campo GM, Caputi AP, Perucca E \"Decreased plasma concentrations of imipramine and desipramine following cholestyramine intake in depressed patients.\" Ther Drug Monit 16 (1994): 432-4 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Bailey DN, Coffee JJ, Anderson B, Manoguerra AS \"Interaction of tricyclic antidepressants with cholestyramine in vitro.\" Ther Drug Monit 14 (1992): 339-42 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

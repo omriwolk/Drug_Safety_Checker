@@ -1,0 +1,12 @@
+{
+  "name": "Cefuroxime<->Dexlansoprazole",
+  "Drug_A": "Cefuroxime",
+  "Drug_B": "Dexlansoprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "60491",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The coadministration with H2-receptor antagonists, proton pump inhibitors, or other agents that can increase gastric pH may reduce the oral bioavailability of cefpodoxime proxetil and cefuroxime axetil. The proposed mechanism is a pH-dependent reduction in drug dissolution and absorption.",
+  "Management": "Until further data are available, patients treated with cefpodoxime proxetil or cefuroxime axetil may want to avoid using H2-receptor antagonists, proton pump inhibitors, or other agents that can increase gastric pH. An alternative antibiotic may be considered if these medications cannot be discontinued.",
+  "References": "[1] Hughes GS, Heald DL, Barker KB, et al. \"The effects of gastric pH and food on the pharmacokinetics of a new oral cephalosporin, cefpodoxime proxetil.\" Clin Pharmacol Ther 46 (1989): 674-85 | [2] Sommers DK, van Wyk M, Moncrieff J, Schoeman HS \"Influence of food and reduced gastric acidity on the bioavailability of bacampicillin and cefuroxime axetil.\" Br J Clin Pharmacol 18 (1984): 535-9 | [3] Saathoff N, Lode H, Neider K, et al \"Pharmacokinetics of cefpodoxime and interactions with an antacid and an H2 receptor antagonist.\" Antimicrob Agents Chemother 36 (1992): 796-800 | [4] Honig PK, Gillespie BK \"Clinical significance of pharmacokinetic drug interactions with over-the-counter (OTC) drugs.\" Clin Pharmacokinet 35 (1998): 167-71"
+}

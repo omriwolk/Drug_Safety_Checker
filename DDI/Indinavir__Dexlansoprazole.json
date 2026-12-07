@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Dexlansoprazole",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Dexlansoprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "84777",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Proton pump inhibitors may decrease the gastrointestinal absorption of indinavir. The proposed mechanism is a pH-dependent reduction in drug dissolution or absorption. The interaction has been reported specifically with omeprazole but may be expected with other proton pump inhibitors based on their common pharmacologic action.",
+  "Management": "Caution is advised during the chronic use of these drugs with indinavir due to the risk of treatment failure and emergence of drug resistance associated with subtherapeutic levels of indinavir. Patients should be monitored for altered antiviral effectiveness.",
+  "References": "[1] Burger DM, Hugen PWH, Kroon FP, Groeneveld P, Brinkman K, Foudraine NA, Sprenger H, Koopmans PP, Hekster YA \"Pharmacokinetic interaction between the proton pump inhibitor omeprazole and the HIV protease inhibitor indinavir.\" AIDS 12 (1998): 2080-2 | [2] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [3] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [4] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8"
+}

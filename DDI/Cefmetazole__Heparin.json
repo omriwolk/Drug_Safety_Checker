@@ -1,0 +1,12 @@
+{
+  "name": "Cefmetazole<->Heparin",
+  "Drug_A": "Cefmetazole",
+  "Drug_B": "Heparin",
+  "Level": "Moderate",
+  "Interaction_ID": "191551",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Cefamandole, cefoperazone, and cefotetan contain a methylthiotetrazole (MTT) side chain that may interfere with the biosynthesis of prothrombin. These agents have rarely been associated with bleeding and with significant increases in prothrombin times. These effects may potentiate the effects of heparin. Patients who are elderly, renally impaired, or undernourished appear to be at a greater risk.",
+  "Management": "Usually, no special management is necessary, but the patient should be monitored for bleeding if heparin must be given concurrently. Vitamin K is effective in treating cephalosporin-induced coagulopathies.",
+  "References": "[1] Cristiano P \"Hypoprothrombinemia associated with cefoperazone treatment.\" Drug Intell Clin Pharm 18 (1984): 314-6 | [2] Joehl RJ, Rasbach DA, Ballard JO, et al \"Moxalactam: evaluation of clinical bleeding in patients with abdominal infection.\" Arch Surg 118 (1983): 1259-61 | [3] Weitekamp MR, Aber RC \"Prolonged bleeding times and bleeding diathesis associated with moxalactam administration.\" JAMA 249 (1983): 69-71 | [4] Osborne JC \"Hypoprothrombinemia and bleeding due to cefoperazone.\" Ann Intern Med 102 (1985): 721-2 | [5] Parker SW, Baxter J, Beam TR \"Cefoperazone-induced coagulopathy.\" Lancet 1 (1984): 1016 | [6] Bang NU, Tessler SS, Heidenreich RO, et al \"Effects of moxalactam on blood coagulation and platelet function.\" Rev Infect Dis 4 (1982): s546-54 | [7] Meisel S \"Hypoprothrombinemia due to cefoperazone.\" Drug Intell Clin Pharm 18 (1984): 316 | [8] Lipsky JJ \"N-methyl-thio-tetrazole inhibition of the gamma carboxylation of glutamic acid: possible mechanism for antibiotic-associated hypoprothrombinaemia.\" Lancet 2 (1983): 192-3 | [9] Angaran DM, Dias VC, Arom KV, et al \"The comparative influence of prophylactic antibiotics on the prothrombin response to warfarin in the postoperative prosthetic cardiac valve patient.\" Ann Surg 206 (1987): 155-61 | [10] Hardman JG, Gilman AG, Limbird LE eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 9th ed.\" New York, NY: McGraw-Hill (1995):"
+}

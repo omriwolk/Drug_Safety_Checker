@@ -1,0 +1,12 @@
+{
+  "name": "Vitamin E<->Ferrous fumarate",
+  "Drug_A": "Vitamin E",
+  "Drug_B": "Ferrous fumarate",
+  "Level": "Moderate",
+  "Interaction_ID": "190796",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Limited data suggest that vitamin E may diminish the therapeutic response to iron therapy in patients with iron deficiency anemia.",
+  "Management": "Patients receiving iron therapy for iron deficiency anemia should be monitored for potentially reduced hematologic response if vitamin E is administered concomitantly.",
+  "References": "[1] Melhorn DK, Gross S \"Relationships between iron-dextran and vitamin E in iron deficiency anemia in children.\" J Lab Clin Med 74 (1969): 789-802 | [2] Graeber JE, Williams ML, Oski FA \"The use of intramuscular vitamin E in the premature infant. Optimum dose and iron interaction.\" J Pediatr 90 (1977): 282-4"
+}

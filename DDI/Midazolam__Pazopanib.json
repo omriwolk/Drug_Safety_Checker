@@ -1,0 +1,12 @@
+{
+  "name": "Midazolam<->Pazopanib",
+  "Drug_A": "Midazolam",
+  "Drug_B": "Pazopanib",
+  "Level": "Moderate",
+  "Interaction_ID": "140167",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of substrates of CYP450 3A4, 2D6, or 2C8 with pazopanib may increase their plasma concentrations. The mechanism is inhibition of CYP450-mediated metabolism by pazopanib.",
+  "Management": "Due to the potential for adverse effects, the concomitant use of pazopanib with drugs that have narrow therapeutic ranges and that are substrates of CYP450 3A4, 2D6, or 2C8 is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Votrient (pazopanib).\" GlaxoSmithKline, Research Triangle Park, NC. | [4] \"Product Information. Votrient (pazopanib).\" GlaxoSmithKline, Research Triangle Park, NC. | [5] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

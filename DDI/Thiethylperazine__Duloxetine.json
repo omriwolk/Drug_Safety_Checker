@@ -1,0 +1,12 @@
+{
+  "name": "Thiethylperazine<->Duloxetine",
+  "Drug_A": "Thiethylperazine",
+  "Drug_B": "Duloxetine",
+  "Level": "Moderate",
+  "Interaction_ID": "93919",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Duloxetine is a moderate inhibitor of CYP450 2D6 and may increase the plasma concentrations of drugs that are substrates of the isoenzyme. Conversely, many CYP450 2D6 substrates can also be competitive or noncompetitive inhibitors of the isoenzyme and may increase the plasma concentrations of duloxetine, which is partially metabolized by CYP450 2D6.",
+  "Management": "Caution is advised if duloxetine must be used concomitantly with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range such as tricyclic antidepressants, phenothiazines, beta blockers, and class IC antiarrhythmic agents (e.g., propafenone, flecainide). A lower initial dosage, as well as clinical and laboratory monitoring, may be appropriate for some drugs.",
+  "References": "[1] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Skinner MH, Kuan HY, Pan A, et al. \"Duloxetine is both an inhibitor and a substrate of cytochrome P4502D6 in healthy volunteers.\" Clin Pharmacol Ther 73 (2003): 170-7 | [3] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN."
+}

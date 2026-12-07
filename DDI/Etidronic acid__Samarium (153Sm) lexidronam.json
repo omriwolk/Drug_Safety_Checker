@@ -1,0 +1,12 @@
+{
+  "name": "Etidronic acid<->Samarium (153Sm) lexidronam",
+  "Drug_A": "Etidronic acid",
+  "Drug_B": "Samarium (153Sm) lexidronam",
+  "Level": "Moderate",
+  "Interaction_ID": "164176",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "INTERVAL: Etidronic acid may interfere with uptake of samarium sm-153 lexidronam by bone.",
+  "Management": "Etidronic acid should be withheld for at least 2 weeks before administration of samarium sm-153 lexidronam.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] \"Product Information. Didronel Tablets (etidronate).\" Procter and Gamble Pharmaceuticals, Cincinnati, OH. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

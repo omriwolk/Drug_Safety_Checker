@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Digoxin",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Digoxin",
+  "Level": "Minor",
+  "Interaction_ID": "86855",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The manufacturer of ticlopidine has reported a 15% decrease in digoxin serum concentrations in patients receiving ticlopidine. The clinical significance of this interaction is unknown. Digoxin serum concentrations and efficacy should be monitored during concomitant administration. Patients should be advised to notify their physician if they experience worsening of their heart symptoms.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

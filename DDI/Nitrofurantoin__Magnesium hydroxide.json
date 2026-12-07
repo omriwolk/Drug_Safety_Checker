@@ -1,0 +1,12 @@
+{
+  "name": "Nitrofurantoin<->Magnesium hydroxide",
+  "Drug_A": "Nitrofurantoin",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "145264",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The absorption of nitrofurantoin may be inhibited by magnesium-containing antacids. If a magnesium-containing product must be taken, administration of these agents should be separated by 2 to 3 hours.",
+  "Management": "-",
+  "References": "[1] Naggar VF, Khalil SA \"Effect of magnesium trisilicate on nitrofurantoin absorption.\" Clin Pharmacol Ther 25 (1979): 857-63"
+}

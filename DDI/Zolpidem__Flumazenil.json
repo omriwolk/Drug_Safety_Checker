@@ -1,0 +1,12 @@
+{
+  "name": "Zolpidem<->Flumazenil",
+  "Drug_A": "Zolpidem",
+  "Drug_B": "Flumazenil",
+  "Level": "Minor",
+  "Interaction_ID": "177455",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "case report has suggested that flumazenil may reverse coma and respiratory depression in patients experiencing zolpidem toxicity. Also, a small study has confirmed that flumazenil antagonizes the central effects of zolpidem and has suggested that the interaction may be attributable to pharmacodynamic effects.",
+  "Management": "-",
+  "References": "[1] Patat A, Naef MM, Vangessel E, Forster A, Dubruc C, Rosenzweig P \"Flumazenil antagonizes the central effects of zolpidem, an imidazopyridine hypnotic.\" Clin Pharmacol Ther 56 (1994): 430-6 | [2] Lheureux P, Debailleul G, De Witte O, Askenasi R \"Zolpidem intoxication mimicking narcotic overdose: response to flumazenil.\" Hum Exp Toxicol 9 (1990): 105-7 | [3] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84 | [4] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ."
+}

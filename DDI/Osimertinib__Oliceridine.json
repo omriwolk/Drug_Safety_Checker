@@ -1,0 +1,12 @@
+{
+  "name": "Osimertinib<->Oliceridine",
+  "Drug_A": "Osimertinib",
+  "Drug_B": "Oliceridine",
+  "Level": "Major",
+  "Interaction_ID": "147091",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Oliceridine can cause prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death. Moreover, the extent of drug-induced QT prolongation is dependent on the particular drug(s) involved and dosage(s) of the drug(s).",
+  "Management": "Caution is recommended if oliceridine is used in combination with other drugs that can prolong the QT interval. The daily cumulative dose of oliceridine should not exceed 27 mg. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Olinvyk (oliceridine).\" Trevena Inc, Chesterbrook, PA. | [2] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [3] \"Product Information. Olinvyk (oliceridine).\" Trevena Inc, Chesterbrook, PA."
+}

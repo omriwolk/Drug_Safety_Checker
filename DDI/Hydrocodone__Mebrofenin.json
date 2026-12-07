@@ -1,0 +1,12 @@
+{
+  "name": "Hydrocodone<->Mebrofenin",
+  "Drug_A": "Hydrocodone",
+  "Drug_B": "Mebrofenin",
+  "Level": "Moderate",
+  "Interaction_ID": "73305",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Prior administration of opioids may delay transit of Technetium Tc 99m mebrofenin due to opioid-induced contraction of the distal common bile duct, which may result in nonvisualization.",
+  "Management": "Nonvisualization may occur in patients who have been receiving opioids prior to cholescintigraphy.",
+  "References": "[1] Flancbaum L, Choban PS, Sinha R, Jonasson O \"Morphine cholescintigraphy in the evaluation of hospitalized patients with suspected acute cholecystitis.\" Ann Surg 220 (1994): 25-31 | [2] \"Product Information. Choletec (mebrofenin).\" Bracco Diagnostics Inc, Princeton, NJ. | [3] Chen CC, Holder LE, Maunoury C, Drachenberg CI \"Morphine augmentation increases galllbladder visualization in patients pretreated with cholecystokinin.\" J Nucl Med 38 (1997): 644-7 | [4] Kim EE, Pjura G, Lowry P, Nguyen M, Pollack M \"Morphine-augmented cholescintigraphy in the diagnosis of acute cholecystitis.\" AJR Am J Roentgenol 147 (1986): 1177-9 | [5] Oates E, Selland DL, Chin CT, Achong DM \"Gallbladder nonvisualization with pericholecystic rim sign: morphine-augmentation optimizes diagnosis of acute cholecystitis.\" J Nucl Med 37 (1996): 267-9 | [6] Fink-Bennett D, Balon H, Robbins T, Tsai D \"Morphine-augmented cholescintigraphy: its efficacy in detecting acute cholecystitis.\" J Nucl Med 32 (1991): 1231-3 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [10] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

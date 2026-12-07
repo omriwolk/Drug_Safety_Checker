@@ -1,0 +1,12 @@
+{
+  "name": "Fesoterodine<->Lumacaftor",
+  "Drug_A": "Fesoterodine",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301180",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of fesoterodine's active metabolite, 5-hydroxymethyl tolterodine, which is partially metabolized by the isoenzyme.",
+  "Management": "No dosing adjustments are recommended when fesoterodine is used with CYP450 3A4 inducers. However, the possibility of diminished therapeutic effects should be considered.",
+  "References": "[1] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group (2008):"
+}

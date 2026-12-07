@@ -1,0 +1,12 @@
+{
+  "name": "Amyl Nitrite<->Thallous Chloride",
+  "Drug_A": "Amyl Nitrite",
+  "Drug_B": "Thallous Chloride",
+  "Level": "Moderate",
+  "Interaction_ID": "189214",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of certain drugs may alter the myocardial uptake of thallous chloride Tl-201 and interfere with results of myocardial imaging studies. Drugs that increase or decrease coronary blood flow or potassium uptake may alter the biodistribution of thallous chloride Tl-201.",
+  "Management": "Clinicians should be aware of possible diagnostic interference by these drugs.",
+  "References": "[1] \"Product Information. Thallous Chloride Tl 201 (thallous chloride Tl-201).\" GE Healthcare, Princeton, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Nuclear Pharmacy Website. University of Arkansas for Medical Sciences. College of Pharmacy \"Drug - Radiopharmaceutical Interactions. Available from: URL: http://nuclearpharmacy.uams.edu/nicki.html#tl.\" ([cited Feb2015]):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Propafenone",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Propafenone",
+  "Level": "Moderate",
+  "Interaction_ID": "65732",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may inhibit the hepatic metabolism of propafenone. Increased plasma propafenone levels and a significantly increased QRS duration may result. The mechanism is inhibition of CYP450 2D6 metabolism by cimetidine.",
+  "Management": "Patients receiving this combination should be monitored for altered efficacy and safety of propafenone. If plasma propafenone levels are high or toxicity is suspected, either cimetidine dosage or propafenone dosage should be decreased, or an alternative H2-antagonist (famotidine, nizatidine, ranitidine) should be considered. Patients should be advised to notify their physician if they experience nausea, vomiting, dizziness, blurry vision, palpitations, faster or slower heartbeat, or irregular heartbeat.",
+  "References": "[1] Pritchett EL, Smith WM, Kirsten EB \"Pharmacokinetic and pharmacodynamic interactions of propafenone and cimetidine.\" J Clin Pharmacol 28 (1988): 619-24"
+}

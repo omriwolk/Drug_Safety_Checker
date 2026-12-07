@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Bupropion",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Bupropion",
+  "Level": "Moderate",
+  "Interaction_ID": "28262",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that coadministration of bupropion with valproic acid may increase the plasma concentrations of the active metabolite, hydroxybupropion. The mechanism of interaction has not been established, but may involve inhibition of the metabolism of hydroxybupropion.",
+  "Management": "Until more information is available, serum drug levels and pharmacologic effects should be monitored more closely during coadministration of bupropion and valproic acid. Dosage adjustments may be required if an interaction is suspected.",
+  "References": "[1] Ketter TA, Jenkins JB, Schroeder DH, Pazzaglia PJ, Marangell LB, George MS, Callahan AM, Hinton ML, Chao J, Post RM \"Carbamazepine but not valproate induces bupropion metabolism.\" J Clin Psychopharmacol 15 (1995): 327-33 | [2] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [4] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [5] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6 | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [9] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

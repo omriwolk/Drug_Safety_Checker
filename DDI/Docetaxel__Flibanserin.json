@@ -1,0 +1,12 @@
+{
+  "name": "Docetaxel<->Flibanserin",
+  "Drug_A": "Docetaxel",
+  "Drug_B": "Flibanserin",
+  "Level": "Moderate",
+  "Interaction_ID": "89427",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with flibanserin may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) efflux transporter.",
+  "Management": "Caution is advised when flibanserin is prescribed with drugs that are P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever flibanserin is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC. | [2] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC."
+}

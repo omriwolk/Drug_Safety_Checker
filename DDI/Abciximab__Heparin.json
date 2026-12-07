@@ -1,0 +1,12 @@
+{
+  "name": "Abciximab<->Heparin",
+  "Drug_A": "Abciximab",
+  "Drug_B": "Heparin",
+  "Level": "Major",
+  "Interaction_ID": "1019",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although glycoprotein IIb/IIIa inhibitors are routinely given with heparin, be cognizant of the increased risk of bleeding due to additive pharmacologic effects. Data have shown increased incidences of major bleeding complications, including hemorrhagic stroke, retroperitoneal bleeding, spontaneous gastrointestinal (GI) and genitourinary (GU) bleeding among patients receiving both agents compared with the risk associated with the use of either agent alone. Arterial puncture sites may be most problematic.",
+  "Management": "Patients should be closely monitored for signs of bleeding, especially at arterial puncture sites. Glycoprotein inhibitor/heparin therapy should be discontinued immediately if serious or uncontrollable bleeding occurs or if thrombocytopenia is confirmed. Low-dose, weight-adjusted heparin is recommended in patients who are receiving abciximab and undergoing percutaneous coronary intervention. Heparin should be discontinued for 3 to 4 hours before removing the sheath.",
+  "References": "[1] Hirsch J, Dalen J, Guyatt G, American College of Chest Physicians \"The sixth (2000) ACCP guidelines for antithrombotic therapy for prevention and treatment of thrombosis. American College of Physicians.\" Chest 119(1 Suppl) (2001): 1S-2S | [2] Adderhuis KM, Deckers JW, Lincoff AM, et al. \"Risk of stroke associated with abciximab among patients undergoing percutaneous coronary intervention.\" JAMA 286 (2001): 78-82 | [3] \"Product Information. Integrilin (eptifibatide).\" Schering Laboratories, Kenilworth, NJ. | [4] \"Product Information. Aggrastat (tirofiban).\" Merck & Co, Inc, West Point, PA. | [5] Caillard S, Leray C, Kunz K, Gachet C, Offner M, Wiesel ML, Hannedouchte T, Cazenave JP, Moulin B \"Effects of cerivastatin on lipid profiles, lipid peroxidation and platelet and endothelial activation in renal transplant recipients.\" Transplant Proc 32 (2000): 2787-8 | [6] Juran NB \"Minimizing bleeding complications of percutaneous coronary intervention and glycoprotein IIb-IIIa antiplatelet therapy.\" Am Heart J 138 (1999): s297-306 | [7] \"Product Information. ReoPro (abciximab).\" Lilly, Eli and Company, Indianapolis, IN. | [8] Blankenship JC \"Bleeding complications of glycoprotein IIb-IIIa receptor inhibitors.\" Am Heart J 138 (1999): s287-96"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone (topical)<->Methotrexate",
+  "Drug_A": "Dapsone (topical)",
+  "Drug_B": "Methotrexate",
+  "Level": "Minor",
+  "Interaction_ID": "79192",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Folate antagonists have been reported to possibly increase the likelihood of hematologic reactions (e.g., agranulocytosis, anemia) associated with oral dapsone. The effect on topically administered dapsone is unknown. Exposure to dapsone from the recommended topical dose for acne vulgaris is about 1% of that from a 100 mg oral dose.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Aczone (dapsone topical).\" QLT USA, Inc, Fort Collins, CO."
+}

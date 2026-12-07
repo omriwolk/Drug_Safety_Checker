@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Ciclesonide",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Ciclesonide",
+  "Level": "Moderate",
+  "Interaction_ID": "65021",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of inhaled ciclesonide with potent inhibitors of CYP450 3A4 may increase systemic bioavailability of the pharmacologically active metabolite, des-ciclesonide, which is a substrate of the isoenzyme.",
+  "Management": "Caution is advised if ciclesonide is prescribed with potent CYP450 3A4 inhibitors. Alternatively, a less potent, less lipophilic, and/or shorter-acting agent such as beclomethasone may be considered. Beclomethasone is also less dependent on CYP450 3A4 metabolism. Patients should be monitored for systemic glucocorticoid effects including symptoms of hypercorticism (e.g., acne, easy bruising, moon face, edema, hirsutism, buffalo hump, skin striae, irregular menstruations), adrenal suppression (which reduces patient's ability to respond to stress situations), immunosuppression, osteoporosis, glucose intolerance, and exacerbation of diabetes mellitus.",
+  "References": "[1] \"Product Information. Alvesco (ciclesonide).\" Nycomed USA, Florham Park, NJ. | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [4] \"Product Information. Omnaris (ciclesonide nasal).\" Sepracor Inc, Marlborough, MA. | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

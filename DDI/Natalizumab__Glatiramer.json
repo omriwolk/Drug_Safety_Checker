@@ -1,0 +1,12 @@
+{
+  "name": "Natalizumab<->Glatiramer",
+  "Drug_A": "Natalizumab",
+  "Drug_B": "Glatiramer",
+  "Level": "Major",
+  "Interaction_ID": "141673",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of natalizumab with immunosuppressant, immunomodulating, or antineoplastic agents may increase the risk of infections including progressive multifocal leukoencephalopathy (PML), a severely disabling, potentially fatal opportunistic viral infection of the brain.",
+  "Management": "The safety and efficacy of natalizumab in combination with immunosuppressant, immunomodulating, antineoplastic or other myelosuppressive agents have not been evaluated. Patients receiving such agents should not be treated with natalizumab because of the possibility of increased risk of infections, including PML. However, short courses of corticosteroids may be given. All patients treated with natalizumab should be monitored closely and the drug discontinued immediately at the first sign or symptom suggestive of PML, although it is not known if early detection of PML and discontinuation of natalizumab will mitigate the disease.",
+  "References": "[1] \"Product Information. Tysabri (natalizumab).\" Elan Pharmaceutical/Athena Neurosciences Inc, South San Francisco, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Osimertinib<->Brigatinib",
+  "Drug_A": "Osimertinib",
+  "Drug_B": "Brigatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "48245",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with osimertinib may alter the plasma concentrations of drugs that are primarily metabolized by CYP450 3A4. In vitro, osimertinib has been shown to be a competitive inhibitor as well as inducer of CYP450 3A4.",
+  "Management": "Concomitant use of osimertinib and sensitive CYP450 3A4 substrates or substrates with narrow therapeutic ranges should generally be avoided. These drugs include, but are not limited to: alfentanil, cisapride, colchicine, cyclosporine, fentanyl, ivacaftor, lovastatin, simvastatin, oral midazolam, triazolam, pimozide, quinidine, sildenafil, ergot derivatives, macrolide immunosuppressants, and vinca alkaloids.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Tagrisso (osimertinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

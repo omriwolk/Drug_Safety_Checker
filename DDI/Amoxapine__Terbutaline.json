@@ -1,0 +1,12 @@
+{
+  "name": "Amoxapine<->Terbutaline",
+  "Drug_A": "Amoxapine",
+  "Drug_B": "Terbutaline",
+  "Level": "Moderate",
+  "Interaction_ID": "189118",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of beta-2 adrenergic agonists with tricyclic antidepressants (TCAs) may increase the risk and/or severity of cardiovascular adverse effects such as hypertension, palpitation, chest pain, and arrhythmia.",
+  "Management": "Caution is advised if beta-2 agonists are used with TCAs, or within two weeks of discontinuing the latter. Cardiovascular status should be closely monitored.",
+  "References": "[1] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Maxair (pirbuterol).\" 3M Pharmaceuticals, St. Paul, MN. | [3] \"Product Information. Foradil (formoterol)\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Proventil (albuterol).\" Schering Laboratories, Kenilworth, NJ. | [5] \"Product Information. Breo Ellipta (fluticasone-vilanterol).\" GlaxoSmithKline, Research Triangle Park, NC. | [6] \"Product Information. Alupent (metaproterenol).\" Boehringer-Ingelheim, Ridgefield, CT. | [7] \"Product Information. Xopenex (levalbuterol).\" Sepracor, Marlborough, MA. | [8] \"Product Information. Brovana (arformoterol).\" Sepracor Inc, Marlborough, MA. | [9] \"Product Information. Tornalate Metered Dose (bitolterol).\" Dura Pharmaceuticals, San Diego, CA. | [10] \"Product Information. Severent (salmeterol).\" Glaxo Wellcome, Research Triangle Park, NC. | [11] \"Product Information. Striverdi Respimat (olodaterol).\" Boehringer Ingelheim, Ridgefield, CT."
+}

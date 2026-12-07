@@ -1,0 +1,12 @@
+{
+  "name": "Dinoprostone (topical)<->Misoprostol",
+  "Drug_A": "Dinoprostone (topical)",
+  "Drug_B": "Misoprostol",
+  "Level": "Major",
+  "Interaction_ID": "86052",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The use of other oxytocic agents with dinoprostone may stimulate uterine hypertonus, which can lead to uterine rupture or cervical laceration, particularly in the presence of an undilated or poorly dilated cervix.",
+  "Management": "The concomitant use of dinoprostone with other oxytocic agents is considered contraindicated.",
+  "References": "[1] \"Product Information. Prostin E2 Suppository (dinoprostone topical).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. Prostin E2 (dinoprostone topical).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

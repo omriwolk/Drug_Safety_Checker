@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Artesunate",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Artesunate",
+  "Level": "Moderate",
+  "Interaction_ID": "161401",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of uridine diphosphate glucuronosyltransferase (UGT) may decrease the peak plasma concentration (Cmax) and systemic exposure (AUC) of dihydroartemisinin (DHA), an active metabolite of artesunate and substrate of UGT 1A9 or 2B7. Reduced efficacy of artesunate may occur.",
+  "Management": "The potential for diminished pharmacologic effects of artesunate should be considered during coadministration with potent UGT inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Artesunate (artesunate).\" Amivas, Frederick, MD."
+}

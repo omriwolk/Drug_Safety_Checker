@@ -1,0 +1,12 @@
+{
+  "name": "Fludrocortisone<->Estramustine",
+  "Drug_A": "Fludrocortisone",
+  "Drug_B": "Estramustine",
+  "Level": "Moderate",
+  "Interaction_ID": "180075",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Estrogens may enhance the systemic effects of both endogenous and exogenous corticosteroids. The proposed mechanism is an increase in serum cortisol-binding globulin (transcortin) induced by estrogens, resulting in a decreased rate of corticosteroid metabolic clearance. The interaction has been reported with estrogens or estrogen-containing oral contraceptives (OCs) and hydrocortisone, prednisone, and prednisolone.",
+  "Management": "Patients treated concomitantly with an estrogen-containing drug may require lower dosages of corticosteroids or adrenocorticotropic agents. Pharmacologic response to these agents should be monitored more closely whenever an estrogen is added to or withdrawn from therapy in patients stabilized on their existing corticosteroid or adrenocorticotropic regimen, and the dosage(s) adjusted as necessary.",
+  "References": "[1] Meffin PJ, Wing LM, Sallustio BC, Brooks PM \"Alterations in prednisolone as a result of oral contraceptive use and dose.\" Br J Clin Pharmacol 17 (1984): 655-64 | [2] Legler UF, Benet LZ \"Marked alterations in dose-dependent prednisolone kinetics in women taking oral contraceptives.\" Clin Pharmacol Ther 39 (1986): 425-9 | [3] Frey BM, Schaad HJ, Frey FJ \"Pharmacokinetic interaction of contraceptive steroids with prednisone and prednisolone.\" Eur J Clin Pharmacol 26 (1984): 505-11 | [4] \"Product Information. Premarin (conjugated estrogens).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] Olivesi A \"Modified elimination of prednisolone in epileptic patients on carbamazepine monotherapy, and in women using low-dose oral contraceptives.\" Biomed Pharmacother 40 (1986): 301-8 | [6] \"Product Information. Ortho-Novum (oral contraceptive combination pill).\" Ortho Pharmaceutical Corporation, Raritan, NJ. | [7] Boekenoogen SJ, Szefler SJ, Jusko WJ \"Prednisolone disposition and protein binding in oral contraceptive users.\" J Clin Endocrinol Metab 56 (1983): 702-8 | [8] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [9] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

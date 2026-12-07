@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Pentoxifylline",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Pentoxifylline",
+  "Level": "Moderate",
+  "Interaction_ID": "65711",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the plasma concentrations of pentoxifylline. The proposed mechanism is cimetidine inhibition of the CYP450 1A2-mediated metabolism of pentoxifylline.",
+  "Management": "Pharmacologic response to pentoxifylline should be monitored more closely whenever cimetidine is added to or withdrawn from therapy, and the pentoxifylline dosage adjusted as necessary. Patients should be advised to seek medical attention if they experience serious adverse effects such as bleeding, angina, or arrhythmias. Alternatively, agents that do not inhibit CYP450 1A2 such as famotidine, ranitidine, or proton pump inhibitors may be considered when acid suppression is required in patients receiving pentoxifylline.",
+  "References": "[1] Mauro VF, Mauro LS, Hageman JH \"Alteration of pentoxifylline pharmacokinetics by cimetidine.\" J Clin Pharmacol 28 (1988): 649-54 | [2] \"Product Information. Trental (pentoxifylline).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

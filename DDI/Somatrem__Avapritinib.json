@@ -1,0 +1,12 @@
+{
+  "name": "Somatrem<->Avapritinib",
+  "Drug_A": "Somatrem",
+  "Drug_B": "Avapritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "36730",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of avapritinib, which has been shown in vitro to be primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C9.",
+  "Management": "The potential for diminished pharmacologic effects of avapritinib should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Ayvakit (avapritinib).\" Blueprint Medicines Corporation, Cambridge, MA."
+}

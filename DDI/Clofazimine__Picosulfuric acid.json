@@ -1,0 +1,12 @@
+{
+  "name": "Clofazimine<->Picosulfuric acid",
+  "Drug_A": "Clofazimine",
+  "Drug_B": "Picosulfuric acid",
+  "Level": "Moderate",
+  "Interaction_ID": "296487",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Theoretically, use of sodium picosulfate during or following antibiotic treatment may result in a reduced laxative effect of sodium picosulfate. The proposed mechanism involves antibiotic-induced reduction of colonic bacteria that hydrolyze sodium picosulfate, a prodrug, to its active metabolite bis-(p-hydroxyphenyl)-pyridyl-2-methane (BHPM), a compound that stimulates colonic peristalsis.",
+  "Management": "Consider use of an alternate laxative in patients who have recently taken or are currently taking an antibiotic. If concomitant use is required, additional bowel cleansing and colonoscopy may be required. The recommended dosage and duration of treatment with sodium picosulfate should not be exceeded. In addition, patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Chin RL \"Laxative-induced hypokalemia.\" Ann Emerg Med 32 (1998): 517-8 | [2] Muller-Lissner SA \"Adverse effects of laxatives: fact and fiction.\" Pharmacology 47 (1993): 138-45 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Schaefer DC, Cheskin LJ \"Constipation in the elderly.\" Am Fam Physician 58 (1998): 907-14 | [7] \"Product Information. Prepopik (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc (2022): | [8] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [9] \"Product Information. Clenpiq (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc (2022): | [10] \"MHRA. Medicines & Healthcare products Regulatory Agency (general site Reference) http://www.mhra.gov.uk/spc-pil/index.htm\" (2018):"
+}

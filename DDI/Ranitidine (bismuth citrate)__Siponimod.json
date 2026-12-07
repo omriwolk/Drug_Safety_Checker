@@ -1,0 +1,12 @@
+{
+  "name": "Ranitidine (bismuth citrate)<->Siponimod",
+  "Drug_A": "Ranitidine (bismuth citrate)",
+  "Drug_B": "Siponimod",
+  "Level": "Major",
+  "Interaction_ID": "166325",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of severe bradycardia and atrioventricular (AV) block may be increased during initiation of siponimod treatment in patients receiving other drugs that slow heart rate or AV conduction such as beta-blockers, certain calcium channel blockers (e.g., diltiazem, verapamil), and digitalis.",
+  "Management": "Siponimod has not been adequately studied in patients receiving concomitant therapy with drugs that decrease heart rate. Treatment with siponimod should generally not be initiated in patients who are concurrently treated with heart rate-lowering drugs. Advice from a cardiologist should be sought if coadministration of siponimod and drugs that slow heart rate or AV conduction is considered.",
+  "References": "[1] \"Product Information. Mayzent (siponimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

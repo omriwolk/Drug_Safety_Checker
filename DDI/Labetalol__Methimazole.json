@@ -1,0 +1,12 @@
+{
+  "name": "Labetalol<->Methimazole",
+  "Drug_A": "Labetalol",
+  "Drug_B": "Methimazole",
+  "Level": "Moderate",
+  "Interaction_ID": "126705",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The clearance of some beta-blockers with high extraction ratios may be reduced when a euthyroid state is achieved after the addition of antithyroid agents. Sotalol, nadolol, carteolol, and atenolol, which are primarily eliminated by the kidney, do not appear to be affected by changes in thyroid function.",
+  "Management": "The patient should be closely monitored for altered efficacy and safety while achieving a euthyroid state or when the antithyroid agent dosage is added, discontinued, or changed. Beta blocker dose reductions may be required.",
+  "References": "[1] Aro A, Anttila M, Korhonen T, Sundquist H \"Pharmacokinetics of propranolol and sotalol in hyperthyroidism.\" Eur J Clin Pharmacol 21 (1982): 373-7 | [2] Feely J, Stevenson IH, Crooks J \"Increased clearance of propranolol in thyrotoxicosis.\" Ann Intern Med 94 (1981): 472-4 | [3] Feely J, Crooks J, Stevenson IH \"The influence of age, smoking and hyperthyroidism on plasma propranolol steady state concentration.\" Br J Clin Pharmacol 12 (1981): 73-8 | [4] Feely J, Crooks J, Stevenson IH \"Plasma propranolol steady state concentrations in thyroid disorders.\" Eur J Clin Pharmacol 19 (1981): 329-33 | [5] Hallengren B, Nilsson OR, Karlberg BE, Melander A, Tegler L, Wahlin-Boll E \"Influence of hyperthyroidism on the kinetics of methimazole, propranolol, metoprolol and atenolol.\" Eur J Clin Pharmacol 21 (1982): 379-84"
+}

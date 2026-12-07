@@ -1,0 +1,12 @@
+{
+  "name": "Eliglustat<->Apalutamide",
+  "Drug_A": "Eliglustat",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27530",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of eliglustat, which is primarily metabolized by CYP450 2D6 and, to a lesser extent, CYP450 3A4. Eliglustat is also a substrate of P-gp efflux transporter.",
+  "Management": "Concomitant use of eliglustat with potent CYP450 3A4 or P-gp inducers should generally be avoided due to the potential for significantly reduced efficacy.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA. | [3] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA. | [4] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA. | [5] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

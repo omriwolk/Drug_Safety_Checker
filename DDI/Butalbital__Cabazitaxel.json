@@ -1,0 +1,12 @@
+{
+  "name": "Butalbital<->Cabazitaxel",
+  "Drug_A": "Butalbital",
+  "Drug_B": "Cabazitaxel",
+  "Level": "Moderate",
+  "Interaction_ID": "51993",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of cabazitaxel, which is primarily metabolized by the isoenzyme. However, no formal drug interaction studies have been conducted.",
+  "Management": "Concomitant use of cabazitaxel with potent CYP450 3A4 inducers such as carbamazepine, enzalutamide, lumacaftor, mitotane, phenobarbital, phenytoin, primidone (partially metabolized to phenobarbital), rifamycins, and St. John's wort should generally be avoided. The extent to which other, less potent CYP450 3A4 inducers may interact with cabazitaxel is unknown. Caution is advised if they are used with cabazitaxel.",
+  "References": "[1] \"Product Information. Jevtana (cabazitaxel).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Jevtana (cabazitaxel).\" sanofi-aventis , Bridgewater, NJ. | [3] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Methadone<->Ammonium chloride",
+  "Drug_A": "Methadone",
+  "Drug_B": "Ammonium chloride",
+  "Level": "Minor",
+  "Interaction_ID": "88159",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Urinary acidifiers may increase the renal excretion of methadone. Decreased methadone levels may result. This interaction can be used to clinical advantage in cases of methadone overdose.",
+  "Management": "-",
+  "References": "[1] Nilsson M-I, Widerlov E, Meresaar U, Anggard E \"Effect of urinary pH on the disposition of methadone in man.\" Eur J Clin Pharmacol 22 (1982): 337-42 | [2] Benmebarek M, Devaud C, Gex-Fabry M, et al. \"Effects of grapefruit juice on the pharmacokinetics of the enantiomers of methadone.\" Clin Pharmacol Ther 76 (2004): 55-63 | [3] Oda Y, Kharasch ED \"Metabolism of methadone and levo-alpha-acetylmethadol (LAAM) by human intestinal cytochrome P450 3A4 (CYP3A4): potential contribution of intestinal metabolism to presystemic clearance and bioactivation.\" J Pharmacol Exp Ther 298 (2001): 1021-32 | [4] Foster DJ, Somogyi AA, Bochner F \"Methadone N-demethylation in human liver microsomes: lack of stereoselectivity and involvement of CYP3A4.\" Br J Clin Pharmacol 47 (1999): 403-12 | [5] Iribarne C, Berthou F, Baird S, Dreano Y, Picart D, Bail JP, Beaune P, Menez JF \"Involvement of cytochrome P450 3A4 enzyme in the N-demethylation of methadone in human liver microsomes.\" Chem Res Toxicol 9 (1996): 365-73"
+}

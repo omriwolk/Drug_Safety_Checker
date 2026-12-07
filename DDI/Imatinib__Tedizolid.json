@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Tedizolid",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Tedizolid",
+  "Level": "Moderate",
+  "Interaction_ID": "113398",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with oral tedizolid may increase the plasma concentrations and the risk of adverse effects of orally administered drugs that are substrates of the breast cancer resistance protein (BCRP) transporter. The proposed mechanism is decreased clearance due to inhibition of BCRP-mediated intestinal efflux by tedizolid.",
+  "Management": "Consider temporarily interrupting treatment with the BCRP substrate during treatment with tedizolid, especially for BCRP substrates with a narrow therapeutic index. If coadministration cannot be avoided, monitor for adverse reactions related to concomitantly administered BCRP substrate.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Sivextro (tedizolid).\" Cubist Pharmaceuticals Inc, Lexington, MA. | [3] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL."
+}

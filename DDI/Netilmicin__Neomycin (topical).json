@@ -1,0 +1,12 @@
+{
+  "name": "Netilmicin<->Neomycin (topical)",
+  "Drug_A": "Netilmicin",
+  "Drug_B": "Neomycin (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "38185",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Topically applied aminoglycosides may be systemically absorbed and have potentially additive effects with systemically administered aminoglycosides. The risk of oto- and nephrotoxicity and other adverse effects of aminoglycosides may be increased.",
+  "Management": "Topical preparations containing an aminoglycoside should not be used with other aminoglycosides in circumstances where significant systemic absorption could occur (e.g., application to burnt or broken skin; use of large quantities or on large areas for prolonged periods). The normally recommended dosages of these products should not be exceeded.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

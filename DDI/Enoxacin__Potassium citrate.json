@@ -1,0 +1,12 @@
+{
+  "name": "Enoxacin<->Potassium citrate",
+  "Drug_A": "Enoxacin",
+  "Drug_B": "Potassium citrate",
+  "Level": "Moderate",
+  "Interaction_ID": "67306",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Urinary alkalinizers such as citrates may decrease the solubility of fluoroquinolones in the urine and increase the risk of crystalluria.",
+  "Management": "Concomitant use should generally be avoided. Patients receiving this combination should be monitored for signs of renal toxicity and crystalluria.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] \"Product Information. Cipro (ciprofloxacin).\" Bayer, West Haven, CT."
+}

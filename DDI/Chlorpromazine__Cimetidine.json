@@ -1,0 +1,12 @@
+{
+  "name": "Chlorpromazine<->Cimetidine",
+  "Drug_A": "Chlorpromazine",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "65521",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Limited evidence suggests that cimetidine may reduce the therapeutic effects of chlorpromazine. Tailoring of chlorpromazine dosage may be necessary.",
+  "Management": "-",
+  "References": "[1] Howes CA, Pullar T, Sourindhrin I, et al \"Reduced steady-state plasma concentrations of chlorpromazine and indomethacin in patients receiving cimetidine.\" Eur J Clin Pharmacol 24 (1983): 99-102 | [2] Byrne A, O'Shea B \"Adverse interaction between cimetidine and chlorpromazine in two cases of chronic schizophrenia.\" Br J Psychiatry 155 (1989): 413-5"
+}

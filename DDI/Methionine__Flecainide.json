@@ -1,0 +1,12 @@
+{
+  "name": "Methionine<->Flecainide",
+  "Drug_A": "Methionine",
+  "Drug_B": "Flecainide",
+  "Level": "Minor",
+  "Interaction_ID": "182648",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Agents that acidify the urine enhance the renal elimination of flecainide. The result may be decreased plasma flecainide levels and decreased effectiveness. The antiarrhythmic effectiveness of flecainide should be monitored, and plasma flecainide levels should be checked as appropriate. Also, the risk of flecainide toxicity is increased when an agent that acidifies the urine is discontinued.",
+  "Management": "-",
+  "References": "[1] Hertrampf R, Gundert-Remy U, Beckmann J, et al \"Elimination of flecainide as a function of urinary flow rate and pH.\" Eur J Clin Pharmacol 41 (1991): 61-3"
+}

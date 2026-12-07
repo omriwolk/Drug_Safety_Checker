@@ -1,0 +1,12 @@
+{
+  "name": "Human immunoglobulin G (intravenous)<->Ravulizumab",
+  "Drug_A": "Human immunoglobulin G (intravenous)",
+  "Drug_B": "Ravulizumab",
+  "Level": "Minor",
+  "Interaction_ID": "32561",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "According to the prescribing information for ravulizumab, chronic intravenous immunoglobulin (IVIg) treatment may interfere with the endosomal neonatal Fc receptor (FcRn) recycling mechanism of monoclonal antibodies such as ravulizumab, which may lead to decreased serum concentrations of ravulizumab. The clinical significance is unknown. Drug interaction studies have not been conducted with ravulizumab in patients treated with IVIg.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ultomiris (ravulizumab).\" Alexion Pharmaceuticals Inc, Cheshire, CT. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

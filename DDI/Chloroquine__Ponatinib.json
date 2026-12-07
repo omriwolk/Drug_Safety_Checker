@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Ponatinib",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Ponatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "63174",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of peripheral neuropathy may be increased during concurrent use of two or more agents that are associated with this adverse effect. Patient risk factors include diabetes and age older than 60 years.",
+  "Management": "Patients should be monitored closely for symptoms of neuropathy such as burning, tingling, pain, or numbness in the hands and feet. Since the development of peripheral neuropathy may be dose-related for many drugs, the recommended dosages should generally not be exceeded. Consideration should be given to dosage reduction or immediate discontinuation of these medications in patients who develop peripheral neuropathy to limit further damage.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] Pharmaceutical Society of Australia \"APPGuide online. Australian prescription products guide online. Available from: URL: http://www.appco.com.au/appguide/default.asp.\" ([2006]): | [3] Carrion C, Espinosa E, Herrero A, Garcia B \"Possible vincristine-isoniazid interaction.\" Ann Pharmacother 29 (1995): 201 | [4] Argov Z, Mastaglia FL \"Drug-induced peripheral neuropathies.\" Br Med J 1 (1979): 663-6"
+}

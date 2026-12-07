@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Isotretinoin",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Isotretinoin",
+  "Level": "Moderate",
+  "Interaction_ID": "2095",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "A case report has suggested that isotretinoin may decrease the AUC of carbamazepine. Pharmacologic effects may be reduced. The mechanism is unknown.",
+  "Management": "Clinical monitoring of serum carbamazepine concentrations and patient response is recommended when isotretinoin is added to or discontinued from an existing regimen, or when the dosage is changed. Patients should be advised to notify their physician if they experience a reduction in or loss of efficacy.",
+  "References": "[1] Marsden JR \"Effect of isotretinoin on carbamazepine pharmacokinetics.\" Br J Dermatol 119 (1988): 403-4 | [2] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [3] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

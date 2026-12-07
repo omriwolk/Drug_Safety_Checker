@@ -1,0 +1,12 @@
+{
+  "name": "Levodopa<->Mepenzolate",
+  "Drug_A": "Levodopa",
+  "Drug_B": "Mepenzolate",
+  "Level": "Moderate",
+  "Interaction_ID": "56885",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Anticholinergic agents may decrease the absorption and oral bioavailability of levodopa. The proposed mechanism involves increased gastrointestinal transit time due to reduction of stomach and intestinal motility by anticholinergic agents, thereby increasing the gastric degradation of levodopa and reducing the amount available for absorption in the small intestine.",
+  "Management": "Although certain anticholinergic agents may be used as adjunctive therapy in Parkinson's disease, clinicians should recognize their potential to reduce the oral bioavailability of levodopa in some patients. Pharmacologic response to levodopa should be monitored more closely whenever anticholinergic agents are added to or withdrawn from therapy, and the dosages of the drugs adjusted as necessary.",
+  "References": "[1] Rivera-Calimlim L, Dujovne CA, Morgan JP, Lasagna L, Bianchine JR \"Absorption and metabolism of L-dopa by the human stomach.\" Eur J Clin Invest 1 (1971): 313-20 | [2] Bergmann S, Curzon G, Friedel J, et al \"The absorption and metabolism of a standard oral dose of levodopa in patients with parkinsonism.\" Br J Clin Pharmacol 1 (1974): 417-24 | [3] Algeri S, Cerletti C, Curcio M, et al. \"Effect of anticholinergic drugs on gastro-intestinal absorption of L-dopa in rats and man.\" Eur J Pharmacol 35 (1976): 293-9 | [4] Fermaglich J, O'Dougherty DS \"Effect of gastric motility on levodopa.\" Dis Nerv Syst 33 (1972): 624-5 | [5] Birket-Smith E \"Abnormal involuntary movements induced by anticholinergic therapy.\" Acta Neurol Scand 50 (1974): 801-11 | [6] Hughes R, Polgar JG, Weightman D, Walton JN \"Levodopa in Parkinsonism: the effects of withdrawal of anticholinergic drugs.\" Br Med J 2 (1971): 487-91 | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [8] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] \"Product Information. Sanctura (trospium chloride).\" Odyssey Pharmaceutical, East Hanover, NJ."
+}

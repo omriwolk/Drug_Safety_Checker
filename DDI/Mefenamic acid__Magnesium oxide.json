@@ -1,0 +1,12 @@
+{
+  "name": "Mefenamic acid<->Magnesium oxide",
+  "Drug_A": "Mefenamic acid",
+  "Drug_B": "Magnesium oxide",
+  "Level": "Minor",
+  "Interaction_ID": "136105",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Orally administered magnesium-containing antacids may significantly increase the rate and extent of the absorption of mefenamic acid. No special precautions appear to be necessary.",
+  "Management": "-",
+  "References": "[1] Neuvonen PJ, Kivisto KT \"Effect of magnesium hydroxide on the absorption of tolfenamic and mefenamic acids.\" Eur J Clin Pharmacol 35 (1988): 495-501"
+}

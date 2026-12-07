@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Brexpiprazole",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Brexpiprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "47650",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of brexpiprazole, which is partially metabolized by this isoenzyme. According to product labeling, administration of brexpiprazole with a potent 3A4 inducer (rifampin) resulted in an approximately 75% decrease in AUC.",
+  "Management": "During concomitant use with a potent 3A4 inducer, the usual dose of brexpiprazole should be doubled over one to two weeks. When the inducer is discontinued, the brexpiprazole dose should be decreased to its original level over one to two weeks. It is advisable to monitor patients for clinical response.",
+  "References": "[1] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [9] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

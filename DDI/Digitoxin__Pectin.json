@@ -1,0 +1,12 @@
+{
+  "name": "Digitoxin<->Pectin",
+  "Drug_A": "Digitoxin",
+  "Drug_B": "Pectin",
+  "Level": "Moderate",
+  "Interaction_ID": "193051",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of kaolin-pectin may decrease the oral bioavailability of digitalis glycosides. The mechanism of interaction is unknown.",
+  "Management": "To minimize the potential for interaction, patients should be advised to take kaolin-pectin at least 2 hours after digoxin if possible. The same precaution may be applicable during therapy with digitoxin, although clinical data are lacking.",
+  "References": "[1] Rodin SM, Johnson BF \"Pharmacokinetic interactions with digoxin.\" Clin Pharmacokinet 15 (1988): 227-44 | [2] Allen MD, Greenblatt DJ, Harmatz JS, Smith TW \"Effect of magnesium--aluminum hydroxide and kaolin--pectin on absorption of digoxin from tablets and capsules.\" J Clin Pharmacol 21 (1981): 26-30 | [3] Albert KS, Ayres JW, DiSanto AR, Weidler DJ, Sakmar E, Hallmark MR, Stoll RG, DeSante KA, Wagner JG \"Influence of kaolin--pectin suspension on digoxin bioavailability.\" J Pharm Sci 67 (1978): 1582-6 | [4] Marcus FI \"Pharmacokinetic interactions between digoxin and other drugs.\" J Am Coll Cardiol 5 (1985): a82-90 | [5] Brown DD, Juhl RP \"Decreased bioavailability of digoxin due to antacids and kaolin-pectin.\" N Engl J Med 295 (1976): 1034-7"
+}

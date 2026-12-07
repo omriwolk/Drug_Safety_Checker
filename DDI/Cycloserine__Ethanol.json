@@ -1,0 +1,12 @@
+{
+  "name": "Cycloserine<->Ethanol",
+  "Drug_A": "Cycloserine",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "12513",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with alcohol may potentiate the central nervous system adverse effects of cycloserine and its prodrug, terizidone. These effects may include dizziness, drowsiness, depression, anxiety, psychoses, memory impairment, confusion, and convulsions.",
+  "Management": "Patients should be advised to avoid the consumption of alcohol during treatment with cycloserine or terizidone. The use of these medications is contraindicated in patients with chronic alcohol consumption or alcoholism.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Seromycin (cycloserine).\" Dura Pharmaceuticals, San Diego, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Seromycin (cycloserine).\" Dura Pharmaceuticals, San Diego, CA."
+}

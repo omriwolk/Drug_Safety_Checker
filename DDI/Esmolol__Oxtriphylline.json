@@ -1,0 +1,12 @@
+{
+  "name": "Esmolol<->Oxtriphylline",
+  "Drug_A": "Esmolol",
+  "Drug_B": "Oxtriphylline",
+  "Level": "Major",
+  "Interaction_ID": "179646",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The pharmacologic effects of theophyllines and beta-blockers are opposite. Nonselective and high doses of cardioselective beta-blockers may cause severe or fatal bronchospasm by opposing theophylline-induced bronchodilation. Ophthalmic beta-blockers undergo significant systemic absorption and may also interact. In addition, propranolol and other beta-blockers may reduce the CYP450 hepatic metabolism of theophylline, and serum theophylline levels may be increased.",
+  "Management": "Oral and ophthalmic nonselective beta-blockers (e.g., carteolol, carvedilol, levobunolol, metipranolol, nadolol, oxprenolol, penbutolol, pindolol, propranolol, sotalol, and timolol) are considered contraindicated in patients with bronchospastic diseases. Cardioselective beta-blockers should generally be avoided, or used with extreme caution if no other alternatives are available and the benefits outweigh the risks of potentially severe bronchospasm. If patients do receive this combination, they should be closely monitored for increased serum theophylline levels but decreased bronchodilatory effectiveness.",
+  "References": "[1] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part II).\" Clin Pharmacokinet 20 (1991): 135-50 | [2] Mue S, Sasaki T, Shibahara S, et alT \"Influence of metoprolol on hemodynamics and respiratory function in asthmatic patients.\" Int J Clin Pharmacol Biopharm 17 (1979): 346-50 | [3] Lombardi TP, Bertino JS, Goldberg A, Middleton E, Slaughter RL \"The effects of a beta-2 selective adrenergic agonist and a beta- nonselective antagonist on theophylline clearance.\" J Clin Pharmacol 27 (1987): 523-9 | [4] Horvath JS, Woolcock AJ, Tiller DJ, Donnelly P, Armstrong J, Caterson R \"A comparison of metoprolol and propranolol on blood pressure and respiratory function in patients with hypertension.\" Aust N Z J Med 8 (1978): 1-6 | [5] Conrad KA, Nyman DW \"Effects of metoprolol and propranolol on theophylline elimination.\" Clin Pharmacol Ther 28 (1980): 463-7"
+}

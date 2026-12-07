@@ -1,0 +1,12 @@
+{
+  "name": "Darifenacin<->Doxepin (topical)",
+  "Drug_A": "Darifenacin",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "79380",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with darifenacin may increase the plasma concentrations of drugs that are metabolized by CYP450 2D6, including many psychotherapeutic drugs such as tricyclic antidepressants, phenothiazines, and other neuroleptics. The mechanism is decreased clearance due to inhibition of the CYP450 2D6 isoenzyme by darifenacin.",
+  "Management": "Caution is advised if darifenacin must be used concomitantly with tricyclic antidepressants, phenothiazines, or other neuroleptics. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever darifenacin is added to or withdrawn from therapy. Clinicians should also be alerted to the potential for additive anticholinergic effects during concomitant administration. Patients should be advised to notify their physician promptly if they experience potential symptoms of anticholinergic intoxication such as abdominal pain, fever, heat intolerance, blurred vision, confusion, and/or hallucinations.",
+  "References": "[1] \"Product Information. Enablex (darifenacin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

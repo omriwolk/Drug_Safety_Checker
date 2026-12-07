@@ -1,0 +1,12 @@
+{
+  "name": "Propranolol<->Salicylic acid (sodium)",
+  "Drug_A": "Propranolol",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Minor",
+  "Interaction_ID": "158112",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "High doses of salicylates may blunt the antihypertensive effects of beta-blockers. The proposed mechanism is inhibition of prostaglandin synthesis. Low-dose aspirin does not appear to affect blood pressure. In addition, beta-blockers may exert an antiplatelet effect, which may be additive with the effects of some salicylates. Metoprolol may also increase aspirin absorption and/or plasma concentrations of salicylates; however, the clinical significance of this effect is unknown. Data have been conflicting. Until more information is available, patients who require concomitant therapy should be monitored for altered antihypertensive response whenever a salicylate is introduced or discontinued, or when its dosage is modified.",
+  "Management": "-",
+  "References": "[1] Keber I, Jerse M, Keber D, Stegnar M \"The influence of combined treatment with propranolol and acetylsalicylic acid on platelet aggregation in coronary heart disease.\" Br J Clin Pharmacol 7 (1979): 287-91 | [2] Zanchetti A, Hansson L, Leonetti G, et al. \"Low-dose aspirin does not interfere with the blood pressure-lowering effects of antihypertensive therapy.\" J Hypertens 20 (2002): 1015-1022 | [3] Sziegoleit W, Rausch J, Polak G, et al \"Influence of acetylsalicylic acid on acute circulatory effects of the beta-blocking agents pindolol and propranolol in humans.\" Int J Clin Pharmacol Ther Toxicol 20 (1982): 423-30 | [4] Hartmann D, Stief G, Lingenfelder M, Guzelhan C, Horsch AK \"Study on the possible interaction between tenoxicam and atenolol in hypertensive patients.\" Arzneimittelforschung 45-1 (1995): 494-8 | [5] Spahn H, Langguth P, Kirch W, et al \"Pharmacokinetics of salicylates administered with metoprolol.\" Arzneimittelforschung 36 (1986): 1697-9 | [6] Sziegoleit W, Rausch J , Polak G, Gyorgy M, Dekov E, Bekes M \"Influence of acetylsalicylic acid on acute circulatory effects of the beta-blocking agents pindolol and propranolol.\" Int J Clin Pharmacol Ther Toxicol 20 (1982): 423-30"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Leuprolide<->Rivastigmine",
+  "Drug_A": "Leuprolide",
+  "Drug_B": "Rivastigmine",
+  "Level": "Moderate",
+  "Interaction_ID": "100021",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Acetylcholinesterase inhibitors may have vagotonic effects on the sinoatrial and atrioventricular nodes, which occasionally manifest as bradycardia or heart block (<2%). Because bradycardia is a risk factor for torsade de pointes, a theoretical risk exists when combined with agents that prolong the QT interval.",
+  "Management": "Caution is advised when acetylcholinesterase inhibitors are used with drugs that can prolong the QT interval. Patients should be monitored for bradycardia, atrioventricular block and syncope, and advised to seek medical attention if they experience dizziness, lightheadedness, fainting, shortness of breath, or slow or irregular heartbeat.",
+  "References": "[1] \"Product Information. Razadyne (galantamine).\" Johnson and Johnson Medical Inc, Arlington, TX. | [2] \"Product Information. Exelon (rivastigmine)\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Aricept (donepezil).\" Pfizer US Pharmaceuticals, New York, NY. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Dolasetron",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Dolasetron",
+  "Level": "Minor",
+  "Interaction_ID": "65558",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Blood levels of hydrodolasetron, the major active metabolite of dolasetron, were increased 24% when given concomitantly with cimetidine. The mechanism is thought to be inhibition of the metabolism of hydrodolasetron by cimetidine. The clinical significance is unknown but may be low because hydrodolasetron is eliminated by multiple routes. The clinician may consider monitoring the patient more closely for dolasetron toxicity (hypotension, dizziness, arrhythmias) if this combination is used.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Anzemet (dolasetron).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

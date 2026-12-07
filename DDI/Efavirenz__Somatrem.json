@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Somatrem",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Somatrem",
+  "Level": "Moderate",
+  "Interaction_ID": "96229",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of efavirenz, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, caution is advised if efavirenz is prescribed in combination with CYP450 3A4 inducers. Close clinical and laboratory monitoring of antiretroviral response is recommended. Alternative treatment that do not affect efavirenz metabolism should be considered whenever possible.",
+  "References": "[1] Marzolini C, Telenti A, Decosterd LA, Greub G, Biollaz J, Buclin T \"Efavirenz plasma levels can predict treatment failure and central nervous system side effects in HIV-1-infected patients.\" Aids 15 (2001): 71-5 | [2] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE."
+}

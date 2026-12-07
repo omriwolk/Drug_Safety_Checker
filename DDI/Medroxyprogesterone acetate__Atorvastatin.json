@@ -1,0 +1,12 @@
+{
+  "name": "Medroxyprogesterone acetate<->Atorvastatin",
+  "Drug_A": "Medroxyprogesterone acetate",
+  "Drug_B": "Atorvastatin",
+  "Level": "Minor",
+  "Interaction_ID": "35850",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with atorvastatin may increase the plasma concentrations of estrogens and progestins. The exact mechanism of interaction is unknown but may be related to competitive inhibition of CYP450 3A4, the isoenzyme responsible for the metabolism of atorvastatin, estrogens, some (if not all) progestins, and other steroids. The clinical significance of these alterations is unknown but should be considered when selecting oral contraceptive and hormone replacement doses.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lipitor (atorvastatin).\" Parke-Davis, Morris Plains, NJ. | [2] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [3] \"Product Information. Lipitor (atorvastatin).\" Parke-Davis, Morris Plains, NJ. | [4] Boberg M, Angerbauer R, Fey P, Kanhai WK, Karl W, Kern A, Ploschke J, Radtke M \"Metabolism of cerivastatin by human liver microsomes in vitro. Characterization of primary metabolic pathways and of cytochrome P45 isozymes involved.\" Drug Metab Dispos 25 (1997): 321-31 | [5] McMillan K \"Considerations in the formulary selection of hydroxymethylglutaryl coenzyme a reductase inhibitors.\" Am J Health Syst Pharm 53 (1996): 2206-14 | [6] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [7] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [8] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice increases serum concentrations of atorvastatin and has no effect on pravastatin.\" Clin Pharmacol Ther 66 (1999): 118-27 | [9] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [10] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

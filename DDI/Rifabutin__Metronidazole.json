@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Metronidazole",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Metronidazole",
+  "Level": "Moderate",
+  "Interaction_ID": "44811",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a rifamycin may decrease the plasma concentrations of nitroimidazoles. The proposed mechanism is rifamycin induction of nitroimidazole metabolism via hepatic microsomal enzymes.",
+  "Management": "Pharmacologic response to metronidazole should be monitored more closely during coadministration with a rifamycin, and the dosage adjusted as necessary. Given its structural similarities to metronidazole, the same precaution may be applicable during therapy with tinidazole, although clinical data are lacking.",
+  "References": "[1] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [2] Visapaa JP, Tillonen JS, Kaihovaara PS, Salaspuro MP \"Lack of disulfiram-like reaction with metronidazole and ethanol.\" Ann Pharmacother 36 (2002): 971-4 | [3] Giannini AJ, DeFrance DT \"Metronidazole and alcohol: potential for combinative abuse.\" J Toxicol Clin Toxicol 20 (1983): 509-15 | [4] Edwards DL, Fink PC, Van Dyke PO \"Disulfiram-like reaction associated with intravenous trimethoprim-sulfamethoxazole and metronidazole.\" Clin Pharm 5 (1986): 999-1000 | [5] Williams CS, Woodcock KR \"Do ethanol and metronidazole interact to produce a disulfiram-like reaction?.\" Ann Pharmacother 34 (2000): 255-7 | [6] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [7] Krulewitch CJ \"An unexpected adverse drug effect.\" J Midwifery Womens Health 48 (2003): 67-8 | [8] Alexander I \"Alcohol-antabuse syndrome in patients receiving metronidazole during gynaecological treatment.\" Br J Clin Pract 39 (1985): 292-3 | [9] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [10] Harries DP, Teale KF, Sunderland G \"Metronidazole and alcohol: potential problems.\" Scott Med J 35 (1990): 179-80"
+}

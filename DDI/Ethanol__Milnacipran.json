@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Milnacipran",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Milnacipran",
+  "Level": "Moderate",
+  "Interaction_ID": "12689",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of milnacipran in conjunction with chronic alcohol consumption may potentiate the risk of liver injury. Milnacipran alone can increase serum transaminase levels. There have been reported cases of increased liver enzymes and severe liver injury, including fulminant hepatitis, from foreign postmarketing experience with milnacipran. Significant underlying clinical conditions and/or use of multiple concomitant medications were present in the cases of severe liver injury.",
+  "Management": "Due to the risk of liver injury, milnacipran should generally not be prescribed to patients with substantial alcohol use.",
+  "References": "[1] \"Product Information. Savella (milnacipran).\" Forest Pharmaceuticals, St. Louis, MO. | [2] \"Product Information. Savella (milnacipran).\" Forest Pharmaceuticals, St. Louis, MO."
+}

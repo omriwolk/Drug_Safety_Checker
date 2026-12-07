@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Methylene blue",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Methylene blue",
+  "Level": "Minor",
+  "Interaction_ID": "63117",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with methylene blue may modestly decrease the concentrations of chloroquine in whole blood. The renal clearance and terminal elimination half-life of chloroquine and the metabolic ratio between chloroquine and desethylchloroquine exposure were not significantly altered. No serious adverse events occurred in the study. This interaction is unlikely to have major relevance on the clinical outcome of chloroquine treatment.",
+  "Management": "-",
+  "References": "[1] Rengelshausen J, Burhenne J, Frohlich M, et al. \"Pharmacokinetic interaction of chloroquine and methylene blue combination against malaria.\" Eur J Clin Pharmacol 60 (2004): 709-15 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Lefamulin",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Lefamulin",
+  "Level": "Major",
+  "Interaction_ID": "123302",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of lefamulin, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "Concomitant use of lefamulin with potent or moderate inducers of CYP450 3A4 and/or P-gp should be avoided unless the benefit outweighs the risks. Monitor for reduced efficacy of lefamulin if coadministration is necessary.",
+  "References": "[1] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA."
+}

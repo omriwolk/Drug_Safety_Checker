@@ -1,0 +1,12 @@
+{
+  "name": "Proguanil<->Artemether",
+  "Drug_A": "Proguanil",
+  "Drug_B": "Artemether",
+  "Level": "Moderate",
+  "Interaction_ID": "32015",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "There are limited data on the safety and efficacy of artemether-lumefantrine in combination with other antimalarial agents.",
+  "Management": "The manufacturer recommends that the concurrent use of artemether-lumefantrine with other antimalarials be avoided",
+  "References": "[1] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Coartem (artemether-lumefantrine).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

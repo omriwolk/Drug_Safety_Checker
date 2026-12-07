@@ -1,0 +1,12 @@
+{
+  "name": "Epirubicin<->Cimetidine",
+  "Drug_A": "Epirubicin",
+  "Drug_B": "Cimetidine",
+  "Level": "Major",
+  "Interaction_ID": "65573",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine has been reported to increase the area under the concentration time curve of epirubicin by 50%. The mechanism is unknown, but may be related to inhibition by cimetidine of hepatic enzymes responsible for the metabolism of epirubicin.",
+  "Management": "Cimetidine should not be given concurrently with epirubicin. Ranitidine has not been shown to affect the pharmacokinetic disposition of epirubicin and may provide an alternative to cimetidine.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] \"Product Information. Ellence (epirubicin)\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Allopurinol<->Cyclophosphamide",
+  "Drug_A": "Allopurinol",
+  "Drug_B": "Cyclophosphamide",
+  "Level": "Moderate",
+  "Interaction_ID": "17602",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Allopurinol may enhance the myelosuppressive side effects of cyclophosphamide. It is suspected that the mechanism is either induction of hepatic metabolism of the parent cyclophosphamide compound or decreased renal clearance of cyclophosphamide metabolites. Clinically, this interaction could increase the risk of bleeding and infection.",
+  "Management": "If these drugs must be given together, frequent monitoring for myelosuppression, hemorrhagic cystitis, cardiotoxicity, interstitial pneumonitis, and bleeding is recommended.",
+  "References": "[1] Boston Collaborative Drug Surveillance Program \"Allopurinol and cytotoxic drugs: interaction in relation to bone marrow depression.\" JAMA 227 (1974): 1036-40 | [2] Witten J, Frederiksen PL, Mouridsen HT \"The pharmacokinetics of cyclophosphamide in man after treatment with allopurinol.\" Acta Pharmacol Toxicol (Copenh) 46 (1980): 392-4 | [3] Haagsma CJ \"Clinically important drug interactions with disease-modifying antirheumatic drugs.\" Drugs Aging 13 (1998): 281-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pyrimethamine<->Glucarpidase",
+  "Drug_A": "Pyrimethamine",
+  "Drug_B": "Glucarpidase",
+  "Level": "Moderate",
+  "Interaction_ID": "158489",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Concomitant administration of glucarpidase may decrease the plasma concentrations and effects of reduced folates and folate antimetabolites, which are potential exogenous substrates of glucarpidase. Conversely, potential substrates of glucarpidase may interfere with its action in the treatment of toxic plasma methotrexate concentrations in patients with impaired renal function by reducing the availability of glucarpidase, a recombinant bacterial enzyme that provides an alternate nonrenal pathway for methotrexate elimination by converting methotrexate to an inactive metabolite and glutamate.",
+  "Management": "On theoretical grounds, caution is advised if glucarpidase is administered in combination with potential substrates such as folate antimetabolites other than methotrexate. With leucovorin, experts recommend administering it two to four hours before or after a dose of glucarpidase. The same precaution may be appropriate with other potential substrates of glucarpidase, although clinical data are currently lacking.",
+  "References": "[1] \"Product Information. Voraxaze (glucarpidase).\" BTG International Inc, West Conshohocken, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

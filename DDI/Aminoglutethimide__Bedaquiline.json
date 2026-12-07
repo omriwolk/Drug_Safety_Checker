@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Bedaquiline",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Bedaquiline",
+  "Level": "Moderate",
+  "Interaction_ID": "189322",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of bedaquiline, which is primarily metabolized by CYP450 3A4 to the major N-monodesmethyl metabolite, M2.",
+  "Management": "Caution is advised when bedaquiline is used in combination with inducers of CYP450 3A4 due to the potential for reduced antimycobacterial effect.",
+  "References": "[1] \"Product Information. Sirturo (bedaquiline).\" Janssen Pharmaceuticals, Titusville, NJ. | [2] \"Product Information. Sirturo (bedaquiline).\" Janssen Pharmaceuticals, Titusville, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Apremilast",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Apremilast",
+  "Level": "Major",
+  "Interaction_ID": "29345",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of apremilast, which is primarily metabolized by the isoenzyme in vitro.",
+  "Management": "Concomitant use of apremilast with potent CYP450 3A4 inducers should generally be avoided due to the potential for reduced efficacy.",
+  "References": "[1] \"Product Information. Otezla (apremilast).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

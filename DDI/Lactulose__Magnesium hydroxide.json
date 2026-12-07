@@ -1,0 +1,12 @@
+{
+  "name": "Lactulose<->Magnesium hydroxide",
+  "Drug_A": "Lactulose",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "142166",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Preliminary data from studies in humans and rats suggest that nonabsorbable antacids given concurrently with lactulose may inhibit the reduction in colonic pH induced by lactulose. Theoretically, this may reduce the effectiveness of lactulose in the treatment of portal-systemic encephalopathy, which requires an acidic environment in the colon to promote extraction of ammonia from the blood as well as retention/elimination of ammonia as the ammonium ion. However, the clinical relevance of this interaction has not been fully elucidated.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Cephulac (lactulose).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] \"Product Information. Chronulac (lactulose).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

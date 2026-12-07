@@ -1,0 +1,12 @@
+{
+  "name": "Flurbiprofen<->Polyethylene glycol (3350 with electrolytes)",
+  "Drug_A": "Flurbiprofen",
+  "Drug_B": "Polyethylene glycol (3350 with electrolytes)",
+  "Level": "Moderate",
+  "Interaction_ID": "69032",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with agents that affect renal function or perfusion such as diuretics, ACE inhibitors, angiotensin receptor blockers, and nonsteroidal anti-inflammatory drugs (NSAIDs) may increase the risk and/or severity of fluid and electrolyte disturbances associated with the use of bowel cleansing preparations. Fluid and electrolyte disturbances can lead to serious adverse events including cardiac arrhythmias, seizures, and renal impairment.",
+  "Management": "Caution is advised when bowel cleansing preparations are used in patients treated with agents that affect renal function or perfusion, particularly if they are frail or elderly or have preexisting renal impairment. Baseline and postprocedure labs including serum electrolytes, BUN, and creatinine should be considered. Patients should be advised to drink sufficient quantities of clear fluids before, during, and after bowel cleansing. Hospitalization and intravenous fluid hydration may be appropriate for frail or elderly patients who may be unable to drink an adequate volume of fluid.",
+  "References": "[1] \"Product Information. Suprep Bowel Prep Kit (magnesium/potassium/sodium sulfates).\" Braintree Laboratories, Braintree, MA. | [2] \"Product Information. Suclear (polyethylene glycol 3350 with electrolytes).\" Braintree Laboratories, Braintree, MA. | [3] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA. | [5] \"Product Information. Prepopik (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc, Tarrytown, NY. | [6] \"Product Information. Golytely (polyethylene glycol electrolyte solution).\" Braintree, Braintree, MA."
+}

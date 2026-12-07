@@ -1,0 +1,12 @@
+{
+  "name": "Duloxetine<->Abiraterone",
+  "Drug_A": "Duloxetine",
+  "Drug_B": "Abiraterone",
+  "Level": "Moderate",
+  "Interaction_ID": "1382",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may increase the plasma concentrations of duloxetine, which is partially metabolized by the isoenzyme. Theoretically, high plasma levels of duloxetine may increase the risk of serious adverse effects such as hypertension, hypertensive crisis, increased heart rate, orthostatic hypotension, syncope, and serotonin syndrome. Serotonin syndrome is a rare but serious and potentially fatal condition thought to result from hyperstimulation of brainstem 5-HT1A and 2A receptors. Symptoms may include mental status changes such as irritability, altered consciousness, confusion, hallucinations, and coma; autonomic dysfunction such as tachycardia, hyperthermia, diaphoresis, shivering, blood pressure lability, and mydriasis; neuromuscular abnormalities such as hyperreflexia, myoclonus, tremor, and ataxia; and gastrointestinal symptoms such as abdominal cramping, nausea, vomiting, and diarrhea.",
+  "Management": "Caution is advised if duloxetine is used in combination with CYP450 2D6 inhibitors, particularly potent ones like paroxetine, fluoxetine, or quinidine. Pharmacologic response to duloxetine should be monitored more closely whenever a CYP450 2D6 inhibitor is added to or withdrawn from therapy, and the dosage adjusted as necessary.",
+  "References": "[1] Skinner MH, Kuan HY, Pan A, et al. \"Duloxetine is both an inhibitor and a substrate of cytochrome P4502D6 in healthy volunteers.\" Clin Pharmacol Ther 73 (2003): 170-7 | [2] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN. | [3] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN."
+}

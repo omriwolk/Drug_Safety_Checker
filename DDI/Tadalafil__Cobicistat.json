@@ -1,0 +1,12 @@
+{
+  "name": "Tadalafil<->Cobicistat",
+  "Drug_A": "Tadalafil",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "72909",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with the pharmacokinetic booster cobicistat may increase the plasma concentrations of tadalafil. The mechanism is cobicistat inhibition of tadalafil metabolism via CYP450 3A4. The interaction has not been studied with cobicistat, but has been reported with ritonavir, a pharmacokinetic booster with a similar metabolic profile to cobicistat.",
+  "Management": "Caution is advised if tadalafil is administered in combination with cobicistat. For the treatment of erectile dysfunction, the dosage of tadalafil should not exceed 10 mg once every 72 hours when used on an as-needed basis. When given for once-daily use in the treatment of erectile dysfunction or benign prostatic hyperplasia, the maximum recommended dose is 2.5 mg. For the treatment of pulmonary arterial hypertension, tadalafil should be started at 20 mg once daily in patients who have been receiving cobicistat for at least one week. The dosage may be increased to 40 mg once daily based upon individual tolerability. The use of tadalafil for PAH should be avoided during the initiation of cobicistat-containing antiretroviral therapy. The manufacturers recommend that tadalafil be discontinued at least 24 hours prior to initiating the cobicistat regimen. After at least one week, tadalafil may be resumed at 20 mg once daily, and the dosage increased to 40 mg once daily based upon individual tolerability. All patients treated with tadalafil should be advised to promptly notify their physician if they experience pain or tightness in the chest or jaw, irregular heartbeat, nausea, shortness of breath, visual disturbances, syncope, or prolonged erection (greater than 4 hours).",
+  "References": "[1] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [2] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [3] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD."
+}

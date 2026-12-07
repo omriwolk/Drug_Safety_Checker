@@ -1,0 +1,12 @@
+{
+  "name": "Buprenorphine<->Miconazole",
+  "Drug_A": "Buprenorphine",
+  "Drug_B": "Miconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "51200",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations and pharmacologic effects of buprenorphine, which is partially metabolized (approximately 30%) by the isoenzyme.",
+  "Management": "Caution is advised if buprenorphine is prescribed with CYP450 3A4 inhibitors. Induction with buprenorphine should begin at a reduced dosage, and dosage escalation should occur more slowly to allow for assessment of opiate effects and development of patient tolerance. In patients who are already stabilized on buprenorphine, pharmacologic response and vital signs should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the buprenorphine dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Buprenex (buprenorphine).\" Reckitt and Colman Pharmaceutical, Richmond, VA."
+}

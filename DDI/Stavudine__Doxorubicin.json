@@ -1,0 +1,12 @@
+{
+  "name": "Stavudine<->Doxorubicin",
+  "Drug_A": "Stavudine",
+  "Drug_B": "Doxorubicin",
+  "Level": "Moderate",
+  "Interaction_ID": "92115",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Doxorubicin has been shown to inhibit the phosphorylation of stavudine to its active triphosphate form in vitro. The clinical significance is unknown. However, the potential for diminished antiretroviral activity of stavudine should be considered.",
+  "Management": "Monitoring for altered antiretroviral efficacy and HIV-RNA levels is advisable during concomitant administration.",
+  "References": "[1] \"Product Information. Zerit (stavudine).\" Bristol-Myers Squibb, Princeton, NJ."
+}

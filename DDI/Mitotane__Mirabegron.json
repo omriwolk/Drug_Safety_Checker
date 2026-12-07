@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Mirabegron",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Mirabegron",
+  "Level": "Minor",
+  "Interaction_ID": "123325",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 and/or P-glycoprotein may decrease the plasma concentrations of mirabegron, which has been shown in vitro to be a substrate of the isoenzyme and efflux transporter. No dosage adjustment is recommended when mirabegron is administered in combination with rifampin and probably other CYP450 3A4/P-gp inducers.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Myrbetriq (mirabegron).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] \"Product Information. Myrbetriq (mirabegron).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

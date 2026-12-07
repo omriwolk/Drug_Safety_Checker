@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Abemaciclib",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Abemaciclib",
+  "Level": "Major",
+  "Interaction_ID": "301047",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of abemaciclib and its pharmacologically active metabolites, all of which are substrates of the isoenzyme.",
+  "Management": "Concomitant use of abemaciclib with potent CYP450 3A4 inducers should generally be avoided. Alternative agents without CYP450 3A4 induction potential should be considered.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company (2017):"
+}

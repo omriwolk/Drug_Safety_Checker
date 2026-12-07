@@ -1,0 +1,12 @@
+{
+  "name": "Sulfacetamide (ophthalmic)<->Silver nitrate (ophthalmic)",
+  "Drug_A": "Sulfacetamide (ophthalmic)",
+  "Drug_B": "Silver nitrate (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "113052",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Sulfacetamide preparations are incompatible with silver preparations. Sulfacetamide will precipitate as its silver salt in the presence of silver nitrate.",
+  "Management": "Concurrent use of sulfacetamide preparations with silver preparations should be avoided.",
+  "References": "[1] \"Product Information. FML-S Liquifilm Sterile Ophthalmic Suspension (fluorometholone-sodium sulfacetamide ophthalmic).\" Allergan Inc, Irvine, CA."
+}

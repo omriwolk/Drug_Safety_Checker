@@ -1,0 +1,12 @@
+{
+  "name": "Azilsartan medoxomil<->Nitrous acid",
+  "Drug_A": "Azilsartan medoxomil",
+  "Drug_B": "Nitrous acid",
+  "Level": "Moderate",
+  "Interaction_ID": "294313",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with antihypertensive agents, diuretics, vasodilators, or phosphodiesterase-5 (PDE5) inhibitors may potentiate the hypotensive effect of sodium nitrite. Since sodium nitrite can cause serious hypotension and methemoglobin formation, patients may be at increased risk for complications related to inadequate perfusion and oxygenation.",
+  "Management": "Sodium nitrite should be used with caution in the presence of concomitant antihypertensive agents, diuretics, vasodilators, or PDE5 inhibitors. Hemodynamics should be monitored during and after administration of sodium nitrite, and the infusion rate decreased if significant hypotension occurs. In addition, methemoglobin levels should be monitored and oxygen administered during treatment whenever possible.",
+  "References": "[1] \"Product Information. Sodium Nitrite (sodium nitrite).\" Hope Pharmaceuticals (2012):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zalcitabine<->Aluminum hydroxide",
+  "Drug_A": "Zalcitabine",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "190871",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Magnesium and aluminum antacids have been shown to reduce the area under the curve of zalcitabine. The mechanism has not been described but may be due to chelation or alteration in gastrointestinal pH. Zalcitabine should be administered 2 hours prior to a magnesium and/or aluminum-containing antacid. The clinical significance of this interaction is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. HIVID (zalcitabine).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

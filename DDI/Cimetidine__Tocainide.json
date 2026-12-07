@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Tocainide",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Tocainide",
+  "Level": "Minor",
+  "Interaction_ID": "65797",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Cimetidine decreases the bioavailability of tocainide in healthy subjects. The mechanism and clinical significance are unknown. Management consists of monitoring the patient's response to tocainide and consideration of checking plasma tocainide concentrations after 3 days of coadministration. Famotidine, nizatidine, and ranitidine are not expected to interact and may be considered as alternatives.",
+  "Management": "-",
+  "References": "[1] North DS, Mattern AL, Kapil RP, Lalonde RL \"The effect of histamine-2 receptor antagonists on tocainide pharmacokinetics.\" J Clin Pharmacol 28 (1988): 640-3"
+}

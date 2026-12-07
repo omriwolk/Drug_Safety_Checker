@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Ibrutinib",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Ibrutinib",
+  "Level": "Moderate",
+  "Interaction_ID": "144124",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ibrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if ibrutinib is prescribed in combination with CYP450 3A4 inhibitors. Patients should be closely monitored for signs of ibrutinib toxicity such as myelosuppression, bleeding, infection, and renal impairment. Dosage reduction in accordance with ibrutinib product labeling may be necessary if an interaction is suspected.",
+  "References": "[1] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA. | [2] \"Product Information. Juxtapid (lomitapide).\" Aegerion Pharmaceuticals Inc, Cambridge, MA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc, Sunnyvale, CA."
+}

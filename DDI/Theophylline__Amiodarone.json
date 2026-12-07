@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Amiodarone",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Amiodarone",
+  "Level": "Moderate",
+  "Interaction_ID": "21850",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Amiodarone may decrease the hepatic metabolism of theophylline. Increased theophylline serum concentrations may result. Patients with chronic obstructive pulmonary disease, congestive heart failure, or cirrhosis may have slower theophylline clearance rates; therefore, they may be at greater risk of developing theophylline toxicity.",
+  "Management": "If these drugs are given concurrently, close clinical and laboratory monitoring of response and tolerance is recommended. An interaction may not become apparent for several weeks. Patients should be advised to notify their physician if they experience any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, or a worsening of their arrhythmia. It may be necessary to reduce theophylline dosage.",
+  "References": "[1] Soto J, Sacristan JA, Arellano F, Hazas J \"Possible theophylline-amiodarone interaction.\" DICP 24 (1990): 1115 | [2] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [3] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [4] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] Sato J, Nakata H, Owada E, Kikuta T, Umetsu M, Ito K \"Influence of usual intake of dietary caffeine on single-dose kinetics of theophylline in healthy human subjects.\" Eur J Clin Pharmacol 44 (1993): 295-8 | [6] Jonkman JH, Sollie FA, Sauter R, Steinijans VW \"The influence of caffeine on the steady-state pharmacokinetics of theophylline.\" Clin Pharmacol Ther 49 (1991): 248-55 | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bupropion<->Isavuconazonium",
+  "Drug_A": "Bupropion",
+  "Drug_B": "Isavuconazonium",
+  "Level": "Moderate",
+  "Interaction_ID": "28337",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with isavuconazonium sulfate (prodrug of isavuconazole) may decrease the plasma concentrations of bupropion. The proposed mechanism is isavuconazole induction of the CYP450 2B6-mediated metabolism of bupropion.",
+  "Management": "The potential for diminished pharmacologic effects of bupropion should be considered during coadministration with isavuconazonium sulfate. An increase in bupropion dosage may be required, but should not exceed the maximum recommended dosage.",
+  "References": "[1] \"Product Information. Cresemba (isavuconazonium).\" Astellas Pharma US, Inc, Deerfield, IL. | [2] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [4] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [5] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6"
+}

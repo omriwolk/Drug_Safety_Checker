@@ -1,0 +1,12 @@
+{
+  "name": "Tacrine<->Ibuprofen",
+  "Drug_A": "Tacrine",
+  "Drug_B": "Ibuprofen",
+  "Level": "Minor",
+  "Interaction_ID": "10427",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "An isolated case has been reported in which delirium was associated with the combined use of tacrine and ibuprofen. The mechanism of this interaction has not been determined. When tacrine and ibuprofen are used together, clinical monitoring for evidence of delirium may be warranted.",
+  "Management": "-",
+  "References": "[1] Hooten WM, Pearlson G \"Delirium caused by tacrine and ibuprofen interaction.\" Am J Psychiatry 153 (1996): 842"
+}

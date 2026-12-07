@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Clarithromycin",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "68053",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ritonavir may increase the plasma concentrations of clarithromycin. The mechanism is ritonavir inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic conversion of clarithromycin to 14-hydroxyclarithromycin.",
+  "Management": "No dosage adjustment of clarithromycin or ritonavir is required during coadministration in patients with normal renal function. However, clarithromycin dosage should be reduced by 50% in patients with moderate renal impairment (CrCl 30 to 60 mL/min) and 75% in patients with more severe renal impairment (CrCl below 30 mL/min).",
+  "References": "[1] Ouellet D, Hsu A, Granneman GR, et al. \"Assessment of the pharmacokinetic interaction between ritonavir and clarithromycin.\" Clin Pharmacol Ther 59 (1996): 143 | [2] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] Ouellet D, Hsu A, Granneman GR, Carlson G, Cavanaugh J, Guenther H, Leonard JM \"Pharmacokinetic interaction between ritonavir and clarithromycin.\" Clin Pharmacol Ther 64 (1998): 355-62 | [4] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [5] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ropivacaine<->Flutamide",
+  "Drug_A": "Ropivacaine",
+  "Drug_B": "Flutamide",
+  "Level": "Minor",
+  "Interaction_ID": "162767",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Ropivacaine serum concentrations may increase when given with drugs metabolized by the CYP450 isoenzyme 1A2. The theorized mechanism is via competitive inhibition. Information is only available from in-vitro studies. The clinical significance is unknown. Consider monitoring the patient more closely for prolonged or excessive ropivacaine effects if these agents are coadministered.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Naropin (ropivacaine).\" Astra USA, Westborough, MA."
+}

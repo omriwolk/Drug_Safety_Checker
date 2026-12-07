@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Thiopental",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Thiopental",
+  "Level": "Moderate",
+  "Interaction_ID": "97615",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Barbiturates may decrease serum levels and therapeutic effects of the methylxanthines. The mechanism is barbiturate induction of CYP450 3A4 and 1A2 hepatic metabolism of methylxanthines.",
+  "Management": "Close observation for clinical and laboratory evidence of decreased methylxanthine effect is indicated if these drugs must be used together. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms.",
+  "References": "[1] Dahlqvist R, Steiner E, Koike Y, von Bahr C, Lind M, Billing B \"Induction of theophylline metabolism by pentobarbital.\" Ther Drug Monit 11 (1989): 408-10 | [2] Bukowskyj M, Nakatsu K, Munt PW \"Theophylline reassessed.\" Ann Intern Med 101 (1984): 63-73 | [3] Upton RA \"Pharmacokinetic interactions between theophylline and other medication (Part I).\" Clin Pharmacokinet 20 (1991): 66-80 | [4] Landay RA, Gonzalez MA, Taylor JC \"Effect of phenobarbital on theophylline disposition.\" J Allergy Clin Immunol 62 (1978): 27-9"
+}

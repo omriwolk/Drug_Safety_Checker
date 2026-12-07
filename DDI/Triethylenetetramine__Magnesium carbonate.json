@@ -1,0 +1,12 @@
+{
+  "name": "Triethylenetetramine<->Magnesium carbonate",
+  "Drug_A": "Triethylenetetramine",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "114094",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent oral administration of mineral supplements or mineral-containing products may block the absorption of trientine, and vice versa. The mechanism is trientine chelation of polyvalent metal ions resulting in a nonabsorbable complex.",
+  "Management": "In general, mineral supplements or mineral-containing products (e.g., antacids) should not be used in patients treated with trientine.",
+  "References": "[1] \"Product Information. Syprine (trientine).\" Aton Pharma, Lawrenceville, NJ. | [2] \"Product Information. Syprine (trientine).\" Aton Pharma, Lawrenceville, NJ."
+}

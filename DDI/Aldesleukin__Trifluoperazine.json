@@ -1,0 +1,12 @@
+{
+  "name": "Aldesleukin<->Trifluoperazine",
+  "Drug_A": "Aldesleukin",
+  "Drug_B": "Trifluoperazine",
+  "Level": "Moderate",
+  "Interaction_ID": "13274",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sedatives, tranquilizers, muscle relaxants, antidepressants, and other central nervous system (CNS) depressants may have additive CNS-depressant effects with aldesleukin. Aldesleukin has been associated with CNS effects including depression, confusion, and drowsiness, which may progress to coma.",
+  "Management": "Caution is advised if aldesleukin is used with sedatives, hypnotics, tranquilizers, or other CNS-active medications. Patients should be monitored for CNS depression and other CNS adverse effects. Treatment with aldesleukin should be discontinued if severe lethargy or somnolence develop.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA. | [4] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA."
+}

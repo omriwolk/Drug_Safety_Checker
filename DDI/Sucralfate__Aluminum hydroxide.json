@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Aluminum hydroxide",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "167534",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Antacid-induced gastric pH changes may reduce binding of sucralfate with the gastrointestinal mucosa resulting in reduced therapeutic efficacy. In addition, aluminum may accumulate in patients with renal failure who are concomitantly taking sucralfate with aluminum-containing antacids.",
+  "Management": "Sucralfate and antacid doses should be separated by at least half an hour.",
+  "References": "[1] \"Product Information. Carafate (sucralfate).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

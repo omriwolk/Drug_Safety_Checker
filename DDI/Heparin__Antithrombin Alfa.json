@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Antithrombin Alfa",
+  "Drug_A": "Heparin",
+  "Drug_B": "Antithrombin Alfa",
+  "Level": "Moderate",
+  "Interaction_ID": "26865",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Antithrombin alfa potentiates the anticoagulant effect of heparin. Concomitant administration increases the risk of bleeding.",
+  "Management": "If concomitant therapy is necessary, heparin dose reductions may be necessary to avoid bleeding. Close clinical and laboratory monitoring is recommended during concurrent use.",
+  "References": "[1] \"Product Information. ATryn (antithrombin recombinant).\" Ovation Pharmaceuticals Inc, Deerfield, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Midodrine<->Promethazine",
+  "Drug_A": "Midodrine",
+  "Drug_B": "Promethazine",
+  "Level": "Moderate",
+  "Interaction_ID": "108636",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited data suggest that midodrine may potentiate the risk of akathisia associated with promethazine. The mechanism is unknown but may involve competitive inhibition of CYP450 2D6 metabolism. No subject experienced akathisia following midodrine alone. The severity of akathisia was also significantly greater with the combination than with promethazine alone.",
+  "Management": "Patients treated with midodrine and promethazine in combination should be monitored for signs and symptoms of akathisia such as tension, restlessness, insomnia, and anxiety. One or both drugs may need to be discontinued if akathisia occurs.",
+  "References": "[1] Platts SH, Shi SJ, Meck JV \"Akathisia with combined use of midodrine and promethazine.\" JAMA 295 (2006): 2000-1 | [2] \"Product Information. ProAmatine (midodrine).\" Roberts Pharmaceutical Corporation, Eatontown, NJ. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

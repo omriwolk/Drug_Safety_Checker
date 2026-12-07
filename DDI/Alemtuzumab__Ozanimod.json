@@ -1,0 +1,12 @@
+{
+  "name": "Alemtuzumab<->Ozanimod",
+  "Drug_A": "Alemtuzumab",
+  "Drug_B": "Ozanimod",
+  "Level": "Major",
+  "Interaction_ID": "13849",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of ozanimod with antineoplastic, immunosuppressive, or other immune-modulating therapies, such as alemtuzumab, may increase the risk of unintended additive immunosuppressive effects. Ozanimod causes reversible sequestration of lymphocytes in lymphoid tissues.",
+  "Management": "According to the manufacturer, initiating treatment with ozanimod after treatment with alemtuzumab is not recommended. The safety and efficacy of ozanimod in combination with antineoplastic, immunosuppressive, or immune-modulating agents have not been evaluated.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ."
+}

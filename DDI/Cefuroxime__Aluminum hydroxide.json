@@ -1,0 +1,12 @@
+{
+  "name": "Cefuroxime<->Aluminum hydroxide",
+  "Drug_A": "Cefuroxime",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "60483",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with antacids or agents with acid-neutralizing effects may reduce the oral bioavailability of cefpodoxime proxetil and cefuroxime axetil. The proposed mechanism is a pH-dependent reduction in drug dissolution and absorption.",
+  "Management": "Until further data are available, patients treated with cefpodoxime proxetil or cefuroxime axetil should avoid taking antacids or oral medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution) for at least two hours before and after administration of the antibiotic.",
+  "References": "[1] Honig PK, Gillespie BK \"Clinical significance of pharmacokinetic drug interactions with over-the-counter (OTC) drugs.\" Clin Pharmacokinet 35 (1998): 167-71 | [2] Saathoff N, Lode H, Neider K, et al \"Pharmacokinetics of cefpodoxime and interactions with an antacid and an H2 receptor antagonist.\" Antimicrob Agents Chemother 36 (1992): 796-800 | [3] Hughes GS, Heald DL, Barker KB, et al. \"The effects of gastric pH and food on the pharmacokinetics of a new oral cephalosporin, cefpodoxime proxetil.\" Clin Pharmacol Ther 46 (1989): 674-85 | [4] Sommers DK, van Wyk M, Moncrieff J, Schoeman HS \"Influence of food and reduced gastric acidity on the bioavailability of bacampicillin and cefuroxime axetil.\" Br J Clin Pharmacol 18 (1984): 535-9"
+}

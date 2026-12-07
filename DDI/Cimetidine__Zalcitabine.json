@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Zalcitabine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Zalcitabine",
+  "Level": "Moderate",
+  "Interaction_ID": "65822",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Single dose cimetidine has been shown to reduce the renal clearance of zalcitabine by 24%. The mechanism has not been described.",
+  "Management": "Monitor the patient closely for neuropathy, hepatotoxicity or mouth ulcerations and reduce zalcitabine doses as indicated.",
+  "References": "[1] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

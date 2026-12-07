@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Exenatide",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Exenatide",
+  "Level": "Minor",
+  "Interaction_ID": "86676",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with exenatide may modestly affect the pharmacokinetic disposition of digoxin. The mechanism of interaction has not been described.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA. | [2] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA. | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

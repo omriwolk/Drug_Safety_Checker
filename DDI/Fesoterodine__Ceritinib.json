@@ -1,0 +1,12 @@
+{
+  "name": "Fesoterodine<->Ceritinib",
+  "Drug_A": "Fesoterodine",
+  "Drug_B": "Ceritinib",
+  "Level": "Major",
+  "Interaction_ID": "61153",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of fesoterodine's active metabolite, 5-hydroxymethyl tolterodine, which is partially metabolized by the isoenzyme. The possibility of prolonged and/or increased pharmacologic effects of fesoterodine should be considered. Because 5-hydroxymethyl tolterodine is also metabolized by CYP450 2D6, the clinical significance of the interaction may be greater in patients who are CYP450 2D6-deficient, or so-called poor metabolizers of CYP450 2D6 who may rely more on the 3A4 metabolic pathway for clearance of the drug.",
+  "Management": "The dosage of fesoterodine should not exceed 4 mg/day when used with potent CYP450 3A4 inhibitors. Close clinical and laboratory monitoring is advised whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to contact their physician if they experience potential adverse effects of fesoterodine such as irregular heartbeat, blurry vision, difficulty urinating, dry mouth, headache, drowsiness, dizziness, gastrointestinal upset, or constipation. The product labeling for itraconazole (a potent CYP450 3A4 inhibitor) states that concomitant use with fesoterodine is contraindicated in patients with moderate to severe renal or hepatic impairment during and for 2 weeks after treatment with itraconazole.",
+  "References": "[1] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Sporonox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [5] \"Product Information. Toviaz (fesoterodine).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dalfampridine<->Rucaparib",
+  "Drug_A": "Dalfampridine",
+  "Drug_B": "Rucaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "78218",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with rucaparib may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of Multidrug and Toxin Extrusion (MATE) 1, MATE 2-K, organic cation transporter (OCT) 1, and/or OCT 2. The proposed mechanism, based on in vitro data, is decreased clearance due to rucaparib-mediated inhibition of these transport proteins. Rucaparib appears to be a potent inhibitor of MATE 1 and MATE2-K, a moderate inhibitor of OCT1, and a weak inhibitor of OCT2.",
+  "Management": "Caution is advised if rucaparib is used concomitantly with drugs that are substrates of MATE 1, MATE 2-K, OCT 1 and/or OCT 2, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever rucaparib is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [2] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ."
+}

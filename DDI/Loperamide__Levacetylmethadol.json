@@ -1,0 +1,12 @@
+{
+  "name": "Loperamide<->Levacetylmethadol",
+  "Drug_A": "Loperamide",
+  "Drug_B": "Levacetylmethadol",
+  "Level": "Moderate",
+  "Interaction_ID": "26421",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of narcotic analgesics with antidiarrheal agents may have additive central nervous system (CNS) and gastrointestinal (GI) system effects, and increase the risk of severe constipation or paralytic ileus and CNS depression.",
+  "Management": "If concomitant use cannot be avoided, patients should be monitored for potentially excessive or prolonged CNS depression and constipation.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

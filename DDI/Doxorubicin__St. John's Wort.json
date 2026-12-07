@@ -1,0 +1,12 @@
+{
+  "name": "Doxorubicin<->St. John's Wort",
+  "Drug_A": "Doxorubicin",
+  "Drug_B": "St. John's Wort",
+  "Level": "Moderate",
+  "Interaction_ID": "92114",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with St. John's wort may alter the pharmacokinetics of antineoplastic agents that are substrates of the CYP450 3A4 isoenzyme (e.g., abiraterone, bexarotene, bortezomib, busulfan, cyclophosphamide, dasatinib, docetaxel, doxorubicin, etoposide, exemestane, ifosfamide, imatinib, irinotecan, letrozole, paclitaxel, sorafenib, sunitinib, tamoxifen, temsirolimus, teniposide, thiotepa, toremifene, tretinoin, vandetanib, vinca alkaloids). The mechanism is induction of CYP450 3A4 metabolism by constituents of St. John's wort, which is expected to reduce the systemic levels and pharmacologic effects of many of these agents. In contrast, some agents such as cyclophosphamide and ifosfamide are prodrugs that are converted to active metabolites by CYP450 3A4, thus pharmacologic effects may be enhanced by St. John's wort.",
+  "Management": "Until more information is available, the use of St. John's wort should probably be avoided before and during the entire course of chemotherapy. It is not known how much time should elapse between the discontinuation of St. John's wort and initiation of chemotherapy. Patients should be advised to consult with their caregivers before using any herbal or alternative medicines.",
+  "References": "[1] Sparreboom A, Cox MC, Acharya MR, Figg WD \"Herbal remedies in the United States: potential adverse interactions with anticancer agents.\" J Clin Oncol 22 (2004): 2489-503 | [2] Roby CA, Anderson GD, Kantor E, Dryer DA, Burstein AH \"St John's Wort: Effect on CYP3A4 activity.\" Clin Pharmacol Ther 67 (2000): 451-7 | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

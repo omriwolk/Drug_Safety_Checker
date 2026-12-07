@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Ticagrelor",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Ticagrelor",
+  "Level": "Major",
+  "Interaction_ID": "40018",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ticagrelor, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ticagrelor with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] Teng R, Mitchell P, Butler K \"Effect of rifampicin on the pharmacokinetics and pharmacodynamics of ticagrelor in healthy subjects.\" Eur J Clin Pharmacol 69 (2013): 877-83 | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

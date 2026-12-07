@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Deferasirox",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Deferasirox",
+  "Level": "Moderate",
+  "Interaction_ID": "81712",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Although deferasirox has a lower affinity for aluminum than for iron, it can theoretically bind aluminum in the gastrointestinal tract.",
+  "Management": "Deferasirox should not be taken with aluminum-containing preparations.",
+  "References": "[1] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

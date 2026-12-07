@@ -1,0 +1,12 @@
+{
+  "name": "Simvastatin<->Bempedoic acid",
+  "Drug_A": "Simvastatin",
+  "Drug_B": "Bempedoic acid",
+  "Level": "Major",
+  "Interaction_ID": "40486",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with bempedoic acid may increase the plasma concentrations of simvastatin and pravastatin and risk of statin-related myopathy. The mechanism of the interaction has not been reported.",
+  "Management": "When coadministered with bempedoic acid the simvastatin dosage should not exceed 20 mg daily and the pravastatin dosage should not exceed 40 mg daily. Patients should be monitored for the development of statin-related myopathy. Some authorities consider concomitant use with simvastatin at doses greater than 40 mg daily to be contraindicated (UK). In addition, these same authorities consider coadministration of bempedoic acid with a statin contraindicated in patients with active liver disease or unexplained persistent elevations in serum transaminases.",
+  "References": "[1] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI. | [2] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [5] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice-simvastatin interaction: Effect on serum concentrations of simvastatin, simvastatin acid, and HMG-CoA reductase inhibitors.\" Clin Pharmacol Ther 64 (1998): 477-83 | [6] Kantola T, Kivisto KT, Neuvonen PJ \"Grapefruit juice greatly increases serum concentrations of lovastatin and lovastatin acid.\" Clin Pharmacol Ther 63 (1998): 397-402 | [7] \"Product Information. Mevacor (lovastatin).\" Merck & Co, Inc, West Point, PA. | [8] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [9] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [10] Thompson PD, Clarkson P, Karas RH \"Statin-associated myopathy.\" JAMA 289 (2003): 1681-90 | [11] \"Product Information. Zocor (simvastatin).\" Merck & Co, Inc, West Point, PA."
+}

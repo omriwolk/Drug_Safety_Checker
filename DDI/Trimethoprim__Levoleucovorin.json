@@ -1,0 +1,12 @@
+{
+  "name": "Trimethoprim<->Levoleucovorin",
+  "Drug_A": "Trimethoprim",
+  "Drug_B": "Levoleucovorin",
+  "Level": "Major",
+  "Interaction_ID": "113141",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of leucovorin with sulfamethoxazole-trimethoprim (SMX-TMP) for the acute treatment of Pneumocystis jiroveci pneumonia (formerly known as Pneumocystis carinii pneumonia, or PCP) has been associated with increased rates of treatment failure and morbidity.",
+  "Management": "The use of leucovorin in immunosuppressed patients receiving SMX-TMP for treatment of Pneumocystis jiroveci pneumonia should be avoided unless benefits are anticipated to outweigh the risks.",
+  "References": "[1] \"Product Information. Levoleucovorin (levoleucovorin).\" Spectrum Chemical, Gardena, CA. | [2] Razavi B, Lund B, Allen BL, Schlesinger L \"Failure of trimethoprim/sulfamethoxazole prophylaxis for Pneumocystis carinii pneumonia with concurrent leucovorin use.\" Infection 30 (2002): 41-2 | [3] Bozzette SA, Forthal D, Sattler FR, Kemper C, Richman DD, Tilles JG, Leedom J, Mccutchan JA \"The tolerance for zidovudine plus thrice weekly or daily trimethoprim-sulfamethoxazole with and without leucovorin for primary prophylaxis in advanced HIV disease.\" Am J Med 98 (1995): 177-82 | [4] \"Product Information. Wellcovorin (leucovorin).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] Nunn PP, Allistone JC \"Resistance to trimethoprim-sulfamethoxazole in the treatment of Pneumocystis carinii pneumonia. Implication of folinic acid.\" Chest 86 (1984): 149-50"
+}

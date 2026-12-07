@@ -1,0 +1,12 @@
+{
+  "name": "Risperidone<->Ranitidine (bismuth citrate)",
+  "Drug_A": "Risperidone",
+  "Drug_B": "Ranitidine (bismuth citrate)",
+  "Level": "Minor",
+  "Interaction_ID": "110476",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of risperidone with cimetidine or ranitidine may marginally increase the bioavailability of risperidone. The mechanism and clinical significance are unknown. According to the manufacturer, dose modifications are not required.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Risperdal Consta (risperidone).\" Janssen Pharmaceuticals, Titusville, NJ. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] \"Product Information. Risperdal (risperidone).\" Janssen Pharmaceutica, Titusville, NJ."
+}

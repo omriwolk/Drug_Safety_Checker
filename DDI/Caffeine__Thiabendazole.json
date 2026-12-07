@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Thiabendazole",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Thiabendazole",
+  "Level": "Moderate",
+  "Interaction_ID": "4965",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with thiabendazole may increase the plasma concentrations of caffeine. The mechanism is thiabendazole inhibition of the CYP450 1A2 metabolism of caffeine. The formation of paraxanthine from caffeine, which is primarily mediated by CYP450 1A2, was almost completely abolished until after the thiabendazole was cleared from the system.",
+  "Management": "Patients should be advised that pharmacologic effects of caffeine may be increased during coadministration with thiabendazole.",
+  "References": "[1] Bapiro TE, Sayi J, Hasler JA, et al. \"Artemisinin and thiabendazole are potent inhibitors of cytochrome P450 1A2 (CYP1A2) activity in humans.\" Eur J Clin Pharmacol 61 (2005): 755-61 | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

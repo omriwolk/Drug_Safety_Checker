@@ -1,0 +1,12 @@
+{
+  "name": "Phentolamine<->Silodosin",
+  "Drug_A": "Phentolamine",
+  "Drug_B": "Silodosin",
+  "Level": "Moderate",
+  "Interaction_ID": "107857",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive pharmacodynamic effects may be expected when relatively selective alpha-1A adrenoreceptor antagonists are coadministered with other alpha-blockers. Clinical data have not been reported, but there may be an increased risk and/or severity of adverse effects related to blockade of alpha-1 adrenergic receptors in the peripheral vasculature such as postural hypotension, dizziness, headache, syncope, priapism, and nasal congestion. These effects have occurred with alpha-1A adrenoreceptor antagonists even when given alone for the treatment of benign prostatic hyperplasia, despite relative selectivity for the 1A subtype of alpha-1 adrenoreceptors located in prostatic and bladder tissues.",
+  "Management": "The use of relatively selective alpha-1A adrenoreceptor antagonists in combination with other alpha-blockers should be avoided.",
+  "References": "[1] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [3] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA."
+}

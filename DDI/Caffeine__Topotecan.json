@@ -1,0 +1,12 @@
+{
+  "name": "Caffeine<->Topotecan",
+  "Drug_A": "Caffeine",
+  "Drug_B": "Topotecan",
+  "Level": "Minor",
+  "Interaction_ID": "4977",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The cytotoxic and cytostatic activity of topotecan may be diminished in the presence of caffeine. The mechanism is probably formation of complexes between caffeine and topotecan which result in reducing the effective concentration of the free form of topotecan. The clinical implications of this interaction are unknown.",
+  "Management": "-",
+  "References": "[1] Traganos F, Kapuscinski J, Gong J, Ardelt B, Darzynkiewicz RJ, Darzynkiewicz Z \"Caffeine prevents apoptosis and cell cycle effects induced by camptothecin or topotecan in HL-60 cells.\" Cancer Res 53 (1993): 4613-8 | [2] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [3] Maish WA, Hampton EM, Whitsett TL, Shepard JD, Lovallo WR \"Influence of grapefruit juice on caffeine pharmacokinetics and pharmacodynamics.\" Pharmacotherapy 16 (1996): 1046-52"
+}

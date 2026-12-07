@@ -1,0 +1,12 @@
+{
+  "name": "Ibuprofen<->Magnesium hydroxide",
+  "Drug_A": "Ibuprofen",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Minor",
+  "Interaction_ID": "10325",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "One study has suggested that coadministration of magnesium hydroxide and ibuprofen may significantly increase the area under the plasma concentration-time curve for ibuprofen. This increase may be clinically beneficial in circumstances in which a rapid response to ibuprofen is desirable.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Motrin (ibuprofen).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

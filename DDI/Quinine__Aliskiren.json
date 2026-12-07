@@ -1,0 +1,12 @@
+{
+  "name": "Quinine<->Aliskiren",
+  "Drug_A": "Quinine",
+  "Drug_B": "Aliskiren",
+  "Level": "Moderate",
+  "Interaction_ID": "16891",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and P-glycoprotein may increase the plasma concentrations and pharmacologic effects of aliskiren, which is a substrate of both the isoenzyme and efflux transporter. According to the product labeling, plasma levels of aliskiren were increased approximately 80% by the potent CYP450 3A4 and moderate P-gp inhibitor ketoconazole at a dosage of 200 mg twice daily.",
+  "Management": "Pharmacologic response to aliskiren should be monitored more closely whenever a CYP450 3A4 and/or P-gp inhibitor is added to or withdrawn from therapy, and the aliskiren dosage adjusted if necessary. Patients should be advised to notify their physician if they experience excessive adverse effects of aliskiren such as dizziness, lightheadedness, diarrhea, abdominal pain, and gastroesophageal reflux.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Tapaninen T, Backman JT, Kurkinen K, Neuvonen P, Niemi M \"Itraconazole, a P-glycoprotein and CYP3A4 inhibitor, markedly raises the plasma concentrations and enhances the renin-inhibiting effect of aliskiren.\" J Clin Pharmacol 51 (2011): 359-67 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Tekturna (aliskiren).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] Tapaninen T, Neuvonen PJ, Niemi M \"Grapefruit juice greatly reduces the plasma concentrations of the OATP2B1 and CYP3A4 substrate aliskiren.\" Clin Pharmacol Ther 88 (2010): 339-42 | [6] Vaidyanathan S, Jarugula V, Dieterich HA, Howard D, Dole WP \"Clinical pharmacokinetics and pharmacodynamics of aliskiren.\" Clin Pharmacokinet 47 (2008): 515-31 | [7] Tapaninen T, Neuvonen PJ, Niemi M \"Orange and apple juices greatly reduce the plasma concentrations of the OATP2B1 substrate aliskiren.\" Br J Clin Pharmacol 71 (2010): 718-26 | [8] \"Product Information. Tekturna (aliskiren).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

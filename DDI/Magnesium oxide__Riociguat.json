@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium oxide<->Riociguat",
+  "Drug_A": "Magnesium oxide",
+  "Drug_B": "Riociguat",
+  "Level": "Moderate",
+  "Interaction_ID": "68858",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of riociguat with antacids may reduce its gastrointestinal absorption. Riociguat exhibits pH-dependent solubility, with increased solubility at lower pH.",
+  "Management": "Antacids should not be taken within 1 hour of riociguat administration.",
+  "References": "[1] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Diazepam<->Teduglutide",
+  "Drug_A": "Diazepam",
+  "Drug_B": "Teduglutide",
+  "Level": "Moderate",
+  "Interaction_ID": "85497",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with teduglutide may increase the absorption of oral medications. The mechanism is attributed to teduglutide's action to improve intestinal absorption.",
+  "Management": "Monitor patients receiving concomitant oral drugs requiring titration or with a narrow therapeutic index for adverse reactions due to potential increased absorption. The dose of the concomitant drug may need to be reduced.",
+  "References": "[1] \"Product Information. Gattex (teduglutide).\" NPS Pharmaceuticals, Bedminster, NJ. | [2] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [3] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [4] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [5] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [6] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [7] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [8] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [9] \"Product Information. Gattex (teduglutide).\" NPS Pharmaceuticals, Bedminster, NJ."
+}

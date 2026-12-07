@@ -1,0 +1,12 @@
+{
+  "name": "Maprotiline<->Ephedrine (nasal)",
+  "Drug_A": "Maprotiline",
+  "Drug_B": "Ephedrine (nasal)",
+  "Level": "Minor",
+  "Interaction_ID": "134748",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Maprotiline may blunt the pressor effect of some sympathomimetics. The mechanism is unknown. Data exist for dopamine, ephedrine, mephentermine, and metaraminol. No special precautions appear to be necessary, except for closer observation.",
+  "Management": "-",
+  "References": "[1] Briant RH, George CF \"The assessment of potential drug interactions with a new tricyclic antidepressant drug.\" Br J Clin Pharmacol 1 (1974): 113-8 | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

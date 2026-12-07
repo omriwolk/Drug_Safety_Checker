@@ -1,0 +1,12 @@
+{
+  "name": "Capecitabine<->Ixabepilone",
+  "Drug_A": "Capecitabine",
+  "Drug_B": "Ixabepilone",
+  "Level": "Minor",
+  "Interaction_ID": "55335",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "In patients with cancer who received ixabepilone (40 mg/m2) in combination with capecitabine (1000 mg/m2), peak plasma concentration (Cmax) of ixabepilone and capecitabine decreased by 19% and 27%, respectively, compared to administration separately. The interaction is not considered clinically significant given that the combination therapy is supported by efficacy data.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ."
+}

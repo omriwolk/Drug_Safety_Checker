@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Letermovir",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Letermovir",
+  "Level": "Major",
+  "Interaction_ID": "129394",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with letermovir may significantly increase the plasma concentrations of sirolimus. The proposed mechanism is letermovir inhibition of intestinal and hepatic CYP450 3A4, the isoenzyme responsible for the metabolic clearance of sirolimus. Enhanced sirolimus oral bioavailability due to inhibition of intestinal P-glycoprotein (P-gp) efflux transporter may also contribute.",
+  "Management": "Caution is advised when sirolimus is used with letermovir. Sirolimus blood levels and renal function should be checked frequently and the dosage adjusted accordingly, particularly following initiation or discontinuation of letermovir. When letermovir is coadministered with cyclosporine, please refer to the sirolimus prescribing information for specific sirolimus dosing recommendations. Patients should be advised to seek medical attention if they experience adverse effects such as fever, infection, diarrhea, stomatitis, decreased urination, angioedema, peripheral edema, shortness of breath, difficulty breathing, and changes in motor function or mental status.",
+  "References": "[1] \"Product Information. Prevymis (letermovir).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

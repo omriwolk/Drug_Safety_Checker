@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Lopinavir",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Lopinavir",
+  "Level": "Minor",
+  "Interaction_ID": "288235",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of lopinavir, which is primarily metabolized by the isoenzyme.",
+  "Management": "The magnitude and clinical significance of this interaction are unknown, particularly when in the presence of ritonavir as a pharmacokinetic booster.",
+  "References": "[1] \"Product Information. Kaletra (lopinavir-ritonavir).\" Abbott Pharmaceutical (2001):"
+}

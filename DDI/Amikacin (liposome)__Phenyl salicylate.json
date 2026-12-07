@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin (liposome)<->Phenyl salicylate",
+  "Drug_A": "Amikacin (liposome)",
+  "Drug_B": "Phenyl salicylate",
+  "Level": "Moderate",
+  "Interaction_ID": "293875",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The nephrotoxic effect of aminoglycosides may be potentiated by nonsteroidal anti-inflammatory drugs (NSAIDs), particularly if the latter had been given in high dosages for prolonged periods.",
+  "Management": "It may be advisable to consider reducing the dosage of aminoglycoside prior to initiation of NSAID therapy in infants. During coadministration, plasma antibiotic concentrations and renal function should be closely monitored, and the antibiotic dosage further adjusted as necessary.",
+  "References": "[1] Zarfin Y, Koren G, Maresky D, et al. \"Clinical and laboratory observations: possible indomethacin-aminoglycoside interaction in preterm infants.\" J Pediatr 106 (1985): 511-3 | [2] Scott CS, RetschBogart GZ, Henry MM \"Renal failure and vestibular toxicity in an adolescent with cystic fibrosis receiving gentamicin and standard-dose ibuprofen.\" Pediat Pulm 31 (2001): 314-6 | [3] Kovesi TA, Swartz R, MacDonald N \"Transient renal failure due to simultaneous ibuprofen and aminoglycoside therapy in children with cystic fibrosis.\" N Engl J Med 338 (1998): 65-6 | [4] Gagliardi L \"Possible indomethacin-aminoglycoside interaction in preterm infants.\" J Pediatr 107 (1985): 991-2 | [5] Farag MM, Mikhail MR, Abdel-Meguid E, Abdel-Tawab S \"Assessment of gentamicin-induced nephrotoxicity in rats treated with low doses of ibuprofen and diclofenac sodium.\" Clin Sci 91 (1996): 187-91 | [6] Assael BM, Chiabrando C, Gagliardi L, Noseda A, Bamonte F, Salmona M \"Prostaglandins and aminoglycoside nephrotoxicity.\" Toxicol Appl Pharmacol 78 (1985): 386-94"
+}

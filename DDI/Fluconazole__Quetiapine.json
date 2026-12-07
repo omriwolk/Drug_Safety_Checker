@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Quetiapine",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Quetiapine",
+  "Level": "Moderate",
+  "Interaction_ID": "158735",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "There is some concern that quetiapine may have additive cardiovascular effects in combination with other drugs that are known to prolong the QT interval of the electrocardiogram. In addition, the extent of drug-induced QT prolongation is dependent on the particular drug(s) involved and dosage(s) of the drug(s).",
+  "Management": "Coadministration of quetiapine with other drugs that can prolong the QT interval should generally be avoided. Caution and clinical monitoring are recommended if concomitant use is required. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] Sala M, Vicentini A, Brambilla P, et al. \"QT interval prolongation related to psychoactive drug treatment: a comparison of monotherapy versus polytherapy.\" Ann Gen Psychiatry 4 (2005): 1 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Vieweg WV, Schneider RK, Wood MA \"Torsade de pointes in a patient with complex medical and psychiatric conditions receiving low-dose quetiapine.\" Acta Psychiatr Scand 112 (2005): 318-22 | [5] Vieweg WV \"New generation antipsychotic drugs and QTc interval prolongation.\" Prim Care Companion J Clin Psychiatry 5 (2003): 205-15 | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [7] Glassman AH, Bigger JT Jr \"Antipsychotic drugs: prolonged QTc interval, torsade de pointes, and sudden death.\" Am J Psychiatry 158 (2001): 1774-82 | [8] \"Product Information. Seroquel (quetiapine).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

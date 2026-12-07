@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Propafenone",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Propafenone",
+  "Level": "Minor",
+  "Interaction_ID": "3452",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Propafenone minimally inhibits the hepatic metabolism of lidocaine. Increased plasma concentrations of lidocaine may entail worse nervous system side effects of longer duration. Also, the negative effects these drugs may have on myocardial contractility may be additive. The patient should be monitored for nervous system side effects such as dysgeusia, paresthesias, and light-headedness. During coadministration, hemodynamic status should be monitored and lidocaine dosage should be reduced as necessary.",
+  "Management": "-",
+  "References": "[1] Ujhelyi MR, O'Rangers EA, Fan C, Kluger J, Pharand C, Chow MS \"The pharmacokinetic and pharmacodynamic interaction between propafenone and lidocaine.\" Clin Pharmacol Ther 53 (1993): 38-48 | [2] Feld GK, Nademanee K, Singh BN, Kirsten E \"Hemodynamic and electrophysiologic effects of combined infusion of lidocaine and propafenone in humans.\" J Clin Pharmacol 27 (1987): 52-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ulipristal<->Lusutrombopag",
+  "Drug_A": "Ulipristal",
+  "Drug_B": "Lusutrombopag",
+  "Level": "Moderate",
+  "Interaction_ID": "134265",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Based on in vitro inhibition data, coadministration with ulipristal may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by ulipristal.",
+  "Management": "Caution is advised when ulipristal is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ulipristal is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. ella (ulipristal).\" Afaxys Inc., Charleston, SC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rofecoxib<->Aminophylline",
+  "Drug_A": "Rofecoxib",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "189002",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with rofecoxib may increase the plasma concentrations of theophylline. The proposed mechanism is rofecoxib inhibition of CYP450 1A2, the isoenzyme primarily responsible for the metabolic clearance of theophylline.",
+  "Management": "Caution is advised during coadministration of theophylline with rofecoxib. Theophylline plasma levels should be closely monitored and the dosage adjusted accordingly, particularly following initiation, discontinuation or change of dosage of rofecoxib therapy in patients who are stabilized on their theophylline regimen. Patients should be advised to notify their physician if they experience signs of theophylline toxicity such as nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, palpitations, and cardiac arrhythmia.",
+  "References": "[1] \"Product Information. Vioxx (rofecoxib).\" Merck & Co, Inc, West Point, PA."
+}

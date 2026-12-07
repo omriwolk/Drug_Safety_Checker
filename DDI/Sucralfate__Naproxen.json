@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Naproxen",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Naproxen",
+  "Level": "Minor",
+  "Interaction_ID": "113333",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of naproxen with cholestyramine or sucralfate may delay the absorption of naproxen but not the extent of absorption. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Naprosyn (naproxen).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

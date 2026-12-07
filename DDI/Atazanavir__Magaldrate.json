@@ -1,0 +1,12 @@
+{
+  "name": "Atazanavir<->Magaldrate",
+  "Drug_A": "Atazanavir",
+  "Drug_B": "Magaldrate",
+  "Level": "Moderate",
+  "Interaction_ID": "34597",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of antacids or other agents with acid-neutralizing effects may decrease the oral bioavailability of atazanavir and substantially reduce its concentrations in plasma. Atazanavir solubility decreases with increasing pH, thus reduction in gastric acidity may interfere with dissolution of the drug. Subtherapeutic antiretroviral drug levels may lead to reduced viral susceptibility and development of resistance.",
+  "Management": "Atazanavir should be administered 2 hours before or 1 hour after antacids or other oral agents with acid-neutralizing effects.",
+  "References": "[1] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Durant J, Clevenbergh P, Garraffo R, Halfon P, Icard S, DelGiudice P, Montagne N, Schapiro JM, Dellamonica P \"Importance of protease inhibitor plasma levels in HIV-infected patients treated with genotypic-guided therapy: pharmacological data from the Viradapt Study.\" Aids 14 (2000): 1333-9 | [3] Ray JE, Marriott D, Bloch MT, McLachlan AJ \"Therapeutic drug monitoring of atazanavir: surveillance of pharmacotherapy in the clinic.\" Br J Clin Pharmacol 60 (2005): 291-9 | [4] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

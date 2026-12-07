@@ -1,0 +1,12 @@
+{
+  "name": "Pegvisomant<->Pegloticase",
+  "Drug_A": "Pegvisomant",
+  "Drug_B": "Pegloticase",
+  "Level": "Moderate",
+  "Interaction_ID": "106805",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Antibodies that develop during pegloticase therapy may theoretically affect the pharmacologic effects of other pegylated agents. High anti-pegloticase antibody titer was associated with a failure to maintain pegloticase-induced normalization of uric acid. The impact of anti-PEG antibodies on the therapeutic response to other PEG-containing treatments is unknown. Because anti-pegloticase antibodies appear to bind to the PEG portion of the drug, there may be potential for binding with other pegylated products.",
+  "Management": "Clinicians should be aware of the potential for diminished effects of other pegylated agents following treatment with pegloticase.",
+  "References": "[1] \"Product Information. Krystexxa (pegloticase).\" Savient Pharmaceuticals, East Brunswick, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Troleandomycin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Troleandomycin",
+  "Level": "Moderate",
+  "Interaction_ID": "65808",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of cimetidine and erythromycin may result in higher-than-normal plasma levels of erythromycin through inhibition of CYP450 metabolism by cimetidine.",
+  "Management": "The patient should be monitored for evidence of adverse effects such as nausea, vomiting, diarrhea, or abdominal pain. Ranitidine, nizatidine and famotidine do not inhibit CYP450 and would not be expected to affect erythromycin levels at recommended doses.",
+  "References": "[1] Mogford N, Pallett A, George C \"Erythromycin deafness and cimetidine treatment.\" BMJ 309 (1994): 1620 | [2] \"Product Information. Axid (nizatidine).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Zantac (ranitidine).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

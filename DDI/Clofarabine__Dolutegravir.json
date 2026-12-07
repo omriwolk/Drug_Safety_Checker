@@ -1,0 +1,12 @@
+{
+  "name": "Clofarabine<->Dolutegravir",
+  "Drug_A": "Clofarabine",
+  "Drug_B": "Dolutegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "69974",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with dolutegravir may increase the plasma concentrations of drugs that are substrates of the renal organic cation transporter 2 (OCT2). Dolutegravir has been shown in vivo to inhibit tubular secretion of creatinine by inhibiting OCT2.",
+  "Management": "Caution is advised when dolutegravir is used with drugs that are substrates of OCT2, particularly those with a narrow therapeutic range such as metformin. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever dolutegravir is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC. | [2] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ. | [3] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

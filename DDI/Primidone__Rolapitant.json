@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Rolapitant",
+  "Drug_A": "Primidone",
+  "Drug_B": "Rolapitant",
+  "Level": "Major",
+  "Interaction_ID": "157045",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of rolapitant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Rolapitant should not be used in patients who require chronic treatment with potent CYP450 3A4 inducers.",
+  "References": "[1] \"Product Information. Varubi (rolapitant).\" Tesaro Inc., Waltham, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

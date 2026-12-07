@@ -1,0 +1,12 @@
+{
+  "name": "Digitoxin<->Parathyroid hormone",
+  "Drug_A": "Digitoxin",
+  "Drug_B": "Parathyroid hormone",
+  "Level": "Major",
+  "Interaction_ID": "106725",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Parathyroid hormone may alter the effects of digitalis glycosides. The inotropic effects of digitalis glycosides are affected by serum calcium levels. Since parathyroid hormone causes a transient increase in serum calcium, it can potentiate the risk of digitalis toxicity if hypercalcemia develops. On the other hand, digitalis efficacy may be reduced if hypocalcemia occurs. Severe cases of both hypercalcemia and hypocalcemia have been reported during treatment with parathyroid hormone. The risk of hypercalcemia is greatest when starting or increasing the dose of parathyroid hormone, whereas the risk of hypocalcemia is greatest when parathyroid hormone is withheld, missed, or abruptly discontinued.",
+  "Management": "Serum calcium and digitalis levels should be closely monitored during parathyroid hormone therapy, and the digitalis dosage adjusted as necessary. Patients should be advised to seek medical attention if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] \"Product Information. Natpara (parathyroid hormone).\" NPS Pharmaceuticals, Bedminster, NJ. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

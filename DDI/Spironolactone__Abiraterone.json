@@ -1,0 +1,12 @@
+{
+  "name": "Spironolactone<->Abiraterone",
+  "Drug_A": "Spironolactone",
+  "Drug_B": "Abiraterone",
+  "Level": "Moderate",
+  "Interaction_ID": "1606",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of abiraterone and spironolactone may increase prostate specific antigen (PSA) levels. The exact mechanism is unknown. It has been speculated that spironolactone may act as a mixed androgen receptor agonist/antagonist, and as such display both pro-androgenic and anti-androgenic effects.",
+  "Management": "Caution is recommended if abiraterone is to be used in combination with spironolactone in patients with metastatic castration-resistant prostate cancer. If this combination is used, monitoring for worsening clinical symptoms and increased levels biochemical markers of prostate cancer such as PSA and alkaline phosphatase levels should be considered.",
+  "References": "[1] Ferraldeschi R, Sharifi N, Auchus RJ, Attard G \"Molecular pathways: Inhibiting steroid biosynthesis in prostate cancer.\" Clin Cancer Res 19 (2013): 3353-9 | [2] Sundar S, Dickinson PD \"Spironolactone, a possible selective androgen receptor modulator, should be used with caution in patients with metastatic carcinoma of the prostate.\" BMJ Case Rep 2012 (2012): 1-4 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA. | [5] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Abciximab<->Dextran (low molecular weight)",
+  "Drug_A": "Abciximab",
+  "Drug_B": "Dextran (low molecular weight)",
+  "Level": "Major",
+  "Interaction_ID": "992",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of bleeding is increased when dextran and abciximab are administered concurrently.",
+  "Management": "The use of dextran before percutaneous coronary intervention (PCI) or intent to use it during PCI is considered contraindicated by the manufacturer of abciximab.",
+  "References": "[1] \"Product Information. ReoPro (abciximab).\" Lilly, Eli and Company, Indianapolis, IN."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Simvastatin<->Fenofibric acid",
+  "Drug_A": "Simvastatin",
+  "Drug_B": "Fenofibric acid",
+  "Level": "Major",
+  "Interaction_ID": "166119",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Data from observational studies suggest that the risk of severe myopathy and rhabdomyolysis is increased when fibric acid derivatives are coadministered with an HMG-CoA reductase inhibitor (i.e., statin), even in the absence of a marked pharmacokinetic interaction. Additive pharmacodynamic effects may be involved, since these agents individually have been associated with the development of myopathy. Although gemfibrozil has been implicated most often, presumably due to a pharmacokinetic interaction with statins that significantly increases their concentrations in plasma, other fibrates have also been involved.",
+  "Management": "Caution is advised if delayed-release fenofibric acid is coadministered with a statin. A lower dosage of the statin may be appropriate, particularly if the patient is already receiving the maximum dosage. Coadministration with the maximum dosage of a statin has not been evaluated in clinical studies and should be avoided unless the benefits are expected to outweigh the risks. All patients treated with HMG-CoA reductase inhibitors and/or fibrates should be advised to promptly report any unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever. Therapy should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed. In addition, patients should be closely monitored for hepatotoxicity.",
+  "References": "[1] Unal A, Torun E, Sipahioglu MH, et al. \"Fenofibrate-induced acute renal failure due to massive rhabdomyolysis after coadministration of statin in two patients.\" Intern Med 47 (2008): 1017-9 | [2] \"Product Information. Trilipix (fenofibric acid).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

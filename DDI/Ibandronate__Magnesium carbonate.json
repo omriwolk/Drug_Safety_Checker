@@ -1,0 +1,12 @@
+{
+  "name": "Ibandronate<->Magnesium carbonate",
+  "Drug_A": "Ibandronate",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "45811",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Products containing aluminum, calcium, magnesium and other polyvalent cations such as antacids or vitamin with mineral supplements are likely to interfere with the gastrointestinal absorption of oral bisphosphonates.",
+  "Management": "Antacids or other oral medications containing aluminum, calcium, magnesium and other polyvalent cations should be administered at least 30 minutes after the bisphosphonate dose.",
+  "References": "[1] \"Product Information. Boniva (ibandronate).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Bonefos (clodronate).\" Rhone-Poulenc Rorer Canada Inc, Laval, QC. | [3] \"Product Information. Skelid (tilundronate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [4] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [5] \"Product Information. Fosamax (alendronate).\" Merck & Co, Inc, West Point, PA. | [6] \"Product Information. Actonel (risedronate).\" Procter and Gamble Pharmaceuticals, Cincinnati, OH. | [7] \"Product Information. Boniva (ibandronate).\" Roche Laboratories, Nutley, NJ. | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

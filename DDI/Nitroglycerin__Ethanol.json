@@ -1,0 +1,12 @@
+{
+  "name": "Nitroglycerin<->Ethanol",
+  "Drug_A": "Nitroglycerin",
+  "Drug_B": "Ethanol",
+  "Level": "Minor",
+  "Interaction_ID": "12707",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The ethyl alcohol and propylene glycol vehicle of some intravenous nitroglycerin preparations may cause sedation and hypotension. Sedation and hypotension also may result when one of these preparations is coadministered with ethanol. Management consists of monitoring mental status.",
+  "Management": "-",
+  "References": "[1] Lisi DM \"Muscle spasms and creatine phosphokinase elevation following salbutamol administration.\" Eur Respir J 2 (1989): 98 | [2] Shook TL, Kirshenbaum JM, Hundley RF, Shorey JM, Lamas GA \"Ethanol intoxication complicating intravenous nitroglycerin therapy.\" Ann Intern Med 101 (1984): 498-9"
+}

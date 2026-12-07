@@ -1,0 +1,12 @@
+{
+  "name": "Bupropion<->Levodopa",
+  "Drug_A": "Bupropion",
+  "Drug_B": "Levodopa",
+  "Level": "Moderate",
+  "Interaction_ID": "28347",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "According to the product labeling for bupropion, limited clinical data suggest a higher incidence of adverse experiences in patients receiving bupropion concurrently with either levodopa or amantadine. Neither the mechanism of interaction nor specific adverse effects are cited.",
+  "Management": "Caution is advised if bupropion is used with levodopa or amantadine. The manufacturer recommends a lower initial dosage of bupropion and gradual dosage increments in patients receiving the drugs concurrently.",
+  "References": "[1] Trappler B, Miyashiro AM \"Bupropion-amantadine-associated neurotoxicity.\" J Clin Psychiatry 61 (2000): 61-2 | [2] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [4] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [5] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [6] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6 | [7] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

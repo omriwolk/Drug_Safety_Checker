@@ -1,0 +1,12 @@
+{
+  "name": "Retapamulin (topical)<->Fosnetupitant",
+  "Drug_A": "Retapamulin (topical)",
+  "Drug_B": "Fosnetupitant",
+  "Level": "Minor",
+  "Interaction_ID": "291107",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of retapamulin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of retapamulin, which is primarily metabolized by the isoenzyme. In healthy adult males, coadministration of the potent CYP450 3A4 inhibitor ketoconazole (200 mg orally twice a day) increased the peak plasma concentration (Cmax) and area under the concentration-time curve (AUC) of retapamulin by 81% following topical application of retapamulin ointment 1% on abraded skin. However, dosage adjustments are not necessary due to the low systemic exposure to retapamulin following topical application.",
+  "References": "[1] \"Product Information. Altabax (retapamulin topical).\" GlaxoSmithKline (2007):"
+}

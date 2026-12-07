@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Sevoflurane",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Sevoflurane",
+  "Level": "Moderate",
+  "Interaction_ID": "91357",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of general anesthetics with tricyclic antidepressants may increase the risk of hypotension and cardiac arrhythmias. The presence of pancuronium may increase the risk of tachyarrhythmias. Enflurane may also increase the risk of seizures when given to patients who have been taking tricyclic antidepressants.",
+  "Management": "Close monitoring is recommended when these drugs are used together.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

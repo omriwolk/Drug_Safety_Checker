@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Mebendazole",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Mebendazole",
+  "Level": "Minor",
+  "Interaction_ID": "65654",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may decrease the hepatic metabolism of mebendazole. Serum levels of mebendazole may be increased. Since plasma levels of mebendazole vary greatly among patients receiving this drug, the clinical significance of this interaction is not well established.",
+  "Management": "-",
+  "References": "[1] Bekhti A, Pirotte J \"Cimetidine increases serum mebendazole concentrations: implications for treatment of hepatic hydatid cysts.\" Br J Clin Pharmacol 24 (1987): 390-2"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Axitinib<->Lumacaftor",
+  "Drug_A": "Axitinib",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301071",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of axitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of axitinib with potent CYP450 3A4 inducers such as apalutamide, carbamazepine, enzalutamide, lumacaftor, mitotane, phenobarbital, phenytoin, rifamycins, and St. John's wort should generally be avoided. Although pharmacokinetic data are lacking, the manufacturer recommends that moderate CYP450 3A4 inducers should also be avoided if possible, including but not limited to bosentan, cenobamate, dabrafenib, dexamethasone, efavirenz, etravirine, lorlatinib, modafinil, nafcillin, pexidartinib, and sotorasib.",
+  "References": "[1] \"Product Information. Inlyta (axitinib).\" Pfizer U.S. Pharmaceuticals Group (2012): | [2] Pithavala YK, Tortorici M, Toh M, et al. \"Effect of rifampin on the pharmacokinetics of axitinib (AG-013736) in Japanese and Caucasian healthy volunteers.\" Cancer Chemother Pharmacol 65 (2010): 563-70"
+}

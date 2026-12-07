@@ -1,0 +1,12 @@
+{
+  "name": "Fluorouracil<->Tinidazole",
+  "Drug_A": "Fluorouracil",
+  "Drug_B": "Tinidazole",
+  "Level": "Moderate",
+  "Interaction_ID": "171796",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with a nitroimidazole may increase the toxicity of 5-fluorouracil (5-FU). The interaction has been observed with both metronidazole and misonidazole. The proposed mechanism involves reduced clearance of 5-FU in the presence of nitroimidazoles.",
+  "Management": "Given the potential for increased toxicity, 5-fluorouracil and its prodrugs, capecitabine and tegafur, should probably not be used with nitroimidazoles unless benefits are anticipated to outweigh the risks.",
+  "References": "[1] Spooner D, Bugden RD, Peckham MJ, Wist EA \"The combination of 5-fluorouracil with misonidazole in patients with advanced colon cancer.\" Int J Radiat Oncol Biol Phys 8 (1982): 387-9 | [2] Bardakji Z, Jolivet J, Langelier Y, et al \"5-fluorouracil-metronidazole combination therapy in metastatic colorectal cancer.\" Cancer Chemother Pharmacol 18 (1986): 140-4 | [3] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [4] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [5] Visapaa JP, Tillonen JS, Kaihovaara PS, Salaspuro MP \"Lack of disulfiram-like reaction with metronidazole and ethanol.\" Ann Pharmacother 36 (2002): 971-4 | [6] Giannini AJ, DeFrance DT \"Metronidazole and alcohol: potential for combinative abuse.\" J Toxicol Clin Toxicol 20 (1983): 509-15 | [7] Edwards DL, Fink PC, Van Dyke PO \"Disulfiram-like reaction associated with intravenous trimethoprim-sulfamethoxazole and metronidazole.\" Clin Pharm 5 (1986): 999-1000 | [8] Williams CS, Woodcock KR \"Do ethanol and metronidazole interact to produce a disulfiram-like reaction?.\" Ann Pharmacother 34 (2000): 255-7 | [9] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [10] Krulewitch CJ \"An unexpected adverse drug effect.\" J Midwifery Womens Health 48 (2003): 67-8 | [11] Alexander I \"Alcohol-antabuse syndrome in patients receiving metronidazole during gynaecological treatment.\" Br J Clin Pract 39 (1985): 292-3 | [12] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [13] Harries DP, Teale KF, Sunderland G \"Metronidazole and alcohol: potential problems.\" Scott Med J 35 (1990): 179-80"
+}

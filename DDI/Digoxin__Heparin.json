@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Heparin",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Heparin",
+  "Level": "Minor",
+  "Interaction_ID": "86695",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "Limited data reveal that the free fraction of digoxin is increased in uremic patients following administration of heparin after five minutes of hemodialysis. The mechanism is displacement of digoxin from albumin-binding sites. The resulting increase in digoxin was not associated with toxicity and was clinically insignificant. However, this interaction may be important as stable doses digoxin are established in some patients receiving heparin infusions. More data are needed.",
+  "Management": "-",
+  "References": "[1] Storstein L, Janssen H \"Studies on digitalis VI: the effect of heparin on serum protein binding of digitoxin and digoxin.\" Clin Pharmacol Ther 20 (1976): 15-23 | [2] van der Vijgh WJ, Oe PL \"Pharmacokinetic aspects of digoxin in patients with terminal renal failure III: effect of heparin.\" Int J Clin Pharmacol Biopharm 15 (1977): 560-2 | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

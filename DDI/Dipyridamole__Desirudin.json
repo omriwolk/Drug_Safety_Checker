@@ -1,0 +1,12 @@
+{
+  "name": "Dipyridamole<->Desirudin",
+  "Drug_A": "Dipyridamole",
+  "Drug_B": "Desirudin",
+  "Level": "Major",
+  "Interaction_ID": "83787",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of thrombin inhibitors with drugs that affect platelet function may potentiate the risk of bleeding due to additive or synergistic effects on hemostasis. In patients receiving neuraxial anesthesia or spinal puncture, the risk of developing an epidural or spinal hematoma during thrombin inhibitor therapy may be increased by the concomitant use of other drugs that affect coagulation, including nonsteroidal anti-inflammatory drugs (NSAIDs) and platelet inhibitors.",
+  "Management": "Close clinical and laboratory observation for bleeding complications is recommended if thrombin inhibitors are used with drugs that interfere with platelet function, including long-term or chronic NSAIDs. In patients undergoing neuraxial intervention, coadministration of these agents should be approached with extreme caution and only after thorough assessment of risks and benefits. Besides bleeding complications, these patients should also be monitored frequently for signs and symptoms of neurologic impairment such as midline back pain, sensory and motor deficits (numbness or weakness in lower limbs), and bowel or bladder dysfunction. Urgent diagnosis and treatment (e.g., spinal cord decompression) are required if signs or symptoms of spinal hematoma develop.",
+  "References": "[1] \"Product Information. Pradaxa (dabigatran).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] \"Product Information. Ipravask (desirudin).\" Aventis Pharmaceuticals, Swiftwater, PA."
+}

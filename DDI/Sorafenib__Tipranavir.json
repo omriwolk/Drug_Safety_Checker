@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Tipranavir",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Tipranavir",
+  "Level": "Moderate",
+  "Interaction_ID": "166942",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Based on in vitro inhibition data, coadministration with sorafenib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by sorafenib.",
+  "Management": "Caution is advised when sorafenib is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever sorafenib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

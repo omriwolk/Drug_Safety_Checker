@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Vecuronium",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Vecuronium",
+  "Level": "Moderate",
+  "Interaction_ID": "44839",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Some drugs may enhance the effects of neuromuscular blocking agents.",
+  "Management": "Observation for profound and prolonged respiratory depression and muscle weakness is recommended if these drugs must be used together.",
+  "References": "[1] \"Product Information. Anectine (succinylcholine).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] \"Multum Information Services, Inc. Expert Review Panel\""
+}

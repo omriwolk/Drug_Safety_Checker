@@ -1,0 +1,12 @@
+{
+  "name": "Medroxyprogesterone acetate<->Tipiracil",
+  "Drug_A": "Medroxyprogesterone acetate",
+  "Drug_B": "Tipiracil",
+  "Level": "Moderate",
+  "Interaction_ID": "301518",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with tipiracil-trifluridine may reduce the efficacy of contraceptive hormones.",
+  "Management": "Because trifluridine may cause fetal harm, it is particularly important that patients not become pregnant during tipiracil-trifluridine treatment. Female patients of childbearing potential using hormonal contraceptives should be advised of the risk of breakthrough bleeding and unintended pregnancy during concomitant tipiracil-trifluridine treatment. The manufacturer recommends use of additional barrier contraceptive methods during and for up to 6 months after tipiracil-trifluridine therapy. No recommendations are available for women using hormone-release intrauterine systems or injectable progestin-only contraceptives. Input from a gynecologist or similar expert on adequate contraception, including emergency contraception, should be sought as needed.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

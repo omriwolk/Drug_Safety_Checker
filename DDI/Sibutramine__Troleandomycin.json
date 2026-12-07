@@ -1,0 +1,12 @@
+{
+  "name": "Sibutramine<->Troleandomycin",
+  "Drug_A": "Sibutramine",
+  "Drug_B": "Troleandomycin",
+  "Level": "Minor",
+  "Interaction_ID": "192629",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of sibutramine and its active metabolites, which are metabolized by the isoenzyme. Inhibitors such as ketoconazole, cimetidine, and erythromycin have caused moderate increases in the peak plasma concentration (Cmax) and area under the concentration-time curve (AUC) of the active metabolites.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Meridia (sibutramine).\" Knoll Pharmaceutical Company, Whippany, NJ. | [2] Mendelson J, Jones RT, Upton R, Jacob P 3rd \"Methamphetamine and ethanol interactions in humans.\" Clin Pharmacol Ther 57 (1995): 559-68 | [3] \"Product Information. Didrex (benzphetamine)\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] \"Product Information. Suprenza (phentermine).\" Akrimax Pharmaceuticals, Cranford, NJ."
+}

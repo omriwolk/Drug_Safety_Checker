@@ -1,0 +1,12 @@
+{
+  "name": "Teniposide<->Vincristine",
+  "Drug_A": "Teniposide",
+  "Drug_B": "Vincristine",
+  "Level": "Minor",
+  "Interaction_ID": "135357",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concurrent administration of vincristine and teniposide may lead to an earlier onset and/or an increased severity of side effects. The mechanism is the inhibition of the metabolism of both drugs by a hepatic cytochrome P-450 isoenzyme in the CYP 3A subfamily. The clinical significance of this interaction has not been established. If vincristine and teniposide are used concomitantly, caution and close observation are advised.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Oncovin (vincristine).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Zhou-Pan XR, Seree E, Zhou XJ, et al \"Involvement of human liver cytochrome P450 3A in vinblastine metabolism: drug interactions.\" Cancer Res 53 (1993): 5121-6"
+}

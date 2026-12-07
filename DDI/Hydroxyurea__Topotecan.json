@@ -1,0 +1,12 @@
+{
+  "name": "Hydroxyurea<->Topotecan",
+  "Drug_A": "Hydroxyurea",
+  "Drug_B": "Topotecan",
+  "Level": "Moderate",
+  "Interaction_ID": "186851",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of topotecan with other cytotoxic agents is likely to result in greater myelosuppression due to additive or synergistic pharmacologic effects. Severe neutropenia and neutropenic sepsis resulting in death were reported with topotecan and cisplatin.",
+  "Management": "Caution is advised if topotecan is used with other cytotoxic agents. Dosage reductions may be required, and bone marrow function should be closely monitored. Patients should be advised to contact their physician if they develop signs and symptoms of myelosuppression such as pallor, dizziness, fatigue, lethargy, fainting, easy bruising or bleeding, or signs of infection such as fever, chills, sore throat, body aches, and other influenza-like symptoms.",
+  "References": "[1] \"Product Information. Hycamtin (topotecan).\" SmithKline Beecham, Philadelphia, PA."
+}

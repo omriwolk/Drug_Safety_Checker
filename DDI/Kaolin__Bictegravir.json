@@ -1,0 +1,12 @@
+{
+  "name": "Kaolin<->Bictegravir",
+  "Drug_A": "Kaolin",
+  "Drug_B": "Bictegravir",
+  "Level": "Major",
+  "Interaction_ID": "295475",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent administration of medications or oral supplements containing polyvalent cations such as aluminum, calcium, iron, or magnesium may decrease the oral bioavailability of bictegravir.",
+  "Management": "When used with antacids containing aluminum, magnesium or calcium, bictegravir may be taken under fasting conditions 2 hours before the antacids. Routine administration of bictegravir simultaneously with, or 2 hours after, antacids containing aluminum, magnesium or calcium is not recommended. When used with supplements containing calcium or iron, bictegravir and the supplements may be taken together with food. Routine administration of bictegravir under fasting conditions simultaneously with, or 2 hours after, supplements containing calcium or iron is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Biktarvy (bictegravir/emtricitabine/tenofovir).\" Gilead Sciences (2018):"
+}

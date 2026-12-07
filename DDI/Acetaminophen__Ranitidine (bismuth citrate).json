@@ -1,0 +1,12 @@
+{
+  "name": "Acetaminophen<->Ranitidine (bismuth citrate)",
+  "Drug_A": "Acetaminophen",
+  "Drug_B": "Ranitidine (bismuth citrate)",
+  "Level": "Minor",
+  "Interaction_ID": "4533",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Animal studies have suggested that ranitidine may potentiate the hepatotoxicity of acetaminophen, however, a double-blind placebo-controlled crossover study has failed to confirm this finding in humans. Acetaminophen dosage adjustments are not indicated.",
+  "Management": "-",
+  "References": "[1] Rogers SA, Gale KC, Newton JF, et al \"Inhibition by ranitidine of acetaminophen conjugation and its possible role in ranitidine potentiation of acetaminophen-induced hepatotoxicity.\" J Pharmacol Exp Ther 245 (1988): 887-94 | [2] Jack D, Thomas M, Skidmore IF \"Ranitidine and paracetamol metabolism.\" Lancet 2 (1985): 1067"
+}

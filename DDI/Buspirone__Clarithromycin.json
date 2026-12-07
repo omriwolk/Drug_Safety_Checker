@@ -1,0 +1,12 @@
+{
+  "name": "Buspirone<->Clarithromycin",
+  "Drug_A": "Buspirone",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "51498",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The combination of buspirone and some macrolide antibiotics may lead to elevated buspirone concentrations and adverse effects. The mechanism may be due to macrolide inhibition of CYP450 3A4 metabolism of buspirone.",
+  "Management": "Patients should be monitored for adverse buspirone effects, such as increased sedation. A reduction in dosage of buspirone may be necessary. Some authorities suggest a buspirone dose of 2.5 mg twice daily with subsequent dose adjustments based on clinical response.",
+  "References": "[1] Kivisto KT, Lamberg TS, Kantola T, Neuvonen PJ \"Plasma buspirone concentrations are greatly increased by erythromycin and itraconazole.\" Clin Pharmacol Ther 62 (1997): 348-54 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Buspar (buspirone).\" Bristol-Myers Squibb, Princeton, NJ. | [5] Lilja JJ, Kivisto KT, Backman JT, Lamberg TS, Neuvonen PJ \"Grapefruit juice substantially increases plasma concentrations of buspirone.\" Clin Pharmacol Ther 64 (1998): 655-60 | [6] \"Product Information. Buspar (buspirone).\" Bristol-Myers Squibb, Princeton, NJ. | [7] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

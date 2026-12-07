@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Mexiletine",
+  "Drug_A": "Morphine",
+  "Drug_B": "Mexiletine",
+  "Level": "Moderate",
+  "Interaction_ID": "32341",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Opioids may reduce the rate of absorption and onset of action of oral mexiletine. The mechanism is delayed gastric emptying by the opioid. Clinical data are limited.",
+  "Management": "Monitoring for altered efficacy is advisable.",
+  "References": "[1] Smyllie HC, Doar JW, Head CD, Leggett RJ \"A trial of intravenous and oral mexiletine in acute myocardial infarction.\" Eur J Clin Pharmacol 26 (1984): 537-42 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Pottage A, Campbell RW, Achuff SC, Murray A, Julian DG, Prescott LF \"The absorption of oral mexiletine in coronary care patients.\" Eur J Clin Pharmacol 13 (1978): 393-9 | [5] \"Product Information. Avinza (morphine).\" Ligand Pharmaceuticals, San Diego, CA. | [6] Ghalie R \"Dear Health Care Professional. Available from: URL: http://www.fda.gov/medwatch/safety/2005/AVINZA_DHCP_Letter_Oct2005.pdf.\" ([2005 Oct]):"
+}

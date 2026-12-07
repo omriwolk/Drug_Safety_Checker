@@ -1,0 +1,12 @@
+{
+  "name": "Ozanimod<->Pfizer-BioNTech Covid-19 Vaccine",
+  "Drug_A": "Ozanimod",
+  "Drug_B": "Pfizer-BioNTech Covid-19 Vaccine",
+  "Level": "Moderate",
+  "Interaction_ID": "150010",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: The administration of inactivated, killed, or otherwise noninfectious vaccines during ozanimod therapy is generally safe but may be associated with a diminished or suboptimal immunologic response. Vaccination may be less effective during and for up to three months after discontinuation of ozanimod therapy.",
+  "Management": "Immune response to vaccines may be reduced during and for up to three months after discontinuation of ozanimod therapy. In patients who have recently been vaccinated, ozanimod therapy should preferably be postponed for one month to allow the full effect of vaccination to occur.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ."
+}

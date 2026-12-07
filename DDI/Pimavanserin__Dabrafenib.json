@@ -1,0 +1,12 @@
+{
+  "name": "Pimavanserin<->Dabrafenib",
+  "Drug_A": "Pimavanserin",
+  "Drug_B": "Dabrafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "77773",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may decrease the plasma concentrations of pimavanserin, which is primarily metabolized by the isoenzyme.",
+  "Management": "Coadministration of potent or moderate CYP450 3A4 inducers with pimavanserin should be avoided.",
+  "References": "[1] \"Product Information. Nuplazid (pimavanserin).\" Accelis Pharma, East Windsor, NJ. | [2] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX."
+}

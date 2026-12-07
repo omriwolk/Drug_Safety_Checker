@@ -1,0 +1,12 @@
+{
+  "name": "Granisetron<->Phenobarbital",
+  "Drug_A": "Granisetron",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "186323",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "In a human pharmacokinetic study, hepatic enzyme induction with phenobarbital resulted in a 25% increase in total plasma clearance of intravenous granisetron. Given the wide margin of safety of granisetron, the clinical significance of this change is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Kytril (granisetron).\" SmithKline Beecham, Philadelphia, PA."
+}

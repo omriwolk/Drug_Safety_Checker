@@ -1,0 +1,12 @@
+{
+  "name": "Ticagrelor<->Tazemetostat",
+  "Drug_A": "Ticagrelor",
+  "Drug_B": "Tazemetostat",
+  "Level": "Moderate",
+  "Interaction_ID": "169085",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with CYP450 3A4 inhibitors may increase the plasma concentrations of tazemetostat, which is primarily metabolized by the isoenzyme. Clinically, this interaction may result in an increased risk of the frequency or severity of adverse reactions due to tazemetostat such as hemorrhage, pleural effusion, skin infection, dyspnea, pain, and respiratory distress. Data are not available for other, less potent inhibitors.",
+  "Management": "Caution and clinical monitoring is recommended with the concomitant use of tazemetostat with CYP450 3A4 inhibitors. Patients should be advised to notify their health care professional if they experience signs or symptoms of possible tazemetostat-related adverse effects including secondary malignancies, hemorrhage, pleural effusion, skin infection, dyspnea, pain, and respiratory distress.",
+  "References": "[1] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc, Cambridge, MA. | [2] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc, Cambridge, MA. | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

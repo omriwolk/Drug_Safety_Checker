@@ -1,0 +1,12 @@
+{
+  "name": "Sonidegib<->Voxelotor",
+  "Drug_A": "Sonidegib",
+  "Drug_B": "Voxelotor",
+  "Level": "Moderate",
+  "Interaction_ID": "166827",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of sonidegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when sonidegib is prescribed with CYP450 3A4 inhibitors. Patients should be monitored for potentially increased adverse reactions, particularly musculoskeletal toxicity, and sonidegib treatment interrupted or discontinued accordingly.",
+  "References": "[1] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

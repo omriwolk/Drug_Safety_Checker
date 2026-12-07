@@ -1,0 +1,12 @@
+{
+  "name": "Spironolactone<->Acetylsalicylic acid",
+  "Drug_A": "Spironolactone",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Minor",
+  "Interaction_ID": "34014",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Some salicylates may impair the tubular secretion of canrenone, the main active metabolite of spironolactone. This effect could inhibit the natriuretic properties of spironolactone. Data are available for aspirin. If diuresis is inadequate, the clinician should consider discontinuing the salicylate or increasing spironolactone dosage while paying careful attention to the patient's serum potassium concentration.",
+  "Management": "-",
+  "References": "[1] Tweeddale MG, Ogilvie RI \"Antagonism of spironolactone-induced natriuresis by aspirin in man.\" N Engl J Med 289 (1973): 198-200 | [2] Favre L, Glasson P, Riondel A, Vallotton MB \"Interaction of diuretics and non-steroidal anti-inflammatory drugs in man.\" Clin Sci 64 (1983): 407-15 | [3] Kramer HJ, Dusing R, Stinnesbeck B, et al. \"Interaction of conventional and antikaliuretic diuretics with the renal prostaglandin system.\" Clin Sci 59 (1980): 67-70"
+}

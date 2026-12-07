@@ -1,0 +1,12 @@
+{
+  "name": "Aripiprazole<->Idelalisib",
+  "Drug_A": "Aripiprazole",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "30423",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole or other potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of aripiprazole, which is partially metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to aripiprazole should be monitored more closely whenever ketoconazole or other potent inhibitors of CYP450 3A4 (e.g., itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, nefazodone, cobicistat, delavirdine, protease inhibitors, ketolide and certain macrolide antibiotics) are added to or withdrawn from therapy. The manufacturer recommends that aripiprazole dosage be reduced to one-half the normal dosage during concomitant administration with ketoconazole, and additional dosage adjustments be made based on clinical evaluation. Although clinical data are lacking, similar dosage adjustments may be appropriate during coadministration with other potent CYP450 3A4 inhibitors. Aripiprazole dosage should be increased accordingly if these agents are discontinued.",
+  "References": "[1] \"Product Information. Abilify (aripiprazole).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ixabepilone<->Cenobamate",
+  "Drug_A": "Ixabepilone",
+  "Drug_B": "Cenobamate",
+  "Level": "Moderate",
+  "Interaction_ID": "60753",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of ixabepilone, which is primarily metabolized by the isoenzyme. Subtherapeutic levels of ixabepilone may result.",
+  "Management": "The use of ixabepilone in combination with potent CYP450 3A4 inducers such as carbamazepine, dexamethasone, enzalutamide, phenobarbital, phenytoin, rifamycins, and St. John's wort should generally be avoided. Other known inducers include aminoglutethimide, barbiturates, bexarotene, bosentan, dabrafenib, efavirenz, etravirine, nafcillin, nevirapine, somatrem, somatropin, and various other anticonvulsants, although the extent to which they interact with ixabepilone is unknown. Whenever possible, therapeutic agents with low enzyme induction potential should be considered in patients treated with ixabepilone.",
+  "References": "[1] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Ixempra (ixabepilone).\" Bristol-Myers Squibb, Princeton, NJ."
+}

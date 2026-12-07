@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Sulfasalazine",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Sulfasalazine",
+  "Level": "Moderate",
+  "Interaction_ID": "86840",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Sulfasalazine may decrease the gastrointestinal absorption of digoxin by an unknown mechanism. Bioavailability, serum levels, and effectiveness of digoxin may be decreased significantly.",
+  "Management": "During coadministration, digoxin effectiveness and serum levels should be monitored. The clinician should consider alternating dosage schedules before resorting to an increase in digoxin dosage. Patients should be advised to notify their physician if they experience worsening of their heart symptoms.",
+  "References": "[1] Rodin SM, Johnson BF \"Pharmacokinetic interactions with digoxin.\" Clin Pharmacokinet 15 (1988): 227-44 | [2] Juhl RP, Summers RW, Guillory JK, Blaug SM, Cheng FH, Brown DD \"Effect of sulfasalazine on digoxin bioavailability.\" Clin Pharmacol Ther 20 (1976): 387-94 | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

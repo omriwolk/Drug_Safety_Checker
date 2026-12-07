@@ -1,0 +1,12 @@
+{
+  "name": "Metoprolol<->Celecoxib",
+  "Drug_A": "Metoprolol",
+  "Drug_B": "Celecoxib",
+  "Level": "Moderate",
+  "Interaction_ID": "60568",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with celecoxib may increase the plasma concentrations of metoprolol. The mechanism is celecoxib inhibition of metoprolol metabolism via CYP450 2D6.",
+  "Management": "Although metoprolol has a wide therapeutic range, caution is advised during coadministration with celecoxib because hemodynamic effects of metoprolol may be related to plasma concentration. Patients should be monitored for increased pharmacologic effects that may result in bradycardia or hypotension.",
+  "References": "[1] Bengtsson C, Johnsson G, Regardh C-G \"Plasma levels and effects of metoprolol on blood pressure and heart rate in hypertensive patients after an acute dose and between two doses during long-term treatment.\" Clin Pharmacol Ther 17 (1975): 400-8 | [2] \"Product Information. Celebrex (celecoxib).\" Searle, Chicago, IL. | [3] Werner U, Werner D, Rau T, Fromm MF, Hinz B, Brune K \"Celecoxib inhibits metabolism of cytochrome P450 2D6 substrate metoprolol in humans.\" Clin Pharmacol Ther 74 (2003): 130-137 | [4] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [5] \"Product Information. Lopressor (metoprolol).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

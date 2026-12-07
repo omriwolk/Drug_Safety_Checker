@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Norgestimate",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Norgestimate",
+  "Level": "Moderate",
+  "Interaction_ID": "292706",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with cladribine may reduce the efficacy of hormonal contraceptives.",
+  "Management": "Although the clinical significance of this interaction is unknown, caution is advised when cladribine is prescribed concomitantly with hormonal contraceptives because of the potential to cause fetal harm. Women should avoid becoming pregnant during treatment with cladribine and for at least 6 months after the last dose in each treatment course. Women using hormonal contraceptives should add a barrier method during cladribine dosing and for at least 4 weeks after the last dose in each treatment cycle. In addition, male patients should take precautions to prevent pregnancy of their partner during cladribine dosing and for at least 6 months after the last dose in each treatment course.",
+  "References": "[1] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

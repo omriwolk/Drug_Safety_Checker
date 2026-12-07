@@ -1,0 +1,12 @@
+{
+  "name": "Dicoumarol<->Temsirolimus",
+  "Drug_A": "Dicoumarol",
+  "Drug_B": "Temsirolimus",
+  "Level": "Major",
+  "Interaction_ID": "169855",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "According to the package labeling, patients receiving temsirolimus in combination with anticoagulation therapy may be at increased risk of developing intracerebral bleeding, including fatal outcomes. The mechanism of interaction has not been described.",
+  "Management": "Patients receiving anticoagulants should be informed of the increased risk of developing intracerebral bleeding while on temsirolimus.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

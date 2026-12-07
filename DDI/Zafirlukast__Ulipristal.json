@@ -1,0 +1,12 @@
+{
+  "name": "Zafirlukast<->Ulipristal",
+  "Drug_A": "Zafirlukast",
+  "Drug_B": "Ulipristal",
+  "Level": "Minor",
+  "Interaction_ID": "174723",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with CYP450 3A4 inhibitors may increase the plasma concentrations of ulipristal, which is primarily metabolized by the isoenzyme.",
+  "Management": "-",
+  "References": "[1] \"Product Information. ella (ulipristal).\" Afaxys Inc., Charleston, SC. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

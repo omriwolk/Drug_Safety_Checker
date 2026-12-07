@@ -1,0 +1,12 @@
+{
+  "name": "Dalfopristin<->Ivosidenib",
+  "Drug_A": "Dalfopristin",
+  "Drug_B": "Ivosidenib",
+  "Level": "Major",
+  "Interaction_ID": "297551",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of ivosidenib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of ivosidenib with moderate CYP450 3A4 inhibitors, particularly those that are also substrates of CYP450 3A4, should generally be avoided. If coadministration is required, close monitoring of electrocardiograms and electrolytes is recommended.",
+  "References": "[1] \"Product Information. Tibsovo (ivosidenib).\" Agios Pharmaceuticals, Inc. (2018):"
+}

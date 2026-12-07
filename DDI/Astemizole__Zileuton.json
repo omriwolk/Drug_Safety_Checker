@@ -1,0 +1,12 @@
+{
+  "name": "Astemizole<->Zileuton",
+  "Drug_A": "Astemizole",
+  "Drug_B": "Zileuton",
+  "Level": "Moderate",
+  "Interaction_ID": "177090",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Zileuton is believed to be a weak inhibitor of cytochrome P450 3A4 enzymes, of which astemizole is a known substrate. Increased levels of astemizole may increase the potential for cardiotoxic effects, including life-threatening torsade de pointes.",
+  "Management": "The coadministration of zileuton with astemizole should be avoided. Nonsedating antihistamines such as fexofenadine, loratadine, and cetirizine may be safer alternatives due to a lack of cardiotoxicity.",
+  "References": "[1] \"Product Information. Zylo Filmtab (zileuton).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] \"Product Information. Hismanal (astemizole).\" Janssen Pharmaceutica, Titusville, NJ."
+}

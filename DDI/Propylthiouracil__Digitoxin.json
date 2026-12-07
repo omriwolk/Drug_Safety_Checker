@@ -1,0 +1,12 @@
+{
+  "name": "Propylthiouracil<->Digitoxin",
+  "Drug_A": "Propylthiouracil",
+  "Drug_B": "Digitoxin",
+  "Level": "Moderate",
+  "Interaction_ID": "193287",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "The clearance of digitalis glycosides may be reduced when a euthyroid state is achieved after the addition of antithyroid agents.",
+  "Management": "Monitor the patient closely for altered efficacy and safety while achieving a euthyroid state or when antithyroid agents are added, discontinued, or dosing changes are made. Digitalis dose reductions may be required.",
+  "References": "[1] \"Product Information. Tapazole (methimazole).\" King Pharmaceuticals Inc, Bristol, TN. | [2] \"Product Information. Propylthiouracil (propylthiouracil).\" Lederle Laboratories, Wayne, NJ. | [3] Doherty JE, Perkins WH \"Digoxin metabolism in hypo- and hyperthyroidism. Studies with tritiated digoxin in thyroid disease.\" Ann Intern Med 64 (1966): 489-507 | [4] Frye RL, Braunwald E \"Studies on digitalis. III: The influence of triiodothyronine on digitalis requirements.\" Circulation 23 (1961): 376-82"
+}

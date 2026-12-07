@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Clobazam",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Clobazam",
+  "Level": "Moderate",
+  "Interaction_ID": "34093",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of clobazam with inhibitors of CYP450 2C19 may significantly increase the plasma concentrations of its active metabolite, N-desmethylclobazam, which is primarily metabolized by the isoenzyme. At therapeutic dosages of clobazam, plasma concentrations of N-desmethylclobazam are 3 to 5 times higher than those of the parent compound.",
+  "Management": "Dosage adjustment of clobazam may be necessary when coadministered with strong (e.g., fluconazole, fluvoxamine, ticlopidine) or moderate (e.g., omeprazole) inhibitors of CYP450 2C19.",
+  "References": "[1] \"Product Information. Onfi (clobazam).\" Lundbeck Inc, Deerfield, IL. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [7] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

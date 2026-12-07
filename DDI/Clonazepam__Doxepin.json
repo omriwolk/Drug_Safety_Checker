@@ -1,0 +1,12 @@
+{
+  "name": "Clonazepam<->Doxepin",
+  "Drug_A": "Clonazepam",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "71054",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Central nervous system- and/or respiratory-depressant effects may be additively or synergistically increased in patients taking clonazepam and tricyclic antidepressants.",
+  "Management": "Patients should be monitored for excessive or prolonged CNS and respiratory depression. Ambulatory patients should be made aware of the possibility of additive CNS effects (e.g., drowsiness, dizziness, lightheadedness, or confusion) and counseled to avoid activities requiring alertness until they know how these agents affect them. Patients should also be advised to notify their physician if they experience excessive or prolonged CNS effects that interfere with their normal activities.",
+  "References": "[1] Deicken RF \"Clonazepam-induced reduction in serum desipramine concentration.\" J Clin Psychopharmacol 8 (1988): 71-3"
+}

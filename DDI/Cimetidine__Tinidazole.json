@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Tinidazole",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Tinidazole",
+  "Level": "Minor",
+  "Interaction_ID": "65794",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the serum concentrations of nitroimidazoles. The interaction has been reported with metronidazole. The proposed mechanism is cimetidine inhibition of the hepatic metabolism of metronidazole. No data are available for tinidazole. This interaction is unlikely to be of clinical significance.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [2] Gugler R, Jensen JC \"Interaction between cimetidine and metronidazole.\" N Engl J Med 309 (1983): 1518-9 | [3] Loft S, Sonne J, Poulsen HE, Peterson KT, Jorgensen BG, Dossing M \"Inhibition and induction of metronidazole and antipyrine metabolism.\" Eur J Clin Pharmacol 32 (1987): 35-41 | [4] Loft S, Dossing M, Sonne J, Dalhof K, Bjerrum K, Poulsen HE \"Lack of effect of cimetidine on the pharmacokinetics and metabolism of a single oral dose of metronidazole.\" Eur J Clin Pharmacol 35 (1988): 65-8 | [5] Visapaa JP, Tillonen JS, Kaihovaara PS, Salaspuro MP \"Lack of disulfiram-like reaction with metronidazole and ethanol.\" Ann Pharmacother 36 (2002): 971-4 | [6] Giannini AJ, DeFrance DT \"Metronidazole and alcohol: potential for combinative abuse.\" J Toxicol Clin Toxicol 20 (1983): 509-15 | [7] Edwards DL, Fink PC, Van Dyke PO \"Disulfiram-like reaction associated with intravenous trimethoprim-sulfamethoxazole and metronidazole.\" Clin Pharm 5 (1986): 999-1000 | [8] Williams CS, Woodcock KR \"Do ethanol and metronidazole interact to produce a disulfiram-like reaction?.\" Ann Pharmacother 34 (2000): 255-7 | [9] Alexander I \"Alcohol-antabuse syndrome in patients receiving metronidazole during gynaecological treatment.\" Br J Clin Pract 39 (1985): 292-3 | [10] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [11] Harries DP, Teale KF, Sunderland G \"Metronidazole and alcohol: potential problems.\" Scott Med J 35 (1990): 179-80 | [12] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [13] Krulewitch CJ \"An unexpected adverse drug effect.\" J Midwifery Womens Health 48 (2003): 67-8"
+}

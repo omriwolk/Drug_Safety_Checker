@@ -1,0 +1,12 @@
+{
+  "name": "Mitomycin<->Tamoxifen",
+  "Drug_A": "Mitomycin",
+  "Drug_B": "Tamoxifen",
+  "Level": "Moderate",
+  "Interaction_ID": "112201",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Tamoxifen significantly increases the risk of microangiopathic hemolytic uremic syndrome (HUS) associated with mitomycin C. HUS can be fatal in up to 50% of affected patients. The mechanism of this interaction is not known, but may involve a combination of subclinical endothelial damage induced by mitomycin C and a thrombotic effect on platelets caused by tamoxifen.",
+  "Management": "Some experts advise that tamoxifen should be avoided during or immediately after mitomycin C therapy unless the patient is carefully monitored with frequent and regular CBCs as well as serum BUN and creatinine measurements.",
+  "References": "[1] Ellis PA, Luckitt J, Treleaven J, Smith IE \"Haemolytic uraemic syndrome in a patient with lung cancer: further evidence for a toxic interaction between mitomycin-C and tamoxifen.\" Clin Oncol (R Coll Radiol) 8 (1996): 42-3 | [2] O'Brien ME, Casey S, Treleaven J, Powles TJ \"Use of erythropoietin in the management of the haemolytic uraemic syndrome induced by mitomycin C/tamoxifen.\" Eur J Cancer 30a (1994): 894-5 | [3] Montes A, Powles TJ, O'Brien ME, Ashley SE, Luckit J, Treleaven J \"A toxic interaction between mitomycin C and tamoxifen causing the haemolytic uraemic syndrome.\" Eur J Cancer 29a (1993): 1854-7 | [4] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

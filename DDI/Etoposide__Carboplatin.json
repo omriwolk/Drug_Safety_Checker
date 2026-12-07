@@ -1,0 +1,12 @@
+{
+  "name": "Etoposide<->Carboplatin",
+  "Drug_A": "Etoposide",
+  "Drug_B": "Carboplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "57503",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with carboplatin or cisplatin may increase the systemic exposure of etoposide. The exact mechanism of interaction is unknown but may involve inhibition of etoposide metabolism.",
+  "Management": "During concomitant therapy with carboplatin or cisplatin, patients should be observed for potentially increased toxicity of etoposide (e.g., myelosuppression, stomatitis, mucositis, alopecia, hepatotoxicity), and the dosage adjusted accordingly as necessary.",
+  "References": "[1] Relling MV, McLeod HL, Bowman LC, Santana VM \"Etoposide pharmacokinetics and pharmacodynamics after acute and chronic exposure to cisplatin.\" Clin Pharmacol Ther 56 (1994): 503-11 | [2] McLeod HL \"Clinically relevant drug-drug interactions in oncology.\" Br J Clin Pharmacol 45 (1998): 539-44 | [3] Rodman JH, Murry DJ, Madden T, Santana VM \"Altered etoposide pharmacokinetics and time to engraftment in pediatric patients undergoing autologous bone marrow transplantation.\" J Clin Oncol 12 (1994): 2390-7"
+}

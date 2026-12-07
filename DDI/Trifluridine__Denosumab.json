@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Denosumab",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Denosumab",
+  "Level": "Moderate",
+  "Interaction_ID": "301473",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of immunosuppressive or myelosuppressive agents with denosumab may increase the risk of serious infections.",
+  "Management": "Caution is advised if denosumab must be used in combination with immuno- or myelosuppressive agents. Patients should be advised to contact their physician if they develop signs and symptoms of infection such as fever, chills, diarrhea, sore throat, muscle aches, shortness of breath, blood in phlegm, weight loss, red or inflamed skin, body sores, and pain or burning during urination. The need for continued denosumab therapy should be assessed when serious infections occur during treatment.",
+  "References": "[1] \"Product Information. Prolia (denosumab).\" Amgen USA (2010):"
+}

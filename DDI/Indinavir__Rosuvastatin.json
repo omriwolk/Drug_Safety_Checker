@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Rosuvastatin",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Rosuvastatin",
+  "Level": "Major",
+  "Interaction_ID": "162963",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration with protease inhibitors such as indinavir may significantly increase the plasma concentrations of rosuvastatin. The mechanism of interaction has not been described. Data are available for lopinavir-ritonavir only. High levels of HMG-CoA reductase inhibitory activity in plasma is associated with an increased risk of musculoskeletal toxicity. Myopathy manifested as muscle pain and/or weakness associated with grossly elevated creatine kinase exceeding ten times the upper limit of normal has been reported occasionally. Rhabdomyolysis has also occurred rarely, which may be accompanied by acute renal failure secondary to myoglobinuria and may result in death.",
+  "Management": "Rosuvastatin may be used with caution and close monitoring in patients treated with indinavir, although the lowest possible dosage should be used. Fluvastatin, pitavastatin, and pravastatin may be safer alternatives, since they are not metabolized by CYP450 3A4. All patients receiving statin therapy should be advised to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by fever, malaise and/or dark colored urine. Therapy should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed.",
+  "References": "[1] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [4] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [5] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cyclizine<->Prucalopride",
+  "Drug_A": "Cyclizine",
+  "Drug_B": "Prucalopride",
+  "Level": "Moderate",
+  "Interaction_ID": "158428",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Concomitant administration of anticholinergic agents would be expected to reduce the therapeutic effects of prucalopride. Prucalopride increases bowel motility by stimulating colonic peristalsis (high-amplitude propagating contractions), an action that has been shown to be facilitated by acetylcholine release in isolated gastrointestinal tissues from various animal species.",
+  "Management": "Monitoring for altered efficacy of prucalopride may be advisable during concomitant use with anticholinergic agents.",
+  "References": "[1] \"Product Information. Resotran (prucalopride).\" Janssen Pharmaceuticals, Titusville, NJ. | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

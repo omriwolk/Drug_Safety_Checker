@@ -1,0 +1,12 @@
+{
+  "name": "Lomustine<->Omacetaxine mepesuccinate",
+  "Drug_A": "Lomustine",
+  "Drug_B": "Omacetaxine mepesuccinate",
+  "Level": "Moderate",
+  "Interaction_ID": "132471",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of omacetaxine with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Omacetaxine alone may cause severe myelosuppression, neutropenia, lymphopenia, and opportunistic infections. The risk may theoretically increase when coadministered with other hematotoxic therapy. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids.",
+  "Management": "Caution is advised if omacetaxine must be used in patients who have recently received or are receiving treatment with other immunosuppressive or myelosuppressive drugs, and vice versa. Close clinical and laboratory monitoring for the development of severe hematologic adverse effects is recommended both during and after discontinuation of therapy. Patients should be advised to seek medical attention if they experience symptoms such as fever, chills, shortness of breath, fatigue, and any unusual bleeding or bruising.",
+  "References": "[1] \"Product Information. Synribo (omacetaxine).\" Teva Pharmaceuticals USA, North Wales, PA."
+}

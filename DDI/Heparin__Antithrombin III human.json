@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Antithrombin III human",
+  "Drug_A": "Heparin",
+  "Drug_B": "Antithrombin III human",
+  "Level": "Moderate",
+  "Interaction_ID": "26766",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Antithrombin III potentiates the anticoagulant effect of heparin. Concomitant administration increases the risk of bleeding.",
+  "Management": "If concomitant therapy is necessary, heparin dose reductions are recommended to avoid bleeding. Patients should be closely monitored for signs of bleeding.",
+  "References": "[1] \"Product Information. Thrombate III (antithrombin III).\" Bayer, West Haven, CT."
+}

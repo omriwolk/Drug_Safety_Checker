@@ -1,0 +1,12 @@
+{
+  "name": "Roflumilast<->Cenobamate",
+  "Drug_A": "Roflumilast",
+  "Drug_B": "Cenobamate",
+  "Level": "Moderate",
+  "Interaction_ID": "60914",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cenobamate may increase the plasma concentrations and therapeutic effects of drugs that are substrates of CYP450 2C19. The proposed mechanism is cenobamate-mediated inhibition of CYP450 2C19.",
+  "Management": "Caution is advised when cenobamate is used concurrently with drugs that are substrates of CYP450 2C19, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever cenobamate is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Xcopri (cenobamate).\" SK Life Science, Inc., Paramus, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tamoxifen<->Alfentanil",
+  "Drug_A": "Tamoxifen",
+  "Drug_B": "Alfentanil",
+  "Level": "Moderate",
+  "Interaction_ID": "14526",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of tamoxifen theoretically may decrease the clearance and increase the elimination half-life of alfentanil. The mechanism is thought to be inhibition of CYP450 3A3/4.",
+  "Management": "If tamoxifen is administered to a patient who has been receiving alfentanil for an extended period of time, the patient should be monitored more closely for excessive alfentanil effects (i.e., CNS depression, respiratory depression).",
+  "References": "[1] Koehntop DE, Noormohamed SE, Fletcher CV \"Effects of long-term drugs on alfentanil clearance in patients undergoing renal transplantation.\" Pharmacotherapy 14 (1994): 592-9 | [2] Kharasch ED, Thummel KE \"Human alfentanil metabolism by cytochrome P450 3A3/4. An explanation for the interindividual variability in alfentanil clearance?\" Anesth Analg 76 (1993): 1033-9 | [3] Yun CH, Wood M, Wood AJ, Guengerich FP \"Identification of the pharmacogenetic determinants of alfentanil metabolism: cytochrome P-450 3A4: an explanation of the variable elimination clearance.\" Anesthesiology 77 (1992): 467-74 | [4] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

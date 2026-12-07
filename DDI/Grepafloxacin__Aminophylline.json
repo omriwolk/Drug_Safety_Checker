@@ -1,0 +1,12 @@
+{
+  "name": "Grepafloxacin<->Aminophylline",
+  "Drug_A": "Grepafloxacin",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "188976",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with grepafloxacin may increase the serum concentrations of theophylline. The mechanism is grepafloxacin inhibition of CYP450 1A2, the isoenzyme primarily responsible for the metabolic clearance of theophylline.",
+  "Management": "A 50% reduction in theophylline maintenance dosage is recommended during grepafloxacin treatment, and serum theophylline levels should be monitored to further guide any therapy adjustments. Patients should be advised to notify their physician if they experience possible signs of theophylline toxicity such as nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, or irregular heartbeats.",
+  "References": "[1] Efthymiopoulos C, Bramer SL, Maroli A, Blum B \"Theophylline and warfarin interaction studies with grepafloxacin.\" Clin Pharmacokinet 33(Suppl 1) (1997): 39-46 | [2] \"Product Information. Raxar (grepafloxacin).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

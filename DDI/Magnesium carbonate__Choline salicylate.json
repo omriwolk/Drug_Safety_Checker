@@ -1,0 +1,12 @@
+{
+  "name": "Magnesium carbonate<->Choline salicylate",
+  "Drug_A": "Magnesium carbonate",
+  "Drug_B": "Choline salicylate",
+  "Level": "Moderate",
+  "Interaction_ID": "64925",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Chronic administration of antacids may reduce serum salicylate concentrations in patients receiving large doses of aspirin or other salicylates. The mechanism involves reduction in salicylate renal tubular reabsorption due to urinary alkalinization by antacids, resulting in increased renal salicylate clearance.",
+  "Management": "Patients treated chronically with antacids (or oral medications that contain antacids such as didanosine buffered tablets or pediatric oral solution) and large doses of salicylates (i.e. 3 g/day or more) should be monitored for potentially diminished or inadequate analgesic and anti-inflammatory effects, and the salicylate dosage adjusted if necessary.",
+  "References": "[1] Gaspari F, Vigano G, Locatelli M, Remuzzi G \"Influence of antacid administrations on aspirin absorption in patients with chronic renal failure on maintenance hemodialysis.\" Am J Kidney Dis 11 (1988): 338-42 | [2] Covington TR, Lawson LC, Young LL, eds. \"Handbook of Nonprescription Drugs. 10th ed.\" Washington, DC: American Pharmaceutical Association (1993): | [3] Levy G, Lampman T, Kamath BL, Garrettson LK \"Decreased serum salicylate concentrations in children with rheumatic fever treated with antacid.\" N Engl J Med 293 (1975): 323-5 | [4] Brouwers JRBJ, Desmet PAGM \"Pharmacokinetic-pharmacodynamic drug interactions with nonsteroidal anti-inflammatory drugs.\" Clin Pharmacokinet 27 (1994): 462-85 | [5] D'Arcy PF, McElnay JC \"Drug-antacid interactions: assessment of clinical importance.\" Drug Intell Clin Pharm 21 (1987): 607-17 | [6] Miners JO \"Drug interactions involving aspirin (acetylsalicylic acid) and salicylic acid.\" Clin Pharmacokinet 17 (1989): 327-44 | [7] Furst DE \"Clinically important interactions of nonsteroidal antiinflammatory drugs with other medications.\" J Rheumatol Suppl 17 (1988): 58-62 | [8] Shastri RA \"Effect of antacids on salicylate kinetics.\" Int J Clin Pharmacol Ther Toxicol 23 (1985): 480-4"
+}

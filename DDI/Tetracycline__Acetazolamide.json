@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Acetazolamide",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Acetazolamide",
+  "Level": "Minor",
+  "Interaction_ID": "6391",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The coadministration of diuretics and tetracyclines may result in decreased renal function manifested by increases in serum creatinine and blood urea nitrogen (BUN). Usually, no clinical intervention is necessary, unless decreases in renal function occur. If renal function deteriorates, discontinuation of one or both agents may be necessary.",
+  "Management": "-",
+  "References": "[1] Jick H, Slone D, Shapiro S, et al \"Tetracycline and drug-attributed rises in blood urea nitrogen: a report from the Boston Collaborative Drug Surveillance Program.\" JAMA 220 (1972): 377-9 | [2] Alexander MR \"Tetracycline and rises in urea nitrogen.\" JAMA 221 (1972): 713-4 | [3] Garty M, Hurwitz A \"Effect of cimetidine and antacids on gastrointestinal absorption of tetracycline.\" Clin Pharmacol Ther 28 (1980): 203-7 | [4] Tannenberg AM \"Tetracycline and rises in urea nitrogen.\" JAMA 221 (1972): 713 | [5] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [6] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

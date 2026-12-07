@@ -1,0 +1,12 @@
+{
+  "name": "Tipranavir<->Clarithromycin",
+  "Drug_A": "Tipranavir",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "68114",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of clarithromycin with tipranavir and low-dose ritonavir may result in increased plasma concentrations of both clarithromycin and tipranavir. The proposed mechanism is competitive inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of all three drugs.",
+  "Management": "No dosage adjustment of tipranavir or clarithromycin is necessary for patients with normal renal function. For patients with creatinine clearance between 30 and 60 mL/min, the dosage of clarithromycin should be reduced by 50%. For patients with creatinine clearance below 30 mL/min, the dosage of clarithromycin should be reduced by 75%.",
+  "References": "[1] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [6] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

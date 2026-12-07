@@ -1,0 +1,12 @@
+{
+  "name": "Bivalirudin<->Ketoprofen",
+  "Drug_A": "Bivalirudin",
+  "Drug_B": "Ketoprofen",
+  "Level": "Moderate",
+  "Interaction_ID": "45274",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The safety and efficacy of bivalirudin have not been established when used in conjunction with platelet inhibitors other than aspirin. Theoretically, the concomitant administration of bivalirudin (plus aspirin) and platelet inhibitors may increase the risk of bleeding complications due to additive or synergistic effects on the clotting cascade. However, limited data from drug interaction studies do not suggest pharmacodynamic interactions with the platelet inhibitors, ticlopidine and abciximab.",
+  "Management": "Until further data are available, the coadministration of bivalirudin and antiplatelet agents, and possibly other agents with antiplatelet activity such as nonsteroidal anti-inflammatory drugs (NSAIDs), should probably be undertaken with caution. Close clinical and laboratory observation for bleeding complications is recommended.",
+  "References": "[1] \"Product Information. Angiomax (bivalirudin)\" The Medicines Compny, Cambridge, MA."
+}

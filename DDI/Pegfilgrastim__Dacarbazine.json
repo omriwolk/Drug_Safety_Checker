@@ -1,0 +1,12 @@
+{
+  "name": "Pegfilgrastim<->Dacarbazine",
+  "Drug_A": "Pegfilgrastim",
+  "Drug_B": "Dacarbazine",
+  "Level": "Moderate",
+  "Interaction_ID": "151600",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: The safety and efficacy of hematopoietic growth factors such as colony-stimulating factors (G-CSF and GM-CSF) and stem cell factors (SCF) given simultaneously with cancer chemotherapy have not been established. Theoretical concerns exist regarding their concomitant administration because hematopoietic growth factors stimulate myeloid cell proliferation while antineoplastic agents primarily target rapidly dividing cells.",
+  "Management": "Because of the potential sensitivity of rapidly dividing myeloid cells to cancer chemotherapy, the manufacturer recommends that pegfilgrastim not be given from 14 days before until 24 hours after administration of antineoplastic agents.",
+  "References": "[1] \"Product Information. Neulasta (pegfilgrastim).\" Amgen, Thousand Oaks, CA. | [2] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Voriconazole<->Amphotericin B (lipid complex)",
+  "Drug_A": "Voriconazole",
+  "Drug_B": "Amphotericin B (lipid complex)",
+  "Level": "Minor",
+  "Interaction_ID": "24621",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Imidazole and triazole antifungal agents may antagonize the effects of amphotericin. The clinical significance is unknown. Caution is urged if combination therapy is necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Fungizone (amphotericin B).\" Apothecon Inc, Plainsboro, NJ. | [2] Saag MS, Powderly WG, Cloud GA, et al \"Comparison of amphotericin B with fluconazole in the treatment of acute AIDS-associated cryptococcal meningitis.\" N Engl J Med 326 (1992): 83-9 | [3] \"Product Information. Ambisome (amphotericin B liposomal)\" Nexstar Pharmaceuticals, San Dimas, CA. | [4] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ."
+}

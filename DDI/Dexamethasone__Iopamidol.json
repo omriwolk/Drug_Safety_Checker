@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Iopamidol",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Iopamidol",
+  "Level": "Major",
+  "Interaction_ID": "39236",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of corticosteroids with iodinated contrast media by the intrathecal route may be associated with a high incidence of radiographic arachnoiditis. Meningitis and seizures may also occur.",
+  "Management": "Intrathecal coadministration of corticosteroids with iodinated contrast media is considered contraindicated.",
+  "References": "[1] \"Product Information. Osmovist 240 (iotrolan).\" Berlex Canada Inc, Lachine, QC. | [2] \"Product Information. Isovue-M-200 (iopamidol).\" Bracco Diagnostics Inc, Princeton, NJ. | [3] \"Product Information. Amipaque (metrizamide)\" Nycomed Inc, Princeton, NJ. | [4] \"Product Information. Omnipaque 180 (iohexol).\" Amersham Health, Princeton, NJ. | [5] Nelson DA, Landau WM \"Intraspinal steroids: history, efficacy, accidentality, and controversy with review of United States Food and Drug Administration reports.\" J Neurol Neurosurg Psychiatry 70 (2001): 433-43"
+}

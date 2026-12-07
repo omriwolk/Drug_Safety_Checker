@@ -1,0 +1,12 @@
+{
+  "name": "St. John's Wort<->Pomalidomide",
+  "Drug_A": "St. John's Wort",
+  "Drug_B": "Pomalidomide",
+  "Level": "Moderate",
+  "Interaction_ID": "155470",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 1A2, CYP450 3A4, and/or P-glycoprotein may decrease the plasma concentrations of pomalidomide, which has been shown to be primarily metabolized by these isoenzymes and also a substrate of the efflux transporter.",
+  "Management": "Concomitant use of pomalidomide with potent inducers of CYP450 isoenzymes and/or P-glycoprotein should generally be avoided.",
+  "References": "[1] \"Product Information. Pomalyst (pomalidomide).\" QLT Phototherapeutics Inc, Vancouver, AZ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Pomalyst (pomalidomide).\" QLT Phototherapeutics Inc, Vancouver, AZ."
+}

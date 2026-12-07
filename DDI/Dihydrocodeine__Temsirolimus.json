@@ -1,0 +1,12 @@
+{
+  "name": "Dihydrocodeine<->Temsirolimus",
+  "Drug_A": "Dihydrocodeine",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "290006",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of sirolimus or tacrolimus with other drugs that are also metabolized by CYP450 3A4 may result in elevated plasma concentrations of the macrolide immunosuppressant and/or the coadministered drug(s). The mechanism is decreased drug clearance due to competitive inhibition of CYP450 3A4 activity.",
+  "Management": "Pharmacologic responses and/or plasma drug levels should be monitored more closely whenever a macrolide immunosuppressant or another substrate of CYP450 3A4 is added to or withdrawn from therapy, and the dosage(s) adjusted as necessary.",
+  "References": "[1] \"Product Information. Prograf (tacrolimus).\" Fujisawa (2001): | [2] \"Product Information. Rapamune (sirolimus).\" Wyeth-Ayerst Laboratories (2001):"
+}

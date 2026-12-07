@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolate mofetil<->Aminophylline",
+  "Drug_A": "Mycophenolate mofetil",
+  "Drug_B": "Aminophylline",
+  "Level": "Minor",
+  "Interaction_ID": "124863",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "In vitro studies have shown that mycophenolic acid in concentrations up to 100 mcg/mL decreases protein binding of theophylline from 53% to 45%. The clinical significance of this interaction is unknown. Decreased protein binding theoretically could lead to increased plasma theophylline concentrations. However, clinical toxicity has not been reported. It may be appropriate to monitor more closely patients receiving theophylline or other methylxanthine derivatives with mycophenolic acid products. Patients should be advised to contact their physician if they experience potential symptoms of theophylline toxicity such as nausea, vomiting, diarrhea, headache, restlessness, insomnia, and irregular heartbeat.",
+  "Management": "-",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

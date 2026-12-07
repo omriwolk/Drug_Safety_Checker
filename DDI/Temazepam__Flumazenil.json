@@ -1,0 +1,12 @@
+{
+  "name": "Temazepam<->Flumazenil",
+  "Drug_A": "Temazepam",
+  "Drug_B": "Flumazenil",
+  "Level": "Moderate",
+  "Interaction_ID": "169664",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The administration of flumazenil can result in convulsions in patients who have been receiving long-term treatment with benzodiazepines for epilepsy or sedation or who have recently received repeated doses of parenteral benzodiazepines. The mechanism is abrupt reversal of the benzodiazepine's anticonvulsive effects. In addition, withdrawal seizures may occur in patients who are physically dependent on benzodiazepines.",
+  "Management": "The use of flumazenil is not recommended in patients with epilepsy who have been receiving long-term treatment with benzodiazepines. In addition, flumazenil is contraindicated in patients who have received a benzodiazepine to control potentially life-threatening conditions such as status epilepticus or increased intracranial pressure. Extreme caution, dose individualization, and close monitoring is recommended for other patients. Clinicians should be prepared to manage convulsions. Most seizures have been successfully managed with benzodiazepines, phenytoin, or barbiturates.",
+  "References": "[1] \"Product Information. Romazicon (flumazenil).\" Roche Laboratories, Nutley, NJ. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Acetylsalicylic acid<->Lithium carbonate",
+  "Drug_A": "Acetylsalicylic acid",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Minor",
+  "Interaction_ID": "33923",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Most studies have shown that aspirin and other salicylates do not significantly affect the serum concentrations of lithium. In general, no particular precaution should be necessary when lithium is coadministered with salicylates.",
+  "Management": "-",
+  "References": "[1] Reimann IW, Diener U, Frolich JC \"Indomethacin but not aspirin increases plasma lithium ion levels.\" Arch Gen Psychiatry 40 (1983): 283-6 | [2] Phelan KM, Mosholder AD, Lu S \"Lithium interaction with the cyclooxygenase 2 inhibitors rofecoxib and celecoxib and other nonsteroidal anti-inflammatory drugs.\" J Clin Psychiatry 64 (2003): 1328-34 | [3] Johnson AG, Nguyen TV, Day RO \"Do nonsteroidal anti-inflammatory drugs affect blood pressure? A meta-analysis.\" Ann Intern Med 121 (1994): 289-300 | [4] Ragheb M \"The clinical significance of lithium-nonsteroidal anti-inflammatory drug interactions.\" J Clin Psychopharmacol 10 (1990): 350-4 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

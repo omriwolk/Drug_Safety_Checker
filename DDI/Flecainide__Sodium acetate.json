@@ -1,0 +1,12 @@
+{
+  "name": "Flecainide<->Sodium acetate",
+  "Drug_A": "Flecainide",
+  "Drug_B": "Sodium acetate",
+  "Level": "Minor",
+  "Interaction_ID": "182662",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Agents that alkalinize the urine decrease the renal elimination of flecainide. The result may be increased plasma flecainide levels and increased effectiveness. The patient should be monitored for flecainide toxicity, and plasma flecainide levels should be checked when appropriate. Also, flecainide effectiveness may be decreased when an agent that alkalinizes the urine is discontinued.",
+  "Management": "-",
+  "References": "[1] Hertrampf R, Gundert-Remy U, Beckmann J, et al \"Elimination of flecainide as a function of urinary flow rate and pH.\" Eur J Clin Pharmacol 41 (1991): 61-3"
+}

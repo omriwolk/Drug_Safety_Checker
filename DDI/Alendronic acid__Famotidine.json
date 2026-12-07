@@ -1,0 +1,12 @@
+{
+  "name": "Alendronic acid<->Famotidine",
+  "Drug_A": "Alendronic acid",
+  "Drug_B": "Famotidine",
+  "Level": "Minor",
+  "Interaction_ID": "6518",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of alendronate and intravenous ranitidine has been shown to double the bioavailability of alendronate. The clinical significance of this increased bioavailability is unknown, as are the effects of oral and other intravenous H2-antagonists.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Fosamax (alendronate).\" Merck & Co, Inc, West Point, PA. | [2] \"Product Information. Fosamax (alendronate).\" Merck & Co, Inc, West Point, PA."
+}

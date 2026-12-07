@@ -1,0 +1,12 @@
+{
+  "name": "Cisplatin<->Diazoxide",
+  "Drug_A": "Cisplatin",
+  "Drug_B": "Diazoxide",
+  "Level": "Minor",
+  "Interaction_ID": "66541",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Hypotensive agents such as diazoxide may alter renal function and increase the nephrotoxic effects of cisplatin. At this time, one known case of nephrotoxicity has occurred in a patient receiving diazoxide concurrently with other antihypertensives and cisplatin. No dosage alterations are currently recommended. This combination should be used with caution, and renal function should be monitored.",
+  "Management": "-",
+  "References": "[1] Markman M, Trump DL \"Nephrotoxicity with cisplatin and antihypertensive medications.\" Ann Intern Med 96 (1982): 257"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Potassium chloride<->Tolvaptan",
+  "Drug_A": "Potassium chloride",
+  "Drug_B": "Tolvaptan",
+  "Level": "Moderate",
+  "Interaction_ID": "111060",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with tolvaptan can potentiate the risk of hyperkalemia in patients treated with other drugs that are known to increase serum potassium. Tolvaptan alone can increase serum potassium by causing an acute reduction of the extracellular fluid volume.",
+  "Management": "Serum potassium levels should be checked regularly during concomitant therapy with tolvaptan and other agents that can increase serum potassium such as ACE inhibitors, angiotensin II receptor antagonists, potassium-sparing diuretics, aldosterone antagonists, and miscellaneous agents like cyclosporin, heparin, tacrolimus, and trimethoprim. Particular caution is warranted in patients with renal impairment, diabetes, old age, severe or worsening heart failure, or dehydration. Patients should be advised to seek medical attention if they experience signs and symptoms of hyperkalemia such as nausea, vomiting, weakness, listlessness, tingling of the extremities, paralysis, confusion, weak pulse, and a slow or irregular heartbeat.",
+  "References": "[1] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [2] \"Product Information. Samsca (tolvaptan).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

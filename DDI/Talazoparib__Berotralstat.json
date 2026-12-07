@@ -1,0 +1,12 @@
+{
+  "name": "Talazoparib<->Berotralstat",
+  "Drug_A": "Talazoparib",
+  "Drug_B": "Berotralstat",
+  "Level": "Moderate",
+  "Interaction_ID": "168495",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) may increase the plasma concentrations of talazoparib, which has been shown in vitro to be a substrate of both efflux membrane transporters.",
+  "Management": "No initial dosage adjustment is recommended by the manufacturer when talazoparib is coadministered with inhibitors of BCRP and/or P-gp other than amiodarone, carvedilol, clarithromycin, itraconazole, or verapamil. However, patients should be closely monitored for adverse effects such as myelosuppression and myelodysplastic syndrome/acute myeloid leukemia, and dosage adjustments made or treatment withheld as needed in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Talzenna (talazoparib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

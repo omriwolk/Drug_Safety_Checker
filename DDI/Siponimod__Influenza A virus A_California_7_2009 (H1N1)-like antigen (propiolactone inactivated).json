@@ -1,0 +1,12 @@
+{
+  "name": "Siponimod<->Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated)",
+  "Drug_A": "Siponimod",
+  "Drug_B": "Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated)",
+  "Level": "Moderate",
+  "Interaction_ID": "166282",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: The administration of inactivated, killed, or otherwise noninfectious vaccines during siponimod therapy is generally safe but may be associated with a diminished or suboptimal immunologic response. Vaccination may be less effective during and for up to one month after discontinuation of siponimod therapy.",
+  "Management": "Immune response to vaccines may be reduced during and for up to one month after discontinuation of siponimod therapy. Treatment with siponimod should be paused 1 week prior to and for 4 weeks after vaccination.",
+  "References": "[1] \"Product Information. Mayzent (siponimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

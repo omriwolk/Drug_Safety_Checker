@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Benzylpenicillin",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Benzylpenicillin",
+  "Level": "Moderate",
+  "Interaction_ID": "106883",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Tetracyclines may reduce the effect of penicillins by inhibiting cellular protein synthesis which is necessary for cell wall synthesis inhibition by penicillins. Antagonism is more likely when low doses of either agent are administered. Therapeutic failure may result.",
+  "Management": "This combination should be avoided if possible.",
+  "References": "[1] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [2] Olsson RA, Kirby JC, Romansky MJ \"Pneumococcal meningitis in the adult.\" Ann Intern Med 55 (1961): 545-9 | [3] Jawetz E \"Synergism and antagonism among antimicrobial drugs: a personal perspective.\" West J Med 123 (1975): 87-91 | [4] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ. | [5] Lepper MH, Dowling HF \"Treatment of pneumococcic meningitis with penicillin compared with penicillin plus aureomycin.\" Arch Intern Med 88 (1951): 489-94 | [6] Gunnison JB, Coleman VR, Jawetz E \"Interference of aureomycin and of terramycin with action of penicillin in vitro.\" Proc Soc Exp Biol Med 75 (1950): 549-52 | [7] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [8] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

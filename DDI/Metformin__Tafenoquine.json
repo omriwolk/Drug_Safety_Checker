@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Tafenoquine",
+  "Drug_A": "Metformin",
+  "Drug_B": "Tafenoquine",
+  "Level": "Moderate",
+  "Interaction_ID": "18194",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with tafenoquine may increase the plasma concentrations of drugs that are substrates of organic cation transporter-2 (OCT2) or multidrug and toxin extrusion (MATE) transporters. Clinical drug interaction studies with tafenoquine and OCT2 and MATE substrates have not been conducted in humans. However, in vitro observations suggest the potential for increased concentrations of these substrates, which may result in increased toxicities. Specifically, tafenoquine inhibited metformin transport via human OCT2, MATE-1, and MATE2-K transporters in vitro.",
+  "Management": "Concomitant use of tafenoquine with OCT2 and MATE substrates should generally be avoided. If coadministration is required, patients should be monitored for drug-related toxicities and dosage reductions considered as needed in accordance with the product labeling of the coadministered drugs.",
+  "References": "[1] \"Product Information. Krintafel (tafenoquine).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Lonsurf (tipiracil-trifluridine).\" Taiho Oncology, Inc., Princeton, NJ. | [3] \"Product Information. Krintafel (tafenoquine).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Tizanidine",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Tizanidine",
+  "Level": "Major",
+  "Interaction_ID": "171513",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 may significantly increase the plasma concentrations and pharmacologic effects of tizanidine, which is a sensitive substrate of the isoenzyme.",
+  "Management": "Concomitant use of tizanidine with CYP450 1A2 inhibitors should generally be avoided. Otherwise, caution is advised if coadministration is required. Dosage adjustments may be necessary in patients who experience excessive adverse effects of tizanidine such as drowsiness, dizziness, lightheadedness, hypotension, and bradycardia.",
+  "References": "[1] Granfors MT, Backman JT, Neuvonen M, Ahonen J, Neuvonen PJ \"Fluvoxamine drastically increases concentrations and effects of tizanidine: A potentially hazardous interaction.\" Clin Pharmacol Ther 75 (2004): 331-41 | [2] \"Product Information. Vioxx (rofecoxib).\" Merck & Co, Inc, West Point, PA. | [3] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA. | [4] Granfors MT, Backman JT, Neuvonen M, Neuvonen PJ \"Ciprofloxacin greatly increases concentrations and hypotensive effect of tizanidine by inhibiting its cytochrome P450 1A2-mediated presystemic metabolism.\" Clin Pharmacol Ther 76 (2004): 598-606 | [5] Momo K, Doki K, Hosono H, Homma M, Kohda Y \"Drug interaction of tizanidine and fluvoxamine.\" Clin Pharmacol Ther 76 (2004): 509-10 | [6] Momo K, Homma M, Kohda Y, Ohkoshi N, Yoshizawa T, Tamaoka A \"Drug interaction of tizanidine and ciprofloxacin: Case report.\" Clin Pharmacol Ther 80 (2006): 717-9 | [7] Granfors MT, Backman JT, Laitila J, Neuvonen PJ \"Tizanidine is mainly metabolized by cytochrome P450 1A2 in vitro.\" Br J Clin Pharmacol 57 (2004): 349-53 | [8] \"Product Information. Zanaflex (tizanidine).\" Acorda Therapeutics, Hawthorne, NY."
+}

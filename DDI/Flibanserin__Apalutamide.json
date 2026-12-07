@@ -1,0 +1,12 @@
+{
+  "name": "Flibanserin<->Apalutamide",
+  "Drug_A": "Flibanserin",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27569",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of flibanserin, which is primarily metabolized by CYP450 3A4 and, to a lesser extent, by CYP450 2C19.",
+  "Management": "Concomitant use of flibanserin with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC. | [2] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

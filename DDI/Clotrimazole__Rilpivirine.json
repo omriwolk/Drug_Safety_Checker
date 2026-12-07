@@ -1,0 +1,12 @@
+{
+  "name": "Clotrimazole<->Rilpivirine",
+  "Drug_A": "Clotrimazole",
+  "Drug_B": "Rilpivirine",
+  "Level": "Moderate",
+  "Interaction_ID": "98375",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of rilpivirine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution and clinical monitoring may be advisable if CYP450 3A4 inhibitors are coadministered with rilpivirine.",
+  "References": "[1] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [2] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [6] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ."
+}

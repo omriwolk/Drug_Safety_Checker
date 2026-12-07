@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Eluxadoline",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Eluxadoline",
+  "Level": "Moderate",
+  "Interaction_ID": "97756",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "It is not known whether, and to what extent, eluxadoline may be metabolized by CYP450 isoenzymes and may interact with inhibitors of CYP450 isoenzymes.",
+  "Management": "As a precautionary measure due to incomplete information on the metabolism of eluxadoline, the manufacturer recommends caution during coadministration with potent inhibitors of various CYP450 isoenzymes. Patients should be monitored for adverse effects such as sedation, nausea, vomiting, constipation, abdominal pain, liver enzyme elevations, and pancreatitis,",
+  "References": "[1] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [2] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [3] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

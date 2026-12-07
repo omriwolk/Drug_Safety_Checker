@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Dronedarone",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Dronedarone",
+  "Level": "Moderate",
+  "Interaction_ID": "65563",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of dronedarone, which is primarily metabolized by the isoenzyme. Data are not available for dronedarone in combination with other, less potent CYP450 3A4 inhibitors.",
+  "Management": "Caution is advised if dronedarone is prescribed in combination with CYP450 3A4 inhibitors. Pharmacologic response to dronedarone should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to seek medical attention if they experience symptoms that could indicate dronedarone toxicity such as excessive fatigue, fainting, difficulty breathing, chest pain or tightness, bradycardia, or symptoms of torsade de pointes such as dizziness, palpitations, and syncope. Dronedarone should be discontinued if QTc Bazett interval increases to 500 ms or greater.",
+  "References": "[1] \"Product Information. Multaq (dronedarone).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Multaq (dronedarone).\" sanofi-aventis , Bridgewater, NJ."
+}

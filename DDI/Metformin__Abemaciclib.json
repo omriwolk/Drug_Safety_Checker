@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Abemaciclib",
+  "Drug_A": "Metformin",
+  "Drug_B": "Abemaciclib",
+  "Level": "Moderate",
+  "Interaction_ID": "1195",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with abemaciclib may increase the plasma concentrations of metformin. The proposed mechanism is abemaciclib inhibition of OCT 2, MATE 1 and MATE 2-K, the renal transporters involved in the active tubular secretion of metformin.",
+  "Management": "Caution is advised when metformin is used with abemaciclib. Dose adjustments of metformin as well as clinical and laboratory monitoring of glycemic control may be appropriate whenever abemaciclib is added to or withdrawn from therapy. Patients should be advised to be alert to potential signs and symptoms of hypoglycemia such as headache, dizziness, drowsiness, nervousness, confusion, tremor, nausea, hunger, weakness, perspiration, palpitations, and tachycardia.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Glucophage (metformin).\" Bristol-Myers Squibb, Princeton, NJ. | [3] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [4] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

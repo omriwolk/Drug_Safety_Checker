@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Clarithromycin",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Clarithromycin",
+  "Level": "Minor",
+  "Interaction_ID": "65524",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of cimetidine (800 mg dosed to steady state) and clarithromycin (500 mg as a single dose) prolonged the absorption of clarithromycin resulting in decreased peak plasma concentration of clarithromycin and its metabolite and significantly increased half lives. There were no changes in clearance or AUC.",
+  "Management": "-",
+  "References": "[1] Amsden GW, Cheng KL, Peloquin CA, Nafziger AN \"Oral cimetidine prolongs clarithromycin absorption.\" Antimicrob Agents Chemother 42 (1998): 1578-80 | [2] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

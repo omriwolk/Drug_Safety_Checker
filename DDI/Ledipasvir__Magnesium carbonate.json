@@ -1,0 +1,12 @@
+{
+  "name": "Ledipasvir<->Magnesium carbonate",
+  "Drug_A": "Ledipasvir",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "300277",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Concurrent administration of ledipasvir with drugs that elevate gastric pH such as antacids may reduce its gastrointestinal absorption. Ledipasvir exhibits pH-dependent solubility, with increased solubility at lower pH. Drugs that increase gastric pH are expected to decrease the plasma concentration of ledipasvir.",
+  "Management": "If an antacid is required, the antacid should be taken 4 hours before or 4 hours after administration of ledipasvir-sofosbuvir. The same precaution may be applicable to other drugs with antacid effects.",
+  "References": "[1] \"Product Information. Harvoni (ledipasvir-sofosbuvir).\" Gilead Sciences (2014):"
+}

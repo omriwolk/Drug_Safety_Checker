@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Cocaine (topical)",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Cocaine (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "73152",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Disulfiram may increase the plasma concentrations of cocaine. The mechanism of interaction has not been established. Multiple double-blind, placebo-controlled studies have reported increased cocaine exposure following coadministration of disulfiram. However, conflicting data exist regarding the effect of this interaction on cocaine-associated cardiovascular and behavioral responses.",
+  "Management": "In lieu of additional information, cocaine should be avoided, and other local anesthetic agents considered, in patients taking disulfiram.",
+  "References": "[1] McCance-Katz EF, Kosten TR, Jatlow P \"Disulfiram effects on acute cocaine administration.\" Drug Alcohol Depend 52 (1998): 27-39 | [2] Roache JD, Kahn R, Newton TF, et al. \"A double-blind, placebo-controlled assessment of the safety of potential interactions between intravenous cocaine, ethanol, and oral disulfiram.\" Drug Alcohol Depend 119 (2011): 37-45 | [3] \"Product Information. Cocaine Hydrochloride Nasal (cocaine nasal).\" Genus Lifesciences Inc., Allentown, PA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Baker JR, Jatlow P, McCance-Katz E \"Disulfiram effects on responses to intravenous cocaine. Available from: URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1868516/pdf/nihms20566.pdf.\" Drug Alcohol Depend 87 (2007): 202-9"
+}

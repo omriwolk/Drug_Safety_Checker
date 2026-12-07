@@ -1,0 +1,12 @@
+{
+  "name": "Procarbazine<->Ketamine",
+  "Drug_A": "Procarbazine",
+  "Drug_B": "Ketamine",
+  "Level": "Moderate",
+  "Interaction_ID": "157364",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Ketamine can cause hemodynamic instability such as arrhythmias and transient increases or decreases in blood pressure, heart rate, and cardiac index. Coadministration of ketamine with direct or indirect acting sympathomimetics or vasopressin may enhance the sympathomimetic effects of ketamine leading to additive increases in blood pressure and heart rate.",
+  "Management": "Close monitoring of vital signs, including blood pressure and heart rate is recommended whenever ketamine is used concomitantly with direct or indirect acting sympathomimetics or vasopressin.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Ketalar (ketamine).\" JHP Pharmaceuticals, Saddle River, NJ. | [4] Peltoniemi MA, Saari TI, Hagelberg NM, Laine K, Neuvonen PJ, Olkkola KT \"S-ketamine concentrations are greatly increased by grapefruit juice.\" Eur J Clin Pharmacol 68 (2012): 979-86 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Ketalar (ketamine).\" JHP Pharmaceuticals, Saddle River, NJ."
+}

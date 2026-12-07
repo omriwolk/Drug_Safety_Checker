@@ -1,0 +1,12 @@
+{
+  "name": "Zidovudine<->Amphotericin B (cholesteryl sulfate)",
+  "Drug_A": "Zidovudine",
+  "Drug_B": "Amphotericin B (cholesteryl sulfate)",
+  "Level": "Moderate",
+  "Interaction_ID": "213",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant administration of zidovudine and amphotericin B lipid complex has increased myelotoxicity and nephrotoxicity in animals. Theoretically, this interaction might occur with other amphotericin B drugs.",
+  "Management": "If these drugs are used together, the patient's renal and hematologic function should be closely monitored.",
+  "References": "[1] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ. | [2] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [3] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [4] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60"
+}

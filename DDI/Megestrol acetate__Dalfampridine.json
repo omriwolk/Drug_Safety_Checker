@@ -1,0 +1,12 @@
+{
+  "name": "Megestrol acetate<->Dalfampridine",
+  "Drug_A": "Megestrol acetate",
+  "Drug_B": "Dalfampridine",
+  "Level": "Moderate",
+  "Interaction_ID": "78214",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "The concomitant use of dalfampridine with drugs that are inhibitors of organic cation transporter 2 (OCT2) may theoretically reduce its renal clearance. Dalfampridine is primarily eliminated through renal excretion, approximately 60% of which is via active secretion by OCT2. Elevated levels of dalfampridine may increase the risk of CNS excitation and seizures.",
+  "Management": "Caution is advised when dalfampridine is used with OCT2 inhibitors. The benefit of concomitant use should be weighed against the potential risk of seizures.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Ampyra (dalfampridine).\" Acorda Therapeutics, Hawthorne, NY."
+}

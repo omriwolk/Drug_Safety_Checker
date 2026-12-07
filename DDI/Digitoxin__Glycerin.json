@@ -1,0 +1,12 @@
+{
+  "name": "Digitoxin<->Glycerin",
+  "Drug_A": "Digitoxin",
+  "Drug_B": "Glycerin",
+  "Level": "Moderate",
+  "Interaction_ID": "188877",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although diuretics and digitalis glycosides are frequently and appropriately used together, diuretic-induced hypokalemia and hypomagnesemia may predispose patients on digitalis to arrhythmias.",
+  "Management": "Digoxin, potassium and magnesium levels should be followed closely. Hypokalemia and hypomagnesemia should be treated appropriately. Digitalis dose adjustments may be required. Patients should be advised to notify their physicians if they experience signs of possible digoxin toxicity or electrolyte disturbances, such as weakness, lethargy, muscle pains or cramps, nausea, anorexia, visual disturbances, or irregular heartbeats.",
+  "References": "[1] Semple P, Tilstone WJ, Lawson DH \"Furosemide and urinary digoxin clearance.\" N Engl J Med 293 (1975): 612-3 | [2] Tilstone WJ, Semple PF, Lawson DH, Boyle JA \"Effects of furosemide on glomerular filtration rate and clearance of practolol, digoxin, cephaloridine, and gentamicin.\" Clin Pharmacol Ther 22 (1977): 389-94 | [3] Whang R, Oei TO, Watanabe A \"Frequency of hypomagnesemia in hospitalized patients receiving digitalis.\" Arch Intern Med 145 (1985): 655-6 | [4] Macolic V, Vrhovac B \"Pharmacokinetics and interactions of digoxin, theophylline and furosemide in diseases with edema.\" Int J Clin Pharmacol Ther Toxicol 31 (1993): 6-11 | [5] McAllister RG, Howell SM, Gomer MS, Selby JB \"Effect of intravenous furosemide on the renal excretion of digoxin.\" J Clin Pharmacol 16 (1976): 110-7 | [6] Waldorff S, Hansen PB, Kjaergard H, Buch J, Egeblad H, Steiness E \"Amiloride-induced changes in digoxin dynamics and kinetics: abolition of digoxin-induced inotropism with amiloride.\" Clin Pharmacol Ther 30 (1981): 172-6 | [7] Brown DD, Dormois JC, Abraham GN, et al \"Effect of furosemide on the renal excretion of digoxin.\" Clin Pharmacol Ther 20 (1976): 395-400 | [8] Malcolm AD, Leung FY, Fuchs JC, Duarte JE \"Digoxin kinetics during furosemide administration.\" Clin Pharmacol Ther 21 (1977): 567-74 | [9] Cohen L, Kitzes R \"Magnesium Sulfate and digitalis-toxic arrhythmias.\" JAMA 249 (1983): 2808-10 | [10] Leary WP, Reyes AJ \"Drug interactions with diuretics.\" S Afr Med J 65 (1984): 455-61"
+}

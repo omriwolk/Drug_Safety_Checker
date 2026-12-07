@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Simeprevir",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Simeprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "166075",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with simeprevir may affect the pharmacokinetics of immunosuppressants that are substrates of the P-glycoprotein efflux transporter and/or CYP450 3A4 isoenzyme. In vivo, simeprevir mildly inhibits P-glycoprotein and intestinal CYP450 3A4, but does not affect hepatic CYP450 3A4 activity.",
+  "Management": "No empiric dosage adjustment is required for everolimus, sirolimus, or tacrolimus when prescribed with simeprevir. However, because these agents have a narrow therapeutic index, it may be appropriate to monitor pharmacologic response and drug levels more closely following initiation or discontinuation of simeprevir, and the dosage adjusted if necessary.",
+  "References": "[1] \"Product Information. Olysio (simeprevir).\" Janssen Pharmaceuticals, Titusville, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [5] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [6] \"Product Information. Olysio (simeprevir).\" Janssen Pharmaceuticals, Titusville, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cobicistat<->Lefamulin",
+  "Drug_A": "Cobicistat",
+  "Drug_B": "Lefamulin",
+  "Level": "Major",
+  "Interaction_ID": "72807",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 and/or P-gp may significantly increase the plasma concentrations of lefamulin, which is a substrate of both the isoenzyme and efflux transporter. Coadministration of intravenous lefamulin with oral ketoconazole increased mean lefamulin Cmax and AUC by 6% and 31%, respectively. Increased exposure to lefamulin may increase the risk of QT interval prolongation, which has been associated with ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Concomitant use of lefamulin with potent inhibitors of CYP450 3A4 and/or P-gp should generally be avoided.",
+  "References": "[1] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Xenleta (lefamulin).\" Nabriva Therapeutics US, Inc., King of Prussia, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Estramustine<->Calcium lactate",
+  "Drug_A": "Estramustine",
+  "Drug_B": "Calcium lactate",
+  "Level": "Moderate",
+  "Interaction_ID": "180071",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Oral calcium containing products may significantly decrease serum concentrations of estramustine. The mechanism of the interaction is not known.",
+  "Management": "Estramustine should be taken at least 1 hour before or 2 hours after meals, milk, or calcium containing products.",
+  "References": "[1] \"Product Information. Emcyt (estramustine).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. Emcyt (estramustine).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] Davies NT \"Anti-nutrient factors affecting mineral utilization.\" Proc Nutr Soc 38 (1979): 121-8 | [4] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] Mangels AR \"Bone nutrients for vegetarians.\" Am J Clin Nutr 100 (2014): epub | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Diflunisal<->Kaolin",
+  "Drug_A": "Diflunisal",
+  "Drug_B": "Kaolin",
+  "Level": "Minor",
+  "Interaction_ID": "190559",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Concomitant administration of diflunisal and aluminum-containing products reduces the oral bioavailability of diflunisal by up to 40%. Doses of diflunisal and aluminum-containing products should be separated by at least 2 hours to ensure adequate absorption of diflunisal. Patients should be monitored for altered clinical effects of diflunisal.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Dolobid (diflunisal).\" Merck & Co, Inc, West Point, PA. | [2] Verbeeck R, Tjandramaga TB, Mullie A, Verbesselt R, de Schepper PJ \"Effect of aluminum hydroxide on diflunisal absorption.\" Br J Clin Pharmacol 7 (1979): 519-22 | [3] D'Arcy PF, McElnay JC \"Drug-antacid interactions: assessment of clinical importance.\" Drug Intell Clin Pharm 21 (1987): 607-17"
+}

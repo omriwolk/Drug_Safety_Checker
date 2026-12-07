@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Arbutamine",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Arbutamine",
+  "Level": "Major",
+  "Interaction_ID": "3302",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Arbutamine may precipitate or exacerbate supraventricular or ventricular arrhythmias due to its sympathomimetic effects.",
+  "Management": "The manufacturer recommends that arbutamine not be given concurrently with proarrhythmic drugs.",
+  "References": "[1] \"Product Information. GenESA (arbutamine).\" Gensia Inc, San Diego, CA. | [2] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [3] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

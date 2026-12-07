@@ -1,0 +1,12 @@
+{
+  "name": "Megestrol acetate<->Etravirine",
+  "Drug_A": "Megestrol acetate",
+  "Drug_B": "Etravirine",
+  "Level": "Minor",
+  "Interaction_ID": "136438",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with etravirine may slightly increase the plasma concentrations of ethinyl estradiol. The mechanism of interaction has not been described.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [2] \"Product Information. Intelence (etravirine).\" Ortho Biotech Inc, Bridgewater, NJ. | [3] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [4] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

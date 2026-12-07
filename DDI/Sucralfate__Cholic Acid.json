@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Cholic Acid",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Cholic Acid",
+  "Level": "Moderate",
+  "Interaction_ID": "64840",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Bile acid binding resins can adsorb bile acids and may reduce the bioavailability of cholic acid. Aluminum-based antacids have been shown to adsorb bile acids in vitro and may interact similarly.",
+  "Management": "Cholic acid should be taken at least 1 hour before or 4 to 6 hours (or at as great an interval as possible) after a bile acid binding resin or aluminum-based antacid.",
+  "References": "[1] \"Product Information. Cholbam (cholic acid).\" Manchester Pharmaceutical, Fort Collins, CO. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

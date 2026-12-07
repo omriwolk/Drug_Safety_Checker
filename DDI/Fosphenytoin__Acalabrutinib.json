@@ -1,0 +1,12 @@
+{
+  "name": "Fosphenytoin<->Acalabrutinib",
+  "Drug_A": "Fosphenytoin",
+  "Drug_B": "Acalabrutinib",
+  "Level": "Major",
+  "Interaction_ID": "2841",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of acalabrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of acalabrutinib with potent CYP450 3A4 inducers should generally be avoided. If coadministration cannot be avoided, the manufacturer recommends increasing the dosage of acalabrutinib to 200 mg twice daily.",
+  "References": "[1] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Calquence (acalabrutinib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

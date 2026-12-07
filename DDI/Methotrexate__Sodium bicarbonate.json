@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Sodium bicarbonate",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Sodium bicarbonate",
+  "Level": "Minor",
+  "Interaction_ID": "106306",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Alkalinization of the urine can increase the renal elimination of methotrexate. The pharmacologic effects of methotrexate may be decreased. No special clinical interventions appear to be necessary. In some cases of methotrexate toxicity, this interaction may prove beneficial.",
+  "Management": "-",
+  "References": "[1] Sand TE, Jacobsen S \"Effect of urine pH and flow on renal clearance of methotrexate.\" Eur J Clin Pharmacol 19 (1981): 453-6 | [2] Stoller RG, Hande KR, Jacobs SA, Rosenberg SA, Chabner BA \"Use of plasma pharmacokinetics to predict and prevent methotrexate toxicity.\" N Engl J Med 297 (1977): 630-4 | [3] Nirenberg A, Mosende C, Mehta BM, Gisolfi AL, Rosen G \"High-dose methotrexate with citrovorum factor rescue: predictive value of serum methotrexate concentrations and corrective measures to avert toxicity.\" Cancer Treat Rep 61 (1977): 779-83 | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

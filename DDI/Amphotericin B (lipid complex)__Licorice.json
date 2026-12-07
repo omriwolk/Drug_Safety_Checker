@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (lipid complex)<->Licorice",
+  "Drug_A": "Amphotericin B (lipid complex)",
+  "Drug_B": "Licorice",
+  "Level": "Moderate",
+  "Interaction_ID": "24566",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Chronic use of licorice may potentiate the hypokalemic effects of some diuretics and other drugs that deplete potassium (e.g., amphotericin B, cation exchange resins). Glycyrrhizic acid, a component of licorice, possesses mineralocorticoid activity and can induce hypokalemia. Severe hypokalemia can lead to muscle paralysis, rhabdomyolysis, metabolic alkalosis, cardiac arrhythmias, and respiratory arrest.",
+  "Management": "Patients should consult a healthcare provider before taking any herbal or alternative medicine. In general, chronic use of licorice and licorice-containing products should be avoided in patients treated with potassium-depleting drugs. During concomitant use, patients should be advised to contact their physician if they experience signs and symptoms of hypokalemia such as fatigue, myalgia, muscle weakness, abdominal pain, hypoventilation, and irregular heartbeat.",
+  "References": "[1] Nielsen I, Pedersen RS \"Life-threatening hypokalaemia caused by liquorice ingestion.\" Lancet 1 (1984): 1305 | [2] Edwards CR \"Lessons from licorice.\" N Engl J Med 325 (1991): 1242-3 | [3] Cumming AM, Boddy K, Brown JJ, et al \"Severe hypokalaemia with paralysis induced by small doses of liquorice.\" Postgrad Med J 56 (1980): 526-9 | [4] Clyburn EB, DiPette DJ \"Hypertension induced by drugs and other substances.\" Semin Nephrol 15 (1995): 72-86 | [5] Rosseel M, Schoors D \"Chewing gum and hypokalaemia.\" Lancet 341 (1993): 175 | [6] Cumming A \"Severe reduction of serum potassium induced by licorice.\" Nurs Times 72 (1976): 367-70 | [7] Elinav E, Chajek-Shaul T \"Licorice consumption causing severe hypokalemic paralysis.\" Mayo Clin Proc 78 (2003): 767-8 | [8] Farese RV, Biglieri EG, Shackleton CH, Irony I, Gomez-Fontes R \"Licorice-induced hypermineralocorticoidism.\" N Engl J Med 325 (1991): 1223-7 | [9] de Klerk GJ, Nieuwenhuis MG, Beutler JJ \"Lesson of the week: hypokalaemia and hypertension associated with use of liquorice flavoured chewing gum.\" BMJ 314 (1997): 731 | [10] Stewart PM, Wallace AM, Valentino R, Burt D, Shackleton CH, Edwards CR \"Mineralocorticoid activity of liquorice: 11-beta-hydroxysteroid dehydrogenase deficiency comes of age.\" Lancet 2 (1987): 821-4"
+}

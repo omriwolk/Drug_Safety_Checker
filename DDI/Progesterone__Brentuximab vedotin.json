@@ -1,0 +1,12 @@
+{
+  "name": "Progesterone<->Brentuximab vedotin",
+  "Drug_A": "Progesterone",
+  "Drug_B": "Brentuximab vedotin",
+  "Level": "Moderate",
+  "Interaction_ID": "295887",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of monomethyl auristatin E (MMAE), the microtubule-disrupting component of brentuximab vedotin. In vitro, MMAE was found to be a substrate of the P-gp efflux transporter.",
+  "Management": "Caution is advised when brentuximab is used with P-gp inhibitors. Close monitoring for adverse effects including neutropenia, infection, peripheral neuropathy, and hepatotoxicity is recommended.",
+  "References": "[1] \"Product Information. Adcetris (brentuximab vedotin).\" Seattle Genetics Inc (2011):"
+}

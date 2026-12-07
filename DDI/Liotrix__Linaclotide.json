@@ -1,0 +1,12 @@
+{
+  "name": "Liotrix<->Linaclotide",
+  "Drug_A": "Liotrix",
+  "Drug_B": "Linaclotide",
+  "Level": "Moderate",
+  "Interaction_ID": "100371",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The efficacy of drugs with a narrow therapeutic index, such as levothyroxine, that are absorbed in the intestinal tract may be reduced if severe diarrhea occurs with linaclotide treatment. Linaclotide has been associated with severe and prolonged diarrhea.",
+  "Management": "Caution and monitoring for altered efficacy is recommended during concomitant use.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [5] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL. | [6] \"Product Information. Linzess (linaclotide).\" Forest Pharmaceuticals, St. Louis, MO. | [7] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\""
+}

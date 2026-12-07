@@ -1,0 +1,12 @@
+{
+  "name": "Isoniazid<->Dexamethasone",
+  "Drug_A": "Isoniazid",
+  "Drug_B": "Dexamethasone",
+  "Level": "Minor",
+  "Interaction_ID": "39243",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Plasma concentrations of isoniazid may be reduced during coadministration with corticosteroids. The mechanism of interaction has not been established, but may involve enhanced hepatic and/or renal elimination of isoniazid. Nonetheless, it may be advisable to monitor patient response to isoniazid more closely during concomitant corticosteroid therapy and adjust the isoniazid dosage if necessary.",
+  "Management": "-",
+  "References": "[1] Sarma G, Kailasam S, Nair NG, Narayana AS, Tripathy SP \"Effect of prednisonlone and refampin on isoniazid metabolism in slow and rapid inactivators of isoniazid.\" Antimicrob Agents Chemother 18 (1980): 661-6 | [2] Brodie MJ, Boobis AR, Hillyard CJ, Abeyasekera G, MacIntyre I, Park BK \"Effect of isoniazid on vitamin D metabolism and hepatic monooxygenase activity.\" Clin Pharmacol Ther 30 (1981): 363-7 | [3] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8 | [4] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [5] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [8] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9"
+}

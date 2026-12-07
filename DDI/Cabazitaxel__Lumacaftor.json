@@ -1,0 +1,12 @@
+{
+  "name": "Cabazitaxel<->Lumacaftor",
+  "Drug_A": "Cabazitaxel",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301090",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of cabazitaxel, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of cabazitaxel with potent CYP450 3A4 inducers such as apalutamide, carbamazepine, enzalutamide, lumacaftor, mitotane, phenobarbital, phenytoin, primidone (partially metabolized to phenobarbital), rifamycins, and St. John's wort should generally be avoided. The extent to which other, less potent CYP450 3A4 inducers may interact with cabazitaxel is unknown. Caution is advised if they are used with cabazitaxel.",
+  "References": "[1] \"Product Information. Jevtana (cabazitaxel).\" sanofi-aventis (2010):"
+}

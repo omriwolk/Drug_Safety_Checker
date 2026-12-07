@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Bempedoic acid",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Bempedoic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "40469",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with bempedoic acid may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of the uptake transporters organic anion transporting polypeptide (OATP) 1B1 and 1B3. The proposed mechanism, based on in vitro data, is decreased clearance due to bempedoic acid-mediated inhibition of OATP1B1 and 1B3.",
+  "Management": "Caution is advised if bempedoic acid is used concomitantly with drugs that are substrates of OATP1B1 or 1B3, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever bempedoic acid is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [2] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI. | [3] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

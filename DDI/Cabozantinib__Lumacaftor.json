@@ -1,0 +1,12 @@
+{
+  "name": "Cabozantinib<->Lumacaftor",
+  "Drug_A": "Cabozantinib",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301091",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of cabozantinib, which is a substrate of the isoenzyme.",
+  "Management": "Chronic use of potent CYP450 3A4 inducers during treatment with cabozantinib should be avoided whenever possible. If chronic coadministration is required, the daily dosage of cabozantinib should be increased in accordance with the prescribing information for the specific product. For the treatment of progressive, metastatic medullary thyroid cancer (capsule formulation), the recommendation is to increase cabozantinib dosage by 40 mg (e.g., from 140 mg to 180 mg daily or from 100 mg to 140 mg daily) as tolerated, not to exceed 180 mg/day. For the treatment of advanced renal cell carcinoma (RCC) in patients who have received prior anti-angiogenic therapy (tablet formulation), the recommendation is to increase cabozantinib dosage by 20 mg (e.g., from 60 mg to 80 mg daily or from 40 mg to 60 mg daily) as tolerated, not to exceed 80 mg/day. The original dosage of cabozantinib may be resumed 2 to 3 days after discontinuation of the potent CYP450 3A4 inducer.",
+  "References": "[1] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc (2012): | [2] \"Product Information. Cabometyx (cabozantinib).\" Exelixis Inc (2016):"
+}

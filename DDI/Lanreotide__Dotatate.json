@@ -1,0 +1,12 @@
+{
+  "name": "Lanreotide<->Dotatate",
+  "Drug_A": "Lanreotide",
+  "Drug_B": "Dotatate",
+  "Level": "Moderate",
+  "Interaction_ID": "127085",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Non-radioactive somatostatin analogs may interfere with the uptake of Ga-68 dotatate into neuroendocrine tumors by competitively binding to somatostatin receptors in tumor tissues. This may affect diagnostic imaging results.",
+  "Management": "The manufacturer recommends imaging patients with gallium Ga-68 dotatate positron emission tomography (PET) just prior to dosing with long-acting somatostatin analogs. Short-acting formulations of somatostatin analogs can be used up to 24 hours before imaging with gallium Ga-68 dotatate.",
+  "References": "[1] \"Product Information. Netspot (dotatate).\" Advanced Accelerator Applications, New York, NY."
+}

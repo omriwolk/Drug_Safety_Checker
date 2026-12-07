@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Zidovudine",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Zidovudine",
+  "Level": "Moderate",
+  "Interaction_ID": "307",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Fluconazole may significantly reduce zidovudine clearance, and increase its elimination half-life and AUC. The mechanism is unknown but may be related to inhibition of its hepatic metabolism.",
+  "Management": "Patients receiving concomitant fluconazole and zidovudine should be monitored for clinical and laboratory evidence of zidovudine toxicity such as anemia, neutropenia, abnormal liver function tests, myopathy, or lactic acidosis. Zidovudine dose reductions or discontinuation of fluconazole may be necessary.",
+  "References": "[1] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] Sahai J, Gallicano K, Pakuts A, Cameron DW \"Effect of fluconazole on zidovudine pharmacokinetics in patients infected with human immunodeficiency virus.\" J Infect Dis 169 (1994): 1103-7 | [3] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [4] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [5] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [6] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60"
+}

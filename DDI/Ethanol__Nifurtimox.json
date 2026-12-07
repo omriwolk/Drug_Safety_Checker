@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Nifurtimox",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Nifurtimox",
+  "Level": "Major",
+  "Interaction_ID": "12705",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Use of alcohol or products containing alcohol during therapy with nitrofurans may result in a disulfiram-like reaction in some patients. The presumed mechanism is inhibition of aldehyde dehydrogenase (ALDH) by nitrofurans in a manner similar to disulfiram. Following ingestion of alcohol, inhibition of ALDH results in increased concentrations of acetaldehyde, the accumulation of which can produce an unpleasant physiologic response referred to as the 'disulfiram reaction'. Symptoms include flushing, throbbing in head and neck, throbbing headache, respiratory difficulty, nausea, vomiting, sweating, thirst, chest pain, palpitation, dyspnea, hyperventilation, tachycardia, hypotension, syncope, weakness, vertigo, blurred vision, and confusion. Severe reactions may result in respiratory depression, cardiovascular collapse, arrhythmia, myocardial infarction, acute congestive heart failure, unconsciousness, convulsions, and death.",
+  "Management": "Consumption of alcohol is considered contraindicated during nifurtimox therapy.",
+  "References": "[1] \"Product Information. Lampit (nifurtimox).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Lampit (nifurtimox).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

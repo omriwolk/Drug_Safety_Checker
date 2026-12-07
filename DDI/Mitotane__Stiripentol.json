@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Stiripentol",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Stiripentol",
+  "Level": "Major",
+  "Interaction_ID": "123393",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 1A2, 2C19, and/or 3A4 may significantly decrease the plasma concentrations of stiripentol, which has been shown in vitro to undergo phase I metabolism via these pathways. Pharmacokinetic studies have not been conducted.",
+  "Management": "Concomitant use of stiripentol with potent CYP450 inducers should generally be avoided. If coadministration is required, the dosage of stiripentol may need to be adjusted.",
+  "References": "[1] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR. | [2] May TW, Boor R, Mayer T, et al. \"Concentrations of stiripentol in children and adults with epilepsy: the influence of dose, age, and comedication.\" Ther Drug Monit 34 (2012): 390-7 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [5] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [7] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [8] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin<->Salicylic acid (sodium)",
+  "Drug_A": "Amikacin",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Moderate",
+  "Interaction_ID": "20893",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The nephrotoxic effect of aminoglycosides may be potentiated by nonsteroidal anti-inflammatory drugs (NSAIDs), particularly if the latter had been given in high dosages for prolonged periods. Animal models suggest that renal prostaglandins may play a role in maintaining normal renal blood flow and glomerular filtration rate during the development of aminoglycoside nephrotoxicity, thus inhibition of their production by NSAIDs may worsen the renal damage. In premature infants, NSAIDs may increase the plasma concentrations of aminoglycosides. The proposed mechanism is decreased aminoglycoside clearance due to NSAID reduction of glomerular filtration rate.",
+  "Management": "Whenever feasible, NSAID use should preferably be discontinued prior to initiating IV aminoglycoside therapy. If concomitant administration is necessary, hydration status as well as renal and vestibular functions should be closely monitored.",
+  "References": "[1] Gagliardi L \"Possible indomethacin-aminoglycoside interaction in preterm infants.\" J Pediatr 107 (1985): 991-2 | [2] Farag MM, Mikhail MR, Abdel-Meguid E, Abdel-Tawab S \"Assessment of gentamicin-induced nephrotoxicity in rats treated with low doses of ibuprofen and diclofenac sodium.\" Clin Sci 91 (1996): 187-91 | [3] Scott CS, RetschBogart GZ, Henry MM \"Renal failure and vestibular toxicity in an adolescent with cystic fibrosis receiving gentamicin and standard-dose ibuprofen.\" Pediat Pulm 31 (2001): 314-6 | [4] Kovesi TA, Swartz R, MacDonald N \"Transient renal failure due to simultaneous ibuprofen and aminoglycoside therapy in children with cystic fibrosis.\" N Engl J Med 338 (1998): 65-6 | [5] Assael BM, Chiabrando C, Gagliardi L, Noseda A, Bamonte F, Salmona M \"Prostaglandins and aminoglycoside nephrotoxicity.\" Toxicol Appl Pharmacol 78 (1985): 386-94 | [6] Zarfin Y, Koren G, Maresky D, et al \"Clinical and laboratory observations: possible indomethacin-aminoglycoside interaction in preterm infants.\" J Pediatr 106 (1985): 511-3"
+}

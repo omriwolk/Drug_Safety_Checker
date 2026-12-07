@@ -1,0 +1,12 @@
+{
+  "name": "Coagulation factor VIIa Recombinant Human<->Anti-inhibitor coagulant complex",
+  "Drug_A": "Coagulation factor VIIa Recombinant Human",
+  "Drug_B": "Anti-inhibitor coagulant complex",
+  "Level": "Moderate",
+  "Interaction_ID": "26572",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of a potential interaction between coagulation factor VIIa and coagulation factor concentrates has not been adequately evaluated in preclinical or clinical studies. Theoretically, patients receiving concomitant therapy may have an increased risk of developing thrombotic events.",
+  "Management": "Product labeling for coagulation factor VIIa recommends that simultaneous use of activated or nonactivated prothrombin complex concentrates be avoided.",
+  "References": "[1] \"Product Information. NovoSeven (coagulation factor VIIa)\" Novo Nordisk Pharmaceuticals, Princeton, NJ."
+}

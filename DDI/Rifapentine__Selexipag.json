@@ -1,0 +1,12 @@
+{
+  "name": "Rifapentine<->Selexipag",
+  "Drug_A": "Rifapentine",
+  "Drug_B": "Selexipag",
+  "Level": "Moderate",
+  "Interaction_ID": "161677",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong inducers of CYP450 2C8 and/or uridine diphosphate glucuronosyltransferase (UGT) 1A3 and/or 2B7 enzymes may reduce the plasma concentrations of selexipag and its active metabolite. However, data evaluating the interaction are not available.",
+  "Management": "Until further data are available, caution and clinical monitoring are recommended if selexipag is used with strong CYP450 2C8, UGT 1A3, and/or UGT 2B7 inducers, such as rifampin and rifapentine.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA."
+}

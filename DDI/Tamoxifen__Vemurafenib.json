@@ -1,0 +1,12 @@
+{
+  "name": "Tamoxifen<->Vemurafenib",
+  "Drug_A": "Tamoxifen",
+  "Drug_B": "Vemurafenib",
+  "Level": "Major",
+  "Interaction_ID": "112330",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Vemurafenib can cause concentration-dependent prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Coadministration of vemurafenib with other drugs that can prolong the QT interval is not recommended. ECG and serum electrolytes, including potassium, magnesium and calcium, should be monitored before starting vemurafenib therapy and after dose modification.",
+  "References": "[1] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [6] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

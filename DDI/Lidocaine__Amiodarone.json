@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Amiodarone",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Amiodarone",
+  "Level": "Moderate",
+  "Interaction_ID": "3295",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Limited data suggest additive depressive effects of amiodarone and lidocaine on the sinoatrial node. The proposed mechanism is amiodarone inhibition of lidocaine metabolism via CYP450 3A4, although pharmacokinetic studies have found modest (approximately 20% decrease in clearance) to no effect of amiodarone on lidocaine metabolism.",
+  "Management": "Patients should be under close surveillance during coadministration of amiodarone and lidocaine. Central nervous system and cardiovascular status should be monitored.",
+  "References": "[1] Nattel S, Talajic M, Beaudoin D, Matthews C, Roy D \"Absence of pharmacokinetic interaction between amiodarone and lidocaine.\" Am J Cardiol 73 (1994): 92-4 | [2] Keidar S, Grenadier E, Palant A \"Sinoatrial arrest due to lidocaine injection in sick sinus syndrome during amiodarone administration.\" Am Heart J 104 (1982): 1384-5 | [3] Siegmund JB, Wilson JH, Imhoff TE \"Amiodarone interaction with lidocaine.\" J Cardiovasc Pharmacol 21 (1993): 513-5 | [4] Ha HR, Candinas R, Stieger B, Meyer UA, Follath F \"Interaction between amiodarone and lidocaine.\" J Cardiovasc Pharmacol 28 (1996): 533-9 | [5] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [6] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [7] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

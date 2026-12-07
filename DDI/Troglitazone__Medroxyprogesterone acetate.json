@@ -1,0 +1,12 @@
+{
+  "name": "Troglitazone<->Medroxyprogesterone acetate",
+  "Drug_A": "Troglitazone",
+  "Drug_B": "Medroxyprogesterone acetate",
+  "Level": "Moderate",
+  "Interaction_ID": "136024",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations and pharmacologic effects of medroxyprogesterone, which is primarily metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to medroxyprogesterone should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the dosage adjusted as necessary. When administered as the depot formulation for contraception, no dosage adjustment for medroxyprogesterone is currently recommended during coadministration with CYP450 3A4 inducers.",
+  "References": "[1] Kobayashi K, Mimura N, Fujii H, et al \"Role of human cytochrome P450 3A4 in metabolism of medroxyprogesterone acetate.\" Clin Cancer Res 6 (2000): 3297-303 | [2] Lundgren S, Lonning PE, Aakvaag A, Kvinnsland S, Lnning PE \"Influence of aminoglutethimide on the metabolism of medroxyprogesterone acetate and megestrol acetate in postmenopausal patients with advanced breast cancer.\" Cancer Chemother Pharmacol 27 (1990): 101-5 | [3] \"Product Information. Provera (medroxyprogesterone).\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] \"FFPRHC Guidance (April 2005). Drug interactions with hormonal contraception.\" J Fam Plann Reprod Health Care 31 (2005): 139-51 | [5] O'Brien MD, Guillebaud J \"Contraception for women with epilepsy.\" Epilepsia 47 (2006): 1419-22 | [6] Halpenny O, Bye A, Cranny A, Feely J, Daly PA \"Influence of aminoglutethimide on plasma levels of medroxyprogesterone acetate.\" Med Oncol Tumor Pharmacother 7 (1990): 241-7 | [7] \"Product Information. Depo-Provera (medroxyprogesterone).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

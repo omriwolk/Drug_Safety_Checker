@@ -1,0 +1,12 @@
+{
+  "name": "Oprelvekin<->Ifosfamide",
+  "Drug_A": "Oprelvekin",
+  "Drug_B": "Ifosfamide",
+  "Level": "Major",
+  "Interaction_ID": "105811",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The manufacturer of oprelvekin warns that sudden deaths have occurred in patients receiving oprelvekin, ifosfamide, and chronic diuretic therapy who developed hypokalemia (3 mEq/mL or less).",
+  "Management": "Close clinical and laboratory monitoring of fluid and electrolyte status is recommended if this combination must be given to patients receiving diuretics.",
+  "References": "[1] \"Product Information. Neumega (oprelvekin).\" Genetics Institute, Cambridge, MA."
+}

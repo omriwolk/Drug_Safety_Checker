@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Nitric Oxide",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Nitric Oxide",
+  "Level": "Moderate",
+  "Interaction_ID": "104069",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The combination of inhaled nitric oxide with intravenous sildenafil has been used investigationally for the treatment of pulmonary hypertension. Clinical data are limited and conflicting. Beneficial effects on pulmonary arterial pressure and pulmonary vascular resistance have been reported in adults.",
+  "Management": "If concurrent use is necessary, monitoring of hemodynamics, pulmonary function, and oxygenation is advisable according to current practice guidelines.",
+  "References": "[1] Lepore JJ, Maroo A, Pereira NL, et al \"Effect of sildenafil on the acute pulmonary vasodilator response to inhaled nitric oxide in adults with primary pulmonary hypertension.\" Am J Cardiol 90 (2002): 677-80 | [2] Bigatello LM, Hess D, Dennehy KC, Medoff BD, Hurford WE \"Sildenafil can increase the response to inhaled nitric oxide.\" Anesthesiology 92 (2000): 1827-9 | [3] Stocker C, Penny DJ, Brizard CP, Cochrane AD, Soto R, Shekerdemian LS \"Intravenous sildenafil and inhaled nitric oxide: a randomised trial in infants after cardiac surgery.\" Intensive Care Med 29 (2003): 1996-2003 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Suntharalingam J, Hughes RJ, Goldsmith K, et al \"Acute haemodynamic responses to inhaled nitric oxide and intravenous sildenafil in distal chronic thromboembolic pulmonary hypertension (CTEPH).\" Vascul Pharmacol 46 (2007): 449-55 | [6] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ivermectin<->Ethanol",
+  "Drug_A": "Ivermectin",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12626",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Alcohol may increase the plasma concentrations of ivermectin. The mechanism of interaction is unknown.",
+  "Management": "Patients receiving ivermectin therapy should preferably avoid the consumption of alcohol to prevent any undue adverse effects of ivermectin.",
+  "References": "[1] Pollak PT, Slayter KL \"Reduced serum theophylline concentrations after discontinuation of azithromycin: evidence for an unusual interaction.\" Pharmacotherapy 17 (1997): 827-9 | [2] Chijioke CP, Okonkwo PO \"Adverse events following mass ivermectin therapy for onchocerciasis.\" Trans R Soc Trop Med Hyg 86 (1992): 284-6"
+}

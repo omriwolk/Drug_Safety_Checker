@@ -1,0 +1,12 @@
+{
+  "name": "Glasdegib<->Ubrogepant",
+  "Drug_A": "Glasdegib",
+  "Drug_B": "Ubrogepant",
+  "Level": "Moderate",
+  "Interaction_ID": "174641",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with glasdegib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) efflux transporters.",
+  "Management": "Caution is advised if glasdegib is coadministered with drugs that are substrates of P-gp and/or BCRP, particularly those with a narrow therapeutic range. Clinical and laboratory monitoring should be considered whenever glasdegib is added to or withdrawn from therapy with these drugs, and dosages adjusted as necessary. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Daurismo (glasdegib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

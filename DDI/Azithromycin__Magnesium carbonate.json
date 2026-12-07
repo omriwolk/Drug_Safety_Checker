@@ -1,0 +1,12 @@
+{
+  "name": "Azithromycin<->Magnesium carbonate",
+  "Drug_A": "Azithromycin",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "37837",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The concomitant administration of aluminum or magnesium-containing antacids may reduce peak serum concentrations (Cmax) of oral azithromycin, but does not affect total absorption (AUC).",
+  "Management": "Azithromycin should be administered at least 1 hour before or 2 hours after antacids.",
+  "References": "[1] \"Product Information. Zithromax (azithromycin).\" Pfizer US Pharmaceuticals, New York, NY."
+}

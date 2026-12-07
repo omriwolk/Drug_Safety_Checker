@@ -1,0 +1,12 @@
+{
+  "name": "Delavirdine<->Esomeprazole",
+  "Drug_A": "Delavirdine",
+  "Drug_B": "Esomeprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "82784",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Theoretically, H2 antagonists and proton pump inhibitors may decrease the gastrointestinal absorption of delavirdine. The proposed mechanism is a pH-dependent reduction in drug dissolution or absorption.",
+  "Management": "While the clinical significance of this potential interaction is unknown, the manufacturer recommends against the chronic use of these drugs with delavirdine due to the risk of treatment failure and emergence of drug resistance associated with subtherapeutic levels of delavirdine.",
+  "References": "[1] \"Product Information. Rescriptor (delavirdine).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

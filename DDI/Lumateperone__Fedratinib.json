@@ -1,0 +1,12 @@
+{
+  "name": "Lumateperone<->Fedratinib",
+  "Drug_A": "Lumateperone",
+  "Drug_B": "Fedratinib",
+  "Level": "Major",
+  "Interaction_ID": "133485",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong or moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of lumateperone, which is metabolized by the isoenzyme in vitro.",
+  "Management": "Coadministration of strong or moderate CYP450 3A4 inhibitors with lumateperone should be avoided.",
+  "References": "[1] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY. | [2] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY."
+}

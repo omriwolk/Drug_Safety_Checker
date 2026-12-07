@@ -1,0 +1,12 @@
+{
+  "name": "Crizotinib<->Suvorexant",
+  "Drug_A": "Crizotinib",
+  "Drug_B": "Suvorexant",
+  "Level": "Major",
+  "Interaction_ID": "76071",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of suvorexant, which is primarily metabolized by the isoenzyme.",
+  "Management": "The recommended dose of suvorexant is 5 mg when used with moderate CYP450 3A4 inhibitors, and generally should not exceed 10 mg.",
+  "References": "[1] \"Product Information. Belsomra (suvorexant).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] \"Product Information. Belsomra (suvorexant).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

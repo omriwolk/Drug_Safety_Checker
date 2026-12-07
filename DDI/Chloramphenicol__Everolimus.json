@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Everolimus",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Everolimus",
+  "Level": "Major",
+  "Interaction_ID": "62285",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 and P-glycoprotein may significantly increase the plasma concentrations of everolimus following oral administration. Everolimus is a substrate of both the CYP450 3A4 isoenzyme and P-glycoprotein drug efflux transporter, thus their inhibition in the intestine can enhance the absorption of everolimus. The risk of side effects such as pneumonitis, stomatitis, infection, dyspnea, diarrhea, anemia, leucopenia, thrombocytopenia, hyperglycaemia, and hyperlipidemia may be increased.",
+  "Management": "Blood trough levels should be closely monitored, and the dosage adjusted accordingly during concomitant administration and after discontinuation of moderate CYP450 3A4 and P-glycoprotein inhibitors. The manufacturer's drug product labeling should be consulted for specific recommendations.",
+  "References": "[1] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

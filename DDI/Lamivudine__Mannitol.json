@@ -1,0 +1,12 @@
+{
+  "name": "Lamivudine<->Mannitol",
+  "Drug_A": "Lamivudine",
+  "Drug_B": "Mannitol",
+  "Level": "Moderate",
+  "Interaction_ID": "138",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Sorbitol may decrease the serum concentration of lamivudine.",
+  "Management": "When possible, avoid use of lamivudine with products that contain osmotic polyalcohols (e.g., sorbitol) or monosaccharide alcohols (e.g., lactitol, mannitol). If coadministration cannot be avoided, more frequent monitoring of viral load should be considered.",
+  "References": "[1] Adkison K, Wolstenholme A, Lou Y, et al. \"Effect of Sorbitol on the Pharmacokinetic Profile of Lamivudine Oral Solution in Adults: An Open-label, Randomized Study.\" Clin Pharmacol Ther (2017): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Epivir (lamivudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

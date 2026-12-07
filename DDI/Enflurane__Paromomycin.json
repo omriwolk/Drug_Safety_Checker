@@ -1,0 +1,12 @@
+{
+  "name": "Enflurane<->Paromomycin",
+  "Drug_A": "Enflurane",
+  "Drug_B": "Paromomycin",
+  "Level": "Moderate",
+  "Interaction_ID": "106728",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The combination of enflurane and an aminoglycoside has increased the incidence of nephrotoxicity. The mechanism is not known.",
+  "Management": "Monitoring of renal function is recommended.",
+  "References": "[1] Motuz DJ, Watson WA, Barlow JC, et al \"The increase in urinary alanine aminopeptidase excretion associated with enflurane anesthesia is increased further by aminoglycosides.\" Anesth Analg 67 (1988): 770-4"
+}

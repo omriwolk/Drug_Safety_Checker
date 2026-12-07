@@ -1,0 +1,12 @@
+{
+  "name": "Epinephrine<->Isoprenaline",
+  "Drug_A": "Epinephrine",
+  "Drug_B": "Isoprenaline",
+  "Level": "Moderate",
+  "Interaction_ID": "10035",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "INTERVAL: The simultaneous administration of parenteral isoproterenol and epinephrine may have additive cardiac stimulant effects and increase the risk of cardiac arrhythmias.",
+  "Management": "Parenteral isoproterenol and epinephrine should not be administered simultaneously but may be administered alternately after allowing an appropriate interval between doses.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] \"Product Information. Isuprel (isoproterenol).\" Sanofi Winthrop Pharmaceuticals, New York, NY."
+}

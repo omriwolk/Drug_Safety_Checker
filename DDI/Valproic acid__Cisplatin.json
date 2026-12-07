@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Cisplatin",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Cisplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "66548",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with cisplatin may decrease the plasma concentrations and pharmacologic effects of valproic acid. The exact mechanism of interaction is unknown.",
+  "Management": "Serum valproate levels should be monitored more closely during therapy with cisplatin. Dosage adjustments may be required.",
+  "References": "[1] Ikeda H, Murakami T, Takano M, Usui T, Kihira K \"Pharmacokinetic interaction on valproic acid and recurrence of epileptic seizures during chemotherapy in an epileptic patient.\" Br J Clin Pharmacol 59 (2005): 593-7 | [2] Neef C, de Voogd-van der Straaten \"An interaction between cytostatic and anticonvulsant drugs.\" Clin Pharmacol Ther 43 (1988): 372-5 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

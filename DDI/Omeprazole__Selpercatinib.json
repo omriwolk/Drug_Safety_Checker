@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Selpercatinib",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Selpercatinib",
+  "Level": "Major",
+  "Interaction_ID": "34194",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with drugs that increase gastric pH may significantly decrease the oral bioavailability of selpercatinib and reduce its concentrations in plasma.",
+  "Management": "Concomitant use of selpercatinib with proton pump inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends taking selpercatinib with food to minimize the clinical impact of the interaction.",
+  "References": "[1] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

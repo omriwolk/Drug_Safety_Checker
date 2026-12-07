@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Rifampicin",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Rifampicin",
+  "Level": "Major",
+  "Interaction_ID": "125096",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with rifampin may decrease the plasma concentrations of mycophenolic acid (MPA). The mechanism is thought to involve induction of MPA glucuronidation via gastrointestinal and hepatic uridine diphosphate glucuronosyltransferase (UGT) isozymes and reduction of enterohepatic recirculation of MPA metabolites secondary to competitive inhibition of multidrug resistance-associated protein 2 (MRP2)-mediated biliary excretion by rifampin.",
+  "Management": "Given the risk of organ rejection associated with inadequate immunosuppressant blood levels, mycophenolate mofetil and mycophenolic acid should not be administered with rifampin unless the potential benefit outweighs the risk.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] Kuypers DR, Verleden G, Naesens M, Vanrenterghem Y \"Drug interaction between mycophenolate mofetil and rifampin: Possible induction of uridine diphosphate-glucuronosyltransferase.\" Clin Pharmacol Ther 78 (2005): 81-8 | [4] Naesens M, Kuypers DR, Streit F, et al. \"Rifampin induces alterations in mycophenolic acid glucuronidation and elimination: Implications for drug exposure in renal allograft recipients.\" Clin Pharmacol Ther 80 (2006): 509-21 | [5] Barau C, Barrail-Tran A, et. al \"Optimization of the dosing regimen of mycophenolate mofetil in pediatric liver transplant recipients.\" Liver Transpl 17 (2011): 1152-8 | [6] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [7] Pharmaceutical Society of Australia \"APPGuide online. Australian prescription products guide online. Available from: URL: http://www.appco.com.au/appguide/default.asp.\" ([2006]): | [8] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

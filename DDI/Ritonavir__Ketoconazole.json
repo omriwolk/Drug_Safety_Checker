@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Ketoconazole",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Ketoconazole",
+  "Level": "Major",
+  "Interaction_ID": "100901",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ritonavir may significantly increase the plasma concentrations of itraconazole and ketoconazole. The mechanism is ritonavir inhibition of CYP450 3A4 metabolism.",
+  "Management": "During coadministration with ritonavir, the dosage of ketoconazole should generally not exceed 200 mg/day so as to avoid excessive plasma drug levels, which may be associated with impairment of testosterone and cortisol production and possibly an increased risk of hepatotoxicity. Some experts also recommend limiting the dosage of itraconazole to 200 mg/day when prescribed with ritonavir.",
+  "References": "[1] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Crommentuyn KM, Mulder JW, Sparidans RW, Huitema AD, Schellens JH, Beijnen JH \"Drug-Drug Interaction between Itraconazole and the Antiretroviral Drug Lopinavir/Ritonavir in an HIV-1-Infected Patient with Disseminated Histoplasmosis.\" Clin Infect Dis 38 (2004): E73-5 | [3] Khaliq Y, Gallicano K, Venance S, Kravcik S, Cameron DW \"Effect of ketoconazole on ritonavir and saquinavir concentrations in plasma and cerebrospinal fluid from patients infected with human immunodeficiency virus.\" Clin Pharmacol Ther 68 (2000): 637-46 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [6] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Anson BD, Weaver JG, Ackerman MJ, et al. \"Blockade of HERG channels by HIV protease inhibitors.\" Lancet 365 (2005): 682-686 | [9] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [10] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

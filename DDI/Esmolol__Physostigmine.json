@@ -1,0 +1,12 @@
+{
+  "name": "Esmolol<->Physostigmine",
+  "Drug_A": "Esmolol",
+  "Drug_B": "Physostigmine",
+  "Level": "Moderate",
+  "Interaction_ID": "179651",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Severe bradycardia and hypotension may develop during concomitant administration of some beta-blockers and anticholinesterase agents. The mechanism is unknown but may involve additive effects.",
+  "Management": "The patient's hemodynamic status should be monitored during coadministration. Patients should be advised to notify their physician if they experience syncope, orthostasis, or a slow pulse.",
+  "References": "[1] Eldor J, Hoffman B, Davidson JT \"Prolonged bradycardia and hypotension after neostigmine administration in a patient receiving atenolol.\" Anaesthesia 42 (1987): 1294-7"
+}

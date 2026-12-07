@@ -1,0 +1,12 @@
+{
+  "name": "Drospirenone<->Potassium bicarbonate",
+  "Drug_A": "Drospirenone",
+  "Drug_B": "Potassium bicarbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "93298",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of drospirenone may potentiate the risk of hyperkalemia in patients receiving chronic treatment with drugs that can increase serum potassium such as angiotensin converting enzyme (ACE) inhibitors, angiotensin II receptor antagonists, potassium-sparing diuretics, aldosterone antagonists, nonsteroidal anti-inflammatory drugs (NSAIDs), potassium preparations, and miscellaneous agents like cyclosporine, heparin, tacrolimus, and trimethoprim. Drospirenone has antimineralocorticoid activity and may induce hyperkalemia in susceptible patients.",
+  "Management": "Serum potassium levels should be checked regularly during concomitant therapy with drospirenone and other agents that can increase serum potassium. Particular caution is warranted in patients with renal impairment, diabetes, old age, severe or worsening heart failure, or dehydration. Patients should be advised to seek medical attention if they experience signs and symptoms of hyperkalemia such as nausea, vomiting, weakness, listlessness, tingling of the extremities, paralysis, confusion, weak pulse, and a slow or irregular heartbeat.",
+  "References": "[1] Ponce SP, Jennings AE, Madias NE, Harrington JT \"Drug-induced hyperkalemia.\" Medicine (Baltimore) 64 (1985): 357-70 | [2] \"Product Information. Yasmin (drospirenone-ethinyl estradiol)\" Berlex Laboratories, Richmond, CA."
+}

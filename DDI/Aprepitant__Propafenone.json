@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Propafenone",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Propafenone",
+  "Level": "Moderate",
+  "Interaction_ID": "29618",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of propafenone, which may result in proarrhythmic events and exaggerated beta-adrenergic blocking activity.",
+  "Management": "Caution is advised when propafenone is administered with CYP450 3A4 inhibitors. Therapeutic response to propafenone as well as clinical and electrocardiographic evidence of toxicity should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy, and the propafenone dosage adjusted as necessary. Patients should be monitored for potential adverse effects such as new or worsening arrhythmias or heart failure, edema, bradycardia, and atrioventricular block. Simultaneous use of propafenone with both a CYP450 3A4 inhibitor and a CYP450 2D6 inhibitor (or in patients with CYP450 2D6 deficiency) should be avoided.",
+  "References": "[1] \"Product Information. Rythmol SR (propafenone).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] Botsch S, Gautier JC, Beaune P, Eichelbaum M, Kroemer HK \"Identification and characterization of the cytochrome P450 enzymes involved in N-dealkylation of propafenone: molecular base for interaction potential and variable disposition of active metabolites.\" Mol Pharmacol 43 (1993): 120-6 | [3] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

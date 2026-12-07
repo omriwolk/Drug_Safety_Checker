@@ -1,0 +1,12 @@
+{
+  "name": "Ambrisentan<->Midostaurin",
+  "Drug_A": "Ambrisentan",
+  "Drug_B": "Midostaurin",
+  "Level": "Moderate",
+  "Interaction_ID": "20445",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "In vitro data suggest that coadministration with potent inhibitors of P-glycoprotein (e.g., cyclosporine) and/or organic anion transporting polypeptide (e.g., cyclosporine, ritonavir) may increase the plasma concentrations of ambrisentan, which is a substrate of these transporters. The interaction has not been studied with other P-gp or OATP inhibitors.",
+  "Management": "Because ambrisentan is associated with dose-related hepatotoxicity, concomitant use with potent inhibitors of P-gp and/or OATP should be approached with caution. Patients should be advised to notify their physician if they experience signs and symptoms of liver injury such as fever, rash, anorexia, nausea, vomiting, fatigue, right upper quadrant pain, dark urine, and jaundice.",
+  "References": "[1] \"Product Information. Letairis (ambrisentan).\" Gilead Sciences, Foster City, CA. | [2] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

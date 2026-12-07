@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Mycophenolate mofetil",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Mycophenolate mofetil",
+  "Level": "Moderate",
+  "Interaction_ID": "34164",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors may reduce the bioavailability of mycophenolic acid (MPA) from the administration of mycophenolate mofetil. The exact mechanism of interaction has not been established, but may involve a decrease in MPA solubility at higher gastric pH levels.",
+  "Management": "Because clinical relevance of this interaction has not been established, proton pump inhibitors should be used with caution in transplant patients receiving mycophenolate mofetil.",
+  "References": "[1] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ."
+}

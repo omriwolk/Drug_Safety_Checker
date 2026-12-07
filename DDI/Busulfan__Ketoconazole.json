@@ -1,0 +1,12 @@
+{
+  "name": "Busulfan<->Ketoconazole",
+  "Drug_A": "Busulfan",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "51897",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Excretion",
+  "Interaction": "Itraconazole has been reported to inhibit the clearance of busulfan. The mechanism of interaction has not been established. Itraconazole is a potent inhibitor of the CYP450 3A4 isoenzyme and P-glycoprotein (P-gp) efflux transporter, although there is little evidence to suggest that busulfan is a substrate of either.",
+  "Management": "Patients prescribed busulfan with itraconazole or ketoconazole should be monitored for potentially increased myelotoxic, hepatotoxic, neurotoxic, and gastrointestinal toxic effects. Some experts also recommend the same precaution during coadministration with posaconazole or voriconazole, although clinical data are lacking.",
+  "References": "[1] Buggia I, Zecca M, Alessandrino EP, Locatelli F, Rosti G, Bosi A, Pession A, Rotoli B, Majolino I, Dallorso A, Regazzi MB \"Itraconazole can increase systemic exposure to busulfan in patients given bone marrow transplantation.\" Anticancer Res 16 (1996): 2083-8 | [2] \"Product Information. Busulfex (busulfan).\" ESP Pharma Inc, Edison, NJ. | [3] Glotzbecker B, Duncan C, Alyea E 3rd, Campbell B, Soiffer R \"Important drug interactions in hematopoietic stem cell transplantation: what every physician should know.\" Biol Blood Marrow Transplant 18 (2012): 989-1006 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

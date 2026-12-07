@@ -1,0 +1,12 @@
+{
+  "name": "Ergometrine<->Isometheptene",
+  "Drug_A": "Ergometrine",
+  "Drug_B": "Isometheptene",
+  "Level": "Major",
+  "Interaction_ID": "300749",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive or synergistic increases in blood pressure and/or ischemic response may occur when ergot alkaloids are combined with peripheral or central vasoconstrictors. Ergot alkaloids produce arterial vasoconstriction by stimulating alpha-adrenergic and serotonin receptors and inhibiting endothelial-derived relaxation factor release.",
+  "Management": "Ergot alkaloids should generally not be administered in combination with other vasoconstrictive agents. If concomitant use is required, patients should be monitored for excessive vasoconstriction and have vital signs measured regularly. Patients should also be advised to seek immediate medical attention if they experience potential symptoms of ischemia such as coldness, pallor, cyanosis, numbness, tingling, or pain in the extremities; muscle weakness; severe or worsening headache; visual disturbances; severe abdominal pain; chest pain; and shortness of breath.",
+  "References": "[1] Buchanan N, Cane RD, Miller M \"Symmetrical gangrene of the extremities associated with the use of dopamine subsequent to ergometrine administration.\" Intensive Care Med 3 (1977): 55-6 | [2] Barthel W, Glusa E, Koth W \"Interactions of dihydroergotamine with etilefrine in human leg veins in vitro and in situ.\" Int J Clin Pharmacol Ther Toxicol 25 (1987): 63-9 | [3] \"Product Information. D.H.E. 45 (dihydroergotamine).\" Sandoz Pharmaceuticals Corporation (2002): | [4] \"Product Information. Bellergal-S (ergotamine).\" Sandoz Pharmaceuticals Corporation (2002): | [5] \"Product Information. ProAmatine (midodrine).\" Roberts Pharmaceutical Corporation (2001): | [6] Chuang SS \"Finger ischemia secondary to the synergistic agonist effect of norepinephrine and ergonovine and in a burn patient.\" Burns 29 (2003): 92-4"
+}

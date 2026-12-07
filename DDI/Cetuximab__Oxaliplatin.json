@@ -1,0 +1,12 @@
+{
+  "name": "Cetuximab<->Oxaliplatin",
+  "Drug_A": "Cetuximab",
+  "Drug_B": "Oxaliplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "61825",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of cetuximab in combination with platinum-based chemotherapy, has been associated with an increased frequency of severe leukopenia or severe neutropenia, as compared to platinum-based chemotherapy alone. The risk of infections, such as febrile neutropenia, pneumonia, and sepsis, may be increased. The risk is increased in the presence of skin lesions, mucositis, diarrhea, or other conditions that facilitate the development of infections.",
+  "Management": "Caution is advised if cetuximab is used in combination with platinum-based chemotherapy. Patients should be monitored closely for hematologic abnormalities and infections.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Duvelisib",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Duvelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "65566",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of duvelisib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when duvelisib is used with CYP450 3A4 inhibitors. Patients should be monitored for the development of toxicities such as diarrhea, colitis, neutropenia, thrombocytopenia, pneumonitis, infections, cutaneous reactions and hepatotoxicity, and the dosing adjusted or discontinued in accordance with the duvelisib product labeling.",
+  "References": "[1] \"Product Information. Copiktra (duvelisib).\" Verastem, Inc., Needham, MA."
+}

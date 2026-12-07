@@ -1,0 +1,12 @@
+{
+  "name": "Zidovudine<->Clarithromycin",
+  "Drug_A": "Zidovudine",
+  "Drug_B": "Clarithromycin",
+  "Level": "Minor",
+  "Interaction_ID": "257",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Clarithromycin may alter the rate at which zidovudine is absorbed. The proposed mechanism is a change in gastric emptying time induced by clarithromycin. It is recommended that these two agents be administered at least 2 hours apart.",
+  "Management": "-",
+  "References": "[1] Gustavson LE, Chu SY, Mackenthun A, Gupta MS, Craft JC \"Drug interaction between clarithromycin and oral zidovudine in HIV-1 infected patients.\" Clin Pharmacol Ther 53 (1993): 163 | [2] Vance E, Watsonbitar M, Gustavson L, Kazanjian P \"Pharmacokinetics of clarithromycin and zidovudine in patients with AIDS.\" Antimicrob Agents Chemother 39 (1995): 1355-60 | [3] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [4] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [5] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [6] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60 | [7] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

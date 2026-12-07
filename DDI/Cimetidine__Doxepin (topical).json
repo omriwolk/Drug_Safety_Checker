@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Doxepin (topical)",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "65562",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Topical application of doxepin can produce therapeutic concentrations, and drug interactions are therefore possible. Cimetidine may increase serum doxepin concentrations by inhibiting doxepin metabolism. Adverse effects may increase.",
+  "Management": "Patients should be advised to notify their physician if they experience increased sedation, blurry vision, severe dry mouth, or urinary retention. Ranitidine has not been found to affect serum concentrations of tricyclic antidepressants and may be a better alternative.",
+  "References": "[1] \"Product Information. Zonalon (doxepin topical).\" Bioglan Pharmaceutical Inc, Malvern, PA."
+}

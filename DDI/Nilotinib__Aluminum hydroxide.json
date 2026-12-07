@@ -1,0 +1,12 @@
+{
+  "name": "Nilotinib<->Aluminum hydroxide",
+  "Drug_A": "Nilotinib",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "144025",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Antacids significantly decrease the oral bioavailability of nilotinib. The mechanism is decreased solubility of nilotinib due to antacid-induced gastric pH increases. Nilotinib's solubility is pH-dependent and it is insoluble at a pH of 4.5 or higher.",
+  "Management": "Patients treated with nilotinib should not take antacids or other agents with acid-neutralizing effects for at least 2 hours before or 2 hours after a nilotinib dose.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Tasigna (nilotinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

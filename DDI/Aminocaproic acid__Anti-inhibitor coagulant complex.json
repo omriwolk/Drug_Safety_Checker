@@ -1,0 +1,12 @@
+{
+  "name": "Aminocaproic acid<->Anti-inhibitor coagulant complex",
+  "Drug_A": "Aminocaproic acid",
+  "Drug_B": "Anti-inhibitor coagulant complex",
+  "Level": "Major",
+  "Interaction_ID": "21167",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Due to additive or synergistic pharmacodynamic effects, the risk of thrombosis may be increased when antifibrinolytic agents (e.g., aminocaproic acid, aprotinin, tranexamic acid) are coadministered with other hemostatic agents such as anti-inhibitor coagulant complex, factor IX complex, or prothrombin complex.",
+  "Management": "Concomitant administration of antifibrinolytic agents with other hemostatic agents should generally be avoided. Consult the manufacturer's product labeling for recommended dosing intervals between products.",
+  "References": "[1] \"Product Information. LYSTEDA (tranexamic acid).\" Xanodyne Pharmaceuticals Inc, Newport, KY. | [2] \"Product Information. Amicar (aminocaproic acid).\" Immunex Corporation, Seattle, WA. | [3] \"Product Information. Cyklokapron (tranexamic acid).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

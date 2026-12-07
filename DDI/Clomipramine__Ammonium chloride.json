@@ -1,0 +1,12 @@
+{
+  "name": "Clomipramine<->Ammonium chloride",
+  "Drug_A": "Clomipramine",
+  "Drug_B": "Ammonium chloride",
+  "Level": "Minor",
+  "Interaction_ID": "70466",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Ammonium chloride may increase urinary excretion of tricyclic antidepressants by acidifying the urine.",
+  "Management": "-",
+  "References": "[1] Gram LF, Kofod B, Christiansen J, Rafaelsen OJ \"Imipramine metabolism: pH-dependent distribution and urinary excretion.\" Clin Pharmacol Ther 12 (1971): 239-44"
+}

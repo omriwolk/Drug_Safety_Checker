@@ -1,0 +1,12 @@
+{
+  "name": "Vedolizumab<->Typhoid vaccine (live)",
+  "Drug_A": "Vedolizumab",
+  "Drug_B": "Typhoid vaccine (live)",
+  "Level": "Major",
+  "Interaction_ID": "244540",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The administration of live, attenuated viral or bacterial vaccines during immunosuppressant therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence.",
+  "Management": "In general, live attenuated vaccines should not be used in patients receiving immunosuppressive therapy. Vaccination should be deferred until after such therapy is discontinued for at least 3 months in most cases, and longer following treatment with agents that have a prolonged elimination half-life. In patients who have recently been vaccinated, such therapy should not be initiated for at least 2 weeks. Vedolizumab labeling recommends that patients be brought up-to-date with all immunizations according to current immunization guidelines prior to initiating treatment. Live vaccines may be administered concurrently with vedolizumab only if the benefits outweigh the risks.",
+  "References": "[1] \"Product Information. Meruvax II (rubella virus vaccine).\" Merck & Co., Inc (2022): | [2] \"Product Information. Attenuvax (measles virus vaccine).\" Merck & Co., Inc (2022): | [3] \"Product Information. YF-Vax (yellow fever vaccine).\" sanofi pasteur (2001): | [4] Braunwald E, Hauser SL, Kasper DL, Fauci AS, Isselbacher KJ, Longo DL, Martin JB, eds., Wilson JD \"Harrison's Principles of Internal Medicine.\" New York, NY: McGraw-Hill Health Professionals Division (1998): | [5] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18 | [6] \"Product Information. M-M-R II (measles/mumps/rubella virus vaccine).\" Merck & Co., Inc (2002): | [7] \"Product Information. Entyvio (vedolizumab).\" Takeda Pharmaceuticals America (2014):"
+}

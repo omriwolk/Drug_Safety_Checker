@@ -1,0 +1,12 @@
+{
+  "name": "Vemurafenib<->Lurbinectedin",
+  "Drug_A": "Vemurafenib",
+  "Drug_B": "Lurbinectedin",
+  "Level": "Moderate",
+  "Interaction_ID": "134196",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a CYP450 3A4 inducer may decrease lurbinectedin systemic exposure, which may reduce its efficacy. No drug interaction studies are available for lurbinectedin, but in vitro data suggest that lurbinectedin is metabolized by the CYP450 3A4 isoenzyme.",
+  "Management": "Clinical and laboratory monitoring is advised whenever a CYP450 3A4 inducer is added to or withdrawn from lurbinectedin therapy.",
+  "References": "[1] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

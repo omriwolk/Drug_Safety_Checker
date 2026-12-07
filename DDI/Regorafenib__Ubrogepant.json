@@ -1,0 +1,12 @@
+{
+  "name": "Regorafenib<->Ubrogepant",
+  "Drug_A": "Regorafenib",
+  "Drug_B": "Ubrogepant",
+  "Level": "Moderate",
+  "Interaction_ID": "160381",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with breast cancer resistance protein (BCRP) and/or P-glycoprotein (P-gp) only inhibitors may increase the exposure of ubrogepant, which is a substrate of these transporters.",
+  "Management": "The manufacturer recommends an initial ubrogepant dose of 50 mg when coadministered with BCRP and/or P-gp only inhibitors. If needed, a second 50 mg dose of ubrogepant may be administered at least 2 hours after the initial dose.",
+  "References": "[1] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA. | [2] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Ubrelvy (ubrogepant).\" Allergan Inc, Irvine, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Selpercatinib",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Selpercatinib",
+  "Level": "Major",
+  "Interaction_ID": "301351",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of selpercatinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of selpercatinib with potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Retevmo (selpercatinib).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

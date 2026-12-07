@@ -1,0 +1,12 @@
+{
+  "name": "Phenylephrine<->Homatropine",
+  "Drug_A": "Phenylephrine",
+  "Drug_B": "Homatropine",
+  "Level": "Moderate",
+  "Interaction_ID": "300493",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The pressor response to phenylephrine may be potentiated by the vagolytic effect of atropine, which inhibits the reflex bradycardia that would normally accompany any increases in blood pressure induced by phenylephrine.",
+  "Management": "Caution is advised if phenylephrine (systemic or ophthalmic) is used in combination with atropine or other antimuscarinic agents. Cardiovascular status, including blood pressure and heart rate, should be closely monitored. When using ophthalmic formulations, measures to minimize systemic absorption should be employed, such as digital compression of the lacrimal sac or lid closure after instillation. A milder strength (< 10%) is preferable if phenylephrine ophthalmic solution is given.",
+  "References": "[1] Daelman F, Andrejak M, Rajaonarivony D, Bryselbout E, Jezraoui P, Ossart M \"Phenylephrine eyedrops, systemic atropine and cardiovascular adverse events.\" Therapie 49 (1994): 467 | [2] Fraunfelder FT, Fraunfelder FW; Randall JA \"Drug-Induced Ocular Side Effects\" Boston, MA: Butterworth-Heinemann (2001): | [3] Lai YK \"Adverse effect of intraoperative phenylephrine 10%: case report.\" Br J Ophthalmol 73 (1989): 468-9 | [4] Van Der Spek AF, Hantler CB \"Phenylephrine eyedrops and anesthesia.\" Anesthesiology 64 (1986): 812-4 | [5] Levine MA, Leenen FH \"Role of vagal activity in the cardiovascular responses to phenylephrine in man.\" Br J Clin Pharmacol 33 (1992): 333-6"
+}

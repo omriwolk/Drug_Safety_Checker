@@ -1,0 +1,12 @@
+{
+  "name": "Didanosine<->Tolevamer",
+  "Drug_A": "Didanosine",
+  "Drug_B": "Tolevamer",
+  "Level": "Moderate",
+  "Interaction_ID": "86361",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Simultaneous administration of cation-donating preparations may reduce the potassium exchange capability of cation-exchange resins due to binding of the cation to the resin.",
+  "Management": "Patients should consider separating the times of administration of the cation-exchange resin and any cation-donating preparation (e.g., mineral supplements; antacids; products containing antacids such as didanosine buffered tablets or pediatric oral solution) by several hours if possible.",
+  "References": "[1] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] \"Product Information. Resonium Calcium (calcium polystyrene sulfonate).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [3] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

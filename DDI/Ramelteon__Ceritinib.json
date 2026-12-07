@@ -1,0 +1,12 @@
+{
+  "name": "Ramelteon<->Ceritinib",
+  "Drug_A": "Ramelteon",
+  "Drug_B": "Ceritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "61394",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 and/or 2C9 may increase the plasma concentrations and pharmacologic effects of ramelteon, which is partially metabolized by these isoenzymes.",
+  "Management": "Caution is advised if ramelteon is prescribed in combination with potent inhibitors of CYP450 3A4 (e.g., itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, delavirdine, nefazodone, protease inhibitors, ketolide and certain macrolide antibiotics) and/or CYP450 2C9 (e.g., fluconazole, gemfibrozil, imatinib, miconazole). A reduction in the ramelteon dosage may be necessary in patients who experience excessive sedation.",
+  "References": "[1] \"Product Information. Rozerem (ramelteon).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Rozerem (ramelteon).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

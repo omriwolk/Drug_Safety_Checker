@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Rifabutin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Rifabutin",
+  "Level": "Moderate",
+  "Interaction_ID": "161381",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant administration of fluconazole has been shown to increase the maximum serum concentration of rifabutin and to decrease rifabutin clearance. The mechanism is inhibition of CYP450 3A4 hepatic microsomal enzymes. Additionally, rifabutin may increase the metabolism of fluconazole due to induction of CYP450 metabolism. Subtherapeutic levels of the azole may result.",
+  "Management": "Concomitant use of fluconazole and rifabutin should generally be avoided, if concomitant use is necessary, patients should be monitored for rifabutin toxicity (e.g., neutropenia, uveitis). Antimicrobial activity should be monitored, and dosages should be adjusted as needed.",
+  "References": "[1] Jordan MK, Polis MA, Kelly G, Narang PK, Masur H, Piscitelli SC \"Effects of fluconazole and clarithromycin on rifabutin and 25-O-desacetylrifabutin pharmacokinetics.\" Antimicrob Agents Chemother 44 (2000): 2170-72 | [2] Trapnell CB, Narang PK, Li R, Lavelle JP \"Increased plasma rifabutin levels with concomitant fluconazole therapy in HIV-infected patients.\" Ann Intern Med 124 (1996): 573-6 | [3] \"Product Information. Talicia (amoxicillin/omeprazole/rifabutin).\" RedHill Biopharma Inc., Raleigh, NC."
+}

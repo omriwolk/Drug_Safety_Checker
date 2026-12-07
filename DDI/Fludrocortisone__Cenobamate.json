@@ -1,0 +1,12 @@
+{
+  "name": "Fludrocortisone<->Cenobamate",
+  "Drug_A": "Fludrocortisone",
+  "Drug_B": "Cenobamate",
+  "Level": "Moderate",
+  "Interaction_ID": "60724",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cenobamate may decrease the plasma concentrations and pharmacologic effects of CYP450 3A4 substrates. The proposed mechanism is cenobamate-mediated induction of the CYP450 3A4 isoenzyme.",
+  "Management": "Caution is advised if cenobamate is used concomitantly with drugs that are substrates of CYP450 3A4, particularly those with a narrow therapeutic index. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever cenobamate is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Xcopri (cenobamate).\" SK Life Science, Inc., Paramus, NJ."
+}

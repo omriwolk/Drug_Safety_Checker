@@ -1,0 +1,12 @@
+{
+  "name": "Ketamine<->Aminophylline",
+  "Drug_A": "Ketamine",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "122829",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Cases of extensor-type seizures have been reported in four asthmatic patients who received aminophylline following induction of anesthesia with ketamine. Causality was not clearly determined due to the presence of other anesthetics. Animal studies suggest that the mechanism of this interaction may involve a lowering of the seizure threshold. Theophylline, dyphylline, and oxtriphylline may also interact.",
+  "Management": "If aminophylline and ketamine must be used concomitantly, caution should be exercised.",
+  "References": "[1] Hirshman CA, Krieger W, Littlejohn G, Lee R, Julien R \"Ketamine-aminophylline-induced decrease in seizure threshold.\" Anesthesiology 56 (1982): 464-7 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Ketalar (ketamine).\" JHP Pharmaceuticals, Saddle River, NJ. | [4] Peltoniemi MA, Saari TI, Hagelberg NM, Laine K, Neuvonen PJ, Olkkola KT \"S-ketamine concentrations are greatly increased by grapefruit juice.\" Eur J Clin Pharmacol 68 (2012): 979-86 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

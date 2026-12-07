@@ -1,0 +1,12 @@
+{
+  "name": "Conivaptan<->Copanlisib",
+  "Drug_A": "Conivaptan",
+  "Drug_B": "Copanlisib",
+  "Level": "Major",
+  "Interaction_ID": "74256",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 and P-glycoprotein (P-gp) may increase the plasma concentrations of copanlisib, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "The manufacturer recommends reducing the copanlisib dose to 45 mg when concomitant use with potent CYP450 3A4 inhibitors cannot be avoided.",
+  "References": "[1] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Aliqopa (copanlisib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Esomeprazole<->Glecaprevir",
+  "Drug_A": "Esomeprazole",
+  "Drug_B": "Glecaprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "300007",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with omeprazole may decrease the plasma concentrations of glecaprevir. The mechanism of interaction has not been established.",
+  "Management": "According to the manufacturer, no dosage adjustment is necessary for glecaprevir-pibrentasvir during coadministration with omeprazole. However, the potential for diminished pharmacologic effects of glecaprevir-pibrentasvir should be considered during coadministration with higher dosages of omeprazole. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

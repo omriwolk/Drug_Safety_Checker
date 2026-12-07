@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Heparin",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Heparin",
+  "Level": "Moderate",
+  "Interaction_ID": "171487",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although therapy with heparin and ticlopidine often overlaps in clinical practice, the potential for additive anticoagulant effects and increased risk of bleeding should be considered.",
+  "Management": "The manufacturer recommends that heparin be discontinued before initiating ticlopidine therapy. Patients who are to receive these drugs concomitantly should be closely monitored for signs of bleeding. Clinical trials have reported the concomitant use of heparin and ticlopidine in patients undergoing coronary stenting.",
+  "References": "[1] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ribociclib<->Abemaciclib",
+  "Drug_A": "Ribociclib",
+  "Drug_B": "Abemaciclib",
+  "Level": "Moderate",
+  "Interaction_ID": "1235",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of abemaciclib and its pharmacologically active metabolites, all of which are substrates of the isoenzyme.",
+  "Management": "Caution is advised when abemaciclib is used with moderate CYP450 3A4 inhibitors. Dosage adjustments for abemaciclib in 50 mg decrements may be necessary and should be done in accordance with the product labeling. Patients should be monitored for potentially increased adverse effects such as nausea, vomiting, diarrhea, stomatitis, venous thromboembolism, hepatotoxicity, anemia, neutropenia, and thrombocytopenia.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

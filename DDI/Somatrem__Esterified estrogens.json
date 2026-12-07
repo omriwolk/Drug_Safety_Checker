@@ -1,0 +1,12 @@
+{
+  "name": "Somatrem<->Esterified estrogens",
+  "Drug_A": "Somatrem",
+  "Drug_B": "Esterified estrogens",
+  "Level": "Moderate",
+  "Interaction_ID": "179853",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration of oral estrogen replacement therapy may diminish the therapeutic effects of human growth hormone. Some of the pharmacodynamic effects of human growth hormone are primarily mediated by insulin-like growth factor 1 (IGF-1), and orally administered estrogen can suppress growth hormone (GH)-dependent IGF-1 production in the liver. Gender differences have been shown in responsiveness to GH, with women requiring higher doses than men to achieve a similar response.",
+  "Management": "Patients receiving human growth hormone with oral estrogen replacement therapy should be monitored for potentially diminished GH efficacy. A higher dosage of growth hormone may be required to maintain serum IGF-1 levels within the normal age-appropriate range in order to achieve the defined treatment goal. Please consult individual product labeling for the appropriate initial dosage of growth hormone recommended. Dosage adjustments as well as clinical and laboratory monitoring should be considered following the addition or discontinuation of oral estrogen replacement therapy during use of growth hormone.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Humatrope (somatropin).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Zorbtive (somatropin).\" Serono Laboratories Inc, Rockland, MA. | [5] Cook DM, Ludlam WH, Cook MB \"Route of estrogen administration helps to determine growth hormone (GH) replacement dose in GH-deficient adults.\" J Clin Endocrinol Metab 84 (1999): 3956-60 | [6] Schubert W, Eriksson U, Edgar B, Cullberg G, Hedner T \"Flavonoids in grapefruit juice inhibit the in vitro hepatic metabolism of 17B-estradiol.\" Eur J Drug Metab Pharmacokinet 20 (1995): 219-24 | [7] Weber A, Jager R, Borner A, et al. \"Can grapefruit juice influence ethinyl estradiol bioavailability?\" Contraception 53 (1996): 41-7"
+}

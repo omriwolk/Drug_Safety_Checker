@@ -1,0 +1,12 @@
+{
+  "name": "Butabarbital<->Cimetidine",
+  "Drug_A": "Butabarbital",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "65515",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Barbiturates may slightly reduce the bioavailability of cimetidine. Phenobarbital is the only barbiturate specifically implicated in this interaction. However, other barbiturates may behave in a similar fashion.",
+  "Management": "-",
+  "References": "[1] Somogyi A, Thielscher S, Gugler R \"Influence of phenobarbital treatment on cimetidine kinetics.\" Eur J Clin Pharmacol 19 (1981): 343-7"
+}

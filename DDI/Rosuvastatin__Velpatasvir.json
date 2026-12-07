@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Velpatasvir",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Velpatasvir",
+  "Level": "Major",
+  "Interaction_ID": "299536",
+  "DDInter_Level": "Major",
+  "Mechanism": "Distribution; Metabolism",
+  "Interaction": "Coadministration with velpatasvir may significantly increase the plasma concentrations of rosuvastatin. The proposed mechanism is velpatasvir inhibition of the hepatic uptake of rosuvastatin via organic anion transporting polypeptide 1B1 (OATP1B1). Inhibition of breast cancer resistance protein (BCRP)-mediated transport may also contribute.",
+  "Management": "Rosuvastatin should not exceed a dosage of 10 mg daily when prescribed with sofosbuvir-velpatasvir. Alternatively, fluvastatin or pravastatin may be substituted, as the former is not a substrate of OATP1B1, and the latter has been found to not interact significantly with velpatasvir. All patients receiving statin therapy should be advised to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by fever, malaise and/or dark colored urine. Therapy should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed.",
+  "References": "[1] \"Product Information. Epclusa (sofosbuvir-velpatasvir).\" Gilead Sciences (2016):"
+}

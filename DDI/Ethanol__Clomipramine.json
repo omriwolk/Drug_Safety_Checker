@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Clomipramine",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Clomipramine",
+  "Level": "Moderate",
+  "Interaction_ID": "12505",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The combination of ethanol and a tricyclic antidepressant may result in additive impairment of motor skills, especially driving skills. Also, one study has suggested that clomipramine metabolism is significantly impaired for several weeks or more following discontinuation of chronic alcohol consumption.",
+  "Management": "Patients should be warned of this interaction and advised to limit their ethanol intake while taking tricyclic antidepressants. Monitoring for TCA toxicity (CNS depression, excessive anticholinergic effects, hypotension, arrhythmias) is recommended during alcohol withdrawal.",
+  "References": "[1] Seppala T, Linnoila M, Elonen E, Mattila MJ, Makl M \"Effect of tricyclic antidepressants and alcohol on psychomotor skills related to driving.\" Clin Pharmacol Ther 17 (1975): 515-22 | [2] Balant-Gorgia AE, Gay M, Gex-Fabry M, Balant LP \"Persistent impairment of clomipramine demethylation in recently detoxified alcoholic patients.\" Ther Drug Monit 14 (1992): 119-24 | [3] Berlin I, Cournot A, Zimmer R, et al \"Evaluation and comparison of the interaction between alcohol and moclobemide or clomipramine in healthy subjects.\" Psychopharmacology (Berl) 100 (1990): 40-5 | [4] Oesterheld J, Kallepalli BR \"Grapefruit juice and clomipramine: shifting metabolitic ratios.\" J Clin Psychopharmacol 17 (1997): 62-3 | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

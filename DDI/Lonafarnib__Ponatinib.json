@@ -1,0 +1,12 @@
+{
+  "name": "Lonafarnib<->Ponatinib",
+  "Drug_A": "Lonafarnib",
+  "Drug_B": "Ponatinib",
+  "Level": "Major",
+  "Interaction_ID": "155610",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of ponatinib, which is a substrate of the isoenzyme.",
+  "Management": "Caution is recommended if concomitant use is required, and the recommended starting dosage of ponatinib should be reduced to 30 mg once daily. Patients may be at increased risk for adverse effects such as thromboembolism, ischemia, congestive heart failure, hypertension, hepatotoxicity, pancreatitis, myelosuppression, hemorrhage, and fluid retention.",
+  "References": "[1] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

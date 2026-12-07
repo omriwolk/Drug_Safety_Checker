@@ -1,0 +1,12 @@
+{
+  "name": "Ethambutol<->Aluminum hydroxide",
+  "Drug_A": "Ethambutol",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "180518",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of antacids containing aluminum hydroxide may decrease the oral absorption of ethambutol. The exact mechanism of interaction has not been established.",
+  "Management": "To minimize the potential for interaction, ethambutol labeling recommends that aluminum hydroxide-containing antacids be avoided for at least 4 hours following ethambutol administration.",
+  "References": "[1] \"Product Information. Myambutol (ethambutol).\" Lederle Laboratories, Wayne, NJ. | [2] Peloquin CA, Bulpitt AE, Jaresko GS, Jelliffe RW, Childs JM, Nix DE \"Pharmacokinetics of ethambutol under fasting conditions, with food, and with antacids.\" Antimicrob Agents Chemother 43 (1999): 568-72 | [3] Mattila MJ, Linnoila M, Seppala T, Koskinen R \"Effect of aluminium hydroxide and glycopyrrhonium on the absorption of ethambutol and alcohol in man.\" Br J Clin Pharmacol 5 (1978): 161-6 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

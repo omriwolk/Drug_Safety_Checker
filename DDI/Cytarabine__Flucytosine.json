@@ -1,0 +1,12 @@
+{
+  "name": "Cytarabine<->Flucytosine",
+  "Drug_A": "Cytarabine",
+  "Drug_B": "Flucytosine",
+  "Level": "Minor",
+  "Interaction_ID": "183080",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Cytarabine may antagonize the antifungal activity of flucytosine by competitive inhibition. The clinical significance is unknown. Data have been conflicting.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ancobon (flucytosine).\" Roche Laboratories, Nutley, NJ. | [2] Wingfield HJ \"Absence of fungistatic antagonism between flucytosine and cytarabine in vitro and in vivo.\" J Antimicrob Chemother 20 (1987): 523-7"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sulfamethoxazole<->Entrectinib",
+  "Drug_A": "Sulfamethoxazole",
+  "Drug_B": "Entrectinib",
+  "Level": "Minor",
+  "Interaction_ID": "113069",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that sulfamethoxazole-trimethoprim (SMX-TMP) may rarely prolong the QT interval of the electrocardiogram. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death. There have been isolated reports of QT prolongation and ventricular arrhythmias occurring in patients treated with SMX-TMP intravenously. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "Management": "-",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Crouch MA, Limon L, Cassano AT \"Clinical relevance and management of drug-related QT interval prolongation.\" Pharmacotherapy 23 (2003): 881-908 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Wiener I, Rubin D, Martinez E, et al \"QT prolongation and paroxysmal ventricular tachycardia occurring during fever following trimethoprim-sulfamethoxazole administration.\" Mt Sinai J Med 48 (1981): 53-5 | [5] Lopez JA, Harold JG, Rosenthal MC, Oseran DS, Schapira JN, Peter T \"QT prolongation and torsades de pointes after administration of trimethoprin-sulfamethoxazole.\" Am J Cardiol 59 (1987): 376-7 | [6] Darpo B \"Spectrum of drugs prolonging QT interval and the incidence of torsades de pointes.\" Eur Heart J Suppl 3(Suppl K) (2001): K70-80 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

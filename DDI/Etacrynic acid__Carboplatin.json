@@ -1,0 +1,12 @@
+{
+  "name": "Etacrynic acid<->Carboplatin",
+  "Drug_A": "Etacrynic acid",
+  "Drug_B": "Carboplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "57499",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of loop diuretics with carboplatin may increase the risk of ototoxicity. Loop diuretics, especially ethacrynic acid and high doses of furosemide, and platinum compounds have been individually associated with ototoxicity. Carboplatin is generally considered to be less neurotoxic and ototoxic than cisplatin; however, hearing loss has been reported when pediatric patients received high doses of carboplatin with other ototoxic agents.",
+  "Management": "It is recommended to regularly monitor auditory function if concomitant use is necessary. Patients should be advised to promptly notify their physician if they experience hearing loss or tinnitus.",
+  "References": "[1] Langer T, am Zehnhoff-Dinnesen A, Radtke S, Meitert J, Zolk O \"Understanding platinum-induced ototoxicity.\" Trends Pharmacol Sci 34 (2013): 458-69 | [2] \"Product Information. Paraplatin (carboplatin).\" Bristol-Myers Squibb, Princeton, NJ. | [3] \"Product Information. Edecrin (ethacrynic acid).\" Merck & Co, Inc, West Point, PA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Parsons SK, Neault MW, Lehmann, et al \"Severe ototoxicity following carboplatin-containing conditioning regimen for autologous marrow transplantation for neuroblastoma.\" Bone Marrow Transplant 22 (1998): 669-74 | [6] Brock PR, Knight KR, Freyer DR, et al. \"Platinum-induced ototoxicity in children: a consensus review on mechanisms, predisposition, and protection, including a new International Society of Pediatric Oncology Boston ototoxicity scale.\" J Clin Oncol 30 (2012): 2408-17 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

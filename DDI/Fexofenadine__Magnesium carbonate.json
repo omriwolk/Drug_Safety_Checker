@@ -1,0 +1,12 @@
+{
+  "name": "Fexofenadine<->Magnesium carbonate",
+  "Drug_A": "Fexofenadine",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "182317",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The concomitant administration of aluminum or magnesium-containing antacids with fexofenadine reduces its peak serum concentrations (Cmax) by 43% and area under the plasma concentration-time curve (AUC) by 41%. The clinical significance is unknown.",
+  "Management": "Fexofenadine should be administered at least 2 hours before antacids.",
+  "References": "[1] \"Product Information. Allegra (fexofenadine).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] Bailey DG, Dresser GK, Munoz C, Freemar DJ, Kim RB \"Reduction of fexofenadine bioavailability by fruit juices.\" Clin Pharmacol Ther 69 (2001): PI-82 | [3] Dresser GK, Bailey DG, Leake BF, et al. \"Fruit juices inhibit organic anion transporting polypeptide-mediated drug uptake to decrease the oral availability of fexofenadine.\" Clin Pharmacol Ther 71 (2002): 11-20"
+}

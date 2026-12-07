@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin (topical)<->Guanethidine",
+  "Drug_A": "Doxepin (topical)",
+  "Drug_B": "Guanethidine",
+  "Level": "Moderate",
+  "Interaction_ID": "91525",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Tricyclic antidepressants (TCAs) may reduce the antihypertensive effects of guanethidine. Loss of blood pressure control may result. The mechanism is TCA-induced inhibition of guanethidine uptake into adrenergic neurons. Hypotensive reactions may occur when the tricyclic antidepressant is discontinued. Other adrenergic neurone blockers may also be affected.",
+  "Management": "Either a different antidepressant or a different antihypertensive agent (such as an ACE inhibitor or beta-blocker) should be considered. If patients do receive this combination, their blood pressure should be closely monitored when initiating or discontinuing either drug.",
+  "References": "[1] Gokhale SD, Gulati OD, Udwadia BP \"Antagonism of the adrenergic neurone blocking action of guanethidine by certain antidepressant and antihistamine drugs.\" Arch Int Pharmacodyn Ther 160 (1966): 321-9 | [2] Stone CA, Porter CC, Stavorski JM, et al \"Antagonism of certain effects of catecholamine-depleting agents by antidepressant and related drugs.\" J Pharmacol Exp Ther 144 (1964): 196-204 | [3] Koe BK, Constantine JW \"Blocking H 3 -norepinephrine uptake and some guanethidine-induced effects with tricyclic psychotherapeutic drugs.\" Arch Int Pharmacodyn Ther 195 (1972): 71-80 | [4] Mitchell JR, Cavanaugh JH, Arias L, Oates JA \"Guanethidine and related agents. III: antagonism by drugs which inhibit the norepinephrine pump in man.\" J Clin Invest 49 (1970): 1596-604 | [5] Poe TE, Edwards JL, Taylor RB \"Hypertensive crisis possibly due to drug interaction.\" Postgrad Med 66 (1979): 235-7 | [6] Meyer JF, McAllister CK, Goldberg LI \"Insidious and prolonged antagonism of guanethidine by amitriptyline.\" JAMA 213 (1970): 1487-8 | [7] MacLennan WJ \"Drug interactions.\" Gerontol Clin (Basel) 16 (1974): 18-24 | [8] Leishman AW, Matthews HL, Smith AJ \"Antagonism of guanethidine by imipramine.\" Lancet 1 (1963): 112 | [9] Ober KF, Wang RI \"Drug interactions with guanethidine.\" Clin Pharmacol Ther 14 (1973): 190-5"
+}

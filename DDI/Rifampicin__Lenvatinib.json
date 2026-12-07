@@ -1,0 +1,12 @@
+{
+  "name": "Rifampicin<->Lenvatinib",
+  "Drug_A": "Rifampicin",
+  "Drug_B": "Lenvatinib",
+  "Level": "Minor",
+  "Interaction_ID": "129229",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The pharmacokinetics of lenvatinib are not significantly altered by rifampin, which acts as an inhibitor of P-glycoprotein (P-gp) during acute administration and an inducer of both P-gp and CYP450 3A4 during chronic administration.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lenvima (lenvatinib).\" Eisai Inc, Woodcliff Lake, NJ."
+}

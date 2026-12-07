@@ -1,0 +1,12 @@
+{
+  "name": "Thiabendazole<->Bendamustine",
+  "Drug_A": "Thiabendazole",
+  "Drug_B": "Bendamustine",
+  "Level": "Moderate",
+  "Interaction_ID": "40761",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 may increase the plasma concentrations of bendamustine, which has been shown in vitro to be metabolized by the isoenzyme.",
+  "Management": "Caution is advised if bendamustine is used in combination with CYP450 1A2 inhibitors. Close monitoring for toxicity (e.g., neutropenia, thrombocytopenia, anemia, leukopenia, infections, bleeding complications) is recommended, and the bendamustine dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Treanda (bendamustine).\" Cephalon Inc, West Chester, PA."
+}

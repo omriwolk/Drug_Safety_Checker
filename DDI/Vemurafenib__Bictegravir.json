@@ -1,0 +1,12 @@
+{
+  "name": "Vemurafenib<->Bictegravir",
+  "Drug_A": "Vemurafenib",
+  "Drug_B": "Bictegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "295603",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4, particularly those that can also induce uridine diphosphate glucuronosyltransferase (UGT) 1A1, may decrease the plasma concentrations of bictegravir. According to the product labeling, bictegravir is a substrate of both CYP450 3A4 and UGT1A1; however, the extent to which each enzymatic pathway contributes to the metabolic clearance of bictegravir has not been reported.",
+  "Management": "The potential for diminished pharmacologic effects of bictegravir should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Biktarvy (bictegravir/emtricitabine/tenofovir).\" Gilead Sciences (2018):"
+}

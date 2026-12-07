@@ -1,0 +1,12 @@
+{
+  "name": "Tositumomab<->Mefenamic acid",
+  "Drug_A": "Tositumomab",
+  "Drug_B": "Mefenamic acid",
+  "Level": "Major",
+  "Interaction_ID": "136203",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of tositumomab and iodine I 131 tositumomab with drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications. Tositumomab and iodine I 131 tositumomab alone can cause severe or life-threatening thrombocytopenia.",
+  "Management": "Due to the frequent occurrence of severe and prolonged thrombocytopenia associated with tositumomab and iodine I 131 tositumomab, concomitant use of other medications that interfere with platelet function or coagulation should be considered cautiously. Close clinical and laboratory observation for bleeding complications is recommended during and after the therapeutic regimen.",
+  "References": "[1] \"Product Information. BexxarTherapy (tositumomab).\" GlaxoSmithKline Inc, Oakville, IA. | [2] \"Product Information. Bexxar I 131 Therapeutic (iodine I 131 tositumomab).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Chlorpromazine<->Diazoxide",
+  "Drug_A": "Chlorpromazine",
+  "Drug_B": "Diazoxide",
+  "Level": "Moderate",
+  "Interaction_ID": "85554",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Anecdotal information suggests that chlorpromazine may increase the hyperglycemic effect of diazoxide through an unknown mechanism. Both agents individually can cause hyperglycemia.",
+  "Management": "Blood glucose levels should be closely monitored during concomitant therapy.",
+  "References": "[1] Aynsley-Green A, Illig R \"Enhancement by chlorpromazine of hyperglycaemic action of diazoxide.\" Lancet 2 (1975): 658-9"
+}

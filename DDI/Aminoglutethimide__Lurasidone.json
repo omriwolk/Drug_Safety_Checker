@@ -1,0 +1,12 @@
+{
+  "name": "Aminoglutethimide<->Lurasidone",
+  "Drug_A": "Aminoglutethimide",
+  "Drug_B": "Lurasidone",
+  "Level": "Moderate",
+  "Interaction_ID": "133732",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of lurasidone, which is primarily metabolized by the isoenzyme.",
+  "Management": "The potential for diminished pharmacologic effects of lurasidone should be considered during coadministration with CYP450 3A4 inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Latuda (lurasidone).\" Sunovion Pharmaceuticals Inc, Marlborough, MA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Latuda (lurasidone).\" Sunovion Pharmaceuticals Inc, Marlborough, MA. | [7] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone (topical)<->Trimethoprim",
+  "Drug_A": "Dapsone (topical)",
+  "Drug_B": "Trimethoprim",
+  "Level": "Minor",
+  "Interaction_ID": "79233",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Systemic levels of dapsone and its metabolites following topical administration may be increased in the presence of trimethoprim/sulfamethoxazole (TMP/SMX).",
+  "Management": "-",
+  "References": "[1] \"Product Information. Aczone (dapsone topical).\" QLT USA, Inc, Fort Collins, CO."
+}

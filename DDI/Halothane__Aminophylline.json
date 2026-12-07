@@ -1,0 +1,12 @@
+{
+  "name": "Halothane<->Aminophylline",
+  "Drug_A": "Halothane",
+  "Drug_B": "Aminophylline",
+  "Level": "Major",
+  "Interaction_ID": "188978",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The administration of halothane following theophylline administration has been reported to result in ventricular tachycardia and, in one case, ventricular fibrillation. Halothane increases the arrhythmogenic potential of catecholamines. Theophylline appears to enhance the release of catecholamines.",
+  "Management": "This combination should be avoided if possible. Halothane may interact in a similar manner with other methylxanthines.",
+  "References": "[1] Roizen MF, Stevens WC \"Multiform ventricular tachycardia due to the interaction of aminophylline and halothane.\" Anesth Analg 57 (1978): 738-41 | [2] Richards W, Thompson J, Lewis G, et al \"Cardiac arrest associated with halothane anesthesia in a patient receiving theophylline.\" Ann Allergy 61 (1988): 83-4"
+}

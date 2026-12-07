@@ -1,0 +1,12 @@
+{
+  "name": "Aluminum hydroxide<->Sodium citrate",
+  "Drug_A": "Aluminum hydroxide",
+  "Drug_B": "Sodium citrate",
+  "Level": "Major",
+  "Interaction_ID": "26179",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "The concomitant administration of aluminum-containing products (e.g., antacids and phosphate binders) and citrates may significantly increase serum aluminum concentrations, resulting in toxicity. Citrates enhance the gastrointestinal absorption of aluminum by an unknown mechanism, which may involve the formation of a soluble aluminum-citrate complex. Patients with end-stage renal disease are particularly at risk of developing hyperaluminemia and encephalopathy. Fatalities have been reported.",
+  "Management": "The concomitant use of aluminum- and citrate-containing products should be avoided in renally impaired patients. Some experts also recommend that healthy patients should separate doses of aluminum-containing antacids and citrates by 2 to 3 hours.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Davies NT \"Anti-nutrient factors affecting mineral utilization.\" Proc Nutr Soc 38 (1979): 121-8 | [5] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Mangels AR \"Bone nutrients for vegetarians.\" Am J Clin Nutr 100 (2014): epub | [9] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Eplerenone<->Miconazole",
+  "Drug_A": "Eplerenone",
+  "Drug_B": "Miconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "139907",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 including azole antifungal agents may increase the plasma concentrations of eplerenone, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if eplerenone is prescribed in combination with miconazole mucous membrane preparations. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever miconazole is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. ORAVIG (miconazole).\" Strativa Pharmaceuticals, a Division of Par Pharmaceuticals, Inc., Woodcliff Lake, NJ."
+}

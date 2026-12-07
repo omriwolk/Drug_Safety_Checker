@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Ephedrine",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Ephedrine",
+  "Level": "Minor",
+  "Interaction_ID": "39143",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "In one study, after treatment with ephedrine, a 36% decrease in mean dexamethasone half-life and a 42% increase in the clearance of plasma dexamethasone has been reported. The mechanism of this interaction has not been reported. The authors of the study recommend caution when prescribing ephedrine for asthmatics requiring long term therapy with dexamethasone. The authors of the study further suggest that since ephedrine accelerates labeled dexamethasone clearance while theophylline did not, theophylline may be a more appropriate bronchodilator to use in this patient population.",
+  "Management": "-",
+  "References": "[1] Brooks SM, Sholiton LJ, Werk EE, Jr Altenau P \"The effects of ephedrine and theophylline on dexamethasone metabolism in bronchial asthma.\" J Clin Pharmacol 17 (1977): 308-18"
+}

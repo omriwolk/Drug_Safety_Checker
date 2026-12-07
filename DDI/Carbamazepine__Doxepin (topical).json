@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Doxepin (topical)",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "56305",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Carbamazepine may decrease serum concentrations of tricyclic antidepressants. The mechanism may be related to carbamazepine induction of CYP450 enzymes responsible for tricyclic antidepressant metabolism. Serum concentrations of carbamazepine may be increased by an unknown mechanism. Additionally, tricyclic antidepressants may counteract the anticonvulsant effects of carbamazepine by lowering the seizure threshold.",
+  "Management": "Clinical monitoring of serum concentrations, patient response, seizure control, and tolerance is recommended whenever either agent is added to or discontinued from an existing regimen, or when the dosage is changed.",
+  "References": "[1] Brown CS, Wells BG, Cold JA, Froemming JH, Self TH, Jabbour JT \"Possible influence of carbamazepine on plasma imipramine concentrations in children with attention deficit hyperactivity disorder.\" J Clin Psychopharmacol 10 (1990): 359-62 | [2] Brosen K, Kragh-Sorensen P \"Concomitant intake of nortriptyline and carbamazepine.\" Ther Drug Monit 15 (1993): 258-60 | [3] Jerling M, Bertilsson L, Sjoqvist F \"The use of therapeutic drug monitoring data to document kinetic drug interactions: an example with amitriptyline and nortriptyline.\" Ther Drug Monit 16 (1994): 1-2 | [4] Leinonen E, Lillsunde P, Laukkanen V, Ylitalo P \"Effects of carbamazepine on serum antidepressant concentrations in psychiatric patients.\" J Clin Psychopharmacol 11 (1991): 313-8 | [5] Spina E, Avenoso A, Campo GM, Caputi AP, Perucca E \"The effect of carbamazepine on the 2-hydroxylation of desipramine.\" Psychopharmacology (Berl) 117 (1995): 413-6 | [6] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [7] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [8] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

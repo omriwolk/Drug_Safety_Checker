@@ -1,0 +1,12 @@
+{
+  "name": "Perindopril<->Gentamicin",
+  "Drug_A": "Perindopril",
+  "Drug_B": "Gentamicin",
+  "Level": "Minor",
+  "Interaction_ID": "153017",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data from animal studies suggest that perindopril may increase the risk of gentamicin-induced nephrotoxicity. The mechanism may be related to inhibition of the renin-angiotensin system. Until more information is available, caution should be used when these drugs are given together and renal function should be closely monitored.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Aceon (perindopril).\" Solvay Pharmaceuticals Inc, Marietta, GA. | [2] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [3] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [4] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

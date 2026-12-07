@@ -1,0 +1,12 @@
+{
+  "name": "Vemurafenib<->Elvitegravir",
+  "Drug_A": "Vemurafenib",
+  "Drug_B": "Elvitegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "97898",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 isoenzymes may reduce the plasma concentrations of elvitegravir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, the manufacturers of elvitegravir single-ingredient and combination products recommend avoiding concomitant use. Alternative treatment combinations that do not include metabolic inducers should be considered whenever possible.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Vitekta (elvitegravir).\" Gilead Sciences, Foster City, CA. | [4] \"Product Information. Vitekta (elvitegravir).\" Gilead Sciences, Foster City, CA. | [5] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA."
+}

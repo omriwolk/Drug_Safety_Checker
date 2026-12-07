@@ -1,0 +1,12 @@
+{
+  "name": "Fosphenytoin<->Avatrombopag",
+  "Drug_A": "Fosphenytoin",
+  "Drug_B": "Avatrombopag",
+  "Level": "Major",
+  "Interaction_ID": "15120",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant use of avatrombopag with moderate to potent dual inducers of CYP450 2C9 and 3A4 may decrease the systemic exposure (AUC) of avatrombopag which may lead to reduced efficacy.",
+  "Management": "For the treatment of patients with chronic immune thrombocytopenia, the manufacturer recommends an increased starting dose of avatrombopag 40 mg orally once daily when used concomitantly with a moderate to potent dual CYP450 2C9 and 3A4 inducer. In patients already receiving avatrombopag therapy and starting a moderate or strong dual CYP450 2C9 and 3A4 inducer, platelet counts should be monitored and avatrombopag dose adjusted according to the manufacturer's product labeling as necessary. Dose adjustments are not recommended when prescribed for the treatment of thrombocytopenia in adult patients with chronic liver disease undergoing a procedure.",
+  "References": "[1] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC. | [2] Nomo, Zamora, Schuck, et al. \"Pharmacokinetic/pharmacodynamic drug-drug interactions of avatrombopag when coadministered with dual or selective CYP2C9 and CYP3A interacting.\" PubMed 84 (2018): 1 | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [4] \"Product Information. Doptelet (avatrombopag).\" Dova Pharmaceuticals, Durham, NC."
+}

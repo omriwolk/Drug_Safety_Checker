@@ -1,0 +1,12 @@
+{
+  "name": "Triamcinolone<->Phenylbutyric acid",
+  "Drug_A": "Triamcinolone",
+  "Drug_B": "Phenylbutyric acid",
+  "Level": "Moderate",
+  "Interaction_ID": "31126",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs that can increase plasma ammonia levels such as corticosteroids, haloperidol, or the anticonvulsants carbamazepine, topiramate, and phenobarbital may interfere with the therapeutic effects of phenylbutyrate therapy in the management of urea cycle disorders. Corticosteroids can cause the breakdown of body protein, which may lead to increased ammonia levels. The use of haloperidol has been associated with hyperammonemia in a young child with citrullinemia, an inherited disorder of ammonia excretion.",
+  "Management": "Plasma ammonia levels should be closely monitored when corticosteroids, haloperidol, carbamazepine, topiramate, or phenobarbital are used in patients with urea cycle disorders receiving phenylbutyrate therapy.",
+  "References": "[1] \"Product Information. Ravicti (glycerol phenylbutyrate).\" Hyperion Therapeutics Inc, South San Francisco, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Buphenyl (sodium phenylbutyrate).\" Horizon Pharma USA Inc, Northbrook, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Quetiapine",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Quetiapine",
+  "Level": "Minor",
+  "Interaction_ID": "12771",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Quetiapine has been reported to potentiate the cognitive and motor effects of alcohol. The mechanism of the interaction is not known. Alcohol should be avoided by patients who are receiving quetiapine.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Seroquel (quetiapine).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

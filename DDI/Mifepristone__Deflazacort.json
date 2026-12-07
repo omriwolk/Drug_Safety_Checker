@@ -1,0 +1,12 @@
+{
+  "name": "Mifepristone<->Deflazacort",
+  "Drug_A": "Mifepristone",
+  "Drug_B": "Deflazacort",
+  "Level": "Major",
+  "Interaction_ID": "82236",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Antagonistic effect",
+  "Interaction": "Mifepristone is a potent antiglucocorticoid and may antagonize the effects of corticosteroids. Pharmacokinetically, mifepristone may increase the plasma concentrations of corticosteroids by inhibiting their metabolism via CYP450 3A4. However, the clinical impact has not been studied. Dexamethasone, specifically, may also decrease the blood levels of mifepristone by inducing its metabolism via CYP450 3A4.",
+  "Management": "The use of mifepristone is considered contraindicated in patients on long-term corticosteroid therapy. When intended for daily use to control hyperglycemia secondary to hypercortisolism in patients with endogenous Cushing's syndrome, mifepristone is also contraindicated in those patients who require systemic corticosteroids for serious medical conditions or illnesses, such as immunosuppression after organ transplantation. Because mifepristone is eliminated slowly from the body, drug interactions may be observed for a prolonged period following discontinuation (approximately 2 to 3 weeks if mifepristone had been administered chronically to steady state).",
+  "References": "[1] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [2] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY. | [3] \"Product Information. Korlym (mifepristone).\" Corcept Therapeutics Incorporated, Menlo Park, CA. | [4] \"Product Information. Mifeprex (mifepristone)\" Danco Laboratories, New York, NY."
+}

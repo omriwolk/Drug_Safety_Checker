@@ -1,0 +1,12 @@
+{
+  "name": "Clindamycin<->Apalutamide",
+  "Drug_A": "Clindamycin",
+  "Drug_B": "Apalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "27476",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong CYP450 3A4 inducers may decrease plasma concentrations and antimicrobial effects of clindamycin, which is metabolized predominantly by the isoenzyme.",
+  "Management": "Monitor closely for diminished therapeutic response to clindamycin during coadministration with strong CYP450 3A4 inducers. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever a strong CYP450 3A4 inducer is added to or withdrawn from therapy with clindamycin. An alternative agent with no or minimal CYP450 3A4-inducing activity may also be considered.",
+  "References": "[1] Bernard A, Kermarrec G, Parize P, et.al \"Dramatic reduction of clindamycin serum concentration in staphylococcal osteoarticular infection patients treated with the oral clindamycin-rifampicin combination.\" J Infect 71 (2015): 200-6 | [2] \"Product Information. Cleocin (clindamycin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [3] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

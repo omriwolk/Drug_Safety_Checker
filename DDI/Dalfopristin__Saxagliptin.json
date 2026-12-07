@@ -1,0 +1,12 @@
+{
+  "name": "Dalfopristin<->Saxagliptin",
+  "Drug_A": "Dalfopristin",
+  "Drug_B": "Saxagliptin",
+  "Level": "Moderate",
+  "Interaction_ID": "297653",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may alter the plasma concentrations of saxagliptin and its pharmacologically active metabolite, both of which are substrates of the isoenzyme.",
+  "Management": "Pharmacologic response to saxagliptin should be monitored more closely whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to regularly monitor their blood sugar and counseled on how to recognize and treat hypoglycemia, which may include symptoms such as headache, dizziness, drowsiness, nervousness, confusion, tremor, hunger, weakness, perspiration, and palpitations. The physician should be notified if an interaction is suspected.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Onglyza (saxagliptin).\" Bristol-Myers Squibb (2009):"
+}

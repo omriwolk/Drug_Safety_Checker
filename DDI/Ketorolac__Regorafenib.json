@@ -1,0 +1,12 @@
+{
+  "name": "Ketorolac<->Regorafenib",
+  "Drug_A": "Ketorolac",
+  "Drug_B": "Regorafenib",
+  "Level": "Major",
+  "Interaction_ID": "8222",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of regorafenib and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications. Treatment with regorafenib is associated with a high frequency of hemorrhage and thrombocytopenia. Coadministration of regorafenib with strong UGT1A9 inhibitors such as mefenamic acid or diflunisal may theoretically increase systemic exposure to regorafenib.",
+  "Management": "Concomitant use of other medications that interfere with platelet function or coagulation should be considered cautiously in patients treated with regorafenib. Close clinical and laboratory observation for bleeding complications is recommended during therapy. The INR should be monitored more frequently during coadministration of warfarin.",
+  "References": "[1] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA. | [5] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

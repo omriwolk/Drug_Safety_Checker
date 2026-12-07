@@ -1,0 +1,12 @@
+{
+  "name": "Atropine<->Nitrofurantoin",
+  "Drug_A": "Atropine",
+  "Drug_B": "Nitrofurantoin",
+  "Level": "Minor",
+  "Interaction_ID": "36113",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Anticholinergic agents may increase the absorption and oral bioavailability of nitrofurantoin. The proposed mechanism involves increased gastrointestinal transit time due to reduction of stomach and intestinal motility by anticholinergic agents.",
+  "Management": "-",
+  "References": "[1] Mannisto P \"The effect of crystal size, gastric content and emptying rate on the absorption of nitrofurantoin in healthy human volunteers.\" Int J Clin Pharmacol Biopharm 16 (1978): 223-8 | [2] Jaffe JM \"Effect of propantheline on nitrofurantoin absorption.\" J Pharm Sci 64 (1975): 1729-30"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Boceprevir",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Boceprevir",
+  "Level": "Moderate",
+  "Interaction_ID": "3312",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with the hepatitis C virus (HCV) NS3/4A protease inhibitors, boceprevir and telaprevir, may increase the plasma concentrations of certain antiarrhythmic agents including flecainide, lidocaine, and propafenone. The mechanism of interaction has not been described. The interaction has not been specifically studied, but could conceivably lead to serious and/or life-threatening reactions including cardiac arrhythmias and other toxicities if levels are significantly increased.",
+  "Management": "Caution is advised if boceprevir or telaprevir must be used with flecainide, lidocaine, or propafenone. Pharmacologic response and plasma antiarrhythmic drug levels should be monitored more closely whenever the HCV NS3/4A protease inhibitor is added to or withdrawn from therapy, and the antiarrhythmic dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA. | [2] \"Product Information. Incivek (telaprevir).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

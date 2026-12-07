@@ -1,0 +1,12 @@
+{
+  "name": "Celecoxib<->Delavirdine",
+  "Drug_A": "Celecoxib",
+  "Drug_B": "Delavirdine",
+  "Level": "Minor",
+  "Interaction_ID": "60534",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, celecoxib may inhibit the CYP450 2D6 metabolism of delavirdine, and delavirdine may inhibit the CYP450 2C9 metabolism of celecoxib. The clinical significance of this interaction is unknown. Patients who are poor metabolizers of CYP450 2C9 may be at a greater risk of developing high celecoxib plasma levels. Patients should be observed for altered effects of both celecoxib and delavirdine. Dose adjustments may be required if an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Celebrex (celecoxib).\" Searle, Chicago, IL."
+}

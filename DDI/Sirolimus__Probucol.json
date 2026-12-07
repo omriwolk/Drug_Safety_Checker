@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Probucol",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Probucol",
+  "Level": "Moderate",
+  "Interaction_ID": "159983",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Higher dosages of lipid-lowering agents may be required during concomitant administration of sirolimus or temsirolimus. Dose-related serum lipid abnormalities, including but not limited to increased serum cholesterol and triglycerides, have been frequently reported in patients treated with sirolimus or temsirolimus.",
+  "Management": "Close clinical monitoring of serum cholesterol and triglycerides is recommended if sirolimus or temsirolimus is prescribed to patients receiving lipid-lowering agents. Modification of the antihyperlipidemic regimen or dosages may be necessary.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

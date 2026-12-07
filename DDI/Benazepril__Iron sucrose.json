@@ -1,0 +1,12 @@
+{
+  "name": "Benazepril<->Iron sucrose",
+  "Drug_A": "Benazepril",
+  "Drug_B": "Iron sucrose",
+  "Level": "Moderate",
+  "Interaction_ID": "23343",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that ACE inhibitors may increase the risk and/or severity of systemic adverse effects associated with parenteral administration of iron. The exact mechanism of interaction is unclear. Certain systemic reactions stemming from intravenous iron therapy are thought to be mediated by inflammatory substances such as bradykinin in response to iron-catalyzed generation of toxic free radicals. Since ACE inhibitors decrease the breakdown of kinins, it is conceivable that they may potentiate these reactions.",
+  "Management": "No specific intervention is necessary to avert a potential interaction. However, patients should be closely monitored during and after parenteral iron treatment.",
+  "References": "[1] \"Product Information. Ferrlecit (sodium ferric gluconate complex).\" sanofi-aventis, Bridgewater, NJ. | [2] Michael B, Coyne DW, Folkert VW, Dahl NV, Warnock DG \"Sodium ferric gluconate complex in haemodialysis patients: a prospective evaluation of long-term safety.\" Nephrol Dial Transplant 19 (2004): 1576-80 | [3] \"Product Information. INFeD (iron dextran).\" Schein Pharmaceuticals Inc, Florham Park, NJ. | [4] Michael B, Coyne DW, Fishbane S, et al. \"Sodium ferric gluconate complex in hemodialysis patients: Adverse reactions compared to placebo and iron dextran.\" Kidney Int 61 (2002): 1830-1839 | [5] Rolla G, Bucca C, Brussino L \"Systemic reactions to intravenous iron therapy in patients receiving angiotensin converting enzyme inhibitor .\" J Allergy Clin Immunol 93 (1994): 1074-5 | [6] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [7] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [8] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

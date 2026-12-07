@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Cannabidiol",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Cannabidiol",
+  "Level": "Moderate",
+  "Interaction_ID": "55200",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of cannabidiol with calcineurin or mammalian target of rapamycin (mTOR) inhibitors may increase the serum levels of the calcineurin or mTOR inhibitor and the risk of adverse effects. The mechanism for this interaction is not clearly understood.",
+  "Management": "Although the interaction has not been studied, caution is advised if cannabidiol is coadministered with calcineurin or mTOR inhibitors. Clinical and laboratory monitoring should be considered whenever cannabidiol is added to or withdrawn from therapy with a calcineurin or mTOR inhibitor, and the dosage of the calcineurin or mTOR inhibitor adjusted as necessary. Patients should be monitored for development of adverse effects associated with the calcineurin or mTOR inhibitor.",
+  "References": "[1] \"Product Information. Epidiolex (cannabidiol).\" Greenwich Biosciences Inc, Carlsbad, CA. | [2] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] \"Product Information. Epidiolex (cannabidiol).\" Greenwich Biosciences Inc, Carlsbad, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Pipecuronium",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Pipecuronium",
+  "Level": "Moderate",
+  "Interaction_ID": "3445",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Lidocaine may enhance the effect of neuromuscular blocking agents. The mechanism is not known, but may include inhibition of acetylcholine release from presynaptic neurons.",
+  "Management": "Patients should be closely monitored for increased and/or prolonged neuromuscular blockade and apnea during and after concomitant therapy.",
+  "References": "[1] Harrah MD, Way WL, Katzung BG \"The interaction of d-tubocurarine with antiarrhythmic drugs.\" Anesthesiology 33 (1970): 406-10 | [2] Bruckner J, Thomas KC, Bikhazi GB, Foldes FF \"Neuromuscular drug interactions of clinical importance.\" Anesth Analg 59 (1980): 678-82 | [3] Fukuda S, Wakuta K, Ishikawa T, Oshita S, Sakabe T, Takeshita H \"Lidocaine modifies the effect of succinylcholine on muscle oxygen consumption in dogs.\" Anesth Analg 66 (1987): 325-8 | [4] Pouttu J, Tuominen MK, Rosenberg PH \"Cardiovascular responses caused by the combination of lidocaine and vecuronium in the induction of general anaesthesia.\" Acta Anaesthesiol Scand 32 (1988): 549-52 | [5] Matsuo S, Rao DBS, Chaudry I, Foldes FF \"Interaction of muscle relaxants and local anesthetics at the neuromuscular junction.\" Anesth Analg 57 (1978): 580-7 | [6] Miller RD, Way WL \"Inhibition of succinylcholine-induced increased intragastric pressure by nondepolarizing muscle relaxants and lidocaine.\" Anesthesiology 34 (1971): 185-8"
+}

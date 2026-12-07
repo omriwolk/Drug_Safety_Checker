@@ -1,0 +1,12 @@
+{
+  "name": "Thiabendazole<->Osilodrostat",
+  "Drug_A": "Thiabendazole",
+  "Drug_B": "Osilodrostat",
+  "Level": "Moderate",
+  "Interaction_ID": "148479",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with osilodrostat may increase the plasma concentrations of drugs that are metabolized by CYP450 1A2 and/or 2C19. Osilodrostat has been shown to be a moderate inhibitor of CYP450 1A2 and a mild to borderline moderate inhibitor of CYP450 2C19.",
+  "Management": "Caution is advised when osilodrostat is used concurrently with drugs that are substrates of CYP450 1A2 and/or 2C19, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever osilodrostat is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Isturisa (osilodrostat).\" Recordati Rare Diseases Inc, Lebanon, NJ."
+}

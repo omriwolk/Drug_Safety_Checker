@@ -1,0 +1,12 @@
+{
+  "name": "Sulfadiazine<->Celecoxib",
+  "Drug_A": "Sulfadiazine",
+  "Drug_B": "Celecoxib",
+  "Level": "Moderate",
+  "Interaction_ID": "23615",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 may increase the plasma concentrations of celecoxib, which is primarily metabolized by the isoenzyme. The possibility of prolonged and/or increased pharmacologic effects of celecoxib should be considered.",
+  "Management": "Clinical monitoring for altered effects of celecoxib is recommended following initiation or discontinuation of a CYP450 2C9 inhibitor. Dosage adjustments may be required if an interaction is suspected. Patients should be advised to notify their physician if they experience potential signs and symptoms of celecoxib toxicity such as abdominal pain, black or tarry stools, nausea, vomiting, lethargy, fluid retention, swelling of legs, and worsening heart failure.",
+  "References": "[1] \"Product Information. Celebrex (celecoxib).\" Searle, Chicago, IL."
+}

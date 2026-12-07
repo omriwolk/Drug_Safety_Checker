@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->Iron",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "Iron",
+  "Level": "Moderate",
+  "Interaction_ID": "127157",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The profound hypochlorhydria induced by proton pump inhibitors (PPIs) may impair the gastrointestinal absorption of nonheme iron, a process that is dependent on an acidic environment.",
+  "Management": "Patients with iron deficiency may not respond adequately to oral iron replacement therapy during coadministration of proton pump inhibitors. If an interaction is suspected after ruling out other causes, it may be appropriate to discontinue the proton pump inhibitor or consider administering iron parenterally.",
+  "References": "[1] \"Product Information. Prilosec (omeprazole).\" Merck & Co, Inc, West Point, PA. | [2] \"Product Information. Kapidex (dexlansoprazole).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [3] Hutchison C, Geissler CA, Powell JJ, Bomford A \"Proton pump inhibitors suppress absorption of dietary non-haem iron in hereditary haemochromatosis.\" Gut 56 (2007): 1291-5 | [4] \"Product Information. Protonix (pantoprazole)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [5] Nand S, Tanvetyanon T \"Proton pump inhibitors and iron deficiency: is the connection real?\" South Med J 97 (2004): 799 | [6] Sharma VR, Brannon MA, Carloss EA \"Effect of omeprazole on oral iron replacement in patients with iron deficiency anemia.\" South Med J 97 (2004): 887-9 | [7] \"Product Information. Aciphex (rabeprazole)\" Janssen Pharmaceuticals, Titusville, NJ. | [8] Stewart CA, Termanini B, Sutliff VE, et al \"Iron absorption in patients with Zollinger-Ellison syndrome treated with long-term gastric acid antisecretory therapy.\" Aliment Pharmacol Ther 12 (1998): 83-98 | [9] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [10] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [11] \"Product Information. Nexium (esomeprazole)\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [12] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

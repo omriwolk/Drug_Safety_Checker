@@ -1,0 +1,12 @@
+{
+  "name": "Donepezil<->Primaquine",
+  "Drug_A": "Donepezil",
+  "Drug_B": "Primaquine",
+  "Level": "Minor",
+  "Interaction_ID": "90372",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 and/or 3A4 may increase the plasma concentrations of donepezil, which is primarily metabolized by these isoenzymes.",
+  "Management": "-",
+  "References": "[1] Tiseo PJ, Perdomo CA, Friedhoff LT \"Concurrent administration of donepezil HCl and ketoconazole: assessment of pharmacokinetic changes following single and multiple doses.\" Br J Clin Pharmacol 46 (1998): 30-4 | [2] \"Product Information. Aricept (donepezil).\" Pfizer US Pharmaceuticals, New York, NY. | [3] Rojas-Fernandez C, Fisher C \"Drug interactions and donepezil.\" J Am Geriat Soc 40 (2000): 597-8"
+}

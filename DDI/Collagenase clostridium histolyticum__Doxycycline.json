@@ -1,0 +1,12 @@
+{
+  "name": "Collagenase clostridium histolyticum<->Doxycycline",
+  "Drug_A": "Collagenase clostridium histolyticum",
+  "Drug_B": "Doxycycline",
+  "Level": "Moderate",
+  "Interaction_ID": "7854",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: In vitro, tetracycline derivatives inhibit matrix metalloproteinase-mediated collagen degradation. Clinical data are lacking.",
+  "Management": "It is recommended that collagenase clostridium histolyticum should not be administered to patients who have received tetracycline antibiotics within the previous 14 days.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [3] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

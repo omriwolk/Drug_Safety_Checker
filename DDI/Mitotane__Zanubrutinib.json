@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Zanubrutinib",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Zanubrutinib",
+  "Level": "Major",
+  "Interaction_ID": "123420",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of zanubrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of zanubrutinib with potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA. | [2] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

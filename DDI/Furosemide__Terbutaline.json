@@ -1,0 +1,12 @@
+{
+  "name": "Furosemide<->Terbutaline",
+  "Drug_A": "Furosemide",
+  "Drug_B": "Terbutaline",
+  "Level": "Moderate",
+  "Interaction_ID": "184798",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with beta-2 adrenergic agonists may potentiate the hypokalemic effects of potassium-wasting diuretics. Beta-2 agonists can cause clinically significant but usually transient decreases in serum potassium concentrations. Since QT prolongation is a possible side effect of beta-2 agonists, exacerbation of hypokalemia may increase the risk of torsade de pointes and other serious arrhythmias. The interaction may be more likely with systemic or nebulized formulations of beta-2 agonists, high dosages of inhaled beta-2 agonists, or concomitant theophylline or corticosteroid therapy.",
+  "Management": "Caution is advised when beta-2 agonists are used with potassium-wasting diuretics. Serum potassium level and cardiovascular status should be monitored, especially if the beta-2 agonist is administered systemically or by nebulizer. Patients should be advised to notify their physician if they experience potential signs and symptoms of hypokalemia such as fatigue, weakness, myalgia, muscle cramps, numbness, tingling, abdominal pain, constipation, palpitation, and irregular heartbeat.",
+  "References": "[1] \"Product Information. Proventil (albuterol).\" Schering Laboratories, Kenilworth, NJ. | [2] \"Product Information. Combivent (albuterol-ipratropium).\" Boehringer-Ingelheim, Ridgefield, CT. | [3] Lipworth BJ, McDevitt DG, Struthers AD \"Prior treatment with diuretic augments the hypokalemic and electrocardiographic effects of inhaled albuterol.\" Am J Med 86 (1989): 653-7 | [4] \"Product Information. Striverdi Respimat (olodaterol).\" Boehringer Ingelheim, Ridgefield, CT. | [5] \"Product Information. Brovana (arformoterol).\" Sepracor Inc, Marlborough, MA. | [6] \"Product Information. Breo Ellipta (fluticasone-vilanterol).\" GlaxoSmithKline, Research Triangle Park, NC. | [7] \"Product Information. Brethaire (terbutaline).\" Novartis Pharmaceuticals, East Hanover, NJ. | [8] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

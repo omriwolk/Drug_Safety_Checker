@@ -1,0 +1,12 @@
+{
+  "name": "Glucagon<->Levobunolol (ophthalmic)",
+  "Drug_A": "Glucagon",
+  "Drug_B": "Levobunolol (ophthalmic)",
+  "Level": "Minor",
+  "Interaction_ID": "129998",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Beta-blockers may blunt the hyperglycemic reaction to glucagon by interfering with beta-adrenergic-mediated hyperglycemic counter-regulatory mechanisms.",
+  "Management": "-",
+  "References": "[1] Mills GA, Horn JR \"B-blockers and glucose control.\" Drug Intell Clin Pharm 19 (1985): 246-51 | [2] Smith RC, Wilkinson J, Hull RL \"Glucagon for propranolol overdose.\" JAMA 254 (1985): 2412 | [3] Smith RC, Wilkinson DO, Hull RL \"Glucagon for propranolol overdose.\" JAMA 254 (1985): 2412 | [4] Messerli FH, Kuchel O, Tolis G, Hamet P, Fraysse J, Genest J \"Effects of B-adrenergic blockade on plasma cyclic AMP and blood sugar responses to glucagon and isoproterenol in man.\" Int J Clin Pharmacol 14 (1976): 189-94 | [5] Pun KK, Yeung CK, Chak W, et al \"Effects of selective and non-selective beta-blockers on the alanine and free fatty acid responses to glucagon challenge in hemodialysis patients.\" Clin Nephrol 26 (1986): 222-6"
+}

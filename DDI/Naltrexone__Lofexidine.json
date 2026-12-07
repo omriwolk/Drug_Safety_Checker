@@ -1,0 +1,12 @@
+{
+  "name": "Naltrexone<->Lofexidine",
+  "Drug_A": "Naltrexone",
+  "Drug_B": "Lofexidine",
+  "Level": "Moderate",
+  "Interaction_ID": "126159",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with lofexidine may decrease the rate and extent of the gastrointestinal absorption of naltrexone. The mechanism of interaction has not been established. Naltrexone did not significantly alter the single-dose pharmacokinetics of lofexidine.",
+  "Management": "The efficacy of oral naltrexone may be reduced if used concomitantly within 2 hours of lofexidine administration. The interaction is not expected when naltrexone is administered by non-oral routes. Administration of oral naltrexone and lofexidine should be separated by at least two hours, if possible.",
+  "References": "[1] \"Product Information. Lucemyra (lofexidine).\" US WorldMeds LLC, Louisville , KY. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

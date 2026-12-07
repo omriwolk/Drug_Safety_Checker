@@ -1,0 +1,12 @@
+{
+  "name": "Amprenavir<->Abiraterone",
+  "Drug_A": "Amprenavir",
+  "Drug_B": "Abiraterone",
+  "Level": "Minor",
+  "Interaction_ID": "1300",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole, a potent inhibitor of CYP450 3A4, had no clinically relevant effect on the pharmacokinetics of abiraterone in healthy volunteers. Although abiraterone has been shown in vitro to be a substrate of CYP450 3A4, no particular precaution appears necessary when prescribed with potent inhibitors of CYP450 3A4.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA. | [2] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA."
+}

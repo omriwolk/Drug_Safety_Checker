@@ -1,0 +1,12 @@
+{
+  "name": "Ethinylestradiol<->Glecaprevir",
+  "Drug_A": "Ethinylestradiol",
+  "Drug_B": "Glecaprevir",
+  "Level": "Major",
+  "Interaction_ID": "300008",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration of ethinyl estradiol with glecaprevir-pibrentasvir may increase the risk of alanine aminotransferase (ALT) elevations. In clinical trials, women using ethinyl estradiol-containing medications such as combined oral contraceptives were significantly more likely to have ALT elevations, in some cases greater than 20 times the upper limit of normal. ALT elevations are also associated with glecaprevir, particularly at high exposures, thus an additive risk may occur. Pharmacokinetically, glecaprevir-pibrentasvir may increase the plasma concentrations of ethinyl estradiol, presumably due to mild inhibition of CYP450 3A4-mediated metabolism.",
+  "Management": "Concomitant use of ethinyl estradiol-containing medications with glecaprevir-pibrentasvir is not recommended and is considered contraindicated by some authorities.",
+  "References": "[1] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical (2017):"
+}

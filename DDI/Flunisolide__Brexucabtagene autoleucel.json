@@ -1,0 +1,12 @@
+{
+  "name": "Flunisolide<->Brexucabtagene autoleucel",
+  "Drug_A": "Flunisolide",
+  "Drug_B": "Brexucabtagene autoleucel",
+  "Level": "Major",
+  "Interaction_ID": "183320",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Prophylactic use of systemic corticosteroids prior to the administration of brexucabtagene autoleucel may interfere with the therapeutic effects of brexucabtagene autoleucel. The mechanism for this interaction has not been delineated. Administration of systemic corticosteroids in an effort to manage brexucabtagene autoleucel-related toxicities does not affect the expansion and persistence of cells.",
+  "Management": "The prophylactic use of systemic corticosteroids prior to the administration of brexucabtagene autoleucel is not recommended. However, systemic corticosteroids may be used for the management of brexucabtagene autoleucel-related adverse effects, such as cytokine release syndrome and neurological-related toxicities, without affecting the expansion and persistence of cells.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

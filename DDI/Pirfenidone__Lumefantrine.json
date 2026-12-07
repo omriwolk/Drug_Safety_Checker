@@ -1,0 +1,12 @@
+{
+  "name": "Pirfenidone<->Lumefantrine",
+  "Drug_A": "Pirfenidone",
+  "Drug_B": "Lumefantrine",
+  "Level": "Moderate",
+  "Interaction_ID": "293416",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate or potent inhibitors of CYP450 2C9, 2C19, 2D6, and/or 2E1 may increase the plasma concentrations of pirfenidone, especially when used in addition to a moderate or potent CYP450 1A2 inhibitor.",
+  "Management": "Concomitant use of pirfenidone with moderate or potent inhibitors of CYP450 2C9, 2C19, 2D6, and/or 2E1 in addition to a moderate or potent inhibitor of CYP450 1A2 (e.g., certain fluoroquinolones, oral contraceptives, deferasirox, methoxsalen, mexiletine, thiabendazole, ticlopidine, zileuton) should be avoided. No particular precaution is necessary if pirfenidone and CYP450 2C9, 2C19, 2D6, and/or 2E1 inhibitors are coadministered without a moderate or potent CYP450 1A2 inhibitor. However, a prolonged duration of monitoring for adverse effects may be required depending on the elimination half-life of the concomitant drug. For example, it should be noted that rolapitant, a moderate CYP450 2D6 inhibitor, may increase plasma concentrations and the risk of adverse effects of pirfenidone for at least 28 days after administration of rolapitant.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc (2013): | [3] \"Product Information. Varubi (rolapitant).\" Tesaro Inc. (2015):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Rilpivirine",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Rilpivirine",
+  "Level": "Moderate",
+  "Interaction_ID": "98391",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant use of oral azole antifungal agents and supratherapeutic doses of rilpivirine (150 mg daily) may increase the plasma concentrations of rilpivirine and may modestly decrease the plasma concentrations of the antifungal. The mechanism is inhibition of CYP450 3A4-mediated metabolism by the antifungal agent and induction of metabolism by rilpivirine.",
+  "Management": "Patients should be monitored for breakthrough fungal infections during concomitant therapy. A rilpivirine dose adjustment is not required.",
+  "References": "[1] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Edurant (rilpivirine).\" Tibotec Pharmaceuticals, Titusville, NJ. | [5] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [6] \"Product Information. Viread (tenofovir).\" Gilead Sciences, Foster City, CA."
+}

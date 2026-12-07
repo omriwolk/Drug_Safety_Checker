@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Fluvastatin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Fluvastatin",
+  "Level": "Moderate",
+  "Interaction_ID": "182996",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with fluconazole may significantly increase the plasma concentrations of fluvastatin. The mechanism is fluconazole inhibition of CYP450 2C9, the isoenzyme primarily responsible for the metabolic clearance of fluvastatin.",
+  "Management": "Because of the increased risk of musculoskeletal toxicity (e.g., severe myopathy, rhabdomyolysis) associated with high levels of HMG-CoA reductase inhibitory activity in plasma, fluconazole should preferably not be given with fluvastatin. It may be advisable to temporarily discontinue fluvastatin during and for a few days after fluconazole therapy, or consider using another azole antifungal agent such as ketoconazole or itraconazole that is less likely to interfere with CYP450 2C9 metabolism. Alternatively, pravastatin has been shown to lack significant interaction with fluconazole and may be a reasonable substitute for fluvastatin. If fluconazole is used with fluvastatin, patients should be closely monitored for early signs and symptoms of myopathy. All patients treated with HMG-CoA reductase inhibitors should be advised to promptly report any unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever. Therapy should be discontinued if creatine kinase is markedly elevated in the absence of strenuous exercise or if myopathy is otherwise suspected or diagnosed.",
+  "References": "[1] Kantola T, Backman JT, Niemi M, Kivisto KT, Neuvonen PJ \"Effect of fluconazole on plasma fluvastatin and pravastatin concentrations.\" Eur J Clin Pharmacol 56 (2000): 225-9 | [2] \"Product Information. Lescol (fluvastatin).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

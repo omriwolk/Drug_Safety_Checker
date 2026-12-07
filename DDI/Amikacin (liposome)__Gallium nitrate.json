@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin (liposome)<->Gallium nitrate",
+  "Drug_A": "Amikacin (liposome)",
+  "Drug_B": "Gallium nitrate",
+  "Level": "Major",
+  "Interaction_ID": "184977",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Concomitant use of gallium nitrate and aminoglycosides may increase the risk that severe renal insufficiency will develop in patients with hypercalcemia of malignancy.",
+  "Management": "Adequate hydration and close monitoring of renal function are recommended. The manufacturer recommends discontinuing gallium nitrate before starting therapy with other nephrotoxic agents.",
+  "References": "[1] \"Product Information. Ganite (gallium nitrate).\" Fujisawa, Deerfield, IL."
+}

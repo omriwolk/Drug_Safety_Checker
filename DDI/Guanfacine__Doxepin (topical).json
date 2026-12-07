@@ -1,0 +1,12 @@
+{
+  "name": "Guanfacine<->Doxepin (topical)",
+  "Drug_A": "Guanfacine",
+  "Drug_B": "Doxepin (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "91526",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "One case report suggests that tricyclic antidepressants may decrease the antihypertensive effect of guanfacine. The mechanism is unknown.",
+  "Management": "The patient's blood pressure should be monitored during concomitant therapy and after discontinuation or dose change of the antidepressant. An alternative antihypertensive (e.g., beta adrenergic blocking agent, diuretic) may be considered.",
+  "References": "[1] Buckley M, Feely J \"Antagonism of antihypertensive effect of guanfacine by tricyclic antidepressants.\" Lancet 337 (1991): 1173-4 | [2] \"Product Information. Tenex (guanfacine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Intuniv (guanfacine).\" Shire US Inc, Florence, KY."
+}

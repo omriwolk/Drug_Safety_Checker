@@ -1,0 +1,12 @@
+{
+  "name": "Quetiapine<->Idelalisib",
+  "Drug_A": "Quetiapine",
+  "Drug_B": "Idelalisib",
+  "Level": "Major",
+  "Interaction_ID": "158781",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of quetiapine, which is primarily metabolized by the isoenzyme.",
+  "Management": "The dosage of quetiapine should be reduced when prescribed with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, posaconazole, voriconazole, conivaptan, nefazodone, cobicistat, delavirdine, protease inhibitors, and ketolide and certain macrolide antibiotics. The product labeling recommends a reduction to one-sixth of the original dosage. Following discontinuation of the CYP450 3A4 inhibitor, the dosage of quetiapine should be increased by 6-fold.",
+  "References": "[1] DeVane CL, Nemeroff CB \"Clinical pharmacokinetics of quetiapine - An atypical antipsychotic.\" Clin Pharmacokinet 40 (2001): 509-22 | [2] Hantson P, Di Fazio V, Wallemacq P \"Toxicokinetic interaction between quetiapine and antiretroviral therapy following quetiapine overdose.\" Drug Metab Lett 4 (2010): 7-8 | [3] Geraci MJ, McCoy SL, Crum PM, Patel RA \"Antipsychotic-induced priapism in an HIV patient: a cytochrome P450-mediated drug interaction.\" Int J Emerg Med 3 (2010): 81-4 | [4] Spina E, de Leon J \"Metabolic drug interactions with newer antipsychotics: a comparative review.\" Basic Clin Pharmacol Toxicol 100 (2007): 4-22 | [5] Grimm SW, Richtand NM, Winter HR, Stams KR, Reele SB \"Effects of cytochrome P450 3A modulators ketoconazole and carbamazepine on quetiapine pharmacokinetics.\" Br J Clin Pharmacol 61 (2006): 58-69 | [6] Urichuk L, Prior TI, Dursun S, Baker G \"Metabolism of atypical antipsychotics: involvement of cytochrome p450 enzymes and relevance for drug-drug interactions.\" Curr Drug Metab 9 (2008): 410-8 | [7] Schulz-Du Bois C, Schulz-Du Bois AC, Bewig B, et al. \"Major increase of quetiapine steady-state plasma concentration following co-administration of clarithromycin: confirmation of the pharmacokinetic interaction potential of quetiapine.\" Pharmacopsychiatry 41 (2008): 258-9 | [8] Spina E, Scordo MG, D'Arrigo C \"Metabolic drug interactions with new psychotropic agents.\" Fundam Clin Pharmacol 17 (2003): 517-38 | [9] \"Product Information. Seroquel (quetiapine).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

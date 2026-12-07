@@ -1,0 +1,12 @@
+{
+  "name": "Quinidine<->Magnesium carbonate",
+  "Drug_A": "Quinidine",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "192316",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with drugs that can increase urinary pH such as antacids, carbonic anhydrase inhibitors, or urinary alkalinizers may decrease the urinary excretion of quinidine. The proposed mechanism is increased renal tubular reabsorption due to reduced ionization of quinidine in alkaline urine.",
+  "Management": "Caution is advised if quinidine is used with agents that can increase urinary pH. Quinidine levels may need to be monitored more closely following addition or discontinuation of these agents, and the quinidine dosage adjusted as necessary. Patients should be advised to seek medical attention if they experience symptoms that could indicate quinidine toxicity such as tinnitus, hearing loss, visual disturbances, diarrhea, headache, dizziness, palpitations, syncope, or irregular heartbeats.",
+  "References": "[1] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [2] Mauro VF, Mauro LS, Fraker TD Jr, Temesy-Armos PN, Somani P \"Effect of aluminum hydroxide gel on quinidine gluconate absorption.\" DICP 24 (1990): 252-4 | [3] Romankiewicz JA, Reidenberg M, Drayer D, Franklin JE \"The noninterference of aluminum hydroxide gel with quinidine sulfate absorption: An approach to control quinidine-induced diarrhea.\" Am Heart J 96 (1978): 518-20 | [4] Gerhardt RE, Knouss RF, Thyrum PT, et al \"Quinidine excretion in aciduria and alkaluria.\" Ann Intern Med 71 (1969): 927-33 | [5] Zinn MB \"Quinidine intoxication from alkali ingestion.\" Tex Med 66 (1970): 64-6 | [6] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [7] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [8] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [9] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

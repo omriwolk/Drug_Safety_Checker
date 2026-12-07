@@ -1,0 +1,12 @@
+{
+  "name": "Sodium cellulose phosphate<->Burosumab",
+  "Drug_A": "Sodium cellulose phosphate",
+  "Drug_B": "Burosumab",
+  "Level": "Major",
+  "Interaction_ID": "51457",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of burosumab with oral phosphate and/or active vitamin D analogs may increase the risk of hyperphosphatemia and hypervitaminosis D due to additive pharmacologic effects. Increases in serum phosphorus to above the upper limit of normal may be associated with an increased risk of nephrocalcinosis.",
+  "Management": "Oral phosphate and active vitamin D analogs should be discontinued one week prior to initiation of burosumab treatment. Fasting serum phosphorus concentration should be below the reference range for age prior to initiation of treatment.",
+  "References": "[1] \"Product Information. Crysvita (burosumab).\" Ultragenyx Pharmaceutical, Novato, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Atazanavir<->Clarithromycin",
+  "Drug_A": "Atazanavir",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "34437",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with atazanavir may significantly increase the plasma concentration of clarithromycin but decrease that of the active metabolite, 14-OH clarithromycin. The mechanism is atazanavir inhibition of CYP450 3A4, the isoenzyme responsible for the metabolism of clarithromycin.",
+  "Management": "Because increased plasma concentrations of clarithromycin may cause prolongation of the QT interval of the electrocardiogram, a dose reduction of clarithromycin by 50% is recommended for patients with moderate renal insufficiency (CrCl 30 to 60 mL/min) and a dose reduction by 75% is recommended for patients with severe renal insufficiency (CrCl less than 30 mL/min). The daily dose of clarithromycin should not exceed 1000 mg during concomitant use with protease inhibitors. In addition, because plasma concentrations of the active metabolite is significantly reduced, alternative therapy should be considered for indications other than infections due to Mycobacterium avium complex. Some authorities recommend avoiding the use of the fixed combination atazanavir-cobicistat with clarithromycin.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [3] \"Product Information. Reyataz (atazanavir).\" Bristol-Myers Squibb, Princeton, NJ. | [4] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Betaxolol<->Iohexol",
+  "Drug_A": "Betaxolol",
+  "Drug_B": "Iohexol",
+  "Level": "Moderate",
+  "Interaction_ID": "42514",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited data suggest that patients receiving beta-blockers may have an increased risk of severe hypotensive and/or hypersensitivity reactions to parenteral iodinated contrast media. In addition, allergic/anaphylactoid reactions in these patients may be more difficult to treat.",
+  "Management": "Patients who have received beta-blockers should be closely monitored for adverse reactions to iodinated contrast media. If anaphylaxis occurs, clinicians should be aware that beta-blockers may attenuate the response to epinephrine. Thus, larger doses of epinephrine may be necessary to overcome the bronchospasm, although such large doses can also cause excessive alpha-adrenergic stimulation resulting in hypertension, reflex bradycardia, heart block, and possible potentiation of bronchospasm. Alternative treatments recommended include vigorous supportive care (e.g., fluids) and the use of parenteral beta-agonists for bronchospasm and norepinephrine for hypotension.",
+  "References": "[1] \"Product Information. Osmovist 240 (iotrolan).\" Berlex Canada Inc, Lachine, QC. | [2] Costa N \"Understanding contrast media.\" J Infus Nurs 27 (2004): 302-12 | [3] \"Product Information. Visipaque (iodixanol).\" Nycomed Inc, Princeton, NJ. | [4] \"Product Information. Ultravist (iopromide).\" Berlex, Richmond, CA."
+}

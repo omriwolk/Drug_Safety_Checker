@@ -1,0 +1,12 @@
+{
+  "name": "Nizatidine<->Sonidegib",
+  "Drug_A": "Nizatidine",
+  "Drug_B": "Sonidegib",
+  "Level": "Minor",
+  "Interaction_ID": "145341",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with proton pump inhibitors or H2-receptor antagonists may decrease the plasma concentrations of sonidegib. The mechanism of interaction has not been described.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

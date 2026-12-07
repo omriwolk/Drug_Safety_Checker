@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin (liposome)<->Vancomycin",
+  "Drug_A": "Amikacin (liposome)",
+  "Drug_B": "Vancomycin",
+  "Level": "Moderate",
+  "Interaction_ID": "114873",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "When administered concomitantly, glycopeptide antibiotics and parenteral aminoglycosides or oral neomycin may have additive nephrotoxic or neurotoxic effects.",
+  "Management": "If these drugs must be used together, renal function and serum drug concentrations should be monitored.",
+  "References": "[1] Pauly DJ, Musa DM, Lestico MR, Lindstrom MJ, Hetsko CM \"Risk of nephrotoxicity with combination vancomycin-aminoglycoside antibiotic therapy.\" Pharmacotherapy 10 (1990): 378-82 | [2] Odio C, McCracken GH, Nelson JD \"Nephrotoxicity associated with vancomycin-aminoglycoside therapy in four children.\" J Pediatr 105 (1984): 491-2 | [3] Dean RP, Wagner DJ, Tolpin MD \"Vancomycin/aminoglycoside nephrotoxicity.\" J Pediatr 106 (1985): 861-2 | [4] Sorrell TC, Collignon PJ \"A prospective study of adverse reactions associated with vancomycin therapy.\" J Antimicrob Chemother 16 (1985): 235-41 | [5] Downs NJ, Neihart RE, Dolezal JM, Hodges GR \"Mild nephrotoxicity associated with vancomycin use.\" Arch Intern Med 149 (1989): 1777-81 | [6] Farber BF, Moellering RC Jr \"Retrospective study of the toxicity of preparations of vancomycin from 1974 to 1981.\" Antimicrob Agents Chemother 23 (1983): 138-41"
+}

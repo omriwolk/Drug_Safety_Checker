@@ -1,0 +1,12 @@
+{
+  "name": "Pimecrolimus (topical)<->Danazol",
+  "Drug_A": "Pimecrolimus (topical)",
+  "Drug_B": "Danazol",
+  "Level": "Minor",
+  "Interaction_ID": "78468",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with CYP450 3A inhibitors may increase the plasma concentrations of pimecrolimus, which has been shown in vitro to undergo metabolism by this subfamily of hepatic microsomal enzymes. Although clinically significant drug interactions are not expected due to minimal systemic absorption of topically administered pimecrolimus, the possibility cannot be ruled out.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Elidel (pimecrolimus topical).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

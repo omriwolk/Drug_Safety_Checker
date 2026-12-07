@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Amiodarone",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Amiodarone",
+  "Level": "Moderate",
+  "Interaction_ID": "21429",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "One case report suggests that coadministration of amiodarone and cyclophosphamide may result in increased risk of pulmonary toxicity. The exact mechanism of interaction is unknown, although both agents can individually cause pulmonary toxicity such as pulmonary fibrosis and interstitial pneumonitis and may have additive effects on the lungs during coadministration.",
+  "Management": "Caution is advised during coadministration of amiodarone and cyclophosphamide, particularly at high dosages. Patients should be advised to notify their physician if they experience cough, dyspnea, or any new respiratory symptoms.",
+  "References": "[1] Bhagat R, Sporn TA, Long GD, Folz RJ \"Amiodarone and cyclophosphamide: potential for enhanced lung toxicity.\" Bone Marrow Transplant 27 (2001): 1109-11 | [2] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [3] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [4] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lonafarnib<->Regorafenib",
+  "Drug_A": "Lonafarnib",
+  "Drug_B": "Regorafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "160336",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of regorafenib and decrease the plasma concentrations of its active metabolites.",
+  "Management": "Concomitant use of regorafenib with potent CYP450 3A4 inhibitors should generally be avoided. Some authorities recommend avoiding concomitant use of regorafenib during and for 2 weeks after treatment with itraconazole.",
+  "References": "[1] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [6] \"Product Information. Stivarga (regorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

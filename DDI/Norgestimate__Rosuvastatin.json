@@ -1,0 +1,12 @@
+{
+  "name": "Norgestimate<->Rosuvastatin",
+  "Drug_A": "Norgestimate",
+  "Drug_B": "Rosuvastatin",
+  "Level": "Minor",
+  "Interaction_ID": "292846",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with rosuvastatin may increase the plasma concentrations of certain oral contraceptive hormones. The mechanism of interaction has not been established.",
+  "Management": "Concurrent use of rosuvastatin and oral contraceptives is not recommended. If simultaneous use is necessary, we recommend reducing the pill while adding additional contraception.",
+  "References": "[1] \"Product Information. Crestor (rosuvastatin).\" AstraZeneca Pharma Inc (2003):"
+}

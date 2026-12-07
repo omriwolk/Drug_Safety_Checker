@@ -1,0 +1,12 @@
+{
+  "name": "Mitoxantrone<->Midostaurin",
+  "Drug_A": "Mitoxantrone",
+  "Drug_B": "Midostaurin",
+  "Level": "Moderate",
+  "Interaction_ID": "123489",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of mitoxantrone, which is a substrate of the efflux transporter also known as ABCB1 or MDR1. The interaction has been studied with cyclosporine, a potent P-gp inhibitor.",
+  "Management": "Caution is advised if mitoxantrone is prescribed in combination with a P-gp inhibitor. Patients should be closely monitored for increased adverse effects including cardiotoxicity and myelosuppression.",
+  "References": "[1] \"Product Information. Novantrone (mitoxantrone).\" Immunex Corporation, Seattle, WA. | [2] \"Multum Information Services, Inc. Expert Review Panel\" | [3] \"Product Information. Novantrone (mitoxantrone).\" Immunex Corporation, Seattle, WA. | [4] \"Multum Information Services, Inc. Expert Review Panel\" | [5] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

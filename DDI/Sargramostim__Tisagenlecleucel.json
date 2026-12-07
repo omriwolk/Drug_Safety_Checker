@@ -1,0 +1,12 @@
+{
+  "name": "Sargramostim<->Tisagenlecleucel",
+  "Drug_A": "Sargramostim",
+  "Drug_B": "Tisagenlecleucel",
+  "Level": "Moderate",
+  "Interaction_ID": "164350",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: Concurrent administration of tisagenlecleucel and hematopoietic growth factors may interfere with the pharmacologic effects of both, since the former targets B-cell lymphoblasts and the latter stimulate myeloid cell proliferation.",
+  "Management": "Hematopoietic growth factors, particularly granulocyte-macrophage colony-stimulating factor (GM-CSF), are not recommended during the first 3 weeks following tisagenlecleucel administration or until cytokine release syndrome (CRS) has resolved.",
+  "References": "[1] \"Product Information. Kymriah (tisagenlecleucel).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tofacitinib<->Apalutamide",
+  "Drug_A": "Tofacitinib",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27842",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of tofacitinib, which is primarily metabolized by the isoenzyme. The interaction may result in loss of or reduced clinical response.",
+  "Management": "The use of tofacitinib in combination with potent CYP450 3A4 inducers should generally be avoided. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible. The extent to which moderate CYP450 3A4 inducers interact with tofacitinib is unknown.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Xeljanz (tofacitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

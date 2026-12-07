@@ -1,0 +1,12 @@
+{
+  "name": "Naltrexone<->Naloxegol",
+  "Drug_A": "Naltrexone",
+  "Drug_B": "Naloxegol",
+  "Level": "Moderate",
+  "Interaction_ID": "126052",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of naloxegol or naldemedine with other opioid antagonists may result in additive pharmacologic effects and increased risk of opioid withdrawal.",
+  "Management": "Concomitant use of naloxegol or naldemedine with other opioid antagonists should generally be avoided.",
+  "References": "[1] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

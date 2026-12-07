@@ -1,0 +1,12 @@
+{
+  "name": "Mineral oil<->Docusate",
+  "Drug_A": "Mineral oil",
+  "Drug_B": "Docusate",
+  "Level": "Moderate",
+  "Interaction_ID": "89635",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Docusate may increase the toxicity of mineral oil by increasing intestinal absorption of the drug.",
+  "Management": "Concomitant use of docusate and mineral oil should be avoided.",
+  "References": "[1] \"Product Information. Colace (docusate).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

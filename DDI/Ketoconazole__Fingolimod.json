@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Fingolimod",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Fingolimod",
+  "Level": "Moderate",
+  "Interaction_ID": "123065",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole may increase the plasma concentrations of fingolimod and its active metabolite, fingolimod-phosphate. The proposed mechanism is ketoconazole inhibition of fingolimod metabolism via CYP450 4F2 and, to a lesser extent, CYP450 3A4 and 4F12.",
+  "Management": "Caution is advised if fingolimod is prescribed in combination with ketoconazole. Patients should be monitored for increased adverse effects of fingolimod such as immunosuppression, bradycardia and/or AV block during initiation of treatment, blood pressure decreases, and respiratory problems.",
+  "References": "[1] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

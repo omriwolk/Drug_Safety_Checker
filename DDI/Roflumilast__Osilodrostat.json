@@ -1,0 +1,12 @@
+{
+  "name": "Roflumilast<->Osilodrostat",
+  "Drug_A": "Roflumilast",
+  "Drug_B": "Osilodrostat",
+  "Level": "Moderate",
+  "Interaction_ID": "148442",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with CYP450 1A2 inhibitors or dual CYP450 1A2/3A4 inhibitors may increase the systemic exposure to roflumilast and its pharmacologically active N-oxide metabolite.",
+  "Management": "Treatment with roflumilast should be re-evaluated if an interaction is suspected and persistent intolerability occurs. Patients should be advised to contact their physician if they experience increased frequency and/or severity of side effects such as diarrhea, nausea, abdominal pain, weight loss, and headache.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Daxas (roflumilast).\" Nycomed Inc, Princeton, NJ. | [3] \"Product Information. Daliresp (roflumilast).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Daxas (roflumilast).\" Nycomed Inc, Princeton, NJ. | [6] \"Product Information. Daliresp (roflumilast).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

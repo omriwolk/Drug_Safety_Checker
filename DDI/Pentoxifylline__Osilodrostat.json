@@ -1,0 +1,12 @@
+{
+  "name": "Pentoxifylline<->Osilodrostat",
+  "Drug_A": "Pentoxifylline",
+  "Drug_B": "Osilodrostat",
+  "Level": "Moderate",
+  "Interaction_ID": "148405",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 may increase the plasma concentrations of pentoxifylline and its active hydroxy metabolite (M1), both of which are substrates of the isoenzyme.",
+  "Management": "Pharmacologic response to pentoxifylline should be monitored more closely whenever a potent or moderate CYP450 1A2 inhibitor is added to or withdrawn from therapy, and the pentoxifylline dosage adjusted as necessary. Patients should be advised to seek medical attention if they experience serious adverse effects such as bleeding, angina, or arrhythmias.",
+  "References": "[1] \"Product Information. Trental (pentoxifylline).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] Magnusson M, Bergstrand IC, Bjorkman S, Heijl A, Roth B, Hoglund P \"A placebo-controlled study of retinal blood flow changes by pentoxifylline and metabolites in humans.\" Br J Clin Pharmacol 61 (2006): 138-47"
+}

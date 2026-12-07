@@ -1,0 +1,12 @@
+{
+  "name": "Fluorouracil<->Levofloxacin",
+  "Drug_A": "Fluorouracil",
+  "Drug_B": "Levofloxacin",
+  "Level": "Minor",
+  "Interaction_ID": "130281",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data suggest that chemotherapy with antineoplastic agents may reduce the plasma concentrations of oral quinolone antibiotics. The proposed mechanism is decreased quinolone absorption secondary to alteration of intestinal mucosa by cancer chemotherapy.",
+  "Management": "-",
+  "References": "[1] Johnson EJ, MacGowan AP, Potter MN, et al \"Reduced absorption of oral ciprofloxacin after chemotherapy for haematological malignancy.\" J Antimicrob Chemother 25 (1990): 837-42"
+}

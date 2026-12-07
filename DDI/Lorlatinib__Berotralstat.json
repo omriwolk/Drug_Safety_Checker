@@ -1,0 +1,12 @@
+{
+  "name": "Lorlatinib<->Berotralstat",
+  "Drug_A": "Lorlatinib",
+  "Drug_B": "Berotralstat",
+  "Level": "Major",
+  "Interaction_ID": "132720",
+  "DDInter_Level": "Major",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with inducers of P-glycoprotein (P-gp) may significantly decrease the plasma concentrations and pharmacologic effects of berotralstat, a substrate of this efflux transporter.",
+  "Management": "Due to the potential for diminished pharmacologic effects of berotralstat, its concomitant use with P-gp inducers, including but not limited to rifampin and St. John's wort, should be avoided. Alternative therapeutic agents with less P-gp induction potential should be considered whenever possible.",
+  "References": "[1] \"Product Information. Orladeyo (berotralstat).\" BioCryst Pharmaceuticals Inc, Durham, NC. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

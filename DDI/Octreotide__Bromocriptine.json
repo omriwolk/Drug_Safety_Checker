@@ -1,0 +1,12 @@
+{
+  "name": "Octreotide<->Bromocriptine",
+  "Drug_A": "Octreotide",
+  "Drug_B": "Bromocriptine",
+  "Level": "Moderate",
+  "Interaction_ID": "49684",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with somatostatin analogs may increase the plasma concentrations of bromocriptine. The mechanism may involve inhibition of CYP450 3A4 metabolism secondary to suppression of growth hormones by somatostatin analogs.",
+  "Management": "Caution is advised when bromocriptine is prescribed in combination with somatostatin analogs. Monitoring for increased adverse effects is recommended, including: nausea; vomiting; dizziness; hypotension; somnolence or sudden sleep onset, particularly in patients with Parkinson's disease; and cold-sensitive digital vasospasm in acromegalic patients.",
+  "References": "[1] \"Product Information. Parlodel (bromocriptine).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [2] \"Product Information. Somatuline Depot (lanreotide).\" Ipsen Inc, Milford, MA. | [3] \"Product Information. Signifor (pasireotide).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Flogstad AK, Halse J, Grass P, Abisch E, Djoseland O, Kutz K, Bodd E, Jervell J, Flgstad AK, Djseland O \"A comparison of octreotide, bromocriptine, or a combination of both drugs in acromegaly.\" J Clin Endocrinol Metab 79 (1994): 461-5 | [5] \"Product Information. Sandostatin (octreotide).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

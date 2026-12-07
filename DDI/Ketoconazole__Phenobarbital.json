@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Phenobarbital",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Phenobarbital",
+  "Level": "Moderate",
+  "Interaction_ID": "123222",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of potent CYP450 3A4 inducers may significantly reduce itraconazole and ketoconazole serum levels. The mechanism appears to be enhanced first-pass metabolism and hepatic enzyme metabolism (CYP450 3A4) of the antifungal agents. Antifungal therapy may fail.",
+  "Management": "Coadministration of potent CYP450 3A4 inducers with itraconazole or ketoconazole should be avoided. Some authorities recommend avoiding concomitant therapy with potent CYP450 3A4 inducers from 2 weeks before and during treatment with itraconazole. Fluconazole is eliminated unchanged by the kidneys and may be a more appropriate antifungal agent, depending on the patient's condition.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Nizoral (ketoconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [3] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ."
+}

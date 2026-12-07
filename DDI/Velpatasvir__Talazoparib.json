@@ -1,0 +1,12 @@
+{
+  "name": "Velpatasvir<->Talazoparib",
+  "Drug_A": "Velpatasvir",
+  "Drug_B": "Talazoparib",
+  "Level": "Moderate",
+  "Interaction_ID": "299550",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with sparsentan may decrease the plasma concentrations of drugs that are substrates of the CYP450 2B6, 2C9, and 2C19 isoenzymes. The proposed mechanism is increased clearance due to sparsentan-mediated induction of CYP450 2B6, 2C9, and 2C19.",
+  "Management": "No initial dosage adjustment is recommended by the manufacturer when talazoparib is coadministered with inhibitors of BCRP and/or P-gp other than amiodarone, carvedilol, clarithromycin, itraconazole, or verapamil. However, patients should be closely monitored for adverse effects such as myelosuppression and myelodysplastic syndrome/acute myeloid leukemia, and dosage adjustments made or treatment withheld as needed in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Talzenna (talazoparib).\" Pfizer U.S. Pharmaceuticals Group (2018):"
+}

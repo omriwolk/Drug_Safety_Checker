@@ -1,0 +1,12 @@
+{
+  "name": "Obeticholic acid<->Grazoprevir",
+  "Drug_A": "Obeticholic acid",
+  "Drug_B": "Grazoprevir",
+  "Level": "Major",
+  "Interaction_ID": "96684",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of organic anion transporting polypeptides (OATP) 1B1 and/or 1B3 may significantly increase the plasma concentrations of grazoprevir, which is a substrate of the hepatic uptake transporters.",
+  "Management": "Concomitant use of elbasvir-grazoprevir with OATP 1B1 or 1B3 inhibitors is considered contraindicated.",
+  "References": "[1] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] \"Product Information. Nexlizet (bempedoic acid-ezetimibe).\" Esperion Therapeutics, Ann Arbor, MI. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Nexletol (bempedoic acid).\" Esperion Therapeutics, Ann Arbor, MI. | [6] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Company Inc, Whitehouse Station, NJ. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [11] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [12] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [13] \"Product Information. Zepatier (elbasvir-grazoprevir).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Triflupromazine<->Ioflupane I-123",
+  "Drug_A": "Triflupromazine",
+  "Drug_B": "Ioflupane I-123",
+  "Level": "Moderate",
+  "Interaction_ID": "118849",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Theoretically, dopamine agonists (e.g., antiparkinson agents, ergot derivatives) and antagonists (e.g., neuroleptics, antiemetics) may affect imaging results obtained using ioflupane I-123, which binds to the dopamine transporter.",
+  "Management": "Clinicians using ioflupane I-123 should be aware of possible diagnostic interference by dopamine agonists and antagonists.",
+  "References": "[1] \"Product Information. DaTscan (ioflupane I-123).\" GE Healthcare, Princeton, NJ. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

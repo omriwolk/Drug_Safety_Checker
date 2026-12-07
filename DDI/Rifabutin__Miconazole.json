@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Miconazole",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Miconazole",
+  "Level": "Minor",
+  "Interaction_ID": "105570",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Concomitant administration of oral miconazole may increase the plasma levels of rifabutin and the risk of adverse effects. The possible mechanism of this interaction is inhibition of CYP450 3A4. In addition, rifabutin may increase the metabolism and decrease the plasma levels of miconazole due to induction of CYP450 enzymes. The clinical significance of this interaction is unknown because systemic absorption from buccal and oral gel dosage forms is significantly lower than with parenteral administration.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Mycobutin (rifabutin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. ORAVIG (miconazole).\" Strativa Pharmaceuticals, a Division of Par Pharmaceuticals, Inc., Woodcliff Lake, NJ. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

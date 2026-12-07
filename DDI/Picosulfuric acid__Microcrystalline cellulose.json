@@ -1,0 +1,12 @@
+{
+  "name": "Picosulfuric acid<->Microcrystalline cellulose",
+  "Drug_A": "Picosulfuric acid",
+  "Drug_B": "Microcrystalline cellulose",
+  "Level": "Minor",
+  "Interaction_ID": "296468",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "According to some manufacturers, bulk-forming laxatives may reduce the efficacy of bowel cleansing products containing sodium picosulfate, magnesium oxide, and citric acid anhydrous.",
+  "Management": "Clinical significance is unknown.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

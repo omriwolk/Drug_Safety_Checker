@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Tivozanib",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Tivozanib",
+  "Level": "Major",
+  "Interaction_ID": "193160",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of tivozanib with strong CYP450 3A4 inducers may decrease the plasma concentrations and therapeutic effects of tivozanib, which has been shown to be a substrate of the isoenzyme.",
+  "Management": "Due to the potential for reduced anti-tumor activity, concomitant use of tivozanib with a strong CYP450 3A4 inducer should generally be avoided. If coadministration is necessary, some authorities advise caution, with clinical and laboratory monitoring to be considered whenever a strong CYP450 3A4 inducer is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Fotivda (tivozanib).\" Aveo Pharmaceuticals, Inc., Boston, MA."
+}

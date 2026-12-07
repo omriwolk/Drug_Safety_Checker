@@ -1,0 +1,12 @@
+{
+  "name": "Liothyronine<->Sucralfate",
+  "Drug_A": "Liothyronine",
+  "Drug_B": "Sucralfate",
+  "Level": "Minor",
+  "Interaction_ID": "100561",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited clinical data suggest that sucralfate may interfere with the absorption of thyroid hormone in some patients. The clinical significance of this interaction is unknown. Administering sucralfate twice a day instead of four times a day and separating thyroid supplements from sucralfate by eight hours may avoid a potential interaction. The patient's clinical response should be monitored.",
+  "Management": "-",
+  "References": "[1] Havrankova J, Lahaie R \"Levothyroxine binding by sucralfate.\" Ann Intern Med 117 (1992): 445-6 | [2] Khan F, Jeanniton E, Renedo M \"Does sucralfate impede levothyroxine therapy?\" Ann Intern Med 118 (1993): 317 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. Armour thyroid (thyroid desiccated).\" Forest Pharmaceuticals, St. Louis, MO. | [6] \"Product Information. Synthroid (levothyroxine).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

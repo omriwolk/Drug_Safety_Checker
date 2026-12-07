@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolate mofetil<->Sodium citrate",
+  "Drug_A": "Mycophenolate mofetil",
+  "Drug_B": "Sodium citrate",
+  "Level": "Moderate",
+  "Interaction_ID": "26247",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with antacids may decrease the oral bioavailability of mycophenolic acid. The exact mechanism of interaction is unknown but may involve chelation with polyvalent ions in antacids or enhanced drug solubility induced by an increase in gastric pH, or both. The interaction has been reported with magnesium/aluminum-containing antacids.",
+  "Management": "Patients treated with oral mycophenolic acid who require an antacid or antacid-containing preparation (e.g., didanosine buffered tablets or pediatric oral solution) should separate the administration times of the medications by at least two hours.",
+  "References": "[1] Lipsky JJ \"Mycophenolate mofetil.\" Lancet 348 (1996): 1357-9 | [2] Bullingham R, Shah J, Goldblum R, Schiff M \"Effects of food and antacid on the pharmacokinetics of single doses of mycophenolate mofetil in rheumatoid arthritis patients.\" Br J Clin Pharmacol 41 (1996): 513-6 | [3] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [5] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

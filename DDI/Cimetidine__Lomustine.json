@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Lomustine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Lomustine",
+  "Level": "Major",
+  "Interaction_ID": "65641",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration with cimetidine may potentiate the myelosuppressive effects of carmustine and lomustine. The exact mechanism of interaction is unknown, but may involve additive myelosuppression or inhibition by cimetidine of the hepatic clearance of the nitrosoureas.",
+  "Management": "Caution is advised if carmustine or lomustine is used in combination with cimetidine. Patients should be closely monitored for the development of delayed myelosuppression that may occur 4 to 6 weeks after administration of the nitrosourea. Blood counts are recommended weekly for at least 6 weeks after a dose. Alternatively, other H2-receptor antagonists such as ranitidine and famotidine may be considered in patients who require treatment with carmustine or lomustine, since they have not been reported to cause the interaction and generally have minimal effects on hepatic metabolism.",
+  "References": "[1] \"Product Information. Gliadel Wafer (carmustine).\" Rhone-Poulenc Rorer, Collegeville, PA. | [2] Hess WA, Kornblith PL \"Combination of lomustine and cimetidine in the treatment of a patient with malignant glioblastoma: a case report.\" Cancer Treat Rep 69 (1985): 733 | [3] Feagin OT \"Alternative mechanisms for severe neutropenia.\" Arch Intern Med 142 (1982): 1971 | [4] \"Product Information. CeeNU (lomustine).\" Bristol-Myers Squibb, Princeton, NJ. | [5] \"Product Information. BiCNU (carmustine).\" Bristol-Myers Squibb, Princeton, NJ. | [6] Volkin RL, Shadduck RK, Winkelstein A, Zeigler ZR, Selker RG \"Potentiation of carmustine-cranial irradiation-induced myelosuppression by cimetidine.\" Arch Intern Med 142 (1982): 243-5 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Selker RG, Moore P, LoDolce D \"Bone-marrow depression with cimetidine plus carmustine.\" N Engl J Med 299 (1978): 834"
+}

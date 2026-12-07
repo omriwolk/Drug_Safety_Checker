@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Doxepin",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Doxepin",
+  "Level": "Minor",
+  "Interaction_ID": "89009",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "The combination of disulfiram and tricyclic antidepressants may reportedly result in acute organic brain syndrome or dementia. The mechanism is unknown and causality has not been definitely established. Patients should be monitored for symptoms of an interaction. A dosage reduction may be necessary for the tricyclic antidepressant when administered concomitantly with disulfiram.",
+  "Management": "-",
+  "References": "[1] MacCallum WA \"Drug interactions in alcoholism treatment.\" Lancet 1 (1969): 313 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Maany I, Hayashida M, Pfeffer SL, Kron RE \"Possible toxic interaction between disulfiram and amitriptyline.\" Arch Gen Psychiatry 39 (1982): 743-4"
+}

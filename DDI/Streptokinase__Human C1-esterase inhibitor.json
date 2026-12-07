@@ -1,0 +1,12 @@
+{
+  "name": "Streptokinase<->Human C1-esterase inhibitor",
+  "Drug_A": "Streptokinase",
+  "Drug_B": "Human C1-esterase inhibitor",
+  "Level": "Moderate",
+  "Interaction_ID": "77540",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "C1 esterase inhibitors inhibit proteases in the coagulation/fibrinolytic system and may inhibit tissue plasminogen activators (tPAs).",
+  "Management": "Simultaneous administration of a C1 esterase inhibitor and a tPA should preferably be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Flumazenil<->Nalmefene",
+  "Drug_A": "Flumazenil",
+  "Drug_B": "Nalmefene",
+  "Level": "Minor",
+  "Interaction_ID": "103087",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Both nalmefene and flumazenil have been shown to produce seizures in animals. Coadministration has not been shown to increase the risk of seizures in humans, but caution is recommended if nalmefene and flumazenil must be administered together.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Revex (nalmefene).\" Ohmeda Pharmaceutical Products Division, Liberty Corner, NJ."
+}

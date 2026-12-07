@@ -1,0 +1,12 @@
+{
+  "name": "Methylphenidate<->Ethanol",
+  "Drug_A": "Methylphenidate",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "9656",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Alcohol may exacerbate the adverse central nervous system effects of psychoactive drugs, including methylphenidate. Consumption of alcohol while taking certain sustained-release formulations of methylphenidate may cause rapid release of the drug, resulting in increased systemic levels of methylphenidate.",
+  "Management": "Patients treated with methylphenidate should be advised to avoid alcohol or medications that contain alcohol.",
+  "References": "[1] \"Product Information. Metadate CD Capsules (methylphenidate)\" Celltech Pharmaceuticals, Inc, Applegate, WI. | [2] \"Product Information. Concerta (methylphenidate).\" Alza, Palo Alto, CA. | [3] \"Product Information. Ritalin LA (methylphenidate).\" Quality Care Products/Lake Erie Medical , Temperance, MI. | [4] \"Product Information. Ritalin LA (methylphenidate).\" Quality Care Products/Lake Erie Medical , Temperance, MI. | [5] \"Product Information. Concerta (methylphenidate).\" Alza, Palo Alto, CA. | [6] \"Product Information. Metadate CD Capsules (methylphenidate)\" Celltech Pharmaceuticals, Inc, Applegate, WI."
+}

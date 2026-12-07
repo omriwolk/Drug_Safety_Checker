@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Zidovudine",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Zidovudine",
+  "Level": "Moderate",
+  "Interaction_ID": "301610",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with trifluridine may decrease the therapeutic effects of drugs that are substrates of thymidine kinase, such as zidovudine. The proposed mechanism is competitive inhibition for activation (i.e., phosphorylation) via thymidine kinase.",
+  "Management": "Caution is advised if trifluridine is used concomitantly with drugs that are substrates of thymidine kinase. Patients should be monitored for loss of therapeutic efficacy. If the concomitant drug is an antiviral medication, patients should be monitored for loss of antiviral efficacy and an alternative antiviral agent that is not a thymidine kinase substrate, such as lamivudine, zalcitabine, didanosine and/or abacavir should be considered.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

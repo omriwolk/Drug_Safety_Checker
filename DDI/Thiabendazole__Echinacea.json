@@ -1,0 +1,12 @@
+{
+  "name": "Thiabendazole<->Echinacea",
+  "Drug_A": "Thiabendazole",
+  "Drug_B": "Echinacea",
+  "Level": "Moderate",
+  "Interaction_ID": "190689",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with echinacea may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of CYP450 1A2. The proposed mechanism is decreased clearance due to echinacea-mediated inhibition of CYP450 1A2.",
+  "Management": "Caution is advised if echinacea is used concomitantly with drugs that are substrates of CYP450 1A2, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever echinacea is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Gorski JC, Huang SM, Pinto A, et al. \"The effect of echinacea (Echinacea purpurea root) on cytochrome P450 activity in vivo.\" Clin Pharmacol Ther 75 (2004): 89-100"
+}

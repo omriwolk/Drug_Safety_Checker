@@ -1,0 +1,12 @@
+{
+  "name": "Tizanidine<->Diazoxide",
+  "Drug_A": "Tizanidine",
+  "Drug_B": "Diazoxide",
+  "Level": "Major",
+  "Interaction_ID": "85677",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Tizanidine may potentiate the hypotensive effect of some medications secondary to its alpha-2 adrenergic activity. Pharmacologic studies have found tizanidine to possess between 1/10 to 1/50 of the potency of clonidine, a structurally similar agent, in lowering blood pressure.",
+  "Management": "A lower initial dosage and cautious dosage titration should be considered when tizanidine is initiated in patients receiving hypotensive medications. Although single doses of less than 8 mg of tizanidine have not been shown effective for spasticity in controlled clinical studies, it may be prudent to initiate treatment with 4 mg doses and gradually increase in 2 to 4 mg increments until optimum effect is achieved. The dose can be repeated at 6 to 8 hour intervals as needed, up to a maximum of three doses in 24 hours and a total daily dosage of 36 mg. However, experience with single doses exceeding 8 mg and daily doses exceeding 24 mg is limited. Close monitoring for development of hypotension is recommended.",
+  "References": "[1] \"Product Information. Zanaflex (tizanidine).\" Acorda Therapeutics, Hawthorne, NY."
+}

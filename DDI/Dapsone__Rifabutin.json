@@ -1,0 +1,12 @@
+{
+  "name": "Dapsone<->Rifabutin",
+  "Drug_A": "Dapsone",
+  "Drug_B": "Rifabutin",
+  "Level": "Moderate",
+  "Interaction_ID": "105485",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifabutin may decrease plasma concentrations of dapsone by inducing its CYP450 3A4 hepatic metabolism.",
+  "Management": "Patients on concomitant therapy should be monitored for inadequate response to dapsone. Dosages should be adjusted as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Mycobutin (rifabutin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

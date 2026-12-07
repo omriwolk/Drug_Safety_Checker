@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Fostemsavir",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Fostemsavir",
+  "Level": "Major",
+  "Interaction_ID": "301191",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of fostemsavir with potent CYP450 3A4 inducers may significantly decrease the plasma concentrations of temsavir, the active moiety of fostemsavir. According to the prescribing information, temsavir is a substrate of CYP450 3A4, esterases, P-glycoprotein (P-gp), and breast cancer resistance protein (BCRP).",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of fostemsavir with potent CYP450 3A4 inducers is considered contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Rukobia (fostemsavir).\" ViiV Healthcare (2020):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Diatrizoate<->Iodide I-123",
+  "Drug_A": "Diatrizoate",
+  "Drug_B": "Iodide I-123",
+  "Level": "Moderate",
+  "Interaction_ID": "77427",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Iodine-containing products may affect the pharmacokinetics, pharmacodynamics, and/or diagnostic results of radioiodides. These effects may last up to 8 weeks.",
+  "Management": "Iodine preparations including expectorants, vitamins, topicals, and intravascular iodine-containing contrast media should be withheld for at least 2 to 4 weeks and possibly longer, and cholecystographic agents should be withheld for more than 4 weeks, prior to administration of sodium iodide I-131 or I-123.",
+  "References": "[1] \"Product Information. Visipaque (iodixanol).\" Nycomed Inc, Princeton, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Sodium Iodide I-123 (sodium iodide I-123).\" GE Healthcare, Princeton, NJ. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

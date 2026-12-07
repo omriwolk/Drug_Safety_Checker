@@ -1,0 +1,12 @@
+{
+  "name": "Amisulpride<->Bosutinib",
+  "Drug_A": "Amisulpride",
+  "Drug_B": "Bosutinib",
+  "Level": "Major",
+  "Interaction_ID": "21933",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Amisulpride can cause dose- and concentration-dependent prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Caution and close clinical monitoring (e.g., electrocardiogram, serum electrolytes) are recommended if amisulpride is used in combination with other drugs that can prolong the QT interval. Patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Barhemsys (amisulpride).\" Acacia Pharma, Inc, Indianapolis, IN. | [2] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

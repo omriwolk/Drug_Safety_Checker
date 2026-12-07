@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Desvenlafaxine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Desvenlafaxine",
+  "Level": "Minor",
+  "Interaction_ID": "65544",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with cimetidine may increase the plasma concentrations of venlafaxine but not O-desmethylvenlafaxine (ODV), its pharmacologically active metabolite. The mechanism is inhibition of hepatic first-pass metabolism of venlafaxine by cimetidine. However, for patients with preexisting hypertension, elderly patients, and patients with hepatic dysfunction, the interaction has not been studied and may be more pronounced.",
+  "Management": "-",
+  "References": "[1] Troy SM, Rudolph R, Mayersohn M, Chiang ST \"The influence of cimetidine on the disposition kinetics of the antidepressant venlafaxine.\" J Clin Pharmacol 38 (1998): 467-74 | [2] \"Product Information. Effexor (venlafaxine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

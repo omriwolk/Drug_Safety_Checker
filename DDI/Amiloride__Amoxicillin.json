@@ -1,0 +1,12 @@
+{
+  "name": "Amiloride<->Amoxicillin",
+  "Drug_A": "Amiloride",
+  "Drug_B": "Amoxicillin",
+  "Level": "Minor",
+  "Interaction_ID": "20917",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Amiloride may decrease the absorption and the bioavailability of amoxicillin. The efficacy of amoxicillin may be reduced. The mechanism appears to be an amiloride-induced reduction in the transport system needed for beta-lactam antibiotics. No specific action is needed if amiloride and amoxicillin are coadministered, but the patient should be monitored for reduced antibiotic efficacy.",
+  "Management": "-",
+  "References": "[1] Westphal JF, Jehl F, Brogard JM, Carbon C \"Amoxicillin intestinal absorption reduction by amiloride: possible role of the na+-h+ exchanger.\" Clin Pharmacol Ther 57 (1995): 257-64"
+}

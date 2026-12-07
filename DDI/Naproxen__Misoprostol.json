@@ -1,0 +1,12 @@
+{
+  "name": "Naproxen<->Misoprostol",
+  "Drug_A": "Naproxen",
+  "Drug_B": "Misoprostol",
+  "Level": "Minor",
+  "Interaction_ID": "102821",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "single case report suggests that concomitant use of naproxen and misoprostol may increase the risk of neurological side effects. Until more data are available, it is recommended that patients be monitored for evidence of increased toxicity during concomitant therapy.",
+  "Management": "-",
+  "References": "[1] Huq M \"Neurological adverse effects of naproxen and misoprostol combination.\" Br J Gen Pract 40 (1990): 432"
+}

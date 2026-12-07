@@ -1,0 +1,12 @@
+{
+  "name": "Chloramphenicol<->Rifampicin",
+  "Drug_A": "Chloramphenicol",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "62446",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin may significantly decrease the plasma concentrations of chloramphenicol by inducing its hepatic metabolism. Reduced therapeutic efficacy may occur.",
+  "Management": "When rifampin is given concomitantly with chloramphenicol, the patient should be monitored for an inadequate response to chloramphenicol. Dosages should be adjusted as necessary.",
+  "References": "[1] Prober CG \"Effect of rifampin on chloramphenicol levels.\" N Engl J Med 312 (1985): 788-9 | [2] \"Product Information. Rifadin (rifampin).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [3] Strayhorn VA, Baciewicz AM, Self TH \"Update on rifampin drug interactions, III.\" Arch Intern Med 157 (1997): 2453-8 | [4] Borcherding SM, Baciewicz AM, Self TH \"Update on rifampin drug interactions.\" Arch Intern Med 152 (1992): 711-6 | [5] Venkatesan K \"Pharmacokinetic drug interactions with rifampicin.\" Clin Pharmacokinet 22 (1992): 47-65 | [6] Kelly HW, Couch RC, Davis RL, Cushing AH, Knott R \"Interaction of chloramphenicol and rifampin.\" J Pediatr 112 (1988): 817-20"
+}

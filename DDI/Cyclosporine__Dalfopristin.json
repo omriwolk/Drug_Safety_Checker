@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Dalfopristin",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Dalfopristin",
+  "Level": "Moderate",
+  "Interaction_ID": "297465",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Dalfopristin-quinupristin may significantly increase blood concentrations, AUC, and half-life of cyclosporine. The mechanism is inhibition of CYP450 3A4 hepatic metabolism. Cyclosporine-induced neurotoxicity and nephrotoxicity could result.",
+  "Management": "Cyclosporine levels and renal function, including serum creatinine, should be carefully monitored. Cyclosporine dosage should be adjusted as needed. Patients should be advised to notify their physician if they experience nausea, vomiting, diarrhea, abdominal pain, dizziness, fatigue, or headache.",
+  "References": "[1] \"Product Information. Synercid (dalfopristin-quinupristin).\" Rhone Poulenc Rorer (2001):"
+}

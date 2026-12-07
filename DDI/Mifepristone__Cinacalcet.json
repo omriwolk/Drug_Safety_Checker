@@ -1,0 +1,12 @@
+{
+  "name": "Mifepristone<->Cinacalcet",
+  "Drug_A": "Mifepristone",
+  "Drug_B": "Cinacalcet",
+  "Level": "Moderate",
+  "Interaction_ID": "65883",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole or other potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of cinacalcet, which is partially metabolized by the isoenzyme.",
+  "Management": "Pharmacologic response to cinacalcet (i.e., parathyroid hormone and serum calcium levels) should be monitored more closely whenever potent inhibitors of CYP450 3A4 are added to or withdrawn from therapy, and the cinacalcet dosage adjusted accordingly.",
+  "References": "[1] \"Product Information. Sensipar (cinacalcet).\" Amgen USA, Thousand Oaks, CA. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Sensipar (cinacalcet).\" Amgen USA, Thousand Oaks, CA."
+}

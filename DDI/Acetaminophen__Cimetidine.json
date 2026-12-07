@@ -1,0 +1,12 @@
+{
+  "name": "Acetaminophen<->Cimetidine",
+  "Drug_A": "Acetaminophen",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "4468",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Animal studies and some limited human studies have suggested that cimetidine may decrease the potential hepatotoxic effects of acetaminophen. The mechanism may be related to reductions in the rate at which reactive intermediate metabolites are formed. No alterations in dosage are necessary.",
+  "Management": "-",
+  "References": "[1] Slattery JT, McRorie TI, Reynolds R, et al \"Lack of effect of cimetidine on acetaminophen disposition in humans.\" Clin Pharmacol Ther 46 (1989): 591-7 | [2] Vendemiale G, Altomare E, Trizio T, Leandro G, Manghisi OG, Albano O \"Effect of acute and chronic cimetidine administration on acetaminophen metabolism in humans.\" Am J Gastroenterol 82 (1987): 1031-4 | [3] Dalhoff K, Poulsen HE \"Inhibition of acetaminophen oxidation by cimetidine and the effects on glutathione and activated sulphate synthesis rates.\" Pharmacol Toxicol 73 (1993): 215-8 | [4] Mitchell MC, Schenker S, Speeg KV \"Selective inhibition of acetaminophen oxidation and toxicity by cimetidine and other histamine H2-receptor antagonists in vivo and in vitro in the rat and in man.\" J Clin Invest 73 (1984): 383-91"
+}

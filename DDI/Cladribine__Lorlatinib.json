@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Lorlatinib",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Lorlatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "67535",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration of lorlatinib with drugs that are P-glycoprotein (P-gp) substrates may decrease the plasma concentration and pharmacologic effect of the P-gp substrate. The proposed mechanism is induction of P-gp mediated drug efflux by lorlatinib.",
+  "Management": "Concomitant use of lorlatinib with drugs that are P-gp substrates should generally be avoided, especially those P-gp substrates for which minimal concentration changes may lead to serious therapeutic failures. If coadministration is required, consider dosage adjustments and clinical and laboratory monitoring whenever lorlatinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Lorbrena (lorlatinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Lorbrena (lorlatinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

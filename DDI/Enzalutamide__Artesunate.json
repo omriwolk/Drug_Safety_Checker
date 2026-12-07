@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Artesunate",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Artesunate",
+  "Level": "Moderate",
+  "Interaction_ID": "178052",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with enzalutamide may decrease the plasma concentrations of drugs that are substrates of CYP450 3A4, 2C9, 2C19, and/or P-glycoprotein (P-gp) efflux transporter. The proposed mechanism involves accelerated clearance via these routes due to enzalutamide-mediated induction. The resulting plasma concentrations will depend on the sensitivity of the affected drugs to these isoenzymes.",
+  "Management": "Caution is advised when enzalutamide is used concomitantly with drugs that are substrates of CYP450 3A4, 2C9, 2C19, and/or P-gp, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever enzalutamide is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Xtandi (enzalutamide).\" Astellas Pharma US, Inc, Deerfield, IL. | [3] Benoist G, van Oort I, et al \"Drug-drug interaction potential in men treated with enzalutamide: Mind the gap.\" Br J Clin Pharmacol 0 (2017): epub | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

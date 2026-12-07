@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Potassium citrate",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Potassium citrate",
+  "Level": "Moderate",
+  "Interaction_ID": "44806",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "INTERVAL: Alkalinization of the urine may decrease the plasma concentration of some tetracyclines. The mechanism is not completely understood, but may involve increased renal elimination of tetracyclines when the urine becomes alkalinized.",
+  "Management": "If these drugs must be used together, an alternating dosing schedule is recommended (three to four hours apart).",
+  "References": "[1] Elliott GR \"Sodium bicarbonate and oral tetracycline.\" Clin Pharmacol Ther 13 (1972): 459 | [2] Jaffe JM, Poust RI, Feld SL, Colaizzi JL \"Influence of repetitive dosing and altered urinary pH on doxycycline excretion in humans.\" J Pharm Sci 63 (1974): 1256-60 | [3] Jaffe JM, Colaizzi JI, Poust RI, McDonald RH Jr \"Effect of altered urinary pH on tetracycline and doxycycline excretion in humans.\" J Pharmacokinet Biopharm 1 (1973): 267-82 | [4] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [5] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

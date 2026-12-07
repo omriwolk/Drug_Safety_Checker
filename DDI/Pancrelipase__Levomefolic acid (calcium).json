@@ -1,0 +1,12 @@
+{
+  "name": "Pancrelipase<->Levomefolic acid (calcium)",
+  "Drug_A": "Pancrelipase",
+  "Drug_B": "Levomefolic acid (calcium)",
+  "Level": "Moderate",
+  "Interaction_ID": "75700",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Exogenous pancreatic enzymes may interfere with the gastrointestinal absorption of folic acid and iron. The exact mechanism of interaction is unknown.",
+  "Management": "Patients receiving therapeutic iron or folate therapy should be monitored for potentially reduced hematologic response if pancreatic enzymes are administered concomitantly. Separating the times of administration may be helpful.",
+  "References": "[1] \"Product Information. L-Methylfolate Calcium (l-methylfolate).\" Virtus Pharmaceuticals LLC, Tampa, FL. | [2] \"Product Information. Cotazym (pancrelipase).\" Organon, West Orange, NJ. | [3] Dietze F, Bruschke G \"Inhibition of iron absorption by pancreatic extracts.\" Lancet 1 (1970): 424 | [4] Zempsky WT, Rosenstein BJ, Carroll JA, Oski FA \"Effect of pancreatic enzyme supplements on iron absorption.\" Am J Dis Child 143 (1989): 969-72"
+}

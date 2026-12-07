@@ -1,0 +1,12 @@
+{
+  "name": "Dimercaprol<->Iron protein succinylate",
+  "Drug_A": "Dimercaprol",
+  "Drug_B": "Iron protein succinylate",
+  "Level": "Major",
+  "Interaction_ID": "87118",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Dimercaprol can form a nephrotoxic chelate with certain metals such as cadmium, iron, and selenium.",
+  "Management": "Preparations containing iron or selenium salts should not be administered during chelation therapy with dimercaprol and for at least 24 hours after the last dose of dimercaprol.",
+  "References": "[1] Chenoweth MB \"Clinical uses of metal-binding drugs.\" Clin Pharmacol Ther 9 (1968): 365-87 | [2] Seffart G ed. \"Drug Dosage in Renal Insufficiency.\" Dordrecht, South Holland, : Kluwer Academic Publishers (1991): | [3] \"Product Information. BAL in Oil (dimercaprol).\" Becton Dickinson, Franklin Lakes, NJ."
+}

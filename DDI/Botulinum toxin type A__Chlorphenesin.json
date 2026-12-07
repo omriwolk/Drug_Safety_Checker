@@ -1,0 +1,12 @@
+{
+  "name": "Botulinum toxin type A<->Chlorphenesin",
+  "Drug_A": "Botulinum toxin type A",
+  "Drug_B": "Chlorphenesin",
+  "Level": "Moderate",
+  "Interaction_ID": "1673",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Excessive muscle weakness associated with the use of botulism toxin may be exaggerated by concomitant use of a skeletal muscle relaxant. Botulinum toxin inhibits the release of acetylcholine from peripheral cholinergic nerve endings and is a neuromuscular blocking agent, thus additive effects may occur with muscle relaxants.",
+  "Management": "Patients should be advised that muscle weakness may be increased when botulinum toxin is used in combination with skeletal muscle relaxants.",
+  "References": "[1] \"Product Information. Dysport (abobotulinumtoxinA).\" Tercica Inc, Brisbane, CA. | [2] \"Product Information. Xeomin (botulinum toxin type A (obsolete) (botulinum toxin type A)).\" Merz Pharmaceuticals, Greensboro, NC. | [3] \"Product Information. Myobloc (botulinum toxin type B)\" Elan Pharmaceuticals, S. San Francisco, CA. | [4] \"Product Information. Botox (onabotulinumtoxin A).\" Allergan Inc, Irvine, CA. | [5] \"Product Information. Jeuveau (prabotulinumtoxinA).\" Evolus, Inc., Santa Barbara, CA."
+}

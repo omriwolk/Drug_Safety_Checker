@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Lidocaine",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Lidocaine",
+  "Level": "Moderate",
+  "Interaction_ID": "3385",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with indinavir may significantly increase the plasma concentrations of some antiarrhythmic agents such as bepridil, quinidine, and lidocaine. The proposed mechanism is indinavir inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of these agents.",
+  "Management": "Caution is advised if indinavir must be used with antiarrhythmic agents. Pharmacologic response should be monitored more closely whenever indinavir is added to or withdrawn from therapy, and the dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [2] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [3] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71 | [6] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [7] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [8] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8"
+}

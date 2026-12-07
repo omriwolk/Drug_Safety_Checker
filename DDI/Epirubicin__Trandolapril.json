@@ -1,0 +1,12 @@
+{
+  "name": "Epirubicin<->Trandolapril",
+  "Drug_A": "Epirubicin",
+  "Drug_B": "Trandolapril",
+  "Level": "Moderate",
+  "Interaction_ID": "113963",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant or sequential use of epirubicin with agents known to induce hepatotoxicity may potentiate the risk of liver injury. Epirubicin undergoes elimination through the hepatobiliary system.",
+  "Management": "Caution and clinical and laboratory monitoring for signs of liver injury are advisable before, during, or after use of epirubicin with other agents that are potentially hepatotoxic.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Ellence (epirubicin)\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

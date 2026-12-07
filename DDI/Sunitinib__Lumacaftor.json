@@ -1,0 +1,12 @@
+{
+  "name": "Sunitinib<->Lumacaftor",
+  "Drug_A": "Sunitinib",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "301366",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may decrease the plasma concentrations of sunitinib and its pharmacologically active metabolite, both of which are substrates of the isoenzyme.",
+  "Management": "Concomitant use of sunitinib with potent CYP450 3A4 inducers should generally be avoided. Alternative therapeutic agents with minimal or no enzyme induction potential should be considered whenever possible. If coadministration with a potent CYP450 3A4 inducer is required, a dose increase for sunitinib in 12.5 mg increments up to a maximum of 87.5 mg daily for gastrointestinal stromal tumor (GIST) and renal cell carcinoma (RCC) or 62.5 mg daily for pancreatic neuroendocrine tumors (pNET) may be considered based on careful monitoring of clinical response and tolerability. (Note: This recommendation is based on pharmacokinetic data from healthy volunteers as described above. The safety and efficacy of sunitinib with concomitant CYP450 3A4 inducers have not been established. In two cytokine-refractory metastatic RCC studies, 33 of the 169 patients received sunitinib with a potent CYP450 3A4 inducer with no modification of the starting dose of sunitinib.)",
+  "References": "[1] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group (2006): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

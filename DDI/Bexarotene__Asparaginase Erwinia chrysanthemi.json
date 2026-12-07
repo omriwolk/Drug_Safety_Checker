@@ -1,0 +1,12 @@
+{
+  "name": "Bexarotene<->Asparaginase Erwinia chrysanthemi",
+  "Drug_A": "Bexarotene",
+  "Drug_B": "Asparaginase Erwinia chrysanthemi",
+  "Level": "Major",
+  "Interaction_ID": "33492",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other drugs that are known to increase triglyceride levels or cause pancreatic toxicity may potentiate the risk of pancreatitis associated with the use of bexarotene.",
+  "Management": "Caution is advised when bexarotene is given in combination with other medications that are known to increase triglyceride levels or associated with pancreatic toxicity. Other risk factors such as a history of pancreatitis, uncontrolled hyperlipidemia, excessive alcohol consumption, uncontrolled diabetes mellitus, or biliary tract disease should also be considered when weighing benefits versus risks of bexarotene therapy. All patients treated with bexarotene should have fasting blood lipids measured before initiating therapy, weekly during therapy until the lipid response to bexarotene is established (usually within two to four weeks), and at 8-week intervals thereafter.",
+  "References": "[1] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Targretin (bexarotene)\" Ligand Pharmaceuticals, San Diego, CA. | [4] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

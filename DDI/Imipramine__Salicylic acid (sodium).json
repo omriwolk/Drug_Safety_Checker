@@ -1,0 +1,12 @@
+{
+  "name": "Imipramine<->Salicylic acid (sodium)",
+  "Drug_A": "Imipramine",
+  "Drug_B": "Salicylic acid (sodium)",
+  "Level": "Moderate",
+  "Interaction_ID": "188185",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Preliminary evidence suggests that aspirin may increase the plasma free concentration and pharmacologic effects of imipramine by displacing it from plasma protein binding sites.Other salicylates are expected to have similar effects due to their high affinity for plasma proteins.",
+  "Management": "Pharmacologic response to imipramine should be monitored more closely whenever a salicylate is added to or withdrawn from therapy, and the imipramine dosage adjusted as necessary. Patients should be advised to notify their physician if they experience increased adverse effects of imipramine such as dry mouth, constipation, urinary retention, blurred vision, palpitations, and tachycardia.",
+  "References": "[1] Juarez-Olguin H, Jung-Cook H, Flores-Perez J, Asseff IL \"Clinical Evidence of an Interaction Between Imipramine and Acetylsalicylic Acid on Protein Binding in Depressed Patients.\" Clin Neuropharmacol 25 (2002): 32-36"
+}

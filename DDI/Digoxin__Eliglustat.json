@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Eliglustat",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Eliglustat",
+  "Level": "Moderate",
+  "Interaction_ID": "86658",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with eliglustat may increase the serum concentrations of digoxin. The proposed mechanism is eliglustat inhibition of the P-glycoprotein-mediated renal tubular secretion of digoxin.",
+  "Management": "Serum digoxin levels should be measured prior to initiating eliglustat therapy. Eliglustat product labeling recommends reducing the digoxin dose by 30% with continued monitoring of serum levels. Patients should be advised to notify their physician if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA. | [2] \"Product Information. Cerdelga (eliglustat).\" Genzyme Corporation, Cambridge, MA. | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

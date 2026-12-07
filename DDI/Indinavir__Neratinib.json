@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Neratinib",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Neratinib",
+  "Level": "Major",
+  "Interaction_ID": "143557",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of neratinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the potential for increased risk of toxicity, concomitant use of neratinib with potent or moderate inhibitors of CYP450 3A4 should generally be avoided.",
+  "References": "[1] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [6] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [7] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

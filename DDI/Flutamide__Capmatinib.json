@@ -1,0 +1,12 @@
+{
+  "name": "Flutamide<->Capmatinib",
+  "Drug_A": "Flutamide",
+  "Drug_B": "Capmatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "55595",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with capmatinib may increase the plasma concentrations and risk of adverse effects of drugs that are substrates of CYP450 1A2. The proposed mechanism is decreased clearance due to capmatinib-mediated inhibition of CYP450 1A2 isoenzyme.",
+  "Management": "Coadministration of capmatinib with drugs that are substrates of CYP450 1A2 should generally be avoided. However, if concomitant use is unavoidable, caution is advised, particularly with drugs that have a narrow therapeutic range. Clinical and laboratory monitoring should be considered whenever capmatinib is added to or withdrawn from therapy with these drugs, and the dosages adjusted as necessary. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Tabrecta (capmatinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mitoxantrone<->Radium Ra 223 dichloride",
+  "Drug_A": "Mitoxantrone",
+  "Drug_B": "Radium Ra 223 dichloride",
+  "Level": "Moderate",
+  "Interaction_ID": "123520",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of bone marrow depressants and radium Ra 223 dichloride may have additive myelosuppressive effects.",
+  "Management": "Patients should be monitored for excessive bone marrow suppression during treatment with radium Ra 223 dichloride. Dose reductions of the other bone marrow depressants may be necessary. Patients should be advised to contact their physician if they develop signs and symptoms of myelosuppression such as pallor, dizziness, fatigue, lethargy, fainting, easy bruising or bleeding, or signs of infection such as fever, chills, sore throat, body aches, and other influenza-like symptoms. The safety and efficacy of concomitant use of chemotherapy have not been established.",
+  "References": "[1] \"Product Information. Xofigo (radium Ra 223 dichloride).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

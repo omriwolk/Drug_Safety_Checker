@@ -1,0 +1,12 @@
+{
+  "name": "Ibritumomab tiuxetan<->Naproxen",
+  "Drug_A": "Ibritumomab tiuxetan",
+  "Drug_B": "Naproxen",
+  "Level": "Major",
+  "Interaction_ID": "291290",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of radiolabeled ibritumomab tiuxetan and drugs that interfere with platelet function or coagulation may potentiate the risk of bleeding complications.",
+  "Management": "Caution is advised if radiolabeled ibritumomab tiuxetan is used in combination with drugs that interfere with platelet function or coagulation. Close clinical and laboratory observation for bleeding complications is recommended during and after treatment.",
+  "References": "[1] \"Product Information. In-111 Zevalin (ibritumomab tiuxetan).\" IDEC Pharmaceuticals Corporation"
+}

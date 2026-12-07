@@ -1,0 +1,12 @@
+{
+  "name": "Oxaliplatin<->Panitumumab",
+  "Drug_A": "Oxaliplatin",
+  "Drug_B": "Panitumumab",
+  "Level": "Moderate",
+  "Interaction_ID": "106719",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of panitumumab with oxaliplatin-based chemotherapy may negatively affect the clinical outcome in patients with mutant RAS metastatic colorectal carcinoma (mCRC) and those with ECOG (Eastern Cooperative Oncology Group) 2 performance status. The mechanism of interaction has not been described.",
+  "Management": "Panitumumab should not be used in combination with oxaliplatin-based chemotherapy in patients with mutant RAS mCRC or in whom RAS mCRC status is unknown. RAS mutational status should be determined using a validated test method by an experienced laboratory. For patients with ECOG 2 performance status, assessment of risks versus benefits is recommended prior to initiation of panitumumab in combination with oxaliplatin-based chemotherapy for the treatment of mCRC. A positive benefit-risk balance has not been documented in this population.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Vectibix (panitumumab).\" Amgen USA, Thousand Oaks, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dasatinib<->Palbociclib",
+  "Drug_A": "Dasatinib",
+  "Drug_B": "Palbociclib",
+  "Level": "Moderate",
+  "Interaction_ID": "80328",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of palbociclib, which is a substrate of the isoenzyme.",
+  "Management": "Caution is advised when palbociclib is used with CYP450 3A4 inhibitors. Dosage adjustment for palbociclib is not generally considered necessary for suspected interactions with mild to moderate inhibitors. However, patients should be monitored for increased adverse effects such as infections, neutropenia, leucopenia, anemia, thrombocytopenia, anorexia, nausea, vomiting, diarrhea, stomatitis, alopecia, asthenia, peripheral neuropathy, and epistaxis.",
+  "References": "[1] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Ibrance (palbociclib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Clarithromycin",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Clarithromycin",
+  "Level": "Minor",
+  "Interaction_ID": "34092",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Clarithromycin may increase and prolong the omeprazole plasma concentration. The mechanism may be related to clarithromycin inhibition of hepatic cytochrome P450 enzymes responsible for omeprazole metabolism. Coadministration of omeprazole may result in an increase in clarithromycin and 14-(R)-hydroxyclarithromycin plasma concentrations. These increases may be due to the effect of omeprazole on gastric pH.",
+  "Management": "-",
+  "References": "[1] Gustavson LE, Kaiser JF, Edmonds AL, Locke CS, DeBartolo ML, Schneck DW \"Effect of omeprazole on concentrations of clarithromycin in plasma and gastric tissue at steady state.\" Antimicrob Agents Chemother 39 (1995): 2078-83 | [2] Furuta T, Ohashi K, Kobayashi K, Iida I, Yoshida H, Shirai N, Takashima M, Kosuge K, Hanai H, Chiba K, Ishizaki T, Kaneko E \"Effects of clarithromycin on the metabolism of omeprazole in relation to CYP2C19 genotype status in humans.\" Clin Pharmacol Ther 66 (1999): 265-74 | [3] Zhou Q, Yamamoto I, Fukuda T, Ohno M, Sumida A, Azuma J \"CYP2C19 genotypes and omeprazole metabolism after single and repeated dosing when combined with clarithromycin.\" Eur J Clin Pharmacol 55 (1999): 43-7 | [4] Nefesoglu FZ, Ayanoglu-Dulger G, Ulusoy NB, Imeryuz N \"Interaction of omeprazole with enteric-coated salicylate tablets.\" Int J Clin Pharmacol Ther 36 (1998): 549-53 | [5] Anand BS, Sanduja SK, Lichetenberger LM \"Effect of omeprazole on the bioavailability of aspirin: a randomized controlled study on healthy volunteers.\" Gastroenterology 116 (1999): A371 | [6] Inarrea P, Esteva F, Cornudella R, Lanas A \"Omeprazole does not interfere with the antiplatelet effect of low-dose aspirin in man.\" Scand J Gastroenterol 35 (2000): 242-6 | [7] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

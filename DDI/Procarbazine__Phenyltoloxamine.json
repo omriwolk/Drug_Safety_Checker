@@ -1,0 +1,12 @@
+{
+  "name": "Procarbazine<->Phenyltoloxamine",
+  "Drug_A": "Procarbazine",
+  "Drug_B": "Phenyltoloxamine",
+  "Level": "Moderate",
+  "Interaction_ID": "289478",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of monoamine oxidase inhibitors (MAOIs) and antihistamines may result in additive central nervous system depressant effects.",
+  "Management": "Prescribing antihistamines in combination with MAOIs or other agents that possess MAOI activity (e.g., furazolidone, linezolid, procarbazine) should generally be avoided. If concomitant treatment is unavoidable, patients should be counseled to avoid hazardous activities requiring mental alertness and motor coordination until they know how these agents affect them, and to notify their physician if they experience excessive or prolonged CNS effects that interfere with their normal activities. It may be appropriate to monitor some patients for increased anticholinergic effects (e.g., constipation, urinary retention, fever, heat intolerance, blurred vision, confusion, hallucinations, dizziness, palpitations, arrhythmias, syncope), since certain populations such as the elderly and those with underlying organic brain disease tend to be more sensitive to these effects and may be susceptible to anticholinergic intoxication. It should be noted that the manufacturers of many of the sedating antihistamines (e.g., chlorpheniramine, dexchlorpheniramine, diphenhydramine, pheniramine, promethazine) consider their use within 14 days of MAOIs to be contraindicated.",
+  "References": "[1] Kahn DA \"Possible toxic interaction between cyproheptadine and phenelzine.\" Am J Psychiatry 144 (1987): 1242-3 | [2] \"Product Information. Periactin (cyproheptadine).\" Merck & Co., Inc (2002): | [3] \"Product Information. Benadryl (diphenhydramine).\" Parke-Davis (2002): | [4] \"Product Information. Matulane (procarbazine).\" Roche Laboratories (2001): | [5] Serio RN \"Acute delirium associated with combined diphenhydramine and linezolid use.\" Ann Pharmacother 38 (2004): 62-5 | [6] Ferry T, Ponceau B, Simon M, et al. \"Possibly linezolid-induced peripheral and central neurotoxicity: report of four cases.\" Infection 33 (2005): 151-4 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [8] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

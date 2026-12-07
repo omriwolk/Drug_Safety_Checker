@@ -1,0 +1,12 @@
+{
+  "name": "Norgestimate<->Metreleptin",
+  "Drug_A": "Norgestimate",
+  "Drug_B": "Metreleptin",
+  "Level": "Moderate",
+  "Interaction_ID": "292798",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Treatment with metreleptin, a recombinant analog of human leptin, may affect the pharmacokinetics of drugs that are primarily metabolized by CYP450 isoenzymes.",
+  "Management": "Caution is advised when metreleptin is prescribed to patients receiving drugs with a narrow therapeutic index that are substrates of CYP450 isoenzymes, such as macrolide immunosuppressants, oral contraceptives, cyclosporine, theophylline, and warfarin. Clinical and laboratory monitoring are recommended following the initiation, discontinuation or change of dosage of metreleptin, and the individual dosage of the concomitant agents adjusted as needed.",
+  "References": "[1] \"Product Information. Myalept (metreleptin).\" Bristol-Myers Squibb (2014):"
+}

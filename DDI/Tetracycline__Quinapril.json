@@ -1,0 +1,12 @@
+{
+  "name": "Tetracycline<->Quinapril",
+  "Drug_A": "Tetracycline",
+  "Drug_B": "Quinapril",
+  "Level": "Moderate",
+  "Interaction_ID": "44809",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Administration of a tetracycline with quinapril may significantly decrease tetracycline serum concentrations. The proposed mechanism is chelation of tetracycline by the magnesium excipient in quinapril.",
+  "Management": "The manufacturer does not make a specific recommendation, but generally the administration of tetracyclines and magnesium-containing products should be separated by two to four hours.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [3] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [4] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [5] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [6] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

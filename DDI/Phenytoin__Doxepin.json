@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Doxepin",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "91291",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Tricyclic antidepressants may increase serum phenytoin levels. In vitro studies suggest the mechanism may involve inhibition of CYP450 2C19-catalyzed phenytoin p-hydroxylation by tricyclic antidepressants, especially imipramine and amitriptyline. Phenytoin may induce the hepatic metabolism of desipramine resulting in decreased plasma concentrations.",
+  "Management": "Clinical monitoring of patient response, tolerance, and serum phenytoin concentrations is recommended. Patients should be advised to notify their doctor if they experience loss of seizure control or symptoms of phenytoin toxicity (drowsiness, visual disturbances, change in mental status, nausea, or ataxia). Phenytoin dosage may need to be adjusted.",
+  "References": "[1] Cerner Multum, Inc \"ANVISA Bulário Eletrônico. Available from: URL: http://www.anvisa.gov.br/datavisa/fila_bula/index.asp.\" O 0 (2015): | [2] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [3] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [4] Houghton GW, Richens A \"Inhibition of phenytoin metabolism by other drugs used in epilepsy.\" Int J Clin Pharmacol 12 (1975): 210-6 | [5] Fogel BS, Haltzman S \"Desipramine and phenytoin: a potential drug interaction of therapeutic relevance.\" J Clin Psychiatry 48 (1987): 387-8 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [8] Perucca E, Richens A \"Interaction between phenytoin and imipramine.\" Br J Clin Pharmacol 4 (1977): 485-6 | [9] Shin JG, Park JY, Kim MJ, et al. \"Inhibitory effects of tricyclic antidepressants (TCAs) on human cytochrome P450 enzymes in vitro: mechanism of drug interaction between TCAs and phenytoin.\" Drug Metab Dispos 30 (2002): 1102-7"
+}

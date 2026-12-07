@@ -1,0 +1,12 @@
+{
+  "name": "Cefditoren<->Aluminum hydroxide",
+  "Drug_A": "Cefditoren",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "60107",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with antacids or agents with acid-neutralizing effects may reduce the oral absorption and plasma concentrations of cefditoren pivoxil.",
+  "Management": "The manufacturer recommends that cefditoren pivoxil not be administered concomitantly with antacids or oral medications that contain antacids (e.g., didanosine buffered tablets or pediatric oral solution).",
+  "References": "[1] \"Product Information. Spectracef (cefditoren).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [2] \"Product Information. Spectracef (cefditoren).\" TAP Pharmaceuticals Inc, Deerfield, IL."
+}

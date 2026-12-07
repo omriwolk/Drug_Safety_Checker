@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Doravirine",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Doravirine",
+  "Level": "Major",
+  "Interaction_ID": "301140",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of doravirine, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiretroviral drug levels, concomitant use of doravirine with potent CYP450 3A4 inducers is considered contraindicated. At least a 4-week cessation period is recommended prior to initiation of doravirine treatment.",
+  "References": "[1] \"Product Information. Pifeltro (doravirine).\" Merck & Co., Inc (2018):"
+}

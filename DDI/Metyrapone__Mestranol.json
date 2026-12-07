@@ -1,0 +1,12 @@
+{
+  "name": "Metyrapone<->Mestranol",
+  "Drug_A": "Metyrapone",
+  "Drug_B": "Mestranol",
+  "Level": "Moderate",
+  "Interaction_ID": "104396",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Estrogen therapy may reduce the response to metyrapone test. The mechanism is related to an increase in serum cortisol-binding globulin (transcortin) induced by estrogens, resulting in decreased cortisol clearance. The increase in circulating cortisol may directly interfere with test results, since the pharmacologic effect of metyrapone is to inhibit adrenal production of cortisol and corticosterone in order to elicit an increase in ACTH production by the pituitary.",
+  "Management": "Clinicians should recognize the potential for a diminished response to metyrapone test in patients treated with estrogens.",
+  "References": "[1] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [2] \"Product Information. Femhrt (ethinyl estradiol-norethindrone)\" Parke-Davis, Morris Plains, NJ. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

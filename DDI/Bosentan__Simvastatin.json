@@ -1,0 +1,12 @@
+{
+  "name": "Bosentan<->Simvastatin",
+  "Drug_A": "Bosentan",
+  "Drug_B": "Simvastatin",
+  "Level": "Moderate",
+  "Interaction_ID": "46422",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with bosentan may decrease the plasma concentrations of simvastatin and other HMG-CoA reductase inhibitors that are metabolized by the CYP450 3A4 isoenzyme. The mechanism is accelerated clearance due to induction of the isoenzyme by bosentan.",
+  "Management": "The possibility of diminished HMG-CoA reductase inhibitory activity should be considered during concomitant use of atorvastatin, cerivastatin, lovastatin, simvastatin, or red yeast rice (which contains lovastatin) with bosentan. Cholesterol levels should be checked following initiation or discontinuation of bosentan therapy, and the dosage of HMG-CoA reductase inhibitor adjusted accordingly. Pravastatin and fluvastatin may be reasonable alternatives, since they are metabolized by other hepatic enzymes.",
+  "References": "[1] \"Product Information. Tracleer (bosentan).\" Acetelion Pharmaceuticals US, Inc, South San Francisco, CA. | [2] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [3] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice-simvastatin interaction: Effect on serum concentrations of simvastatin, simvastatin acid, and HMG-CoA reductase inhibitors.\" Clin Pharmacol Ther 64 (1998): 477-83 | [4] Kantola T, Kivisto KT, Neuvonen PJ \"Grapefruit juice greatly increases serum concentrations of lovastatin and lovastatin acid.\" Clin Pharmacol Ther 63 (1998): 397-402 | [5] \"Product Information. Mevacor (lovastatin).\" Merck & Co, Inc, West Point, PA. | [6] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [7] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [8] Thompson PD, Clarkson P, Karas RH \"Statin-associated myopathy.\" JAMA 289 (2003): 1681-90 | [9] \"Product Information. Zocor (simvastatin).\" Merck & Co, Inc, West Point, PA."
+}

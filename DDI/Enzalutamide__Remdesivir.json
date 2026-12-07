@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Remdesivir",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Remdesivir",
+  "Level": "Moderate",
+  "Interaction_ID": "160406",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretical concerns exist that coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may decrease the plasma concentrations of remdesivir, which has been shown in vitro to be a substrate of the metabolic isoenzyme and efflux transporter.",
+  "Management": "Until more information is available, some experts recommend avoiding the concomitant use of remdesivir with potent CYP450 3A4 or P-gp inducers.",
+  "References": "[1] US Food and Drug Administration \"Fact sheet for health care providers emergency use authorization (EUA) of remdesivir (GS-5734TM) Available from: URL: https://www.fda.gov/media/137566/download.\" ([2020, May 1]]): | [2] Gilead Sciences, Inc \"About Remdesivir. Available from: URL: https://www.gilead.com/purpose/advancing-global-health/covid-19/about-remdesivir.\" ([2020]): | [3] European Medicines Agency \"Summary on compassionate use. Remdesivir Gilead. Available from: URL: https://www.ema.europa.eu/en/documents/other/summary-compassionate-use-remdesivir-gilead_en.pdf.\" ([2020 Apr 03]): | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zidovudine<->Ibuprofen",
+  "Drug_A": "Zidovudine",
+  "Drug_B": "Ibuprofen",
+  "Level": "Moderate",
+  "Interaction_ID": "329",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Limited clinical data suggest that the concomitant use of zidovudine with nonsteroidal anti-inflammatory agents may increase the risk of hematological toxicity and/or bleeding in HIV-positive patients with hemophilia.",
+  "Management": "It is recommended to monitor patients for side effects and bleeding during concomitant use.",
+  "References": "[1] Sim SM, Back DJ, Breckenridge AM \"The effect of various drugs on the glucuronidation of zidovudine (azidothymidine; AZT) by human liver microsomes.\" Br J Clin Pharmacol 32 (1991): 17-21 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Sahai J, Gallicano K, Conway B, et al. \"Lack of pharmacokinetic interaction between naproxen (N) and zidovudine (Z).\" Clin Pharmacol Ther 51 (1992): 184 | [5] Sahai J, Gallicano K, Garber G, et al. \"Evaluation of the in vivo effect of naproxen on zidovudine pharmacokinetics in patients infected with human immunodeficiency virus.\" Clin Pharmacol Ther 52 (1992): 464-70 | [6] Burger DM, Meenhorst PL, Koks CH, Beijnen JH \"Drug interactions with zidovudine.\" AIDS 7 (1993): 445-60 | [7] Lotterer E, Ruhnke M, Trautman M, et al \"Decreased and variable systemic availability of zidovudine in patients with AIDS if administered with a meal.\" Eur J Clin Pharmacol 40 (1991): 305-8 | [8] Unadkat JD, Collier AC, Crosby SS, et al \"Pharmacokinetics of oral zidovudine (azidothymidine) in patients with AIDS when administered with and without a high-fat meal.\" AIDS 4 (1990): 229-32 | [9] \"Product Information. Retrovir (zidovudine).\" Glaxo Wellcome, Research Triangle Park, NC. | [10] Sahai J, Gallicano K, Garber G, et al. \"The effect of a protein meal on zidovudine pharmacokinetics in HIV-infected patients.\" Br J Clin Pharmacol 33 (1992): 657-60"
+}

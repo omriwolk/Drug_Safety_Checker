@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Promethazine",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Promethazine",
+  "Level": "Moderate",
+  "Interaction_ID": "108685",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Concurrent use of phenothiazines and phenytoin may increase the effect of phenytoin and decrease the effect of the phenothiazine.",
+  "Management": "Close monitoring for clinical and laboratory evidence of phenytoin toxicity is indicated. Patients should be advised to notify their physician if they experience symptoms of possible hydantoin toxicity, including drowsiness, visual disturbances, change in mental status, seizures, nausea, or ataxia.",
+  "References": "[1] Vincent FM \"Phenothiazine-induced phenytoin intoxication.\" Ann Intern Med 93 (1980): 56-7 | [2] Linnoila M, Viukari M, Vaisanen K, Auvinen J \"Effect of anticonvulsants on plasma haloperidol and thioridazine levels.\" Am J Psychiatry 137 (1980): 819-21 | [3] Haidukewych D, Rodin EA \"Effect of phenothiazines on serum antiepileptic drug concentrations in psychiatric patients with seizure disorder.\" Ther Drug Monit 7 (1985): 401-4 | [4] Houghton GW, Richens A \"Inhibition of phenytoin metabolism by other drugs used in epilepsy.\" Int J Clin Pharmacol 12 (1975): 210-6 | [5] Sands CD, Robinson JD, Salem RB, Stewart RB, Muniz C \"Effect of thioridazine on phenytoin serum concentration: a retrospective study.\" Drug Intell Clin Pharm 21 (1987): 267-72"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Larotrectinib",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Larotrectinib",
+  "Level": "Major",
+  "Interaction_ID": "127750",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may significantly decrease the plasma concentrations of larotrectinib, which is primarily metabolized by the isoenzyme as well as the efflux transporter.",
+  "Management": "Concomitant use of larotrectinib with potent CYP450 3A4 and/or P-gp inducers should generally be avoided. If coadministration is required, the manufacturer recommends doubling the larotrectinib dose. After the inducer has been discontinued for 3 to 5 elimination half-lives, the larotrectinib dose that was taken prior to initiating the inducer may be resumed.",
+  "References": "[1] \"Product Information. Vitrakvi (larotrectinib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [5] \"Product Information. Vitrakvi (larotrectinib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

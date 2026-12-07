@@ -1,0 +1,12 @@
+{
+  "name": "Doxorubicin (liposomal)<->Paclitaxel",
+  "Drug_A": "Doxorubicin (liposomal)",
+  "Drug_B": "Paclitaxel",
+  "Level": "Moderate",
+  "Interaction_ID": "1853",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Two cases of typhlitis (neutropenic enterocolitis) have occurred in patients with metastatic breast cancer following combined treatment with paclitaxel and doxorubicin given simultaneously as 72-hour continuous intravenous infusions, while typhlitis has not been described after treatment with either drug alone. The mechanism of interaction is unknown. These drugs have been used together for the treatment of some cancers. More data are needed.",
+  "Management": "Close monitoring for clinical and laboratory evidence of adverse effects is recommended during coadministration of paclitaxel and doxorubicin. In vitro data have shown that sequential administration in which paclitaxel is followed by doxorubicin may be the most effective and suitable.",
+  "References": "[1] Pestalozzi BC, Sotos GA, Choyke PL, Fisherman JS, Cowan KH, O'Shaughnessy JA \"Typhlitis resulting from treatment with taxol and doxorubicin in patients with metastatic breast cancer.\" Cancer 71 (1993): 1797-800 | [2] \"Product Information. Taxotere (docetaxel).\" Rhone-Poulenc Rorer, Collegeville, PA. | [3] Starr SP, Hammann F, Gotta V, et al. \"Pharmacokinetic interaction between taxanes and amiodarone leading to severe toxicity.\" Br J Clin Pharmacol 450 (2016): 22-27 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Yong WP, Wang LZ, Tham LS, et al. \"A phase I study of docetaxel with ketoconazole modulation in patients with advanced cancers.\" Cancer Chemother Pharmacol 62 (2008): 243-51 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Aronson JK, Grahame-Smith DG \"Clinical pharmacology: adverse drug interactions.\" Br Med J 282 (1981): 288-91 | [8] Valenzuela B, Rebollo J, Perez T, Brugarolas A, Perez-Ruixo JJ \"Effect of grapefruit juice on the pharmacokinetics of docetaxel in cancer patients: a case report.\" Br J Clin Pharmacol (2011): | [9] McInnes GT, Brodie MJ \"Drug interactions that matter: a critical reappraisal.\" Drugs 36 (1988): 83-110 | [10] Engels FK, Mathot RA, Loos WJ, van Schaik RH, Verweij J \"Influence of high-dose ketoconazole on the pharmacokinetics of docetaxel.\" Cancer Biol Ther 5 (2006): 833-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Voriconazole",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Voriconazole",
+  "Level": "Minor",
+  "Interaction_ID": "65820",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with cimetidine may slightly increase the plasma concentrations of voriconazole. Cimetidine had no effect on the half-life of voriconazole. In addition, adverse events were similar during coadministration with cimetidine or placebo. No particular action or caution is required, as this interaction is unlikely to be of clinical significance.",
+  "Management": "-",
+  "References": "[1] Purkins L, Wood N, Kleinermans D, Nichols D \"Histamine H2-receptor antagonists have no clinically significant effect on the steady-state pharmacokinetics of voriconazole.\" Br J Clin Pharmacol 56 Suppl 1 (2003): 51-5 | [2] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

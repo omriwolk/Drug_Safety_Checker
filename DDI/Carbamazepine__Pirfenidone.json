@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Pirfenidone",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Pirfenidone",
+  "Level": "Moderate",
+  "Interaction_ID": "56561",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 1A2 or other isoenzymes involved in the metabolism of pirfenidone such as CYP450 2C9 and 2C19 may significantly decrease the plasma concentrations of pirfenidone. Loss of therapeutic efficacy may result, as pirfenidone is primarily (70% to 80%) metabolized by CYP450 1A2, with minor contribution from CYP450 2C9, 2C19, 2D6, and 2E1.",
+  "Management": "Potent inducers of CYP450 1A2, 2C9, and/or 2C19 such as phenytoin, carbamazepine, and rifampin should be discontinued prior to the initiation of pirfenidone and avoided during therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc, Brisbane, CA. | [3] \"Product Information. Esbriet (pirfenidone).\" Intermune Inc, Brisbane, CA. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

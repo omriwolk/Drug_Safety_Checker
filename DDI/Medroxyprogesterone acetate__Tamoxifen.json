@@ -1,0 +1,12 @@
+{
+  "name": "Medroxyprogesterone acetate<->Tamoxifen",
+  "Drug_A": "Medroxyprogesterone acetate",
+  "Drug_B": "Tamoxifen",
+  "Level": "Minor",
+  "Interaction_ID": "112189",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that concomitant administration of medroxyprogesterone may reduce N-demethylation of tamoxifen, but that overall metabolism remains unchanged. The mechanism and the clinical significance of this interaction are unknown.",
+  "Management": "-",
+  "References": "[1] Reid AD, Horobin JM, Newman EL, Preece PE \"Tamoxifen metabolism is altered by simultaneous administration of medroxyprogesterone acetate in breast cancer patients.\" Breast Cancer Res Treat 22 (1992): 153-6 | [2] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]):"
+}

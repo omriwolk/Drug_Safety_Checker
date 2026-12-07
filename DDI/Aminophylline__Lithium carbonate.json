@@ -1,0 +1,12 @@
+{
+  "name": "Aminophylline<->Lithium carbonate",
+  "Drug_A": "Aminophylline",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "131651",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Theophylline may decrease plasma lithium levels by increasing renal elimination of lithium. The magnitude of the decrease may be sufficient to result in loss of therapeutic control. Also, when lithium is added to a stable theophylline regimen, higher initial lithium dosage may be necessary.",
+  "Management": "The patient should be closely monitored for altered theophylline or lithium effect when either of these drugs is added to or discontinued from a stable regimen.",
+  "References": "[1] Thomsen K, Schou M \"Renal lithium excretion in man.\" Am J Psychol 215 (1968): 823-7 | [2] Perry PJ, Calloway RA, Cook BL, Smith RE \"Theophylline precipitated alterations of lithium clearance.\" Acta Psychiatr Scand 69 (1984): 528-37 | [3] Sierles FS, Ossowski MG \"Concurrent use of theophylline and lithium in a patient with chronic obstructive lung disease and bipolar disorder.\" Am J Psychiatry 139 (1982): 117-8 | [4] Cook BL, Smith RE, Perry PJ, Calloway RA \"Theophylline-lithium interaction.\" J Clin Psychiatry 46 (1985): 278-9 | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Methoxsalen<->Imatinib",
+  "Drug_A": "Methoxsalen",
+  "Drug_B": "Imatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "138350",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of methoxsalen with other known photosensitizing agents may increase the risk of photosensitivity reactions. These agents include anthralin, coal tar or coal tar derivatives, griseofulvin, hypericin extracts (e.g., St John's Wort), fluoroquinolones, phenothiazines, retinoids, halogenated salicylanilides (bacteriostatic soaps), sulfonamides, sulfonylureas, tetracyclines, thiazides, and certain organic staining dyes such as methylene blue, toluidine blue, rose bengal, and methyl orange.",
+  "Management": "Caution is advised and pharmacologic response to methoxsalen therapy should be carefully monitored if concomitant use of other photosensitizing agents cannot be avoided. Patients should be advised to avoid sun exposure, even through window glass or cloud cover, for at least 8 hours after methoxsalen ingestion and during the 24 hours following photochemotherapy or photopheresis treatment.",
+  "References": "[1] \"Product Information. Uvadex (methoxsalen).\" Therakos Inc, Exton, PA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Multum Information Services, Inc. Expert Review Panel\" | [4] \"Product Information. Oxsoralen (methoxsalen).\" ICN Pharmaceuticals Inc, Costa Mesa, CA. | [5] Royal Australian College of General Practicioners (RACGP), the Pharmaceutical Society of Australia (PSA), the Australasian Society of Clinical and Experimental Pharmacologists and Toxicologists (ASCEPT) \"Australian Medicines Handbook. Available from: URL: https://www.amh.net.au/\" | [6] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [7] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

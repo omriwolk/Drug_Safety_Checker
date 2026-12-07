@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Oritavancin",
+  "Drug_A": "Heparin",
+  "Drug_B": "Oritavancin",
+  "Level": "Major",
+  "Interaction_ID": "148211",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Use of oritavancin may interfere with the therapeutic monitoring of heparin therapy. Oritavancin can bind to and prevent the action of the phospholipid reagents that activate coagulation in commonly used laboratory coagulation tests.",
+  "Management": "Use of intravenous unfractionated heparin is contraindicated for 120 hours (5 days) after oritavancin administration. For patients who require aPTT monitoring within 120 hours of oritavancin dosing, a non-phospholipid dependent coagulation test such as a Factor Xa (chromogenic) assay or an alternative anticoagulant not requiring aPTT monitoring may be considered.",
+  "References": "[1] \"Product Information. Orbactiv (oritavancin).\" The Medicines Company, Parsippany, NJ."
+}

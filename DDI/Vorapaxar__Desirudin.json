@@ -1,0 +1,12 @@
+{
+  "name": "Vorapaxar<->Desirudin",
+  "Drug_A": "Vorapaxar",
+  "Drug_B": "Desirudin",
+  "Level": "Major",
+  "Interaction_ID": "83863",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of vorapaxar with other agents that affect hemostasis such as anticoagulants may increase the risk of bleeding complications, including intracranial hemorrhage and fatal bleeding.",
+  "Management": "Concomitant use of vorapaxar with warfarin or other anticoagulants should generally be avoided.",
+  "References": "[1] \"Product Information. Zontivity (vorapaxar).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

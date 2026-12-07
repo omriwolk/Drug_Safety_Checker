@@ -1,0 +1,12 @@
+{
+  "name": "Delavirdine<->Ketoconazole",
+  "Drug_A": "Delavirdine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "82831",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Trough concentrations of delavirdine are increased by as much as 50% when it is used in combination with ketoconazole. The mechanism of the interaction is unknown.",
+  "Management": "No specific dosage adjustments are suggested, however, close clinical monitoring for signs of delavirdine toxicity (rash, fever, blood and chemistry abnormalities) is recommended.",
+  "References": "[1] \"Product Information. Rescriptor (delavirdine).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

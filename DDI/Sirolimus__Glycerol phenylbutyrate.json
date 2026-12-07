@@ -1,0 +1,12 @@
+{
+  "name": "Sirolimus<->Glycerol phenylbutyrate",
+  "Drug_A": "Sirolimus",
+  "Drug_B": "Glycerol phenylbutyrate",
+  "Level": "Moderate",
+  "Interaction_ID": "159932",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with glycerol phenylbutyrate may decrease the systemic exposure to and therapeutic efficacy of drugs that are substrates of CYP450 3A4. Glycerol phenylbutyrate, its active moiety phenylbutyrate, and active metabolite phenylacetic acid are considered weak CYP450 3A4 inducers in vivo.",
+  "Management": "Concomitant use of glycerol phenylbutyrate with sensitive CYP450 3A4 substrates (e.g., oral midazolam) or CYP450 3A4 substrates with a narrow therapeutic index (e.g., alfentanil, oral contraceptives, quinidine, and cyclosporine) should be done with caution and monitoring for reduced efficacy. Dosage adjustment as well as clinical and laboratory monitoring may be appropriate whenever glycerol phenylbutyrate is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Ravicti (glycerol phenylbutyrate).\" Hyperion Therapeutics Inc, South San Francisco, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

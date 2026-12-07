@@ -1,0 +1,12 @@
+{
+  "name": "Clonidine<->Phentolamine",
+  "Drug_A": "Clonidine",
+  "Drug_B": "Phentolamine",
+  "Level": "Moderate",
+  "Interaction_ID": "71520",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of clonidine with other sympatholytic drugs such as alpha-adrenergic blockers may produce additive effects on the sinus and atrioventricular (AV) nodes, potentially causing sinus node dysfunction and AV block. ​Limited data suggest that the antihypertensive effects of clonidine may be antagonized by prazosin and possibly other alpha-adrenergic blockers. The exact mechanism of interaction is unknown, and data are conflicting.",
+  "Management": "Close clinical monitoring of hemodynamic response and tolerance is recommended if clonidine is prescribed with an alpha-adrenergic blocker, and the dosage of one or both agents adjusted as necessary.",
+  "References": "[1] \"Product Information. Catapres (clonidine).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] Jounela AJ, Kanniainen E, Lilja M \"Interaction between clonidine and alpha blockers.\" Clin Cardiol 8 (1985): 641-2 | [3] Pool JL \"Combination antihypertensive therapy with terazosin and other antihypertensive agents: results of clinical trials.\" Am Heart J 122 (1991): 926-31 | [4] Kapocsi J, Farsang C, Vizi ES \"Prazosin partly blocks clonidine-induced hypotension in patients with essential hypertension.\" Br J Clin Pharmacol 32 (1987): 331-4"
+}

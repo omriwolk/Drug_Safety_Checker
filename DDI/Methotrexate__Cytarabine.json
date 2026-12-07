@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Cytarabine",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Cytarabine",
+  "Level": "Moderate",
+  "Interaction_ID": "106046",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of methotrexate with other agents known to induce hepatotoxicity, such as cytarabine, may potentiate the risk of liver injury. Methotrexate, especially at higher doses or with prolonged treatment, has been associated with hepatotoxicity including acute hepatitis, chronic fibrosis, necrosis, cirrhosis, and liver enzyme elevations. In addition, the use of intravenous cytarabine with intrathecal methotrexate may increase the risk of severe neurological adverse reactions including headaches, paralysis, coma, and stroke like events.",
+  "Management": "The use of methotrexate with other potentially hepatotoxic agents, such as cytarabine, should be avoided whenever possible. Patients should be advised to seek medical attention if they experience potential signs and symptoms of hepatotoxicity such as fever, rash, itching, anorexia, nausea, vomiting, fatigue, right upper quadrant pain, dark urine, pale stools, and jaundice. Baseline and regular monitoring of hepatic function is recommended. In addition, caution is advised whenever IV cytarabine is administered with intrathecal methotrexate. Patients should be monitored for signs of neurological adverse effects such as headache, mental status changes, numbness, and paralysis.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Methotrexate (methotrexate).\" Lederle Laboratories, Wayne, NJ. | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

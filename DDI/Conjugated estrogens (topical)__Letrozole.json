@@ -1,0 +1,12 @@
+{
+  "name": "Conjugated estrogens (topical)<->Letrozole",
+  "Drug_A": "Conjugated estrogens (topical)",
+  "Drug_B": "Letrozole",
+  "Level": "Moderate",
+  "Interaction_ID": "129442",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Theoretically, estrogen-containing drugs may negate the pharmacologic effects of aromatase inhibitors in the treatment of hormone-dependent breast cancer. Aromatase inhibitors induce a state of estrogen deprivation in postmenopausal women by inhibiting the conversion of androgens to estrogens in adrenal and ovarian tissues, thus estrogen administration would be expected to reverse their therapeutic effects.",
+  "Management": "Use of estrogen-containing products should be avoided during aromatase inhibitor therapy.",
+  "References": "[1] \"Product Information. Arimidex (anastrozole).\" Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Aromasin (exemestane)\" Pharmacia & Upjohn, Kalamazoo, MI. | [3] \"Product Information. Femara (letrozole).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Suvorexant<->Cobicistat",
+  "Drug_A": "Suvorexant",
+  "Drug_B": "Cobicistat",
+  "Level": "Major",
+  "Interaction_ID": "72907",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of suvorexant, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of suvorexant with potent CYP450 3A4 inhibitors should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Belsomra (suvorexant).\" Merck & Company Inc, Whitehouse Station, NJ. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [5] \"Product Information. Belsomra (suvorexant).\" Merck & Company Inc, Whitehouse Station, NJ."
+}

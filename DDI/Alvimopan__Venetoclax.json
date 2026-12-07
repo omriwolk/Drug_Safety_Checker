@@ -1,0 +1,12 @@
+{
+  "name": "Alvimopan<->Venetoclax",
+  "Drug_A": "Alvimopan",
+  "Drug_B": "Venetoclax",
+  "Level": "Moderate",
+  "Interaction_ID": "19873",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with venetoclax may increase the plasma concentrations of drugs that are substrates of P-glycoprotein (P-gp). The proposed mechanism is decreased clearance due to inhibition of P-glycoprotein-mediated drug efflux in the intestine, liver, and/or kidney by venetoclax.",
+  "Management": "Caution is advised when venetoclax is prescribed with drugs that are P-gp substrates, particularly those with a narrow therapeutic range such as digoxin and dabigatran etexilate. Alternatives should be considered whenever possible. The manufacturer recommends that drugs sensitive to P-gp inhibition in the gastrointestinal tract be administered at least 6 hours before venetoclax. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate following the initiation or discontinuation of venetoclax.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [4] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL."
+}

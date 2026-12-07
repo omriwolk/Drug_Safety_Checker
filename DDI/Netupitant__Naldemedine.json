@@ -1,0 +1,12 @@
+{
+  "name": "Netupitant<->Naldemedine",
+  "Drug_A": "Netupitant",
+  "Drug_B": "Naldemedine",
+  "Level": "Moderate",
+  "Interaction_ID": "290692",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 and/or moderate or potent inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of naldemedine, which is primarily metabolized by CYP450 3A4 to nor-naldemedine and to a minor extent by UGT1A3 to naldemedine 3-G. Both metabolites have demonstrated antagonistic activity for opioid receptors, but with less potency than the parent drug. Naldemedine is also a substrate of the P-gp efflux transporter.",
+  "Management": "Caution is advised during concomitant use of naldemedine with moderate inhibitors of CYP450 3A4 and/or moderate or potent inhibitors of P-glycoprotein (P-gp). Patients should be closely monitored for potential opioid withdrawal symptoms as well as other adverse effects of naldemedine.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Symproic (naldemedine).\" Shionogi USA Inc (2017):"
+}

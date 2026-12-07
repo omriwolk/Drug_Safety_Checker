@@ -1,0 +1,12 @@
+{
+  "name": "Trametinib<->Dabrafenib",
+  "Drug_A": "Trametinib",
+  "Drug_B": "Dabrafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "77867",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although this combination is used therapeutically and recommended for certain indications (e.g., melanoma, anaplastic thyroid cancer, non-small cell lung cancer), concomitant use of dabrafenib and trametinib may be associated with increased risk of severe and possibly life-threatening adverse events. These include skin toxicities (e.g., Stevens-Johnson syndrome, drug rash with eosinophilia and systemic symptoms), intracranial and gastrointestinal hemorrhage, venous thromboembolism, and serious febrile events.",
+  "Management": "The manufacturer's product labeling should be consulted for recommendations on dosage adjustments or discontinuation in the event of severe toxicities. Patients should be instructed to contact their doctor if they experience unusual bleeding or bruising or severe weakness; fever; red, purple or intolerable rash; shortness of breath, chest pain, or arm or leg swelling.",
+  "References": "[1] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] Flaherty; Infante; Daud; Gonzalez; Kefford; Sosman; Hamid; Schuchter; Cebon; Ibrahim; Kudchadkar; BurrisNag \"Combined BRAF and MEK Inhibition in Melanoma with BRAF V600 Mutations.\" NEJM 367:1694-1703 (2012): 5 | [3] \"Product Information. Mekinist (trametinib).\" GlaxoSmithKline, Research Triangle Park, NC. | [4] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC. | [5] \"Product Information. Mekinist (trametinib).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

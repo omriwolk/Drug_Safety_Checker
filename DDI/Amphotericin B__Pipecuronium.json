@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B<->Pipecuronium",
+  "Drug_A": "Amphotericin B",
+  "Drug_B": "Pipecuronium",
+  "Level": "Moderate",
+  "Interaction_ID": "20341",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Amphotericin commonly causes renal potassium and magnesium wasting. As a result, serum potassium is decreased, and the pharmacologic effects of some neuromuscular blocking agents are enhanced.",
+  "Management": "To decrease or prevent this interaction, magnesium and potassium levels should be monitored, and the patient's body stores of potassium and magnesium should be replenished even before the expected fall in serum potassium occurs.",
+  "References": "[1] Cushard WG, Kohanim M, Lantis LR \"Blastomycosis of bone.\" J Bone Joint Surg Am 51A (1969): 704-12 | [2] \"Product Information. Amphotec (amphotericin B cholesteryl sulfate).\" Sequus Pharmaceuticals Inc, Menlo Park, CA. | [3] Miller R, Bates J \"Amphotericin B toxicity.\" Ann Intern Med 71 (1969): 1089-95 | [4] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ."
+}

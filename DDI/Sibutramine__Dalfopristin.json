@@ -1,0 +1,12 @@
+{
+  "name": "Sibutramine<->Dalfopristin",
+  "Drug_A": "Sibutramine",
+  "Drug_B": "Dalfopristin",
+  "Level": "Minor",
+  "Interaction_ID": "297657",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of sibutramine and its active metabolites, which are metabolized by the isoenzyme.",
+  "Management": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of sibutramine and its active metabolites, which are metabolized by the isoenzyme. Inhibitors such as ketoconazole, cimetidine, and erythromycin have caused moderate increases in the peak plasma concentration (Cmax) and area under the concentration-time curve (AUC) of the active metabolites. The data suggest that although the potential for such interaction exists, the magnitude appears to be small. No special precaution appears necessary; however, dosage adjustments as well as clinical and laboratory monitoring may be appropriate in some cases when a CYP450 3A4 inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Meridia (sibutramine).\" Knoll Pharmaceutical Company (2001):"
+}

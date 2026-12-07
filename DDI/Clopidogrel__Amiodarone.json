@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Amiodarone",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Amiodarone",
+  "Level": "Moderate",
+  "Interaction_ID": "21418",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "According to some of the manufacturers' labeling for amiodarone, ineffective inhibition of platelet aggregation has been reported in association with a potential interaction between clopidogrel and amiodarone. Clopidogrel is a prodrug whose bioactivation is mediated in part by CYP450 2C19 and 3A4. An interaction is theoretically possible on the basis that amiodarone is an inhibitor of CYP450 3A4, while its active metabolite, desethylamiodarone, has been shown to inhibit CYP450 2C19 in vitro.",
+  "Management": "Until more information is available, it may be advisable to closely monitor the therapeutic efficacy of clopidogrel during concomitant treatment with amiodarone.",
+  "References": "[1] \"Product Information. Plavix (clopidogrel).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Ohyama K, Nakajima M, Suzuki M, Shimada N, Yamazaki H, Yokoi T \"Inhibitory effects of amiodarone and its N-deethylated metabolite on human cytochrome P450 activities: Prediction of in vivo drug interactions.\" Br J Clin Pharmacol 49 (2000): 244-53 | [3] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [4] Libersa CC, Brique SA, Motte KB, et al. \"Dramatic inhibition of amiodarone metabolism induced by grapefruit juice.\" Br J Clin Pharmacol 49 (2000): 373-8 | [5] Meng X, Mojaverian P, Doedee M, Lin E, Weinryb I, Chiang ST, Kowey PR \"Bioavailability of Amiodarone tablets administered with and without food in healthy subjects.\" Am J Cardiol 87 (2001): 432-5 | [6] \"Product Information. Cordarone (amiodarone).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sildenafil<->Epoprostenol",
+  "Drug_A": "Sildenafil",
+  "Drug_B": "Epoprostenol",
+  "Level": "Moderate",
+  "Interaction_ID": "165781",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Phosphodiesterase-5 (PDE5) inhibitors may potentiate the blood pressure-lowering effect of antihypertensive medications. These agents inhibit PDE5-mediated degradation of cyclic guanosine monophosphate (cGMP), which in vascular smooth muscles can lead to peripheral vasodilation.",
+  "Management": "Caution is advised if PDE5 inhibitors are prescribed in combination with antihypertensive agents. Patients receiving the combination should be advised to avoid rising abruptly from a sitting or recumbent position, especially following treatment initiation or a dosage increase, and to contact their doctor if they experience symptoms of hypotension such as dizziness, lightheadedness, fainting, or tachycardia.",
+  "References": "[1] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [2] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [3] \"Product Information. Levitra (vardenafil).\" Bayer, West Haven, CT. | [4] Jetter A, Kinzig-Schippers M, Walchner-Bonjean M, et al. \"Effects of grapefruit juice on the pharmacokinetics of sildenafil.\" Clin Pharmacol Ther 71 (2002): 21-29"
+}

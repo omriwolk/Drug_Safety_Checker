@@ -1,0 +1,12 @@
+{
+  "name": "Donepezil<->Lumacaftor",
+  "Drug_A": "Donepezil",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301139",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are inducers of the CYP450 3A4 and/or 2D6 enzymatic pathways may decrease the plasma concentrations of donepezil. The mechanism is accelerated clearance of donepezil due to enhanced CYP450 activities.",
+  "Management": "While clinical data are lacking, the possibility of a diminished therapeutic response to donepezil should be considered in patients receiving concomitant inducer agents.",
+  "References": "[1] \"Product Information. Aricept (donepezil).\" Pfizer U.S. Pharmaceuticals (2001):"
+}

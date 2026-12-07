@@ -1,0 +1,12 @@
+{
+  "name": "Fosfomycin<->Metoclopramide",
+  "Drug_A": "Fosfomycin",
+  "Drug_B": "Metoclopramide",
+  "Level": "Minor",
+  "Interaction_ID": "138958",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Metoclopramide, when given concomitantly with fosfomycin, may lead to a lower serum concentration and urinary excretion of fosfomycin. The mechanism appears to be due to increased gastrointestinal mobility. There clinical significance is believed to be minor because urinary concentrations of fosfomycin remained adequate to control infection.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Monurol (fosfomycin).\" Forest Pharmaceuticals, St. Louis, MO. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

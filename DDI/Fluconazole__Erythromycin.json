@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Erythromycin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Erythromycin",
+  "Level": "Major",
+  "Interaction_ID": "95535",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration with fluconazole may increase the plasma concentrations of erythromycin. The proposed mechanism is fluconazole inhibition of the CYP450 3A4-mediated metabolism of erythromycin. High dosages and plasma levels of erythromycin have been associated with QT interval prolongation and torsade de pointes arrhythmia. Fluconazole itself can also prolong the QT interval, thus an additive pharmacodynamic effect with erythromycin may occur as well.",
+  "Management": "Coadministration of erythromycin with fluconazole is considered contraindicated.",
+  "References": "[1] \"Product Information. Diflucan (fluconazole).\" Roerig Division, New York, NY. | [2] Ray WA, Murray KT, Meredith S, Narasimhulu SS, Hall K, Stein CM \"Oral erythromycin and the risk of sudden death from cardiac causes.\" N Engl J Med 351 (2004): 1089-96 | [3] Iannini PB \"Cardiotoxicity of macrolides, ketolides and fluoroquinolones that prolong the QTc interval.\" Expert Opin Drug Saf 1 (2002): 121-8 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Welling PG, Huang H, Hewitt PF, Lyons LL \"Bioavailability of erythromycin stearate: influence of food and fluid volume.\" J Pharm Sci 67 (1978): 764-6 | [6] Welling PG \"Influence of food and diet on gastrointestinal drug absorption: a review.\" J Pharmacokinet Biopharm 5 (1977): 291-334 | [7] Randinitis EJ, Sedman AJ, Welling PG, Kinkel AW \"Effect of a high-fat meal on the bioavailability of a polymer-coated erythromycin particle tablet formulation.\" J Clin Pharmacol 29 (1989): 79-84 | [8] Coyne TC, Shum S, Chun AH, Jeansonne L, Shirkey HC \"Bioavailability of erythromycin ethylsuccinate in pediatric patients.\" J Clin Pharmacol 18 (1978): 194-202 | [9] Malmborg AS \"Effect of food on absorption of erythromycin. A study of two derivatives, the stearate and the base.\" J Antimicrob Chemother 5 (1979): 591-9 | [10] Welling PG, Elliott RL, Pitterle ME, et al \"Plasma levels following single and repeated doses of erythromycin estolate and erythromycin stearate.\" J Pharm Sci 68 (1979): 150-5 | [11] Kanazawa S, Ohkubo T, Sugawara K \"The effects of grapefruit juice on the pharmacokinetics of erythromycin.\" Eur J Clin Pharmacol 56 (2001): 799-803"
+}

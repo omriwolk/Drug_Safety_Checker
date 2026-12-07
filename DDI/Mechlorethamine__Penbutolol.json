@@ -1,0 +1,12 @@
+{
+  "name": "Mechlorethamine<->Penbutolol",
+  "Drug_A": "Mechlorethamine",
+  "Drug_B": "Penbutolol",
+  "Level": "Minor",
+  "Interaction_ID": "135509",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Distribution",
+  "Interaction": "Some alkylating agents may significantly increase the free fraction of penbutolol by displacing it from plasma protein-binding sites (alpha-1 acid glycoprotein). Data are available for carmustine (BCNU) and mechlorethamine. The clinical significance is unknown. Clinicians should be aware of the interaction and observe patients for increased beta-blockade.",
+  "Management": "-",
+  "References": "[1] Aguirre C, Rodriguez-Sasiain JM, Calvo R \"Decrease in penbutolol protein binding as a consequence of treatment with some alkylating agents.\" Cancer Chemother Pharmacol 34 (1994): 86-8"
+}

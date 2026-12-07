@@ -1,0 +1,12 @@
+{
+  "name": "Amitriptyline<->Papaverine",
+  "Drug_A": "Amitriptyline",
+  "Drug_B": "Papaverine",
+  "Level": "Major",
+  "Interaction_ID": "22606",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Intracoronary administration of papaverine has been associated with QT interval prolongation and torsade de pointes (TdP) arrhythmia. The risk may theoretically increase in patients receiving concomitant medications that can also prolong the QT interval or cause bradycardia. The precise mechanism of papaverine-induced ventricular tachyarrhythmias has not been delineated, but may involve inhibition of potassium currents and prolongation of the action potential duration.",
+  "Management": "Caution and close monitoring are advised during intracoronary administration of papaverine, particularly in patients receiving concomitant drugs that can prolong the QT interval or cause bradycardia and in patients with other risk factors described above.",
+  "References": "[1] Vrolix M, Piessens J, De Geest H \"Torsades de pointes after intracoronary papaverine.\" Eur Heart J 12 (1991): 273-6 | [2] Jain A, Jenkins MG \"Intracoronary electrocardiogram during torsade des pointes secondary to intracoronary papaverine.\" Cathet Cardiovasc Diagn 18 (1989): 255-7 | [3] Goto M, Sato M, Kitzazawa H, et.al \"Papaverine-induced QT interval prolongation and ventricular fibrillation in a patient with a history of drug-induced QT prolongation.\" Intern Med 53 (2014): 1629-31 | [4] Talman CL, Winniford MD, Rossen JD, Simonetti I, Kienzle MG, Marcus ML \"Polymorphous ventricular tachycardia: a side effect of intracoronary papaverine.\" J Am Coll Cardiol 15 (1990): 275-8 | [5] Kern MJ, Deligonul U, Serota H, Gudipati C, Buckingham T \"Ventricular arrhythmia due to intracoronary papaverine: analysis of QT intervals and coronary vasodilatory reserve.\" Cathet Cardiovasc Diagn 19 (1990): 229-36 | [6] Nakayama M, Tanaka N, Sakoda K, et.al \"Papaverine-induced polymorphic ventricular tachycardia during coronary flow reserve study of patients with moderate coronary artery disease.\" Circ J 79 (2015): 530-6 | [7] Inoue T, Asahi S, Takayanagi K, Morooka S, Takabatake Y \"QT prolongation and possibility of ventricular arrhythmias after intracoronary papaverine.\" Cardiology 84 (1994): 9-13 | [8] Nakayama M, Saito A, Kitazawa H, et.al \"Papaverine-induced polymorphic ventricular tachycardia in relation to QTU and giant T-U waves in four cases.\" Intern Med 51 (2012): 351-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Midazolam<->Ranitidine (bismuth citrate)",
+  "Drug_A": "Midazolam",
+  "Drug_B": "Ranitidine (bismuth citrate)",
+  "Level": "Moderate",
+  "Interaction_ID": "140199",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Ranitidine may significantly increase plasma concentrations of oral midazolam and triazolam and enhance sedation. The mechanism may be related to inhibition of hepatic cytochrome P450-mediated metabolism.",
+  "Management": "Clinical monitoring for excessive or prolonged sedation is recommended.",
+  "References": "[1] \"Product Information. Zantac (ranitidine).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [3] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [6] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [7] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [8] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

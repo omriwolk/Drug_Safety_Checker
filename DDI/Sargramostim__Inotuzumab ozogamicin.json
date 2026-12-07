@@ -1,0 +1,12 @@
+{
+  "name": "Sargramostim<->Inotuzumab ozogamicin",
+  "Drug_A": "Sargramostim",
+  "Drug_B": "Inotuzumab ozogamicin",
+  "Level": "Moderate",
+  "Interaction_ID": "115444",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: The safety and efficacy of hematopoietic growth factors such as colony-stimulating factors (G-CSF and GM-CSF) and stem cell factors (SCF) given simultaneously with cancer chemotherapy have not been established. Theoretical concerns exist regarding their concomitant administration because hematopoietic growth factors stimulate myeloid cell proliferation while antineoplastic agents primarily target rapidly dividing cells.",
+  "Management": "Because of the potential sensitivity of rapidly dividing myeloid cells to cancer chemotherapy, hematopoietic growth factors should not be used within 24 hours before or 24 hours after administration of antineoplastic agents.",
+  "References": "[1] \"Product Information. Leukine (sargramostim).\" Immunex Corporation, Seattle, WA. | [2] \"Product Information. Granix (tbo-filgrastim).\" Teva Pharmaceuticals USA, North Wales, PA. | [3] \"Product Information. Stemgen (ancestim)\" Amgen, Thousand Oaks, CA. | [4] \"Product Information. Neupogen (filgrastim).\" Amgen, Thousand Oaks, CA."
+}

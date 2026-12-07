@@ -1,0 +1,12 @@
+{
+  "name": "Altretamine<->Phenobarbital",
+  "Drug_A": "Altretamine",
+  "Drug_B": "Phenobarbital",
+  "Level": "Moderate",
+  "Interaction_ID": "19814",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "According to a rat model, the coadministration with phenobarbital (PB) may decrease the plasma, liver, and tumor concentrations of altretamine, as well as reduce its antitumor activity. The likely mechanism is PB induction of altretamine metabolism via CYP450 isoenzymes, resulting in decreased time of exposure of tumor cells to altretamine and its active metabolites.",
+  "Management": "Until further data are available, the concomitant use of altretamine and phenobarbital should probably be avoided if possible. The same precaution may be applicable to other barbiturates because of their potential to induce CYP450 isoenzymes.",
+  "References": "[1] Paolini A, D'Incalci M \"Effect of phenobarbital pretreatment on the metabolism and antitumor activity of hexamethylmelamine.\" Cancer Treat Rep 70 (1986): 513-6"
+}

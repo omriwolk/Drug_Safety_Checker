@@ -1,0 +1,12 @@
+{
+  "name": "Propylthiouracil<->Aminophylline",
+  "Drug_A": "Propylthiouracil",
+  "Drug_B": "Aminophylline",
+  "Level": "Moderate",
+  "Interaction_ID": "188998",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Clearance of theophylline and related agents depends upon thyroid function. In the hyperthyroid state, clearance may be enhanced. In the hypothyroid state, clearance may be reduced. Theophylline clearance may decrease and the risk of toxicity may increase when hyperthyroid patients become euthyroid.",
+  "Management": "The patient and theophylline levels should be closely monitored while achieving a euthyroid state and when an antithyroid agent is added, discontinued, or the dosage is changed. Theophylline dosage adjustments may be required. Patients should be advised to notify their physician if they experience a worsening of their respiratory symptoms, or any signs of theophylline toxicity including nausea, vomiting, diarrhea, headache, restlessness, insomnia, seizures, or irregular heartbeats.",
+  "References": "[1] Aderka D, Shavit G, Garfinkel D, et al \"Life-threatening theophylline intoxication in a hypothyroid patient.\" Respiration 44 (1983): 77-80 | [2] Bauman JH, Teichman S, Wible DA \"Increased theophylline clearance in a patient with hyperthyroidism.\" Ann Allergy 52 (1984): 94-6 | [3] \"Product Information. Tapazole (methimazole).\" King Pharmaceuticals Inc, Bristol, TN."
+}

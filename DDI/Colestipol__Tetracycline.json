@@ -1,0 +1,12 @@
+{
+  "name": "Colestipol<->Tetracycline",
+  "Drug_A": "Colestipol",
+  "Drug_B": "Tetracycline",
+  "Level": "Minor",
+  "Interaction_ID": "73657",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Colestipol may decrease the absorption of tetracycline. The therapeutic response to tetracycline may be reduced. Absorption of other tetracyclines may be affected as well. Tetracyclines should be administered at least one hour before or four hours after colestipol.",
+  "Management": "-",
+  "References": "[1] Friedman H, Greenblatt DJ, LeDuc BW \"Impaired absorption of tetracycline by colestipol is not reversed by orange juice.\" J Clin Pharmacol 29 (1989): 748-51 | [2] Heel RC, Brogden RN, Pakes GE, Speight TM, Avery GS \"Colestipol: a review of its pharmacological properties and therapeutic efficacy in patients with hypercholesterolaemia.\" Drugs 19 (1980): 161-80 | [3] \"Product Information. Colestid (colestipol HCI).\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [5] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

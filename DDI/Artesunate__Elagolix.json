@@ -1,0 +1,12 @@
+{
+  "name": "Artesunate<->Elagolix",
+  "Drug_A": "Artesunate",
+  "Drug_B": "Elagolix",
+  "Level": "Moderate",
+  "Interaction_ID": "96377",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with elagolix may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, kidney, and/or liver due to inhibition of P-gp-mediated efflux by elagolix.",
+  "Management": "Caution is advised when elagolix is used concurrently with drugs that are P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever elagolix is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Orilissa (elagolix).\" AbbVie US LLC, North Chicago, IL. | [2] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL."
+}

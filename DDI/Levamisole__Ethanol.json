@@ -1,0 +1,12 @@
+{
+  "name": "Levamisole<->Ethanol",
+  "Drug_A": "Levamisole",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12636",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Case histories have suggested that levamisole is associated with some side effects (including headache, fever, shivers, and dizziness) that suggest an disulfiram-like interaction with alcohol. These side effects could be alleviated by total abstinence from alcohol. No mechanism has been established for this interaction.",
+  "Management": "Patients receiving levamisole should avoid alcohol.",
+  "References": "[1] Renoux G \"The general immunopharmacology of levamisole.\" Drugs 19 (1980): 89-99 | [2] \"Product Information. Ergamisol (levamisole).\" Janssen Pharmaceutica, Titusville, NJ. | [3] Renoux G \"Modulation of immunity by levamisole.\" Pharmacol Ther [B] 2 (1978): 397-422"
+}

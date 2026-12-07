@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Voriconazole",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Voriconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "176384",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Coadministration with fluconazole may significantly increase the plasma concentrations of voriconazole. The mechanism is fluconazole inhibition of CYP450 2C9 and 3A4, the isoenzymes responsible for the metabolic clearance of voriconazole. Both fluconazole and voriconazole can cause QT interval prolongation. Coadministration may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "Concomitant administration of fluconazole and voriconazole at any dosage is not recommended. Close monitoring for adverse events related to voriconazole is recommended if voriconazole is used sequentially after fluconazole, especially within 24 hours of the last dose of fluconazole.",
+  "References": "[1] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [2] \"Product Information. Diflucan (fluconazole).\" Roerig Division, New York, NY. | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [4] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

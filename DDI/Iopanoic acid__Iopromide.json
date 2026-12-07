@@ -1,0 +1,12 @@
+{
+  "name": "Iopanoic acid<->Iopromide",
+  "Drug_A": "Iopanoic acid",
+  "Drug_B": "Iopromide",
+  "Level": "Moderate",
+  "Interaction_ID": "118881",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Renal toxicity has been reported in a few patients with liver dysfunction who were given an oral cholecystographic agent followed by intravenous contrast agents. The mechanism of interaction has not been described.",
+  "Management": "Administration of any intravascular contrast agent should be deferred for 48 hours in patients with hepatic or biliary disorders who have recently received an oral cholecystographic contrast agent.",
+  "References": "[1] \"Product Information. Ultravist (iopromide).\" Berlex, Richmond, CA. | [2] \"Product Information. Visipaque (iodixanol).\" Nycomed Inc, Princeton, NJ. | [3] \"Product Information. Omniscan (gadodiamide).\" Novation, Irving, TX."
+}

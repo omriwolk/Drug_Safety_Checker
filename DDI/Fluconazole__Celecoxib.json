@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Celecoxib",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Celecoxib",
+  "Level": "Moderate",
+  "Interaction_ID": "60543",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Administration of celecoxib with fluconazole 200 mg daily resulted in a twofold increase in celecoxib plasma concentration. This is due to the inhibition of celecoxib metabolism via CYP450 2C9 by fluconazole.",
+  "Management": "The manufacturer recommends initiating celecoxib therapy with the lowest recommended dose.",
+  "References": "[1] \"Product Information. Celebrex (celecoxib).\" Searle, Chicago, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Cobicistat",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Cobicistat",
+  "Level": "Moderate",
+  "Interaction_ID": "72804",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of an azole antifungal agent with cobicistat and elvitegravir may result in increased plasma concentrations of all three drugs. The mechanism may involve both competitive and noncompetitive inhibition of CYP450 3A4, since these drugs are all substrates as well as inhibitors of the isoenzyme. The pharmacokinetics of ketoconazole were not reported. Clinically, high plasma levels of an azole antifungal agent may increase the risk of QT interval prolongation and torsade de pointes arrhythmia.",
+  "Management": "Caution is advised if azole antifungal agents are used in combination with cobicistat and elvitegravir. Dosage adjustments may be required. An assessment of benefit-to-risk ratio is recommended to justify the use of voriconazole with cobicistat and elvitegravir.",
+  "References": "[1] \"Product Information. Stribild (cobicistat/elvitegravir/emtricitabine/tenofov).\" Gilead Sciences, Foster City, CA. | [2] Sansone-Parsons A, Krishna G, Calzetta A, et al. \"Effect of a nutritional supplement on posaconazole pharmacokinetics following oral administration to healthy volunteers.\" Antimicrob Agents Chemother 50 (2006): 1881-3 | [3] Walravens J, Brouwers J, Spriet I, Tack J, Annaert P, Augustijns P \"Effect of pH and Comedication on Gastrointestinal Absorption of Posaconazole: Monitoring of Intraluminal and Plasma Drug Concentrations.\" Clin Pharmacokinet 50 (2011): 725-34 | [4] \"Product Information. Noxafil (posaconazole).\" Schering-Plough Corporation, Kenilworth, NJ. | [5] Krishna G, Moton A, Ma L, Malavade D, Medlock M, McLeod J \"Effect of gastric pH, dosing regimen and prandial state, food and meal timing relative to dose, and gastro-intestinal motility on absorption and pharmacokinetics of the antifungal posaconazole.\" 18th European Congress of Clinical Microbiology and Infectious Diseases April (2008): 20"
+}

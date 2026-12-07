@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin<->Exenatide",
+  "Drug_A": "Amikacin",
+  "Drug_B": "Exenatide",
+  "Level": "Moderate",
+  "Interaction_ID": "20825",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs that affect renal function and/or hydration status may potentiate the adverse renal effects of exenatide. The mechanism of interaction is unknown. Exenatide has not been found to be directly nephrotoxic in preclinical or clinical studies.",
+  "Management": "Clinicians should be aware of the potential for increased adverse renal effects of exenatide during coadministration with drugs that are known to affect renal function or hydration status.",
+  "References": "[1] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA. | [2] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA."
+}

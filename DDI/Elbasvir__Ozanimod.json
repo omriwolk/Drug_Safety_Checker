@@ -1,0 +1,12 @@
+{
+  "name": "Elbasvir<->Ozanimod",
+  "Drug_A": "Elbasvir",
+  "Drug_B": "Ozanimod",
+  "Level": "Major",
+  "Interaction_ID": "299166",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Breast cancer resistance protein (BCRP) inhibitors are not expected to interact with ozanimod to a clinically relevant extent.",
+  "Management": "Coadministration of ozanimo with cyclosporine, a BCRP inhibitor, had no effect on the exposure to ozanimo or its major active metabolites, CC112273 and CC1084037, and therefore no adjustment is necessary.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Bristol-Myers Squibb (2022): | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Pty Ltd (2022): | [3] \"Product Information. Zeposia (ozanimod).\" Bristol-Myers Squibb Pharmaceuticals Ltd (2022):"
+}

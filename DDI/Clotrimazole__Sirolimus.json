@@ -1,0 +1,12 @@
+{
+  "name": "Clotrimazole<->Sirolimus",
+  "Drug_A": "Clotrimazole",
+  "Drug_B": "Sirolimus",
+  "Level": "Major",
+  "Interaction_ID": "159873",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with clotrimazole may significantly increase the oral bioavailability of sirolimus and tacrolimus. The proposed mechanism is clotrimazole inhibition of sirolimus and tacrolimus metabolism via intestinal CYP450 3A4.",
+  "Management": "Caution is advised if sirolimus or tacrolimus is prescribed with clotrimazole. Immunosuppressant blood levels should be closely monitored and the dosage adjusted accordingly, particularly following initiation, discontinuation, or change of dosage of clotrimazole in patients who are stabilized on their antirejection regimen.",
+  "References": "[1] \"Product Information. Rapamune (sirolimus)\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [3] Vasquez EM, Pollak R, Benedetti E \"Clotrimazole increases tacrolimus blood levels: a drug interaction in kidney transplant patients.\" Clin Transplant 15 (2001): 95-9 | [4] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [5] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

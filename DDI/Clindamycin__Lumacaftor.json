@@ -1,0 +1,12 @@
+{
+  "name": "Clindamycin<->Lumacaftor",
+  "Drug_A": "Clindamycin",
+  "Drug_B": "Lumacaftor",
+  "Level": "Moderate",
+  "Interaction_ID": "301108",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong CYP450 3A4 inducers may decrease plasma concentrations and antimicrobial effects of clindamycin, which is metabolized predominantly by the isoenzyme.",
+  "Management": "Monitor closely for diminished therapeutic response to clindamycin during coadministration with strong CYP450 3A4 inducers. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever a strong CYP450 3A4 inducer is added to or withdrawn from therapy with clindamycin. An alternative agent with no or minimal CYP450 3A4-inducing activity may also be considered.",
+  "References": "[1] \"Product Information. Cleocin (clindamycin).\" Pharmacia and Upjohn (2002): | [2] Bernard A, Kermarrec G, Parize P, et al. \"Dramatic reduction of clindamycin serum concentration in staphylococcal osteoarticular infection patients treated with the oral clindamycin-rifampicin combination.\" J Infect 71 (2015): 200-6"
+}

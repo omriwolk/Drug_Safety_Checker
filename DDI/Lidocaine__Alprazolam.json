@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Alprazolam",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Alprazolam",
+  "Level": "Moderate",
+  "Interaction_ID": "3290",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of local anesthetics and benzodiazepines may have additive CNS-depressant effects. Both types of drugs are CNS depressants.",
+  "Management": "Caution is advised during concurrent use. Patients should be monitored for potentially excessive or prolonged CNS depression and other CNS adverse effects. Dosage adjustments may be required.",
+  "References": "[1] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ."
+}

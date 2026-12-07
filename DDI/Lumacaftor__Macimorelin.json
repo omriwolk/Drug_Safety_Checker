@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Macimorelin",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Macimorelin",
+  "Level": "Moderate",
+  "Interaction_ID": "301246",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of macimorelin, which is primarily metabolized by the isoenzyme.",
+  "Management": "The prescribing information for macimorelin recommends discontinuing potent CYP450 3A4 inducers (e.g., carbamazepine, enzalutamide, lumacaftor, mitotane, phenobarbital, phenytoin, rifamycins, St. John's wort) as well as some moderate ones (e.g., bosentan, efavirenz, etravirine, modafinil) prior to macimorelin administration. A sufficient washout period following discontinuation of the inducers is also advised before using macimorelin. No recommendations are available for other, less potent CYP450 3A4 inducers; however, it may be appropriate to follow the same precaution.",
+  "References": "[1] \"Product Information. Macrilen (macimorelin).\" Aeterna Zentaris (2018):"
+}

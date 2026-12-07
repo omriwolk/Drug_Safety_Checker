@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin<->Armodafinil",
+  "Drug_A": "Doxepin",
+  "Drug_B": "Armodafinil",
+  "Level": "Moderate",
+  "Interaction_ID": "31278",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with modafinil (the racemate) or armodafinil (the R-enantiomer) may increase the plasma concentrations of tricyclic antidepressants (TCAs) in patients who are deficient in CYP450 2D6 (approximately 7% to 10% of the Caucasian population; similar or lower in other populations). Modafinil and armodafinil are modest inhibitors of CYP450 2C19, an isoenzyme that provides an ancillary pathway for the metabolism of certain TCAs normally metabolized by CYP450 2D6 such as clomipramine or desipramine.",
+  "Management": "Caution is advised if tricyclic antidepressants are coadministered with modafinil or armodafinil in CYP450 2D6-deficient patients. Pharmacologic effects and serum TCA levels should be monitored more closely whenever modafinil or armodafinil is added to or withdrawn from therapy, and the TCA dosage adjusted accordingly. Patients should be advised to notify their physician if they experience possible signs of TCA toxicity such as excessive drowsiness, restlessness, agitation, ataxia, blurred vision, tachycardia, arrhythmia, and seizures.",
+  "References": "[1] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Robertson P, Decory HH, Madan A, Parkinson A \"In vitro inhibition and induction of human hepatic cytochrome P450 enzymes by modafinil.\" Drug Metab Dispos 28 (2000): 664-71 | [4] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [5] Grozinger M, Hartter S, Hiemke C, Griese EU, Roschke J \"Interaction of modafinil and clomipramine as comedication in a narcoleptic patient.\" Clin Neuropharmacol 21 (1998): 127-9 | [6] \"Product Information. Provigil (modafinil).\" Cephalon, Inc, West Chester, PA. | [7] \"Product Information. Nuvigil (armodafinil).\" Cephalon Inc, West Chester, PA."
+}

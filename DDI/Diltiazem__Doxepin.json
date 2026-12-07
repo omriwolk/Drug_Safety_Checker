@@ -1,0 +1,12 @@
+{
+  "name": "Diltiazem<->Doxepin",
+  "Drug_A": "Diltiazem",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "57765",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that diltiazem can increase the plasma concentrations of cyclic antidepressants. Data are available for nortriptyline, trimipramine, and imipramine. The proposed mechanism is inhibition of first-pass metabolism by diltiazem. ECG changes (first and second degree heart block) have been reported.",
+  "Management": "Close monitoring for clinical response and tolerance is recommended whenever diltiazem is added to or discontinued from an antidepressant regimen. Patients should be advised to notify their physician if they experience excessive antidepressant effects such as dry mouth, blurry vision, irregular or fast heartbeat, constipation, urinary retention, dizziness, or orthostatic hypotension. Dose adjustments may be necessary.",
+  "References": "[1] Krahenbuhl S, Smithgamble V, Hoppel CL \"Pharmacokinetic interaction between diltiazem and nortriptyline.\" Eur J Clin Pharmacol 49 (1996): 417-9 | [2] Hermann DJ, Krol TF, Dukes GE, et al \"Comparison of verapamil, diltiazem, and labetalol on the bioavailability and metabolism of imipramine.\" J Clin Pharmacol 32 (1992): 176-83 | [3] Hermann DJ, Krol TF, Dukes GE, et al \"Comparison of verapamil, diltiazem, and labetalol on the bioavailability and metabolism of imipramine.\" J Clin Pharmacol 32 (1992): 176-83 | [4] Sigusch H, Henschel L, Kraul H, Merkel U, Hoffmann A \"Lack of effect of grapefruit juice on diltiazem bioavailability in normal subjects.\" Pharmazie 49 (1994): 675-9 | [5] Christensen H, Asberg A, Holmboe AB, Berg KJ \"Coadministration of grapefruit juice increases systemic exposure of diltiazem in healthy volunteers.\" Eur J Clin Pharmacol 58 (2002): 515-520 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Bailey DG, Arnold JMO, Spence JD \"Grapefruit juice and drugs - how significant is the interaction.\" Clin Pharmacokinet 26 (1994): 91-8 | [8] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10"
+}

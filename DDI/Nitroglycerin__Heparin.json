@@ -1,0 +1,12 @@
+{
+  "name": "Nitroglycerin<->Heparin",
+  "Drug_A": "Nitroglycerin",
+  "Drug_B": "Heparin",
+  "Level": "Moderate",
+  "Interaction_ID": "186178",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The concurrent administration of heparin and intravenous nitroglycerin may lead to a decreased anticoagulant effect. Data are conflicting and the mechanism is unknown.",
+  "Management": "If these agents are coadministered or if the nitroglycerin is discontinued, consider close evaluation of the coagulation status of the patient and titrate the heparin dose as needed.",
+  "References": "[1] Barnette RE, Brister NW \"Heparin nitroglycerin interaction.\" Anesthesiology 71 (1989): 991 | [2] Raschke R, Guidry J, Laufer N, Peirce J \"Nitroglycerin-induced heparin resistance.\" Am Heart J 121 (1991): 1849-50 | [3] Bushe C, Wales E \"A possible interaction between heparin and intravenous nitroglycerin.\" Am J Cardiol 68 (1991): 290 | [4] Habbab MA, Haft JI \"Intravenous nitroglycerin and heparin resistance.\" Ann Intern Med 105 (1986): 305 | [5] Nottestad SY, Mascette AM \"Nitroglycerin-induced heparin resistance - absence of interaction at clinically relevant doses.\" Mil Med 159 (1994): 569-71 | [6] Gonzalez ER, Jones HD, Graham S, Elswick RK \"Assessment of the drug interaction between intravenous nitroglycerin and heparin.\" Ann Pharmacother 26 (1992): 1512-4"
+}

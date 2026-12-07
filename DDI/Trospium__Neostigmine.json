@@ -1,0 +1,12 @@
+{
+  "name": "Trospium<->Neostigmine",
+  "Drug_A": "Trospium",
+  "Drug_B": "Neostigmine",
+  "Level": "Moderate",
+  "Interaction_ID": "111194",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Anticholinergic agents and other agents with significant anticholinergic activity (e.g., clozapine, class IA antiarrhythmics especially disopyramide) may antagonize the effects of cholinergic skeletal muscle stimulants (e.g., ambenonium, edrophonium, guanidine, neostigmine, pyridostigmine). Although this interaction may be desirable in some situations, such as when atropine is used to treat excessive muscarinic side effects and cholinergic crisis induced by anticholinesterase overdose, unintentional or indiscriminate use of anticholinergic agents in the treatment of myasthenia gravis may exacerbate symptoms.",
+  "Management": "Agents with potent anticholinergic activity should preferably be avoided in patients receiving cholinergic skeletal muscle stimulants. If concurrent use is necessary, patients treated for myasthenia gravis should be monitored for potential exacerbation of symptoms.",
+  "References": "[1] \"Product Information. Mestinon (pyridostigmine).\" ICN Pharmaceuticals Inc, Cost Mesa, CA."
+}

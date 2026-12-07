@@ -1,0 +1,12 @@
+{
+  "name": "Treprostinil<->Vemurafenib",
+  "Drug_A": "Treprostinil",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "173646",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C8 may increase the plasma concentrations of treprostinil, which is primarily metabolized by the isoenzyme. However, it has not been determined if the safety and efficacy of treprostinil administered subcutaneously or intravenously are altered by this interaction.",
+  "Management": "Pharmacologic response to treprostinil should be monitored more closely whenever a CYP450 2C8 inhibitor is added to or withdrawn from therapy, and the treprostinil dosage adjusted as necessary. Patients should be advised to notify their physician if they experience excessive adverse effects of treprostinil such as dizziness, lightheadedness, flushing, diarrhea, edema, and unusual bleeding or bruising.",
+  "References": "[1] \"Product Information. Remodulin (treprostinil).\" United Therapeutics Corp, Silver Spring, MD."
+}

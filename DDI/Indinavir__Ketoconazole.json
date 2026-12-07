@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Ketoconazole",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "123110",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of ketoconazole has been reported to increase the mean area under the plasma concentration-time curve of indinavir by 68%. The proposed mechanism is inhibition of CYP450 3A4 hepatic metabolism by ketoconazole. In addition, indinavir and ritonavir also inhibit CYP 450 3A4 and consequently may increase the plasma concentrations of ketoconazole.",
+  "Management": "The manufacturer recommends that a 600 mg dose of indinavir be given every eight hours if these agents must be used concomitantly. In patients with liver disease, further dosage reductions may be necessary. In addition, a dosage reduction of ketoconazole should be considered when coadministered with indinavir and ritonavir. Some authorities suggest that ketoconazole doses greater than 200 mg per day are not recommended when administered with HIV-protease inhibitors boosted with ritonavir. The patient should be monitored for the therapeutic and adverse effects of both ketoconazole and indinavir, and dosage adjustments should be made as necessary.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [4] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8 | [5] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [6] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA."
+}

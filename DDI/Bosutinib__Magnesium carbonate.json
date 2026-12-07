@@ -1,0 +1,12 @@
+{
+  "name": "Bosutinib<->Magnesium carbonate",
+  "Drug_A": "Bosutinib",
+  "Drug_B": "Magnesium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "46655",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of agents that increase gastric pH such as H2-receptor antagonists or antacids may decrease the oral bioavailability of bosutinib and reduce its concentrations in plasma. The solubility of bosutinib decreases rapidly when the pH is above 5, resulting in reduced absorption.",
+  "Management": "To minimize the potential for interaction, H2-receptor antagonists or antacids should be administered at least 2 hours before or 2 hours after the bosutinib dose.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

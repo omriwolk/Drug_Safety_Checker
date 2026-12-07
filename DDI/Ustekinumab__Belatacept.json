@@ -1,0 +1,12 @@
+{
+  "name": "Ustekinumab<->Belatacept",
+  "Drug_A": "Ustekinumab",
+  "Drug_B": "Belatacept",
+  "Level": "Moderate",
+  "Interaction_ID": "40214",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The use of ustekinumab with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Agents that may be significantly myelo- or immunosuppressive include antineoplastic agents, radiation, zidovudine, linezolid, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids.",
+  "Management": "Caution is advised if ustekinumab must be used in patients who have recently received or are receiving treatment with other immunosuppressive or myelosuppressive drugs, and vice versa. Close clinical and laboratory monitoring for the development of severe hematologic adverse effects is recommended both during and after discontinuation of therapy.",
+  "References": "[1] \"Product Information. Stelara (ustekinumab).\" Centocor Inc, Malvern, PA."
+}

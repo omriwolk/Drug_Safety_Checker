@@ -1,0 +1,12 @@
+{
+  "name": "Clindamycin<->Lactobacillus acidophilus",
+  "Drug_A": "Clindamycin",
+  "Drug_B": "Lactobacillus acidophilus",
+  "Level": "Moderate",
+  "Interaction_ID": "69465",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: Coadministration of oral probiotic preparations with oral antibiotics may reduce the efficacy of the probiotic. It has been theorized that concomitant antibiotics may kill the live organisms found in lactobacillus-, bacillus coagulans-, and bifidobacteria-containing oral probiotic preparations. However, the clinical significance of the interaction has not been established.",
+  "Management": "Although data are limited, it may be prudent to advise patients to take oral probiotics at least 1 to 2 hours before or after an oral antibiotic.",
+  "References": "[1] Clarion Brands, Inc. \"Florajen Probiotics. Available from: URL: https://www.florajen.com/products/florajen-women.\" ([2018]):"
+}

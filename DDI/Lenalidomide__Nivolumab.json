@@ -1,0 +1,12 @@
+{
+  "name": "Lenalidomide<->Nivolumab",
+  "Drug_A": "Lenalidomide",
+  "Drug_B": "Nivolumab",
+  "Level": "Major",
+  "Interaction_ID": "104180",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of thalidomide or its analogs with a programmed death receptor-1 (PD-1) or programmed death ligand-1 (PD-L1) blocking antibody may increase the risk of mortality in patients with multiple myeloma. The mechanism has not been established.",
+  "Management": "Concomitant use of a PD-1 or PD-L1 blocking antibody with thalidomide or a thalidomide analog plus dexamethasone in the treatment of multiple myeloma is not recommended outside of controlled clinical trials.",
+  "References": "[1] \"Product Information. Revlimid (lenalidomide).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Pomalyst (pomalidomide).\" QLT Phototherapeutics Inc, Vancouver, AZ. | [3] \"Product Information. Keytruda (pembrolizumab).\" Merck & Company Inc, Whitehouse Station, NJ. | [4] \"Product Information. Thalomid (thalidomide).\" Celgene Corporation, Warren, NJ. | [5] U.S. Food & Drug Administration (FDA) \"FDA alerts healthcare professionals and oncology clinical investigators about two clinical trials on hold evaluating KEYTRUDA (pembrolizumab) in patients with multiple myeloma. Available from: URL: https://www.fda.gov/Drugs/DrugSafety/ucm574305.htm?source\" ([2017, Sep 20]): | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

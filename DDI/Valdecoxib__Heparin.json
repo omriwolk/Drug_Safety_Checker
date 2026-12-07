@@ -1,0 +1,12 @@
+{
+  "name": "Valdecoxib<->Heparin",
+  "Drug_A": "Valdecoxib",
+  "Drug_B": "Heparin",
+  "Level": "Moderate",
+  "Interaction_ID": "191579",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Anticoagulants, antiplatelet agents, and thrombolytics may potentiate the risk of gastrointestinal bleeding complications associated with the use of nonsteroidal anti-inflammatory drugs (NSAIDs) including COX-2 inhibitors.",
+  "Management": "Although COX-2 inhibitors are often preferred over traditional, nonselective NSAIDs in patients who have increased risk for gastrointestinal toxicity, caution is advised during coadministration with anticoagulants or antiplatelet agents. Gastroprotective agents such as H2-receptor antagonists or proton pump inhibitors may be appropriate in high risk patients.",
+  "References": "[1] \"Product Information. Celebrex (celecoxib).\" Searle, Chicago, IL."
+}

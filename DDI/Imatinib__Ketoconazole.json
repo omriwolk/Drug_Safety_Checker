@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Ketoconazole",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "123107",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole may increase the plasma concentrations of imatinib. The mechanism is ketoconazole inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of imatinib.",
+  "Management": "Caution is advised if imatinib is prescribed with ketoconazole. The possibility of prolonged and/or increased pharmacologic effects of imatinib, including serious adverse effects such as edema, hematologic toxicity and immunosuppression, should be considered.",
+  "References": "[1] Dutreix C, Peng B, Mehring G, et al. \"Pharmacokinetic interaction between ketoconazole and imatinib mesylate (Glivec) in healthy subjects.\" Cancer Chemother Pharmacol 54 (2004): 290-4 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Olaparib",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Olaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "106216",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with other myelosuppressive agents may potentiate and prolong the bone marrow toxicity associated with olaparib. Myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) have been reported in patients treated with olaparib.",
+  "Management": "Caution is advised if olaparib is prescribed with other myelosuppressive agents. Complete blood counts should be performed at baseline and monthly thereafter. Do not start olaparib until patients have recovered from hematologic toxicity caused by previous chemotherapy.",
+  "References": "[1] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

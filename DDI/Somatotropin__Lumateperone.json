@@ -1,0 +1,12 @@
+{
+  "name": "Somatotropin<->Lumateperone",
+  "Drug_A": "Somatotropin",
+  "Drug_B": "Lumateperone",
+  "Level": "Major",
+  "Interaction_ID": "133667",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of lumateperone, which is metabolized by the isoenzyme in vitro.",
+  "Management": "Coadministration of CYP450 3A4 inducers with lumateperone should be avoided.",
+  "References": "[1] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY. | [2] \"Product Information. Caplyta (lumateperone).\" Intra-Cellular Therapies, Inc., New York, NY."
+}

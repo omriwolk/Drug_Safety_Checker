@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Pentostatin",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Pentostatin",
+  "Level": "Moderate",
+  "Interaction_ID": "76788",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of pentostatin with cyclophosphamide may enhance the cardiotoxic effects of cyclophosphamide. The mechanism of this interaction has not been delineated. Two cases of fatal cardiovascular collapse have been reported following administration of intravenous pentostatin with high-dose oral cyclophosphamide.",
+  "Management": "Patients receiving pentostatin and cyclophosphamide should be monitored for development of signs and symptoms of cardiotoxicity including, but not limited to respiratory distress, pulmonary edema, hypotension, hypothermia, and confusion. Some authorities recommend avoiding the use of intravenous pentostatin with high-dose oral cyclophosphamide.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Cytoxan (cyclophosphamide).\" Bristol-Myers Squibb, Princeton, NJ. | [4] \"Product Information. Nipent (pentostatin).\" Hospira Inc, Lake Forest, IL."
+}

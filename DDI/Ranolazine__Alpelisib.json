@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Alpelisib",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Alpelisib",
+  "Level": "Moderate",
+  "Interaction_ID": "18955",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of the P-glycoprotein (P-gp) efflux transporter may increase the oral bioavailability of ranolazine, which has been shown in vitro to be a substrate of P-gp. Ranolazine can prolong the QT interval in a dose-dependent manner, thus increased plasma levels may potentiate the risk of ventricular arrhythmias including ventricular fibrillation and torsade de pointes.",
+  "Management": "Caution is advised if ranolazine is prescribed in combination with P-gp inhibitors. Pharmacologic response to ranolazine should be monitored more closely whenever a P-gp inhibitor is added to or withdrawn from therapy, and the ranolazine dosage adjusted as necessary. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [2] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Thalidomide<->Lumefantrine",
+  "Drug_A": "Thalidomide",
+  "Drug_B": "Lumefantrine",
+  "Level": "Moderate",
+  "Interaction_ID": "293510",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Thalidomide can cause bradycardia and may have additive effects with other drugs that decrease heart rate.",
+  "Management": "Caution is advised when thalidomide is used with drugs that can slow the heart rate or induce torsade de pointes arrhythmia. Patients should be monitored for bradycardia, atrioventricular block and syncope, and advised to seek medical attention if they experience dizziness, lightheadedness, fainting, shortness of breath, or slow or irregular heartbeat. A dose reduction of thalidomide or discontinuation may be required.",
+  "References": "[1] \"Product Information. Thalomid (thalidomide).\" Celgene Corporation (2001): | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

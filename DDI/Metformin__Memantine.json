@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Memantine",
+  "Drug_A": "Metformin",
+  "Drug_B": "Memantine",
+  "Level": "Minor",
+  "Interaction_ID": "18117",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Theoretically, the concomitant administration of memantine and other drugs that undergo active renal tubular secretion may result in altered plasma levels of both drugs. The clinical significance is unknown. When hydrochlorothiazide/triamterene and memantine were coadministered in a clinical study, the bioavailability of hydrochlorothiazide decreased by 20% and there was no change in memantine or triamterene bioavailability.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Namenda (memantine).\" Forest Pharmaceuticals, St. Louis, MO. | [2] Ace LN, Jaffe JM, Kunka RL \"Effect of food and an antacid on quinidine bioavailability.\" Biopharm Drug Dispos 4 (1983): 183-90 | [3] Min DI, Ku YM, Geraets DR, Lee HC \"Effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of quinidine in healthy volunteers.\" J Clin Pharmacol 36 (1996): 469-76 | [4] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [5] Ha HR, Chen J, Leuenberger PM, Freiburghaus AU, Follah F \"In vitro inhibition of midazolam and quinidine metabolism by flavonoids.\" Eur J Clin Pharmacol 48 (1995): 367-71"
+}

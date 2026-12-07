@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Tolevamer",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Tolevamer",
+  "Level": "Moderate",
+  "Interaction_ID": "86832",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Cation exchange resins may increase the risk of precipitating hypokalemia and cardiotoxic effects when administered to a patient also receiving cardiac glycosides. The mechanism is the pharmacologic action of exchange resins (increased potassium excretion).",
+  "Management": "Serum potassium levels should be closely monitored if these agents must be coadministered.",
+  "References": "[1] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [2] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pentoxifylline<->Trimethaphan",
+  "Drug_A": "Pentoxifylline",
+  "Drug_B": "Trimethaphan",
+  "Level": "Moderate",
+  "Interaction_ID": "152631",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Pentoxifylline may potentiate the action of hypotensive agents. Small decreases in blood pressure have been observed in some patients treated with pentoxifylline plus nifedipine or captopril. The mechanism of interaction has not been described.",
+  "Management": "Caution is advised if pentoxifylline is used in combination with hypotensive agents. Periodic systemic blood pressure monitoring is recommended.",
+  "References": "[1] \"Product Information. Trental (pentoxifylline).\" Hoechst Marion-Roussel Inc, Kansas City, MO."
+}

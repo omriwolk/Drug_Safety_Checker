@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Teriflunomide",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Teriflunomide",
+  "Level": "Major",
+  "Interaction_ID": "106335",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of methotrexate and leflunomide has been associated with an increased risk for hepatotoxicity. The risk probably extends to teriflunomide, its principal active metabolite, because recommended dosages of both result in a similar range of plasma concentrations of teriflunomide.",
+  "Management": "The use of leflunomide or teriflunomide in combination with methotrexate is not recommended. Since the active metabolite of leflunomide may remain in the body for up to 2 years, the cholestyramine washout procedure is recommended when changing from leflunomide to methotrexate. Liver enzyme levels should be obtained before beginning leflunomide/teriflunomide and monthly during therapy. If ALT increases to 2 to 3 times normal, the dose should be reduced and liver enzymes monitored weekly. If ALT increases to more than 3 times normal, therapy should be discontinued and the washout procedure should be instituted.",
+  "References": "[1] \"Product Information. Arava (leflunomide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] \"Product Information. Aubagio (teriflunomide).\" Genzyme Corporation, Cambridge, MA. | [3] EMEA \"EMEA public statement on leflunomide (ARAVA) - severe and serious hepatic reactions. Available from URL: http://www.eudra.org/emea.html.\" ([1999 Sept 2]): | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

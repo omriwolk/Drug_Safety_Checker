@@ -1,0 +1,12 @@
+{
+  "name": "Infliximab<->Rilonacept",
+  "Drug_A": "Infliximab",
+  "Drug_B": "Rilonacept",
+  "Level": "Major",
+  "Interaction_ID": "161814",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of an interleukin-1 (IL-1) blocker in combination with a tumor necrosis factor (TNF) blocker may increase the risk of neutropenia and serious infections, possibly due to additive immunosuppressive effects.",
+  "Management": "Concomitant use of an IL-1 blocker and a TNF blocker is not recommended.",
+  "References": "[1] \"Product Information. Arcalyst (rilonacept).\" Regeneron Pharmaceuticals Inc, Tarrytown, NY. | [2] \"Product Information. Simponi (golimumab).\" Centocor Inc, Malvern, PA. | [3] Pharmaceutical Society of Australia \"APPGuide online. Australian prescription products guide online. Available from: URL: http://www.appco.com.au/appguide/default.asp.\" ([2006]): | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Cimzia (certolizumab).\" UCB Pharma Inc, Smyrna, GA. | [7] \"Product Information. Ilaris (canakinumab).\" Novartis Pharmaceuticals, East Hanover, NJ. | [8] \"Product Information. Kineret (anakinra).\" Amgen, Thousand Oaks, CA."
+}

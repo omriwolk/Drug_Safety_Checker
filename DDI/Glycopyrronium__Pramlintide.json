@@ -1,0 +1,12 @@
+{
+  "name": "Glycopyrronium<->Pramlintide",
+  "Drug_A": "Glycopyrronium",
+  "Drug_B": "Pramlintide",
+  "Level": "Moderate",
+  "Interaction_ID": "50472",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The use of pramlintide in combination with drugs that alter gastrointestinal motility (e.g., loperamide; anticholinergic agents) or drugs that slow the intestinal absorption of nutrients (e.g., alpha-glucosidase inhibitors) has not been studied.",
+  "Management": "Due to its effect on gastric emptying, pramlintide therapy should not be considered for patients taking drugs that alter gastrointestinal motility or drugs that slow the intestinal absorption of nutrients.",
+  "References": "[1] \"Product Information. Symlin (pramlintide).\" Amphastar Pharmaceuticals Inc, South El Monte, CA. | [2] \"Product Information. Symlin (pramlintide).\" Amphastar Pharmaceuticals Inc, South El Monte, CA."
+}

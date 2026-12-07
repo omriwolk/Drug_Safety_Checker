@@ -1,0 +1,12 @@
+{
+  "name": "Codeine<->Thiopental",
+  "Drug_A": "Codeine",
+  "Drug_B": "Thiopental",
+  "Level": "Moderate",
+  "Interaction_ID": "5392",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Narcotic analgesics may reduce the dosage of barbiturate anesthetics needed to induce anesthesia by as much as 40%. Additionally, apnea is more common with this combination.",
+  "Management": "Respiratory and cardiovascular status should be closely monitored, and anesthetic dosages titrated accordingly.",
+  "References": "[1] Stambaugh JE, Wainer IW, Schwartz I \"The effect of phenobarbital on the metabolism of meperidine in normal volunteers.\" J Clin Pharmacol 18 (1978): 482-90 | [2] DeLapa RJ \"Influence of alphaprodine hydrochloride on intravenous barbiturate induction dosage.\" J Oral Surg 18 (1960): 163-8 | [3] Stambaugh JE, Hemphill DM, Wainer IW, Schwartz I \"A potentially toxic drug interaction between pethidine (meperidine) and phenobarbitone.\" Lancet 1 (1977): 398-9 | [4] Dundee JW, Halliday NJ, McMurray TJ, Harper KW \"Pretreatment with opioids: the effect on thiopentone induction requirements and on the onset of action of midazolam.\" Anaesthesia 41 (1986): 159-61 | [5] Levine B, Saady J, Fierro M, Valentour J \"A hydromorphone and ethanol fatality.\" J Forensic Sci 29 (1984): 655-9 | [6] FDA. U.S. Food and Drug Administration \"Healthcare Professional Sheet. FDA Alert [07/2005]: alcohol-palladone interaction. Available from: URL: http://www.fda.gov/medwatch/SAFETY/2005/safety05.htm#Palladone.\" ([2005 July 13]): | [7] \"Product Information. Dilaudid (hydromorphone).\" Knoll Pharmaceutical Company, Whippany, NJ."
+}

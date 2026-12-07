@@ -1,0 +1,12 @@
+{
+  "name": "Letermovir<->Lorlatinib",
+  "Drug_A": "Letermovir",
+  "Drug_B": "Lorlatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "129300",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of lorlatinib with a drug that is a moderate inhibitor of CYP450 3A4 and a substrate of the P-glycoprotein (P-gp) such as letermovir may result in increased plasma concentrations of lorlatinib and decreased plasma concentrations of letermovir. Lorlatinib is a substrate and moderate inducer of both CYP450 3A4 and P-gp efflux transporter. Theoretically, letermovir may inhibit metabolism of lorlatinib while its own metabolism may be induced by lorlatinib. Increased exposure to lorlatinib may increase the risk of central nervous system adverse effects (e.g., seizures, hallucinations, changes in cognitive function, mood disorders, mental status changes, sleep impairment), hyperlipidemia (hypercholesterolemia and hypertriglyceridemia), PR interval prolongation and atrioventricular (AV) block, and interstitial lung disease/pneumonitis. Sub-therapeutic levels of letermovir may result in a decreased pharmacologic effect.",
+  "Management": "The use of letermovir with a P-gp inducer such as lorlatinib, should generally be avoided. If used, patients should be closely monitored for reduced letermovir efficacy and increased lorlatinib toxicity. Dosage adjustments may be required, or alternative treatment may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Lorbrena (lorlatinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Lorbrena (lorlatinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

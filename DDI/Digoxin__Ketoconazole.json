@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Ketoconazole",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "86710",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with ketoconazole may increase the serum concentrations of digoxin. The proposed mechanism is inhibition of the P-glycoprotein-mediated intestinal efflux or renal tubular secretion of digoxin by ketoconazole. Available data are conflicting.",
+  "Management": "Caution is advised when digoxin is administered with ketoconazole. Serum digoxin levels should be checked regularly and the dosage adjusted accordingly, particularly following initiation or discontinuation of ketoconazole in patients who are stabilized on their digoxin regimen. Patients should be advised to seek medical attention if they experience signs of digoxin toxicity such as nausea, anorexia, visual disturbances, slow pulse, or irregular heartbeat.",
+  "References": "[1] \"Product Information. Nizoral (ketoconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [2] Larsen UL, Hyldahl Olesen L, Guldborg Nyvold C, et al. \"Human intestinal P-glycoprotein activity estimated by the model substrate digoxin.\" Scand J Clin Lab Invest 67 (2007): 123-34 | [3] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [4] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

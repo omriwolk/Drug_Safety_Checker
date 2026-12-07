@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Probenecid",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Probenecid",
+  "Level": "Major",
+  "Interaction_ID": "106266",
+  "DDInter_Level": "Major",
+  "Mechanism": "Excretion",
+  "Interaction": "Probenecid inhibits the renal elimination of methotrexate. The pharmacologic effect and toxicity of methotrexate may be increased, especially in patients receiving high-dose methotrexate.",
+  "Management": "If this combination must be used, a reduction in methotrexate dosage may be needed and the patient should be closely monitored for signs and symptoms of bone marrow suppression, hepatotoxicity, and nephrotoxicity. Patients should be advised to promptly report symptoms including fever, chills, sore throat, bruising, bleeding, stomatitis, malaise, shortness of breath, lower extremity edema, jaundice, or change in stool or urine color to their physician.",
+  "References": "[1] Basin KS, Escalante A, Beardmore TD \"Severe pancytopenia in a patient taking low dose methotrexate and probenecid.\" J Rheumatol 18 (1991): 609-10 | [2] Kates RE, Tozer TN, Sorby DL \"Increased methotrexate toxicity due to concurrent probenecid administration.\" Biochem Pharmacol 25 (1976): 1485-8 | [3] Lilly MB, Omura GA \"Clinical pharmacology of oral intermediate-dose methotrexate with or without probenecid.\" Cancer Chemother Pharmacol 15 (1985): 220-2 | [4] Howell SB, Olshen RA, Rice JA \"Effect of probenecid on cerebrospinal fluid methotrexate kinetics.\" Clin Pharmacol Ther 26 (1979): 641-6 | [5] Aherne GW, Piall E, Marks V, et al \"Prolongation and enhancement of serum methotrexate concentrations by probenecid.\" Br Med J 1 (1978): 1097-9 | [6] Bourke RS, Chheda G, Bremer A, Watanabe O, Tower DB \"Inhibition of renal tubular transport of methotrexate by probenecid.\" Cancer Res 35 (1975): 110-6 | [7] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

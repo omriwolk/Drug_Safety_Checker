@@ -1,0 +1,12 @@
+{
+  "name": "Ticagrelor<->Ledipasvir",
+  "Drug_A": "Ticagrelor",
+  "Drug_B": "Ledipasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "300331",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ledipasvir may increase the plasma concentrations of orally administered drugs that are substrates of the P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) transporters. The proposed mechanism is decreased clearance in the intestine due to inhibition of P-gp or BCRP-mediated drug efflux by ledipasvir.",
+  "Management": "Caution is advised if ledipasvir must be used concurrently with medications that are substrates of the P-gp and/or BCRP transporters, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever ledipasvir is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Harvoni (ledipasvir-sofosbuvir).\" Gilead Sciences (2014):"
+}

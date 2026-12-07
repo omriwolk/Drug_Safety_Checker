@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Abemaciclib",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Abemaciclib",
+  "Level": "Major",
+  "Interaction_ID": "1181",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with ketoconazole may significantly increase the plasma concentrations of abemaciclib and its pharmacologically active metabolites. The proposed mechanism is inhibition of CYP450 3A4-mediated metabolism by ketoconazole. Inhibition of P-glycoprotein-mediated efflux in the intestine and kidney may also contribute.",
+  "Management": "Concomitant use of abemaciclib with ketoconazole should generally be avoided.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

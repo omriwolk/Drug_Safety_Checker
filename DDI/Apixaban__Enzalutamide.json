@@ -1,0 +1,12 @@
+{
+  "name": "Apixaban<->Enzalutamide",
+  "Drug_A": "Apixaban",
+  "Drug_B": "Enzalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27977",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with enzalutamide may decrease the plasma concentrations of apixaban. The proposed mechanism is enzalutamide-mediated induction of CYP450 3A4, the main isoenzyme responsible for the metabolism of apixaban. Enzalutamide is also considered a moderate CYP450 2C9 and 2C19 inducer in vivo; however, since metabolism of apixaban via these pathways is relatively minor, the significance remains unclear. In addition, there is conflicting evidence regarding the clinical effect of enzalutamide and its active metabolite N-desmethyl enzalutamide on the efflux transporter, P-glycoprotein (P-gp), of which apixaban is also a substrate.",
+  "Management": "Due to the potential for enzalutamide to alter the efficacy of apixaban, concomitant use should be avoided if possible. Otherwise, therapeutic monitoring of apixaban is advised, particularly following the initiation or discontinuation of enzalutamide.",
+  "References": "[1] Benoist GE, Hendriks RJ, Mulders PF, et al. \"Pharmacokinetic Aspects of the Two Novel Oral Drugs Used for Metastatic Castration-Resistant Prostate Cancer: Abiraterone Acetate and Enzalutamide.\" Clin Pharmacokinet (2016): | [2] Weiss J, Kocher J, Mueller C, Rosenzweig S, Theile D \"Impact of enzalutamide and its main metabolite N-desmethyl enzalutamide on pharmacokinetically important drug metabolizing enzymes and drug transporters.\" Biopharm Drug Dispos 38 (2017): 517-25 | [3] \"Product Information. Eliquis (apixaban).\" Bristol-Myers Squibb Canada Inc, Montreal, IN. | [4] \"Product Information. Xtandi (enzalutamide).\" Astellas Pharma US, Inc, Deerfield, IL. | [5] Shatzel JJ, Baughety MM, Olson SR, Beer TM, DeLoughery TG \"Management of anticoagulation in patient with prostate cancer receiving enzalutamide.\" J Oncol Pract 11 (2017): 720-7 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Picosulfuric acid",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Picosulfuric acid",
+  "Level": "Minor",
+  "Interaction_ID": "296527",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Due to a potential risk of water or electrolyte imbalance, the manufacturer recommends caution during concomitant administration of sodium picosulfate with cardiac glycosides, lithium, nonsteroidal anti-inflammatory agents, or drugs which may cause SIADH.",
+  "Management": "The clinical significance is unknown.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Eszopiclone<->Clarithromycin",
+  "Drug_A": "Eszopiclone",
+  "Drug_B": "Clarithromycin",
+  "Level": "Major",
+  "Interaction_ID": "67793",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may increase the plasma concentrations of both zopiclone and its pharmacologically active S(-) enantiomer, eszopiclone. Zopiclone has been shown in vitro to be metabolized by CYP450 3A4 and CYP450 2C8, while eszopiclone is primarily metabolized by CYP450 3A4 and 2E1 via demethylation and oxidation.",
+  "Management": "Due to increased risk of next-day psychomotor impairment, the dosages of eszopiclone and zopiclone should be reduced when used with potent CYP450 3A4 inhibitors. The manufacturers recommend that total dose of eszopiclone not exceed 2 mg. An initial dose of 3.75 mg is recommended for zopiclone, which may be increased up to 5 mg if clinically indicated. Patients should be advised to avoid driving or operating hazardous machinery until they know how these medications affect them, preferably at least 12 hours after administration of the hypnotic.",
+  "References": "[1] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [2] \"Product Information. Imovane (zopiclone).\" Rhone-Poulenc Rorer Canada Inc, Laval, IN. | [3] Alderman CP, Gebauer MG, Gilbert AL, Condon JT \"Possible interaction of zopiclone and nefazodone.\" Ann Pharmacother 35 (2001): 1378-80 | [4] Becquemont L, Mouajjah S, Escaffre O, Beaune P, Funck-Bretano C, Jaillon P \"Cytochrome P-450 3A4 and 2C8 are involved in zopiclone metabolism.\" Drug Metab Dispos 27 (1999): 1068-73 | [5] \"Product Information. Lunesta (eszopiclone).\" Sepracor Inc, Marlborough, MA. | [6] \"Product Information. Lunesta (eszopiclone).\" Sepracor Inc, Marlborough, MA. | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

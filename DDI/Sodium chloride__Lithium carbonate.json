@@ -1,0 +1,12 @@
+{
+  "name": "Sodium chloride<->Lithium carbonate",
+  "Drug_A": "Sodium chloride",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "131931",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Large sodium intake may decrease serum lithium levels. Sodium restriction may increase lithium levels. The mechanism is increased renal excretion of lithium in the setting of high salt loads and vice versa.",
+  "Management": "Patients taking lithium should avoid very high and very low sodium consumption. Monitoring of lithium levels is recommended.",
+  "References": "[1] Bleiweiss H \"Salt supplements with lithium.\" Lancet 1 (1970): 416 | [2] Baer L, Platman SR, Kassir S, Fieve RR \"Mechanisms of renal lithium handling and their relationship to mineralocorticoids: a dissociation between sodium and lithium ions.\" J Psychiatr Res 8 (1971): 91-105 | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

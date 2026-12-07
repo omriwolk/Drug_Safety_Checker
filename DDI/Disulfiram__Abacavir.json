@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Abacavir",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Abacavir",
+  "Level": "Minor",
+  "Interaction_ID": "15",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Administration of abacavir with other agents known to use the glucuronyl transferase or alcohol dehydrogenase metabolic pathways may increase the area under the time concentration curve for both drugs. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ziagen (abacavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [5] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [6] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [7] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Doxepin",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Doxepin",
+  "Level": "Moderate",
+  "Interaction_ID": "89151",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of valproic acid or its derivatives may increase serum concentrations of tricyclic antidepressants. The proposed mechanism is inhibition of CYP450 hepatic metabolism. CNS and/or respiratory depressant effects may be additively or synergistically increased in patients taking multiple drugs which cause these effects. Other tricyclic antidepressants may exhibit a similar interaction. Additionally, tricyclic antidepressants may counteract the anticonvulsive effects of valproic acid and divalproex by lowering the seizure threshold.",
+  "Management": "It may be advisable to monitor patients for altered efficacy and safety. Dose adjustments or alternate therapy may be necessary if an interaction is suspected.",
+  "References": "[1] Fu C, Katzman M, Goldbloom DS \"Valproate/nortriptyline interaction.\" J Clin Psychopharmacol 14 (1994): 205-6 | [2] Wong SL, Cavanaugh J, Shi H, Awni WM, Granneman GR \"Effects of divalproex sodium on amitriptyline and nortriptyline pharmacokinetics.\" Clin Pharmacol Ther 60 (1996): 48-53 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

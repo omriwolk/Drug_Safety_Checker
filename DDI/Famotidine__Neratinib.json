@@ -1,0 +1,12 @@
+{
+  "name": "Famotidine<->Neratinib",
+  "Drug_A": "Famotidine",
+  "Drug_B": "Neratinib",
+  "Level": "Major",
+  "Interaction_ID": "6675",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors or H2-receptor antagonists may significantly decrease the oral bioavailability of neratinib. The solubility of neratinib is pH-dependent and increases as neratinib becomes protonated at acidic pH, thus an increase in pH may interfere with its absorption.",
+  "Management": "Concomitant use of neratinib with proton pump inhibitors and H2-receptor antagonists should generally be avoided. In addition, short-acting antacids could be considered if acid-suppression therapy is required, with neratinib dosing separated by at least three hours after antacid administration. If coadministered with a gastric acid reducing agent, increasing the dose of neratinib is unlikely to compensate for the loss of bioavailability.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Abbas R, Hug BA, Leister C, Burns J, Sonnichsen D \"Pharmacokinetics of oral neratinib during co-administration of ketoconazole in healthy subjects.\" Br J Clin Pharmacol 71 (2011): 522-7 | [5] \"Product Information. Nerlynx (neratinib).\" Puma Biotechnology, Inc., Los Angeles, CA."
+}

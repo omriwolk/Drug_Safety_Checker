@@ -1,0 +1,12 @@
+{
+  "name": "Cyproheptadine<->Metyrapone",
+  "Drug_A": "Cyproheptadine",
+  "Drug_B": "Metyrapone",
+  "Level": "Moderate",
+  "Interaction_ID": "190306",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The effect of metyrapone is diminished in patients concurrently receiving cyproheptadine, which may alter ACTH function test results. The mechanism is unknown, but may involve the antiserotonergic effect of cyproheptadine.",
+  "Management": "Cyproheptadine should be discontinued before a metyrapone test is administered.",
+  "References": "[1] Plonk J, Feldman JM \"Modification of adrenal function by the anti-serotonin agent cyproheptadine.\" J Clin Endocrinol Metab 42 (1975): 291-5 | [2] Plonk J, Feldman JM \"Adrenal function in the carcinoid syndrome: effects of the serotonin antagonist cyproheptadine.\" Metabolism 24 (1975): 1035-46 | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ."
+}

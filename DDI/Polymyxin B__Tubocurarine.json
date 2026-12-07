@@ -1,0 +1,12 @@
+{
+  "name": "Polymyxin B<->Tubocurarine",
+  "Drug_A": "Polymyxin B",
+  "Drug_B": "Tubocurarine",
+  "Level": "Major",
+  "Interaction_ID": "193212",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Polymyxin B may prolong apnea and respiratory paralysis after use of neuromuscular blocking agents. The mechanism may be related to decreased intracellular potassium or decreased ionized serum calcium. Intravenous calcium administration may be helpful in reversing the paralysis.",
+  "Management": "This combination should be avoided unless the benefit outweighs the risk. Patients should be closely monitored for signs of extended neuromuscular blockade.",
+  "References": "[1] Levine RA, Beiber MP, Forte FA, et al \"Polymyxin B-induced respiratory paralysis reversed by intravenous calcium chloride.\" J Mt Sinai Hosp N Y 36 (1969): 380-7 | [2] Fogdall RP, Miller RD \"Prolongation of a pancuronium-induced neuromuscular blockade by polymyxin B.\" Anesthesiology 40 (1974): 84-7 | [3] \"Product Information. Raplon (rapacuronium)\" Organon, West Orange, NJ."
+}

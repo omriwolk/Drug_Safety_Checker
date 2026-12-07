@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Lansoprazole",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Lansoprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "127224",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with sucralfate may delay absorption and reduce the bioavailability of lansoprazole by as much as 30%. The exact mechanism of the interaction is unknown, but may involve adsorption of lansoprazole to sucralfate in the gastrointestinal tract.",
+  "Management": "Some authorities recommend giving lansoprazole at least 1 hour before or after sucralfate administration.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

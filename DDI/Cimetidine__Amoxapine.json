@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Amoxapine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Amoxapine",
+  "Level": "Moderate",
+  "Interaction_ID": "65509",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may increase the serum concentration of tricyclic antidepressants (TCAs) to toxic levels in some patients. The mechanism may be related to inhibition of CYP450 isoenzymes, including CYP450 2D6 and CYP450 3A4, that are responsible for the hepatic metabolism of TCAs.",
+  "Management": "Close monitoring for clinical response and tolerance is recommended whenever cimetidine is added to or discontinued from a TCA regimen. Patients should be advised to notify their physician if they experience excessive TCA effects such as dry mouth, blurry vision, irregular or fast heartbeat, constipation, urinary retention, dizziness, or orthostatic hypotension. Lower doses of tricyclic antidepressants may be necessary. Ranitidine, famotidine, and nizatidine are not expected to interact and may be an alternative to cimetidine in this circumstance.",
+  "References": "[1] Abernethy DR, Greenblatt DJ, Shader RI \"Imipramine-cimetidine interaction: impairment of clearance and enhanced absolute bioavailability.\" J Pharmacol Exp Ther 229 (1984): 702-5 | [2] Sutherland DL, Remillard AJ, Haight KR, Brown MA, Old L \"The influence of cimetidine versus ranitidine on doxepin pharmacokinetics.\" Eur J Clin Pharmacol 32 (1987): 159-64 | [3] Henauer SA, Hollister LE \"Cimetidine interaction with imipramine and nortriptyline.\" Clin Pharmacol Ther 35 (1984): 183-7 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Curry SH, DeVane CL, Wolfe MM \"Lack of interaction of ranitidine with amitriptyline.\" Eur J Clin Pharmacol 32 (1987): 317-20 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Wells BG, Pieper JA, Self TH, et al \"The effect of ranitidine and cimetidine on imipramine disposition.\" Eur J Clin Pharmacol 31 (1986): 285-90 | [8] Miller DD, Macklin M \"Cimetidine-imipramine interaction: a case report.\" Am J Psychiatry 140 (1983): 351-2"
+}

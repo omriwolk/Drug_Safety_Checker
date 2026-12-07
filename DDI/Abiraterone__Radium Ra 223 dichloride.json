@@ -1,0 +1,12 @@
+{
+  "name": "Abiraterone<->Radium Ra 223 dichloride",
+  "Drug_A": "Abiraterone",
+  "Drug_B": "Radium Ra 223 dichloride",
+  "Level": "Major",
+  "Interaction_ID": "1573",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of radium Ra 223 dichloride with abiraterone and prednisone/prednisolone may increase the risk of death and fractures in patients with metastatic castration-resistant prostate cancer (CRPC).",
+  "Management": "Until more information is available, use of radium Ra 223 dichloride with abiraterone and prednisone/prednisolone should be considered contraindicated. US authorities are prohibiting the start of new treatments with this combination and suspending use in patients currently receiving these drugs in combination in favor of other therapeutic alternatives. Some authorities recommend that subsequent treatment with radium Ra 223 dichloride should not be initiated for at least 5 days after the last administration of abiraterone in combination with prednisone/prednisolone (AU, UK, EU). In addition, continued monitoring for fractures should be considered for patients previously treated with the combination. Preliminary evidence suggests that use of bone health agents such as bisphosphonates or denosumab may diminish the risk of fractures.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Bayer HealthCare Pharmaceuticals, Inc \"Important Drug Warning: Xofigo. Available from: URL: https://hcp.xofigo-us.com/downloads/pdf/PP-600-US-3282%20Xofigo%20November%202017%20DHCP%20Letter%20-%20Digital%20Version.pdf.\" ([2017, Nov 30]): | [4] European Medicines Agency \"Prostate cancer medicine Xofigo must not be used with Zytiga and prednisone/prednisolone. Available from: URL: http://www.ema.europa.eu/docs/en_GB/document_library/Referrals_document/Xofigo_20/Under_evaluation/WC500245467.pdf.\" ([2018, Mar 19]): | [5] EMA. European Medicines Agency. European Union \"EMA - List of medicines under additional monitoring. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/regulation/document_listing/document_listing_000366.jsp&mid=WC0b01ac058067c852\" ([2013 - ]): | [6] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA."
+}

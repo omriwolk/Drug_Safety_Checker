@@ -1,0 +1,12 @@
+{
+  "name": "Tadalafil<->Lorcaserin",
+  "Drug_A": "Tadalafil",
+  "Drug_B": "Lorcaserin",
+  "Level": "Moderate",
+  "Interaction_ID": "40421",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Theoretical concerns exist that coadministration of lorcaserin and drugs used for the treatment of erectile dysfunction may increase the risk of priapism (painful erections greater than 6 hours in duration). Lorcaserin may cause priapism due to 5-HT2C receptor agonism. If not treated promptly, priapism can result in irreversible damage to the erectile tissue.",
+  "Management": "There is limited experience with the combination of lorcaserin and medications indicated for erectile dysfunction. Caution is advised if coadministration is necessary, particularly in patients with risk factors for priapism such as sickle cell anemia, multiple myeloma, leukemia, or anatomical deformation of the penis (e.g., angulation, cavernosal fibrosis, Peyronie's disease). Men who have an erection lasting longer than 4 hours, whether painful or not, should immediately discontinue these drugs and seek emergency medical attention.",
+  "References": "[1] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ. | [2] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ."
+}

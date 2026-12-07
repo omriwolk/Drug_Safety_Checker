@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Diroximel fumarate",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Diroximel fumarate",
+  "Level": "Moderate",
+  "Interaction_ID": "12534",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of diroximel fumarate with ethanol may reduce the plasma concentrations of monomethyl fumarate (MMF), the active metabolite of diroximel fumarate. The mechanism has not been reported.",
+  "Management": "The manufacturer recommends avoiding concomitant use of diroximel fumarate with ethanol.",
+  "References": "[1] \"Product Information. Vumerity (diroximel fumarate).\" Alkermes, Inc, Cambridge, MA. | [2] \"Product Information. Vumerity (diroximel fumarate).\" Alkermes, Inc, Cambridge, MA."
+}

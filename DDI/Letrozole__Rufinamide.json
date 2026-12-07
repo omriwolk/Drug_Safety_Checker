@@ -1,0 +1,12 @@
+{
+  "name": "Letrozole<->Rufinamide",
+  "Drug_A": "Letrozole",
+  "Drug_B": "Rufinamide",
+  "Level": "Moderate",
+  "Interaction_ID": "129474",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rufinamide may modestly or moderately decrease the plasma concentrations and therapeutic effects of drugs that are CYP450 3A4 substrates. The mechanism is enhanced metabolism by CYP450 3A4 enzyme induction.",
+  "Management": "During concomitant treatment with rufinamide and drugs that are CYP450 3A4 substrates, it is recommended that patients should be monitored for 2 weeks when rufinamide is added to or withdrawn from therapy, or after increases of the dose. Dose adjustments of the coadministered drug may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Banzel (rufinamide).\" Eisai Inc, Teaneck, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84 | [4] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [5] \"Product Information. Banzel (rufinamide).\" Eisai Inc, Teaneck, NJ."
+}

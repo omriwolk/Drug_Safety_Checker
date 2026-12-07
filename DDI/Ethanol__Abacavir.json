@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Abacavir",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Abacavir",
+  "Level": "Minor",
+  "Interaction_ID": "18",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Consumption of ethanol during treatment with abacavir results in a decrease in elimination of abacavir due to the inhibition of alcohol dehydrogenase. The clinical significance of this interaction is unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ziagen (abacavir).\" Glaxo Wellcome, Research Triangle Pk, NC."
+}

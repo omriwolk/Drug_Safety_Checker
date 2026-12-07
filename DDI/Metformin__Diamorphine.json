@@ -1,0 +1,12 @@
+{
+  "name": "Metformin<->Diamorphine",
+  "Drug_A": "Metformin",
+  "Drug_B": "Diamorphine",
+  "Level": "Moderate",
+  "Interaction_ID": "290380",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Morphine is a cationic drug and theoretically may decrease the excretion of metformin by competing for renal tubular transport.",
+  "Management": "If morphine and metformin must be used together, particularly slow and cautious titration of metformin dosage is recommended. The maximal dose of metformin probably also should be reduced until further information about this interaction is available. Patients should be advised to monitor their blood glucose and to promptly notify their physician if they experience possible signs of lactic acidosis such as malaise, myalgia, respiratory distress, hyperventilation, slow or irregular heartbeat, somnolence, abdominal upset, or other unusual symptoms.",
+  "References": "[1] Somogyi A, Stockley C, Keal J, Rolan P, Bochner F \"Reduction of metformin renal tubular secretion by cimetidine in man.\" Br J Clin Pharmacol 23 (1987): 545-51 | [2] \"Product Information. Glucophage (metformin).\" Bristol-Myers Squibb (2001):"
+}

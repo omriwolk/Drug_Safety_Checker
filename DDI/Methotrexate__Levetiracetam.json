@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Levetiracetam",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Levetiracetam",
+  "Level": "Minor",
+  "Interaction_ID": "96791",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with levetiracetam may increase plasma concentrations of methotrexate. Neither the mechanism of interaction nor the clinical significance have been established. Plasma levels of methotrexate should be carefully monitored in patients receiving this combination.",
+  "Management": "-",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Methotrexate and Methotrexate LPF (methotrexate).\" Lederle Laboratories, Wayne, NJ. | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572 | [5] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [6] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [7] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

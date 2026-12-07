@@ -1,0 +1,12 @@
+{
+  "name": "Sargramostim<->Abemaciclib",
+  "Drug_A": "Sargramostim",
+  "Drug_B": "Abemaciclib",
+  "Level": "Moderate",
+  "Interaction_ID": "1247",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: The safety and efficacy of hematopoietic growth factors such as colony-stimulating factors (G-CSF and GM-CSF) and stem cell factors (SCF) given simultaneously with cancer chemotherapy have not been established. Theoretical concerns exist regarding their concomitant administration because hematopoietic growth factors stimulate myeloid cell proliferation while antineoplastic agents primarily target rapidly dividing cells.",
+  "Management": "When hematopoietic growth factors are required, abemaciclib should be suspended for at least 48 hours after the last dose of the growth factor and until hematologic toxicity resolves to grade 2 or below.",
+  "References": "[1] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Verzenio (abemaciclib).\" Lilly, Eli and Company, Indianapolis, IN."
+}

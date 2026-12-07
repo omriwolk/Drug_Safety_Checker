@@ -1,0 +1,12 @@
+{
+  "name": "Prednisone<->Human adenovirus e serotype 4 strain cl-68578 antigen",
+  "Drug_A": "Prednisone",
+  "Drug_B": "Human adenovirus e serotype 4 strain cl-68578 antigen",
+  "Level": "Moderate",
+  "Interaction_ID": "156672",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "There are no data regarding the use of live, unattenuated Adenovirus Type 4 and Type 7 vaccine during treatment with immunosuppressive therapies, including alkylating agents, antimetabolites, radiation, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, and long-term topical or inhaled corticosteroids. It is not known whether immunosuppressed patients may have an increased risk of adverse reactions or a decreased or suboptimal immunologic response to the vaccine.",
+  "Management": "The safety and efficacy of live, unattenuated Adenovirus Type 4 and Type 7 vaccine have not been established in patients receiving immunosuppressive therapies. Caution is advised.",
+  "References": "[1] \"Product Information. Adenovirus Vaccine Type 4 and Type 7 (adenovirus vaccine, live).\" Teva Pharmaceuticals USA, North Wales, PA."
+}

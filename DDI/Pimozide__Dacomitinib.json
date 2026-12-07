@@ -1,0 +1,12 @@
+{
+  "name": "Pimozide<->Dacomitinib",
+  "Drug_A": "Pimozide",
+  "Drug_B": "Dacomitinib",
+  "Level": "Major",
+  "Interaction_ID": "78068",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may increase the plasma concentrations of pimozide, which is partially metabolized by the isoenzyme.",
+  "Management": "Due to the narrow therapeutic index of pimozide, the manufacturers consider its use with potent CYP450 2D6 inhibitors to be contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Paxil (paroxetine).\" GlaxoSmithKline, Research Triangle Park, NC. | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA. | [7] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [8] \"Product Information. Orap Tablets (pimozide).\" Gate Pharmaceuticals, Sellersville, PA."
+}

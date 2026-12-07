@@ -1,0 +1,12 @@
+{
+  "name": "Cholestyramine<->Iopodic acid",
+  "Drug_A": "Cholestyramine",
+  "Drug_B": "Iopodic acid",
+  "Level": "Minor",
+  "Interaction_ID": "64781",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Cholestyramine may bind to oral iodine contrast agents and interfere with diagnostic testing. It is recommended that cholestyramine be discontinued prior to imaging with iodine contrast agents.",
+  "Management": "-",
+  "References": "[1] Nelson JA \"Effect of cholestyramine on telepaque oral cholecystography.\" Am J Roentgenol Radium Ther Nucl Med 122 (1974): 333-4"
+}

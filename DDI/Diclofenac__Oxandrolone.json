@@ -1,0 +1,12 @@
+{
+  "name": "Diclofenac<->Oxandrolone",
+  "Drug_A": "Diclofenac",
+  "Drug_B": "Oxandrolone",
+  "Level": "Moderate",
+  "Interaction_ID": "54084",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 may increase the plasma concentrations of diclofenac, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if diclofenac is prescribed in combination with an inhibitor of CYP450 2C9.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Arthrotec (diclofenac-misoprostol).\" Searle, Skokie, IL."
+}

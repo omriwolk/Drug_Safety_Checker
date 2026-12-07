@@ -1,0 +1,12 @@
+{
+  "name": "Cetirizine<->Ritonavir",
+  "Drug_A": "Cetirizine",
+  "Drug_B": "Ritonavir",
+  "Level": "Moderate",
+  "Interaction_ID": "17540",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with ritonavir may increase the plasma concentrations of cetirizine. The exact mechanism is unknown but may involve ritonavir inhibition of the renal excretion of cetirizine. No serious drug-related adverse effects were reported in the study. Cetirizine did not significantly affect the pharmacokinetics of ritonavir.",
+  "Management": "Pharmacologic effects of cetirizine may be increased during coadministration with ritonavir, particularly in the elderly and patients with renal impairment. Patients may experience increased somnolence and should be counseled to avoid activities requiring mental alertness until they know how these agents affect them. The same precaution may be applicable during therapy with levocetirizine, although clinical data are lacking.",
+  "References": "[1] Peytavin G, Gautran C, Otoul C, et al. \"Evaluation of pharmacokinetic interaction between cetirizine and ritonavir, an HIV-1 protease inhibitor, in healthy male volunteers.\" Eur J Clin Pharmacol 61 (2005): 267-73 | [2] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [7] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Selumetinib",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Selumetinib",
+  "Level": "Major",
+  "Interaction_ID": "165353",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent or moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of selumetinib, which is primarily metabolized by CYP450 3A4 and to a lesser extent by CYP450 2C19, 1A2, 2C9, 2E1, and 3A5. Selumetinib also undergoes glucuronidation by UGT1A1 and UGT1A3. When coadministered with itraconazole, a potent CYP450 3A4 inhibitor, selumetinib peak plasma concentration (Cmax) and systemic exposure (AUC) increased by 19% and 49%, respectively.",
+  "Management": "Concomitant use of selumetinib with potent or moderate CYP450 3A4 inhibitors should generally be avoided. If coadministration is required, a reduction in the dosage of selumetinib is recommended.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] \"Multum Information Services, Inc. Expert Review Panel\" | [3] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

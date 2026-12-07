@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Tolbutamide",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Tolbutamide",
+  "Level": "Minor",
+  "Interaction_ID": "71755",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "In vitro studies have shown that high concentrations of clopidogrel inhibit CYP450 2C9 isoenzymes. The metabolism of drugs which are substrates for this enzyme may be decreased, potentiating toxicity of the substrate drug. The clinical significance and magnitude of this interaction is not known. Dose adjustments may be necessary if an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Plavix (clopidogrel).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

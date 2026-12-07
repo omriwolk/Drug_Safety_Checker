@@ -1,0 +1,12 @@
+{
+  "name": "Citric acid<->Aluminum hydroxide",
+  "Drug_A": "Citric acid",
+  "Drug_B": "Aluminum hydroxide",
+  "Level": "Major",
+  "Interaction_ID": "291328",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "The concomitant administration of aluminum-containing products (e.g., antacids and phosphate binders) and citrates may significantly increase serum aluminum concentrations, resulting in toxicity. Citrates enhance the gastrointestinal absorption of aluminum by an unknown mechanism, which may involve the formation of a soluble aluminum-citrate complex.",
+  "Management": "The concomitant use of aluminum- and citrate-containing products should be avoided in renally impaired patients. Some experts also recommend that healthy patients should separate doses of aluminum-containing antacids and citrates by 2 to 3 hours.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

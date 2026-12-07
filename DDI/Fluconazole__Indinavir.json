@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Indinavir",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Indinavir",
+  "Level": "Minor",
+  "Interaction_ID": "183030",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of fluconazole has been shown to decrease the area under the plasma concentration-time curve of indinavir by 19%. Indinavir did not affect the plasma concentration of fluconazole. No mechanism has been proposed for this interaction. Adjustments in indinavir dosage are not likely to be necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [2] Shelton MJ, Wynn HE, Newitt RG, DiFrancesco R \"Effects of grapefruit juice on pharmacokinetic exposure to indinavir in HIV-positive subjects.\" J Clin Pharmacol 41 (2001): 435-42 | [3] \"Product Information. Crixivan (indinavir).\" Merck & Co, Inc, West Point, PA. | [4] Yeh KC, Deutsch PJ, Haddix H, Hesney M, Hoagland V, Ju WD, Justice SJ, Osborne B, Sterrett AT, Stone JA, Woolf E, Waldman S \"Single-dose pharmacokinetics of indinavir and the effect of food.\" Antimicrob Agents Chemother 42 (1998): 332-8"
+}

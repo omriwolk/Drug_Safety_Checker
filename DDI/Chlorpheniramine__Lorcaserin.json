@@ -1,0 +1,12 @@
+{
+  "name": "Chlorpheniramine<->Lorcaserin",
+  "Drug_A": "Chlorpheniramine",
+  "Drug_B": "Lorcaserin",
+  "Level": "Moderate",
+  "Interaction_ID": "3744",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with lorcaserin may increase the plasma concentrations of drugs that are primarily metabolized by CYP450 2D6. The mechanism is decreased clearance due to inhibition of CYP450 2D6 activity by lorcaserin.",
+  "Management": "Caution is advised if lorcaserin is prescribed concomitantly with medications that undergo metabolism by CYP450 2D6, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever lorcaserin is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ. | [2] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ."
+}

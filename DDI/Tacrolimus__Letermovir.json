@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Letermovir",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Letermovir",
+  "Level": "Major",
+  "Interaction_ID": "129400",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with letermovir may significantly increase the plasma concentrations of tacrolimus. The proposed mechanism is letermovir inhibition of intestinal and hepatic CYP450 3A4, the isoenzyme responsible for the metabolic clearance of tacrolimus.",
+  "Management": "Caution is advised when tacrolimus is used with letermovir. Tacrolimus blood levels and renal function should be checked frequently and the dosage adjusted accordingly, particularly following initiation or discontinuation of letermovir. Patients should be advised to seek medical attention if they experience adverse effects such as fever, infection, diarrhea, tremor, decreased urination, headache, paresthesia, seizures, and changes in motor function, mental status, or sensory function.",
+  "References": "[1] \"Product Information. Prevymis (letermovir).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

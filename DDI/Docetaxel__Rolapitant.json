@@ -1,0 +1,12 @@
+{
+  "name": "Docetaxel<->Rolapitant",
+  "Drug_A": "Docetaxel",
+  "Drug_B": "Rolapitant",
+  "Level": "Moderate",
+  "Interaction_ID": "89556",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with rolapitant may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) efflux transporter.",
+  "Management": "Caution is advised when rolapitant is prescribed with drugs that are P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever rolapitant is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Varubi (rolapitant).\" Tesaro Inc., Waltham, MA."
+}

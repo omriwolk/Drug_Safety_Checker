@@ -1,0 +1,12 @@
+{
+  "name": "Ambrisentan<->Vemurafenib",
+  "Drug_A": "Ambrisentan",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "20483",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with vemurafenib may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) transporters, such as dabigatran, rosuvastatin, sulfasazine, and topotecan. The proposed mechanism, based on in vitro data, is decreased clearance due to vemurafenib-mediated inhibition of P-gp and/or BCRP efflux transport proteins.",
+  "Management": "Caution is advised if vemurafenib is used concomitantly with drugs that are substrates of P-gp and/or BCRP transport proteins, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring should be considered whenever vemurafenib is added to or withdrawn from therapy with these drugs. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

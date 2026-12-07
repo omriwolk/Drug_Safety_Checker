@@ -1,0 +1,12 @@
+{
+  "name": "Entecavir<->Ranitidine",
+  "Drug_A": "Entecavir",
+  "Drug_B": "Ranitidine",
+  "Level": "Moderate",
+  "Interaction_ID": "6815",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration of entecavir with another drug that is also eliminated by active tubular secretion may result in increased plasma concentrations of one or both drugs due to competitive inhibition of transporters in the renal tubules. Drugs (and/or their metabolites) that are thought to undergo active tubular secretion include acyclovir, allopurinol, aminosalicylic acid, cidofovir, cimetidine, creatine, dyphylline, famciclovir, famotidine, flecainide, ganciclovir, levetiracetam, metformin, methotrexate, midodrine, mycophenolic acid, oseltamivir, pralatrexate, probenecid, procainamide, quinidine, ranitidine, tenofovir, triamterene, trimethoprim, valacyclovir, valganciclovir, zalcitabine, zidovudine, and many of the beta-lactam and quinolone antibiotics.",
+  "Management": "Patients receiving entecavir with another drug that undergoes active tubular secretion should be monitored for excessive pharmacologic effects of both drugs, and the dosages adjusted as necessary.",
+  "References": "[1] \"Product Information. Baraclude (entecavir).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Baraclude (entecavir).\" Bristol-Myers Squibb, Princeton, NJ."
+}

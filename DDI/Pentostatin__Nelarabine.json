@@ -1,0 +1,12 @@
+{
+  "name": "Pentostatin<->Nelarabine",
+  "Drug_A": "Pentostatin",
+  "Drug_B": "Nelarabine",
+  "Level": "Moderate",
+  "Interaction_ID": "143087",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with pentostatin may reduce the efficacy of nelarabine and/or alter its adverse event profile. The proposed mechanism is pentostatin inhibition of adenosine deaminase, the enzyme responsible for the conversion of nelarabine to its pharmacologically active moiety. However, the interaction has not been studied.",
+  "Management": "Administration of nelarabine in combination with adenosine deaminase inhibitors such as pentostatin is not recommended.",
+  "References": "[1] \"Product Information. Arranon (nelarabine).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

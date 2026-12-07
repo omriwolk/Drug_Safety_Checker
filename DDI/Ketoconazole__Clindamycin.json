@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Clindamycin",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Clindamycin",
+  "Level": "Moderate",
+  "Interaction_ID": "69464",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong CYP450 3A4 inhibitors may increase plasma concentrations and the risk of adverse effects of clindamycin, which is metabolized predominantly by the isoenzyme.",
+  "Management": "Caution is advised if clindamycin is used concomitantly with strong CYP450 3A4 inhibitors. The possibility of adverse reactions to clindamycin should be considered during coadministration with strong CYP450 3A4 inhibitors. Dosage adjustments as well as clinical and laboratory monitoring of clindamycin should be considered whenever a strong CYP450 3A4 inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Cleocin (clindamycin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

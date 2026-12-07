@@ -1,0 +1,12 @@
+{
+  "name": "Sulfasalazine<->Lutetium Lu 177 dotatate",
+  "Drug_A": "Sulfasalazine",
+  "Drug_B": "Lutetium Lu 177 dotatate",
+  "Level": "Moderate",
+  "Interaction_ID": "134338",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of 5-aminosalicylate with other nephrotoxic agents may increase the risk and severity of renal impairment due to additive effects on the kidney. The use of 5-aminosalicylate or its prodrugs has been associated with rare reports of renal impairment including minimal change nephropathy, acute and chronic interstitial nephritis, and renal failure.",
+  "Management": "Caution is advised when 5-aminosalicylate preparations are prescribed to patients who have recently received or are receiving treatment with other potentially nephrotoxic agents (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; foscarnet; cisplatin; deferasirox; gallium nitrate; lithium; certain immunosuppressants; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents). Renal function should be evaluated prior to and during 5-aminosalicylate therapy.",
+  "References": "[1] \"Product Information. Canasa (mesalamine (5-aminosalicylic acid)).\" Axcan Scandipharm Inc, Birmingham, AL. | [2] Schreiber S. Hamling J, Zehnter E, et al \"Renal tubular dysfunction in patients with inflammatory bowel disease treated with aminosalicylate.\" Gut 40 (1997): 761-6 | [3] \"Product Information. Lialda (mesalamine (5-aminosalicylic acid)).\" Shire US Inc, Florence, KY. | [4] Novis BH, Korzets Z, Chen P, Bernheim J \"Nephrotic syndrome after treatment with 5-aminosalicylic acid.\" Br Med J (Clin Res Ed) 296 (1988): 1442"
+}

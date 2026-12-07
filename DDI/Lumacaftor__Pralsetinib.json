@@ -1,0 +1,12 @@
+{
+  "name": "Lumacaftor<->Pralsetinib",
+  "Drug_A": "Lumacaftor",
+  "Drug_B": "Pralsetinib",
+  "Level": "Major",
+  "Interaction_ID": "301312",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A may significantly decrease the plasma concentrations of pralsetinib which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of pralsetinib with potent CYP450 3A inducers should generally be avoided. If coadministration with potent CYP450 3A inducers is necessary, the initial dose of pralsetinib should be doubled starting on Day 7 of coadministration with the strong CYP450 3A4 inducer. Once the potent CYP450 3A inducer has been discontinued for at least 14 days, the pralsetinib dose taken prior to initiating the potent CYP450 3A4 inducer may be resumed.",
+  "References": "[1] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation (2020):"
+}

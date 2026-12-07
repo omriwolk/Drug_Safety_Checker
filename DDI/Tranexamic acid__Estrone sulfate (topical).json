@@ -1,0 +1,12 @@
+{
+  "name": "Tranexamic acid<->Estrone sulfate (topical)",
+  "Drug_A": "Tranexamic acid",
+  "Drug_B": "Estrone sulfate (topical)",
+  "Level": "Major",
+  "Interaction_ID": "101760",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "There are no clinical data on the use of tranexamic acid in combination with estrogens or selective estrogen receptor modulators. Because tranexamic acid is an antifibrinolytic agent, concomitant use may further exacerbate the risk of thrombotic events, including venous thromboembolism as well as arterial thromboses such as stroke and myocardial infarction, associated with estrogenic therapy.",
+  "Management": "Caution and close monitoring for thromboembolic adverse effects are recommended if tranexamic acid is prescribed with estrogens or selective estrogen receptor modulators. Patients should be advised to seek medical attention immediately if they experience potential signs and symptoms of blood clots such as chest pain, shortness of breath, hemoptysis, hematuria, sudden loss of vision, and pain, redness or swelling in an extremity.",
+  "References": "[1] Gomes MP, Deitcher SR \"Risk of venous thromboembolic disease associated with hormonal contraceptives and hormone replacement therapy: a clinical review.\" Arch Intern Med 164 (2004): 1965-76 | [2] van Hylckama Vlieg A, Helmerhorst FM, Vandenbroucke JP, Doggen CJ, Rosendaal FR \"The venous thrombotic risk of oral contraceptives, effects of oestrogen dose and progestogen type: results of the MEGA case-control study.\" BMJ 339 (2009): b2921 | [3] \"Product Information. Cyklokapron (tranexamic acid).\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] Lidegaard O, Lokkegaard E, Svendsen AL, Agger C \"Hormonal contraception and risk of venous thromboembolism: national follow-up study.\" BMJ 339 (2009): b2890 | [5] \"Product Information. LYSTEDA (tranexamic acid).\" Xanodyne Pharmaceuticals Inc, Newport, KY. | [6] Rosendaal FR, Van Hylckama Vlieg A, Tanis BC, Helmerhorst FM \"Estrogens, progestogens and thrombosis.\" J Thromb Haemost 1 (2003): 1371-80 | [7] Therapeutic Research Faculty \"Natural Medicines Comprehensive Database. Available from: URL: http://www.naturaldatabase.com.\" ([1995-2008...]): | [8] \"Product Information. Fareston (toremifene).\" Schering Laboratories, Kenilworth, NJ."
+}

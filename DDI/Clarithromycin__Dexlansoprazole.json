@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Dexlansoprazole",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Dexlansoprazole",
+  "Level": "Moderate",
+  "Interaction_ID": "67737",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with clarithromycin may increase the plasma concentrations of lansoprazole. The proposed mechanism is clarithromycin inhibition of intestinal (first-pass) and hepatic metabolism of lansoprazole via CYP450 3A4. Although lansoprazole is primarily metabolized by CYP450 2C19 in the liver, 3A4-mediated metabolism is the predominant pathway in individuals who are 2C19-deficient (approximately 3% to 5% of the Caucasian and 17% to 20% of the Asian population). Additionally, inhibition of P-glycoprotein intestinal efflux transporter by clarithromycin may also contribute to the interaction, resulting in increased bioavailability of lansoprazole.",
+  "Management": "Although lansoprazole is generally well tolerated, caution may be advised during coadministration with clarithromycin, particularly if higher dosages of one or both drugs are used. Dosage adjustment may be necessary in patients who experience excessive adverse effects of lansoprazole.",
+  "References": "[1] Miura M, Tada H, Yasui-Furukori N, et al. \"Effect of clarithromycin on the enantioselective disposition of lansoprazole in relation to CYP2C19 genotypes.\" Chirality 17 (2005): 338-344 | [2] Saito M, Yasui-Furukori N, Uno T, et al. \"Effects of clarithromycin on lansoprazole pharmacokinetics between CYP2C19 genotypes.\" Br J Clin Pharmacol 59 (2005): 302-9 | [3] Ushiama H, Echizen H, Nachi S, Ohnishi A \"Dose-dependent inhibition of CYP3A activity by clarithromycin during Helicobacter pylori eradication therapy assessed by changes in plasma lansoprazole levels and partial cortisol clearance to 6beta-hydroxycortisol.\" Clin Pharmacol Ther 72 (2002): 33-43 | [4] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

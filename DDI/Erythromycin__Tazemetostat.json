@@ -1,0 +1,12 @@
+{
+  "name": "Erythromycin<->Tazemetostat",
+  "Drug_A": "Erythromycin",
+  "Drug_B": "Tazemetostat",
+  "Level": "Major",
+  "Interaction_ID": "95809",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate or potent CYP450 3A4 inhibitors may significantly increase the plasma concentrations of tazemetostat, which is primarily metabolized by the isoenzyme. Clinically, this interaction may result in an increased risk of the frequency or severity of adverse reactions due to tazemetostat such as secondary malignancies, hemorrhage, pleural effusion, skin infection, dyspnea, pain, and respiratory distress.",
+  "Management": "Concomitant use of tazemetostat with moderate or potent CYP450 3A4 inhibitors should generally be avoided. Alternative therapeutic agents with less inhibitory potential should be considered whenever possible. If coadministration with a moderate CYP450 3A4 inhibitor is required and no other alternatives are possible, the dose of tazemetostat should be reduced as per manufacturer recommendations. After the inhibitor has been discontinued for 3 elimination half-lives, the tazemetostat dose that was taken prior to initiating the inhibitor may be resumed. Patients should be advised to notify their health care professional if they experience signs or symptoms of possible tazemetostat-related adverse effects including secondary malignancies, hemorrhage, pleural effusion, skin infection, dyspnea, pain, and respiratory distress.",
+  "References": "[1] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc, Cambridge, MA. | [2] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc, Cambridge, MA."
+}

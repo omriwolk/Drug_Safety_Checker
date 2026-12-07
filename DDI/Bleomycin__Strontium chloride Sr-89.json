@@ -1,0 +1,12 @@
+{
+  "name": "Bleomycin<->Strontium chloride Sr-89",
+  "Drug_A": "Bleomycin",
+  "Drug_B": "Strontium chloride Sr-89",
+  "Level": "Moderate",
+  "Interaction_ID": "45461",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of bone marrow depressants and strontium-89 chloride may have additive myelosuppressive effects.",
+  "Management": "Patients should be monitored for excessive bone marrow suppression during treatment with strontium-89 chloride. Dose reductions of the other bone marrow depressants may be necessary. Patients should be advised to contact their physician if they develop signs and symptoms of myelosuppression such as pallor, dizziness, fatigue, lethargy, fainting, easy bruising or bleeding, or signs of infection such as fever, chills, sore throat, body aches, and other influenza-like symptoms.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Multum Information Services, Inc. Expert Review Panel\""
+}

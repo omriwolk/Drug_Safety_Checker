@@ -1,0 +1,12 @@
+{
+  "name": "Amprenavir<->Ketoconazole",
+  "Drug_A": "Amprenavir",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "123015",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with amprenavir or its prodrug, fosamprenavir, may increase the plasma concentrations of itraconazole and ketoconazole, and vice versa. The mechanism is competitive inhibition of CYP450 3A4, the isoenzyme responsible for the metabolic clearance of these agents.",
+  "Management": "Patients receiving amprenavir or fosamprenavir in combination with itraconazole or ketoconazole should be monitored for altered efficacy and safety of the drugs. Amprenavir and fosamprenavir labeling states that dosage reduction of itraconazole and ketoconazole may be required in patients receiving more than 400 mg/day of either antifungal agent. High dosages of itraconazole or ketoconazole (greater than 200 mg/day) are not recommended during treatment with the fosamprenavir-ritonavir combination regimen.",
+  "References": "[1] \"Product Information. Lexiva (fosamprenavir).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [3] Polk RE, Crouch MA, Israel DS, et al. \"Pharmacokinetic interaction between ketoconazole and amprenavir after single doses in healthy men.\" Pharmacotherapy 19 (1999): 1378-84 | [4] \"Product Information. Lexiva (fosamprenavir).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

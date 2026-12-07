@@ -1,0 +1,12 @@
+{
+  "name": "Dofetilide<->Metformin",
+  "Drug_A": "Dofetilide",
+  "Drug_B": "Metformin",
+  "Level": "Moderate",
+  "Interaction_ID": "18034",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "The major pathway for elimination of dofetilide is through glomerular filtration and active tubular secretion using the cation transport system. Competition for this elimination pathway by other drugs may potentially result in increased levels of dofetilide and increase the risk of QT interval prolongation and ventricular arrhythmias. The clinician should be aware of the potential for an interaction when dofetilide is used in combination with another medication that is excreted via this pathway.",
+  "Management": "The manufacturer recommends that the patient be closely monitored if these drugs are coadministered.",
+  "References": "[1] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA. | [2] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA."
+}

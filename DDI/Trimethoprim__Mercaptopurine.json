@@ -1,0 +1,12 @@
+{
+  "name": "Trimethoprim<->Mercaptopurine",
+  "Drug_A": "Trimethoprim",
+  "Drug_B": "Mercaptopurine",
+  "Level": "Moderate",
+  "Interaction_ID": "113156",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Even though the combination is used in clinical practice, the risk of bone marrow suppression may be increased when azathioprine or mercaptopurine is coadministered with trimethoprim or sulfamethoxazole-trimethoprim (co-trimoxazole). The risk may be increased when concurrent therapy is longer than 3 weeks. Thrombocytopenia and neutropenia have been reported; however, data have been conflicting. The mechanism is unknown, but may be related to additive myelosuppressive effects and hemodialysis-induced folate depletion.",
+  "Management": "Close clinical and laboratory monitoring for the development of hematologic adverse effects is recommended both during and after discontinuation of therapy. Dosage adjustment of azathioprine or mercaptopurine may be considered if an interaction is suspected. Patients should be advised to promptly report symptoms such as chills, fever, malaise, sore throat, mouth sores, unusual fatigue, bruising, or bleeding.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Bailey RR \"Leukopenia due to a trimethoprim-azathioprine interaction.\" N Z Med J 97 (1984): 739 | [4] \"Product Information. Imuran (azathioprine).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [6] Berg KJ, Gjellestad A, Nordby G, et al \"Renal effects of trimethoprim in ciclosporin- and azathioprine-treated kidney-allografted patients.\" Nephron 53 (1989): 218-22 | [7] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502"
+}

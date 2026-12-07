@@ -1,0 +1,12 @@
+{
+  "name": "Dexamethasone<->Pexidartinib",
+  "Drug_A": "Dexamethasone",
+  "Drug_B": "Pexidartinib",
+  "Level": "Moderate",
+  "Interaction_ID": "39372",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of pexidartinib with moderate CYP450 3A4 inducers may decrease the plasma concentrations and therapeutic effects of pexidartinib. The proposed mechanism is induction of CYP450 3A4, the isoenzyme primarily responsible for the metabolic clearance of pexidartinib.",
+  "Management": "Caution is advised if pexidartinib is used with moderate CYP450 3A4 inducers. It is unknown if pexidartinib will require a dosage adjustment if coadministered with a moderate CYP450 3A4 inducer. Clinical and laboratory monitoring of pexidartinib should be considered whenever a moderate CYP450 3A4 inducer is added to or withdrawn from therapy. Patients should be monitored for diminished therapeutic effects.",
+  "References": "[1] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [2] \"Product Information. Turalio (pexidartinib).\" Daiichi Sankyo, Inc., Parsippany, NJ. | [3] \"Product Information. Xermelo (telotristat ethyl).\" Lexicon Pharmaceuticals, Inc., The Woodlands, TX."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Isotretinoin",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Isotretinoin",
+  "Level": "Moderate",
+  "Interaction_ID": "2109",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The combined use of ethanol and isotretinoin may result in a disulfiram-like reaction. The mechanism has not been established.",
+  "Management": "Alcohol consumption should be avoided during isotretinoin therapy.",
+  "References": "[1] \"Product Information. Accutane (isotretinoin).\" Roche Laboratories, Nutley, NJ."
+}

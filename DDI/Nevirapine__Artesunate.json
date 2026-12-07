@@ -1,0 +1,12 @@
+{
+  "name": "Nevirapine<->Artesunate",
+  "Drug_A": "Nevirapine",
+  "Drug_B": "Artesunate",
+  "Level": "Moderate",
+  "Interaction_ID": "143644",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with nevirapine may decrease the peak plasma concentration (Cmax) and systemic exposure (AUC) of dihydroartemisinin (DHA), an active metabolite of artesunate. The mechanism is unknown. Reduced efficacy of artesunate may occur.",
+  "Management": "The potential for diminished pharmacologic effects of artesunate should be considered during coadministration with nevirapine. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Artesunate (artesunate).\" Amivas, Frederick, MD."
+}

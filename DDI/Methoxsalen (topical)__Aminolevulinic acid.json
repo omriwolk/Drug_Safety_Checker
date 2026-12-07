@@ -1,0 +1,12 @@
+{
+  "name": "Methoxsalen (topical)<->Aminolevulinic acid",
+  "Drug_A": "Methoxsalen (topical)",
+  "Drug_B": "Aminolevulinic acid",
+  "Level": "Major",
+  "Interaction_ID": "102278",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Patients exposed to photosensitizing agents may be at increased risk of a phototoxic skin reaction (severe sunburn) during use of aminolevulinic acid.",
+  "Management": "Photosensitizing agents (e.g., fluoroquinolones, phenothiazines, retinoids, sulfonamides, sulfonylureas, tetracyclines, thiazide diuretics, griseofulvin, St. John's wort) and topical preparations containing aminolevulinic acid should generally not be administered for 24 hours before and after oral administration of aminolevulinic acid.",
+  "References": "[1] \"Product Information. Gleolan (aminolevulinic acid).\" NX Development Corp, Lexington, KY. | [2] \"Product Information. Nulibry (fosdenopterin).\" Origin Biosciences Inc, Boston, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Oxymorphone<->Tofacitinib",
+  "Drug_A": "Oxymorphone",
+  "Drug_B": "Tofacitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "149621",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Baricitinib and tofacitinib, both Janus kinase (JAK) inhibitors, have been associated with an increased risk of diverticulitis (DV) and gastrointestinal (GI) perforation, particularly in patients with risk factors (e.g., history of diverticulosis or diverticulitis, concomitant use of other agents associated with DV).",
+  "Management": "Caution is recommended when using baricitinib or tofacitinib in patients with a history of diverticular disease and in patients receiving long-term concomitant treatment with drugs associated with an increased risk of DV and/or GI perforation, such as aspirin, NSAIDs, corticosteroids, and opioids. Patients should be advised to contact their healthcare provider if they experience signs of DV or GI perforation, such as severe abdominal pain, fever, nausea, or vomiting.",
+  "References": "[1] Medicines and Healthcare products Regulatory Agency \"Baricitinib (Olumiant¥): increased risk of diverticulitis, particularly in patients with risk factors. Available from: URL: https://www.gov.uk/drug-safety-update/baricitinib-olumiant-increased-risk-of-diverticulitis-particularly-in-patients-with-risk-fac\" ([2020, Aug 26]): | [2] Strate LL, Liu YL, Huang ES, Giovannucci EL, Chan AT \"Use of Aspirin or Nonsteroidal Anti-inflammatory Drugs Increases Risk for Diverticulitis and Diverticular Bleeding.\" Gastroenterology 140 (2011): 1427-33"
+}

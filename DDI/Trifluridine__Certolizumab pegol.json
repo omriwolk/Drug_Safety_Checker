@@ -1,0 +1,12 @@
+{
+  "name": "Trifluridine<->Certolizumab pegol",
+  "Drug_A": "Trifluridine",
+  "Drug_B": "Certolizumab pegol",
+  "Level": "Major",
+  "Interaction_ID": "301457",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of tumor necrosis factor (TNF) blockers with other immunosuppressive or myelosuppressive agents may increase the risk of infections. Concomitant use of TNF blockers with other immunosuppressants such as azathioprine or mercaptopurine may also increase the risk of a rare and often fatal cancer of white blood cells known as hepatosplenic T-Cell lymphoma (HSTCL), which has primarily been reported in adolescent and young adult males receiving treatment for Crohn's disease or ulcerative colitis.",
+  "Management": "Patients receiving a TNF blocker alone or with other immunosuppressive or myelosuppressive agents should be monitored closely for the development of infections. TNF blocker therapy should be discontinued if a serious infection or sepsis occurs. Close monitoring for signs and symptoms of HSTCL (e.g., splenomegaly, hepatomegaly, abdominal pain, persistent fever, night sweats, weight loss) is also recommended during use of TNF blockers, particularly in combination with other immunosuppressants such as azathioprine and mercaptopurine.",
+  "References": "[1] \"Product Information. Remicade (infliximab).\" Centocor Inc (2001): | [2] \"Product Information. Enbrel (etanercept).\" Wyeth-Ayerst Laboratories (2001): | [3] \"Product Information. Humira (adalimumab).\" Abbott Pharmaceutical (2003): | [4] \"Product Information. Cimzia (certolizumab).\" UCB Pharma Inc (2008): | [5] \"Product Information. Simponi (golimumab).\" Centocor Inc (2009): | [6] FDA. U.S. Food and Drug Administration \"FDA Drug Safety Communication: Drug labels for the Tumor Necrosis Factor-alpha (TNFa) blockers now include warnings about infection with Legionella and Listeria bacteria. http://www.fda.gov/Drugs/DrugSafety/ucm270849.htm\" (2012):"
+}

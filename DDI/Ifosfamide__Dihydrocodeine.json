@@ -1,0 +1,12 @@
+{
+  "name": "Ifosfamide<->Dihydrocodeine",
+  "Drug_A": "Ifosfamide",
+  "Drug_B": "Dihydrocodeine",
+  "Level": "Moderate",
+  "Interaction_ID": "289778",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Centrally-acting agents such as antiemetics, sedatives, narcotics, or antihistamines may add to the neurotoxic effects of ifosfamide.",
+  "Management": "Due to the potential for additive effects, centrally-acting agents should be used with caution in combination with ifosfamide. Patients should be advised to avoid driving, operating machinery, or engaging in potentially hazardous activities requiring mental alertness and motor coordination until they know how the medications affect them. If ifosfamide-induced encephalopathy occurs, both ifosfamide and non-essential concomitant CNS agents should be discontinued. Supportive therapy should be initiated and maintained until complete resolution of neurotoxicity.",
+  "References": "[1] Simonian NA, Gilliam FG, Chiappa KH \"Ifosfamide causes a diazepam-sensitive encephalopathy.\" Neurology 43 (1993): 2700-2 | [2] \"Product Information. Ifex (ifosfamide).\" Bristol-Myers Squibb (2001):"
+}

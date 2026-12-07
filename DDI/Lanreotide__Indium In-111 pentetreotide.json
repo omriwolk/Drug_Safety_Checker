@@ -1,0 +1,12 @@
+{
+  "name": "Lanreotide<->Indium In-111 pentetreotide",
+  "Drug_A": "Lanreotide",
+  "Drug_B": "Indium In-111 pentetreotide",
+  "Level": "Moderate",
+  "Interaction_ID": "127091",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: Somatostatin analogs may reduce the accumulation of indium In-111 pentetreotide radioactivity in tumors. The sensitivity of the scintigraphy may be reduced.",
+  "Management": "Consideration should be given to temporarily suspending somatostatin analog therapy prior to the administration of indium In-111 pentetreotide. Patients should be monitored for any signs of withdrawal.",
+  "References": "[1] \"Product Information. Octreoscan (indium pentetreotide In-111).\" Mallinckrodt Medical Inc, St. Louis, MO. | [2] \"Product Information. Sandostatin (octreotide).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [3] \"Product Information. Somatuline Depot (lanreotide).\" Ipsen Inc, Milford, MA. | [4] Katz MD, Erstad BL \"Octreotide, a new somatostatin analogue.\" Clin Pharm 8 (1989): 255-73 | [5] Ho PJ, Boyajy LD, Greenstein E, Barkan AL \"Effect of chronic octreotide treatment on intestinal absorption in patients with acromegaly.\" Dig Dis Sci 38 (1993): 309-15 | [6] Landgraf R, Landgraf-Leurs MM, Nusser J, et al \"Effect of somatostatin analogue (SMS201-995) on cyclosporine levels.\" Transplantation 44 (1987): 724-5"
+}

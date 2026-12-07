@@ -1,0 +1,12 @@
+{
+  "name": "Atenolol<->Ozanimod",
+  "Drug_A": "Atenolol",
+  "Drug_B": "Ozanimod",
+  "Level": "Moderate",
+  "Interaction_ID": "35249",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of transient bradycardia and atrioventricular (AV) block may be increased during initiation of ozanimod treatment in patients receiving other drugs that slow heart rate or AV conduction such as beta-blockers, certain calcium channel blockers (e.g., diltiazem, verapamil), and digitalis. Ozanimod can cause a decrease in heart rate during initiation of therapy.",
+  "Management": "Ozanimod has not been adequately studied in patients receiving concomitant therapy with drugs that decrease heart rate. In addition, advice from a cardiologist should be sought if coadministration of ozanimod is considered in patients with significant QT prolongation (QTcF greater than 450 msec in males or 470 msec in females), patients with arrhythmias requiring treatment with Class 1a or Class III antiarrhythmic agents, patients with ischemic heart disease, heart failure, history of cardiac arrest or myocardial infarction, cerebrovascular disease, or uncontrolled hypertension. Use of ozanimod in patients with a history of second-degree Mobitz type II or higher AV block, sick-sinus syndrome, or sinoatrial heart block is considered contraindicated unless the patient has a functioning pacemaker.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ."
+}

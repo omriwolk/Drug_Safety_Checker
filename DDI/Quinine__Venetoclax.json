@@ -1,0 +1,12 @@
+{
+  "name": "Quinine<->Venetoclax",
+  "Drug_A": "Quinine",
+  "Drug_B": "Venetoclax",
+  "Level": "Major",
+  "Interaction_ID": "159262",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with P-glycoprotein (P-gp) inhibitors may increase the plasma concentrations of venetoclax, which is a substrate of this efflux transporter.",
+  "Management": "Concomitant use of venetoclax with P-gp inhibitors should generally be avoided. If coadministration is required, the manufacturer recommends that venetoclax dosage be reduced by at least 50%. The dosage used prior to initiating the P-gp inhibitor may be resumed 2 to 3 days after discontinuation of the inhibitor.",
+  "References": "[1] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL. | [5] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

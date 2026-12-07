@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Cimetidine",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Cimetidine",
+  "Level": "Moderate",
+  "Interaction_ID": "65792",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Cimetidine may reduce the clearance of ticlopidine by up to 50%. The mechanism has not been established. The clinical relevance of this interaction is unknown.",
+  "Management": "Consider monitoring the patient more closely for blood dyscrasias and abnormal bleeding.",
+  "References": "[1] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ticlopidine<->Acetylsalicylic acid",
+  "Drug_A": "Ticlopidine",
+  "Drug_B": "Acetylsalicylic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "34026",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Ticlopidine may potentiate the effect of aspirin on collagen-induced platelet aggregation. Other salicylates that also inhibit platelet aggregation may be similarly impacted. An increased risk of bleeding should be anticipated, especially in patients with a history of gastrointestinal (GI) ulceration or bleeding. Conversely, aspirin does not alter the ticlopidine-mediated inhibition of adenosine diphosphate-induced platelet aggregation.",
+  "Management": "The safety of concomitant use of ticlopidine with aspirin or other platelet-inhibiting salicylates has not been established. Ticlopidine labeling recommends against long-term coadministration with aspirin. However, ticlopidine (250 mg twice daily) may be given with antiplatelet dosages of aspirin for up to 30 days following successful coronary artery stent implantation to reduce the risk of blood clots forming inside the stent. Close monitoring for bleeding complications, particularly GI bleeding, is advised during treatment.",
+  "References": "[1] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [2] \"Product Information. Ticlid (ticlopidine).\" Syntex Laboratories Inc, Palo Alto, CA. | [3] Ranhosky A, Kempthorne-Rawson J, the Intravenous Dipyridamole Thallium Imaging Study Group \"The safety of intravenous dipyridamole thallium myocardial perfusion imaging.\" Circulation 81 (1990): 1205-9 | [4] \"Product Information. Persantine (dipyridamole).\" Boehringer-Ingelheim, Ridgefield, CT. | [5] Smits P, Aengevaeren WR, Corstens FH, Thien T \"Caffeine reduces dipyridamole-induced myocardial ischemia.\" J Nucl Med 30 (1989): 1723-6"
+}

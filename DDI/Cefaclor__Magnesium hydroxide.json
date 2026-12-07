@@ -1,0 +1,12 @@
+{
+  "name": "Cefaclor<->Magnesium hydroxide",
+  "Drug_A": "Cefaclor",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "181571",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Medications that contain aluminum or magnesium hydroxide may decrease absorption of the cefaclor extended release formulation.",
+  "Management": "It is recommended that medications that contain aluminum or magnesium hydroxide not be administered within one hour of cefaclor extended release.",
+  "References": "[1] \"Product Information. Ceclor (cefaclor).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Indinavir<->Sonidegib",
+  "Drug_A": "Indinavir",
+  "Drug_B": "Sonidegib",
+  "Level": "Major",
+  "Interaction_ID": "166800",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of sonidegib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of sonidegib with potent CYP450 3A4 inhibitors should generally be avoided.",
+  "References": "[1] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY. | [4] \"Product Information. Odomzo (sonidegib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

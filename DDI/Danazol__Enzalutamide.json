@@ -1,0 +1,12 @@
+{
+  "name": "Danazol<->Enzalutamide",
+  "Drug_A": "Danazol",
+  "Drug_B": "Enzalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "78376",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C8 and/or 3A4 may increase the plasma concentrations of enzalutamide, which is primarily metabolized by CYP450 2C8 to its pharmacologically active metabolite, N-desmethyl enzalutamide, and to a lesser extent by CYP450 3A4.",
+  "Management": "Pharmacologic response to enzalutamide should be monitored more closely whenever a CYP450 2C8 and/or 3A4 inhibitor is added to or withdrawn from therapy, and the dosage adjusted as necessary. Patients should be advised to contact their physician if they experience increased side effects such as seizure, asthenia, fatigue, diarrhea, arthralgia, musculoskeletal pain, paresthesia, hot flushes, peripheral edema, headache, dizziness, insomnia, hematuria, anxiety, and hypertension.",
+  "References": "[1] \"Product Information. Xtandi (enzalutamide).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dexrazoxane<->Doxorubicin",
+  "Drug_A": "Dexrazoxane",
+  "Drug_B": "Doxorubicin",
+  "Level": "Moderate",
+  "Interaction_ID": "57658",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: Coadministration with dexrazoxane may diminish the therapeutic response to doxorubicin. Since both are topoisomerase inhibitors, it is possible that dexrazoxane may interfere with the anti-tumor effects of doxorubicin.",
+  "Management": "When used as a cardioprotectant, dexrazoxane should not be administered at the initiation of doxorubicin-containing chemotherapy regimens. Dexrazoxane is indicated for reduction of the risk and severity of doxorubicin-induced cardiomyopathy in patients who have received a cumulative doxorubicin dose of 300 mg/m2 and who will continue to receive doxorubicin.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Zinecard (dexrazoxane).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] \"Product Information. Adriamycin PFS (doxorubicin).\" Pharmacia and Upjohn, Kalamazoo, MI. | [4] Swain SM, Whaley FS, Gerber MC, et al. \"Cardioprotection with dexrazoxane for doxorubicin- containing therapy in advanced breast cancer.\" J Clin Oncol 15 (1997): 1318-32"
+}

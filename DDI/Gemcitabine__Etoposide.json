@@ -1,0 +1,12 @@
+{
+  "name": "Gemcitabine<->Etoposide",
+  "Drug_A": "Gemcitabine",
+  "Drug_B": "Etoposide",
+  "Level": "Minor",
+  "Interaction_ID": "180997",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "An in vitro test has shown concurrent use of gemcitabine and etoposide to have a synergistic effect. The precise mechanism of the interaction is unknown. The clinical implications of these findings are unknown. Caution for increases in toxicity may be appropriate.",
+  "Management": "-",
+  "References": "[1] Nakamura H, Yamaji Y, Fujita T, Fujita J, Takahara J \"Synergistic growth inhibition of gemcitabine/cisplatin, and gemcitabine/etoposide on a human lung cancer cell line, RERF-LC-OK (Meeting abstract).\" Proc Annu Meet Am Assoc Cancer Res 36 (1995): a24251995"
+}

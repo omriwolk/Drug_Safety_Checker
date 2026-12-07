@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Tofacitinib",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Tofacitinib",
+  "Level": "Major",
+  "Interaction_ID": "172382",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with one or more medications that may result in both moderate inhibition of CYP450 3A4 and potent inhibition of CYP450 2C19 may significantly increase the plasma concentrations of tofacitinib, which is primarily metabolized by the former isoenzyme with minor contribution from the latter.",
+  "Management": "The dosage of tofacitinib should be reduced by 50% when used concomitantly with medications that can both moderately inhibit CYP450 3A4 and strongly inhibit CYP450 2C19 such as fluconazole. For example, the dose for patients receiving 10 mg twice daily should be reduced to 5 mg twice daily and the dose for patients receiving 5 mg twice daily should be reduced to 5 mg once daily. For patients receiving 11 mg once daily of the extended-release formulation, the dose should be reduced to 5 mg once daily of the immediate-release formulation. The dose for patients receiving 3.2 mg twice daily should be reduced to 3.2 mg once daily and the dose for patients receiving 4 mg twice daily should be reduced to 4 mg once daily.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Xeljanz (tofacitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

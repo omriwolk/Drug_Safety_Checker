@@ -1,0 +1,12 @@
+{
+  "name": "Minoxidil<->Fenoldopam",
+  "Drug_A": "Minoxidil",
+  "Drug_B": "Fenoldopam",
+  "Level": "Moderate",
+  "Interaction_ID": "102729",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of fenoldopam with other hypotensive agents has not been studied. However, these combinations would theoretically increase the risk of severe symptomatic hypotension.",
+  "Management": "Caution is strongly advised during concurrent use. Inpatient monitoring of the heart rate and blood pressure is recommended. Sublingual nitroglycerin has been used safely with fenoldopam.",
+  "References": "[1] \"Product Information. Corlopam (fenoldopam).\" Neurex, Menlo Park, CA. | [2] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON."
+}

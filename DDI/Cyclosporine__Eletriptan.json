@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Eletriptan",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Eletriptan",
+  "Level": "Moderate",
+  "Interaction_ID": "76932",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of eletriptan, which is primarily metabolized by the isoenzyme.",
+  "Management": "Eletriptan should not be used within at least 72 hours of treatment with potent CYP450 3A4 inhibitors such as itraconazole, ketoconazole, nefazodone, delavirdine, most protease inhibitors, and ketolide and certain macrolide antibiotics. Patients should have vital signs monitored regularly and advised to notify their physician if they experience signs and symptoms of vasospasm such as numbness, tingling, or cyanosis in the extremities; muscle pains; weakness; or chest pain or tightness. Alternatively, other 5-HT1 receptor agonists that are not metabolized by CYP450 3A4 may be considered, such as frovatriptan, naratriptan, rizatriptan, sumatriptan, and zolmitriptan.",
+  "References": "[1] \"Product Information. Relpax (eletriptan).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

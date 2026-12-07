@@ -1,0 +1,12 @@
+{
+  "name": "Sulfadiazine<->Aminobenzoic acid",
+  "Drug_A": "Sulfadiazine",
+  "Drug_B": "Aminobenzoic acid",
+  "Level": "Major",
+  "Interaction_ID": "193226",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Potassium aminobenzoate may inactivate antibacterial sulfonamides. Sulfonamides are structural analogues and competitive inhibitors of para-aminobenzoic acid, which is required by bacterial folic acid synthesis. Therefore, sufficient concentrations of potassium para-aminobenzoate may antagonize the antibacterial effects of sulfonamides.",
+  "Management": "The manufacturer considers concomitant use contraindicated.",
+  "References": "[1] \"Product Information. Potaba (potassium aminobenzoate).\" Glenwood Inc, Englewood, NJ."
+}

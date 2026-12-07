@@ -1,0 +1,12 @@
+{
+  "name": "Aluminum hydroxide<->Dabrafenib",
+  "Drug_A": "Aluminum hydroxide",
+  "Drug_B": "Dabrafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "77583",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Drugs that alter the pH of the upper gastrointestinal tract may affect the solubility of dabrafenib and reduce its bioavailability. The interaction has not been formally studied with H2-receptor antagonists or antacids; however, the solubility of dabrafenib is known to be pH-dependent. It has been reported to be very slightly soluble at pH 1 and practically insoluble above pH 4 in aqueous media.",
+  "Management": "Until more information is available, caution is advised if dabrafenib is used in combination with H2-receptor antagonists or antacids. The potential for diminished therapeutic effects of dabrafenib should be considered, and pharmacologic response should be closely monitored.",
+  "References": "[1] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [2] \"Product Information. Zantac (ranitidine).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC. | [4] \"Product Information. Dexilant (dexlansoprazole).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Aciphex (rabeprazole)\" Janssen Pharmaceuticals, Titusville, NJ. | [8] \"Product Information. Tafinlar (dabrafenib).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

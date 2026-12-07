@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+  "Level": "Major",
+  "Interaction_ID": "62937",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "INTERVAL: Concomitant use of live, attenuated cholera vaccine with chloroquine may result in a diminished immunologic response to the vaccine based on data from an Austrian study. It is possible that chloroquine may have some activity against the vaccine strain of Vibrio cholerae, thereby preventing a sufficient degree of multiplication to occur in order to induce a protective immune response.",
+  "Management": "Live, attenuated cholera vaccine should not be administered with chloroquine. The manufacturer recommends that the vaccine be administered at least 10 days before beginning antimalarial prophylaxis with chloroquine.",
+  "References": "[1] Kollaritsch H, Que JU, Kunz C, Wiedermann G, Herzog C, Cryz SJ Jr \"Safety and immunogenicity of live oral cholera and typhoid vaccines administered alone or in combination with antimalarial drugs, oral polio vaccine, or yellow fever vaccine.\" J Infect Dis 175 (1997): 871-5 | [2] \"Product Information. Vaxchora (cholera vaccine, live).\" PaxVax, Miami, FL. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Vaxchora (cholera vaccine, live).\" PaxVax, Miami, FL."
+}

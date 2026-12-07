@@ -1,0 +1,12 @@
+{
+  "name": "Empagliflozin<->Tucatinib",
+  "Drug_A": "Empagliflozin",
+  "Drug_B": "Tucatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "98206",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with tucatinib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The mechanism likely involves tucatinib-mediated inhibition of P-gp. Increased exposure to the P-gp substrate may increase the risk of toxicity.",
+  "Management": "Caution is advised if tucatinib is used concomitantly with P-gp substrates, particularly those with a narrow therapeutic index. A dose reduction of the P-gp substrates as well as clinical and laboratory monitoring may be appropriate.",
+  "References": "[1] \"Product Information. Tukysa (tucatinib).\" Seattle Genetics Inc, Bothell, WA."
+}

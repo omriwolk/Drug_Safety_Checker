@@ -1,0 +1,12 @@
+{
+  "name": "Maprotiline<->Histamine",
+  "Drug_A": "Maprotiline",
+  "Drug_B": "Histamine",
+  "Level": "Moderate",
+  "Interaction_ID": "134807",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Tricyclic and some atypical antidepressants have antihistaminic properties and may decrease skin reactivity to histamine phosphate for up to several weeks. Mirtazapine, doxepin, trimipramine and amitriptyline have the strongest affinity for H1 receptors.",
+  "Management": "Clinicians should be aware of the potential for falsely insignificant or false-negative results when administering histamine phosphate to patients treated with antidepressants.",
+  "References": "[1] Hardman JG, Limbird LE, Gilman AG, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 10th ed.\" New York, NY: McGraw-Hill (2001):"
+}

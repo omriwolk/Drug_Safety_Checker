@@ -1,0 +1,12 @@
+{
+  "name": "Panobinostat<->Larotrectinib",
+  "Drug_A": "Panobinostat",
+  "Drug_B": "Larotrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127739",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of panobinostat, which is partially metabolized by the isoenzyme.",
+  "Management": "Caution is advised when panobinostat is prescribed with CYP450 3A4 inhibitors. Patients should be monitored for adverse effects such as nausea, vomiting, diarrhea, anorexia, peripheral edema, cardiotoxicity, ECG abnormalities, electrolyte disturbances, bleeding complications, hepatotoxicity and myelosuppression, and the dosage of panobinostat adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] Hamberg P, Woo MM, Chen LC, et al. \"Effect of ketoconazole-mediated CYP3A4 inhibition on clinical pharmacokinetics of panobinostat (LBH589), an orally active histone deacetylase inhibitor.\" Cancer Chemother Pharmacol 68 (2011): 805-13 | [2] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] \"Product Information. Farydak (panobinostat).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

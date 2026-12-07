@@ -1,0 +1,12 @@
+{
+  "name": "Penicillamine<->Zinc sulfate",
+  "Drug_A": "Penicillamine",
+  "Drug_B": "Zinc sulfate",
+  "Level": "Moderate",
+  "Interaction_ID": "113949",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Oral administration of aluminum, copper, iron, zinc, magnesium, and possibly other minerals such as calcium may decrease the gastrointestinal absorption of penicillamine, and vice versa. The proposed mechanism involves chelation of penicillamine to polyvalent cations, which leads to formation of a nonabsorbable complex. When used concomitantly with copper-chelating agents for the treatment of Wilson's disease, zinc salts can compete with copper for chelation and renal excretion. The clinical significance is unknown, although reduced efficacy of one or both agents may theoretically occur. Zinc alone can reduce copper levels by blocking its absorption in the intestine and promoting fecal copper excretion.",
+  "Management": "Mineral supplements or other products containing polyvalent cations should be administered at least two hours before or two hours after the penicillamine dose if possible.",
+  "References": "[1] \"Product Information. Galzin (zinc acetate).\" Teva Pharmaceuticals USA, North Wales, PA. | [2] Anderson LA. Hakojarvi SL, Boudreaux SK \"Zinc acetate treatment in Wilson's disease.\" Ann Pharmacother 32 (1998): 78-87 | [3] Farinati F, Cardin R, Mestriner C, Sturniolo GC, Naccarato R \"Mechanisms of pennicillamine and zinc in the treatment of Wilson's disease.\" Am J Gastroenterol 90 (1995): 2264-5 | [4] Brewer GJ \"Practical recommendations and new therapies for Wilson's disease.\" Drugs 50 (1995): 240-9 | [5] Brewer GJ, Yuzbasiyan-Gurkan V, Johnson V, Dick RD, Wang Y \"Treatment of Wilson's disease with zinc: XI. Interaction with other anticopper agents.\" J Am Coll Nutr 12 (1993): 26-30 | [6] Osman MA, Patel RB, Schuna A, Sundstrom WR, Welling PG \"Reduction in oral penicillamine absorption by food, antacid and ferrous sulfate.\" Clin Pharmacol Ther 33 (1983): 465-70 | [7] \"Product Information. Cuprimine (penicillamine).\" Merck & Co, Inc, West Point, PA."
+}

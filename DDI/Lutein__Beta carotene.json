@@ -1,0 +1,12 @@
+{
+  "name": "Lutein<->Beta carotene",
+  "Drug_A": "Lutein",
+  "Drug_B": "Beta carotene",
+  "Level": "Minor",
+  "Interaction_ID": "189533",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of lutein and beta-carotene may alter the intestinal absorption of both compounds. The mechanism of interaction is unknown.",
+  "Management": "-",
+  "References": "[1] Kostic D, White WS, Olson JA \"Intestinal absorption, serum clearance, and interactions between lutein and B-carotene when administered to human adults in separate or combined oral doses.\" Am J Clin Nutr 62 (1995): 604-10 | [2] van den Berg H, van Vliet T \"Effect of simultaneous, single oral doses of B-carotene with lutein or lycopene on the B-carotene and retinyl ester responses in the triacylglycerol-rich lipoprotein fraction of men.\" Am J Clin Nutr 68 (1998): 82-9"
+}

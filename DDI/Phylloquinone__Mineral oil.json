@@ -1,0 +1,12 @@
+{
+  "name": "Phylloquinone<->Mineral oil",
+  "Drug_A": "Phylloquinone",
+  "Drug_B": "Mineral oil",
+  "Level": "Minor",
+  "Interaction_ID": "107879",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of mineral oil and oral vitamin K (a fat soluble vitamin) may lead to decreased effectiveness of vitamin K. Mineral oil most likely decreases gastrointestinal absorption of vitamin K. Consider either separating the doses by at least 3 hours, substituting mineral oil with alternative therapy or using parenteral vitamin K.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Mephyton (phytonadione).\" Merck & Co, Inc, West Point, PA."
+}

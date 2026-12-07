@@ -1,0 +1,12 @@
+{
+  "name": "Cobimetinib<->Etravirine",
+  "Drug_A": "Cobimetinib",
+  "Drug_B": "Etravirine",
+  "Level": "Major",
+  "Interaction_ID": "72984",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent and moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of cobimetinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of cobimetinib with potent or moderate CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Cotellic (cobimetinib).\" Genentech, South San Francisco, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Cotellic (cobimetinib).\" Genentech, South San Francisco, CA. | [5] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [10] \"Product Information. Cotellic (cobimetinib).\" Genentech, South San Francisco, CA."
+}

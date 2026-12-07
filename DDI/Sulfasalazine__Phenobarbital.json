@@ -1,0 +1,12 @@
+{
+  "name": "Sulfasalazine<->Phenobarbital",
+  "Drug_A": "Sulfasalazine",
+  "Drug_B": "Phenobarbital",
+  "Level": "Minor",
+  "Interaction_ID": "167655",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "Phenobarbital may slightly increase biliary excretion of sulfasalazine. It has been suggested, however, that no special precautions are necessary when these drugs are coadministered.",
+  "Management": "-",
+  "References": "[1] Schroder H, Lewkonia RM, Price Evans DA \"Metabolism of salicylazosulfapyridine in healthy subjects and in patients with ulceratice colitis. Effects of colectomy and of phenobarbital.\" Clin Pharmacol Ther 14 (1973): 802-9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Octreotide<->Larotrectinib",
+  "Drug_A": "Octreotide",
+  "Drug_B": "Larotrectinib",
+  "Level": "Moderate",
+  "Interaction_ID": "127728",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4, P-glycoprotein (P-gp), and/or breast cancer resistance protein (BCRP) may increase the plasma concentrations of larotrectinib.",
+  "Management": "Caution is advised when larotrectinib is used with CYP450 3A4, P-gp, and/or BCRP inhibitors. Patients should be monitored for adverse effects such as neurotoxicity (delirium, dysarthria, dizziness, gait disturbance, paraesthesia, encephalopathy, memory impairment, tremor) and hepatotoxicity (elevations in liver transaminases), and the larotrectinib dosage adjusted as necessary in accordance with the product labeling.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Vitrakvi (larotrectinib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [4] \"Product Information. Vitrakvi (larotrectinib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dextropropoxyphene<->Nilutamide",
+  "Drug_A": "Dextropropoxyphene",
+  "Drug_B": "Nilutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "108995",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Long-term androgen deprivation therapy can prolong the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death. In addition, the extent of drug-induced QT prolongation is dependent on the particular drug(s) involved and dosage(s) of the drug(s).",
+  "Management": "The benefits of androgen deprivation therapy should be carefully assessed against the potential risk in patients receiving other drugs known to prolong the QT interval. Electrolyte abnormalities should be corrected prior to initiating therapy, and periodic monitoring of electrocardiograms and electrolytes should be considered.",
+  "References": "[1] \"Product Information. Vantas (histrelin).\" Endo Pharmaceuticals (formally Indevus Pharmaceuticals Inc), Lexington, MA. | [2] \"Product Information. Zoladex (goserelin).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Trelstar (triptorelin)\" Pharmacia and Upjohn, Kalamazoo, MI. | [5] \"Product Information. Firmagon (degarelix).\" Ferring Pharmaceuticals Inc, Tarrytown, NY. | [6] \"Product Information. Lupron (leuprolide).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [7] \"Product Information. Eligard (leuprolide).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [8] \"Product Information. Plenaxis (abarelix).\" Praecis Pharmaceuticals Inc, Waltham, MA."
+}

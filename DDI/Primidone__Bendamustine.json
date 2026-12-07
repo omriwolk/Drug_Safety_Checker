@@ -1,0 +1,12 @@
+{
+  "name": "Primidone<->Bendamustine",
+  "Drug_A": "Primidone",
+  "Drug_B": "Bendamustine",
+  "Level": "Moderate",
+  "Interaction_ID": "40736",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 1A2 may decrease the plasma concentrations of bendamustine and increase the plasma concentrations of its pharmacologically active metabolites. In vitro, bendamustine has been shown to undergo metabolism via CYP450 1A2 to two minor cytotoxic metabolites, M3 and M4.",
+  "Management": "Caution is advised if bendamustine is used in combination with CYP450 1A2 inducers. Patients should be monitored for potentially altered effects of bendamustine.",
+  "References": "[1] \"Product Information. Treanda (bendamustine).\" Cephalon Inc, West Chester, PA."
+}

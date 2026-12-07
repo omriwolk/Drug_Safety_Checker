@@ -1,0 +1,12 @@
+{
+  "name": "Interferon alfa-n3<->Aldesleukin",
+  "Drug_A": "Interferon alfa-n3",
+  "Drug_B": "Aldesleukin",
+  "Level": "Major",
+  "Interaction_ID": "13063",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of aldesleukin and interferon alfa may increase the risk of severe rhabdomyolysis and myocardial injury, including myocardial infarction, myocarditis and ventricular hypokinesia. In addition, the use of sequential high-dose aldesleukin and interferon alfa has been associated with hypersensitivity reactions requiring medical intervention. Symptoms occurred within a few hours after administration and included erythema, pruritus, and hypotension.",
+  "Management": "Caution and close clinical and laboratory monitoring for signs and symptoms of toxicity and hypersensitivity reactions is advisable.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Proleukin (aldesleukin).\" Chiron Therapeutics, Emeryville, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Demeclocycline<->Bismuth subsalicylate",
+  "Drug_A": "Demeclocycline",
+  "Drug_B": "Bismuth subsalicylate",
+  "Level": "Moderate",
+  "Interaction_ID": "189586",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Administration of a bismuth-containing preparation within two to three hours of a tetracycline may significantly decrease serum tetracycline concentrations. Data are available for tetracycline and doxycycline. The proposed mechanism is chelation of tetracycline by bismuth.",
+  "Management": "Administration of a tetracycline and bismuth-containing preparation should be separated by two to three hours. Patients should be monitored for diminished tetracycline efficacy.",
+  "References": "[1] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [2] Albert KS, Welch RD, DeSante KA, DiSanto AR \"Decreased tetracycline bioavailability caused by a bismuth subsalicylate antidiarrheal mixture.\" J Pharm Sci 68 (1979): 586-8 | [3] Ericsson CD, Feldman S, Pickering LK, Cleary TG \"Influence of subsalicylate bismuth on absorption of doxycycline.\" JAMA 247 (1982): 2266-7 | [4] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [5] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [6] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tolevamer<->Lithium carbonate",
+  "Drug_A": "Tolevamer",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "111539",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with cation-exchange resins may delay and/or reduce the absorption of lithium. The resins are not totally selective for potassium and may bind to other cations such as lithium. This binding may also reduce the potassium exchange capability of the cation-exchange resins.",
+  "Management": "Patients should consider separating the times of administration of the cation-exchange resin and lithium by several hours if possible.",
+  "References": "[1] \"Product Information. Resonium Calcium (calcium polystyrene sulfonate).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [2] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [7] \"Product Information. Kayexalate (sodium polystyrene sulfonate).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

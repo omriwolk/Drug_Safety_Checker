@@ -1,0 +1,12 @@
+{
+  "name": "Human immunoglobulin G (intravenous and subcutaneous)<->Dinutuximab",
+  "Drug_A": "Human immunoglobulin G (intravenous and subcutaneous)",
+  "Drug_B": "Dinutuximab",
+  "Level": "Major",
+  "Interaction_ID": "87355",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Concomitant use of dinutuximab beta with intravenous immunoglobulin may lead to a reduction in the dose-dependent cytotoxic effects of dinutuximab beta. The mechanism has not been elucidated; however, it may relate to the effects of antibodies in immunoglobulin on the antibody dependent cell-mediated cellular cytotoxic effects of dinutuximab beta. Clinical data are not available. The interaction may also occur with dinutuximab. Clinical data are not available for intravenous immunoglobulin or for immunoglobulins administered via the intramuscular or subcutaneous routes.",
+  "Management": "The manufacturer of dinutuximab beta recommends that concomitant use with intravenous immunoglobulins should be avoided (UK). If concomitant use is required, close clinical and laboratory monitoring for treatment efficacy is recommended both during and after discontinuation of therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

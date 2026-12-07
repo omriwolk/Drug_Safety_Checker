@@ -1,0 +1,12 @@
+{
+  "name": "Cerivastatin<->Pectin",
+  "Drug_A": "Cerivastatin",
+  "Drug_B": "Pectin",
+  "Level": "Moderate",
+  "Interaction_ID": "193050",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The concomitant use of HMG-CoA reductase inhibitors and the fiber pectin may result in increased levels of low-density lipoprotein cholesterol. The beneficial effect of the HMG-CoA reductase inhibitor may be reduced. The mechanism is decreased gastrointestinal absorption by the fiber.",
+  "Management": "The clinician should consider avoiding coadministration, but if this is not possible the administration times should be separated as much as possible. Patients should be monitored for altered cholesterol-lowering effects.",
+  "References": "[1] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [2] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [3] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice increases serum concentrations of atorvastatin and has no effect on pravastatin.\" Clin Pharmacol Ther 66 (1999): 118-27 | [4] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [5] \"Product Information. Lipitor (atorvastatin).\" Parke-Davis, Morris Plains, NJ. | [6] McMillan K \"Considerations in the formulary selection of hydroxymethylglutaryl coenzyme a reductase inhibitors.\" Am J Health Syst Pharm 53 (1996): 2206-14 | [7] Boberg M, Angerbauer R, Fey P, Kanhai WK, Karl W, Kern A, Ploschke J, Radtke M \"Metabolism of cerivastatin by human liver microsomes in vitro. Characterization of primary metabolic pathways and of cytochrome P45 isozymes involved.\" Drug Metab Dispos 25 (1997): 321-31 | [8] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10"
+}

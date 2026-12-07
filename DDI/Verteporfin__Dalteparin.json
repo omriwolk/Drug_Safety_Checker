@@ -1,0 +1,12 @@
+{
+  "name": "Verteporfin<->Dalteparin",
+  "Drug_A": "Verteporfin",
+  "Drug_B": "Dalteparin",
+  "Level": "Moderate",
+  "Interaction_ID": "78344",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Drugs that decrease clotting, vasoconstriction, or platelet aggregation may interfere with the therapeutic effect of verteporfin. These agents may antagonize the physiologic responses to local damage of neovascular endothelium induced by activated verteporfin, which include the release of procoagulant and vasoactive factors that result in vessel occlusion. However, the clinical significance is unknown.",
+  "Management": "If possible, agents such as anticoagulants, thrombolytics, platelet inhibitors, nonsteroidal anti-inflammatory drugs, ginkgo, dong quai, and vasodilators should be discontinued prior to verteporfin therapy. Otherwise, the potential for diminished efficacy of verteporfin should be considered.",
+  "References": "[1] \"Product Information. Visudyne (verteporfin)\" Valeant Pharmaceuticals, Costa Mesa, CA. | [2] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON."
+}

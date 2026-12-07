@@ -1,0 +1,12 @@
+{
+  "name": "Rosuvastatin<->Eslicarbazepine",
+  "Drug_A": "Rosuvastatin",
+  "Drug_B": "Eslicarbazepine",
+  "Level": "Moderate",
+  "Interaction_ID": "162943",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with eslicarbazepine acetate may decrease the plasma concentrations of rosuvastatin. The exact mechanism of interaction has not been established, but may involve eslicarbazepine induction of the metabolism of rosuvastatin via UDP-glucuronyl transferase.",
+  "Management": "The potential for diminished therapeutic effects of rosuvastatin should be considered when prescribed in combination with eslicarbazepine acetate. A dosage increase for rosuvastatin may be required based on efficacy and tolerability.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Aptiom (eslicarbazepine).\" Sunovion Pharmaceuticals Inc, Marlborough, MA."
+}

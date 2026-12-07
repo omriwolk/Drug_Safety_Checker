@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Midostaurin",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Midostaurin",
+  "Level": "Major",
+  "Interaction_ID": "39913",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of midostaurin and its active metabolites, which are all substrates of the isoenzyme.",
+  "Management": "Concomitant use of midostaurin with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Rydapt (midostaurin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Dutreix C, Munarini F, Lorenzo S, Roesel J, Wang Y \"Investigation into CYP3A4-mediated drug-drug interactions on midostaurin in healthy volunteers.\" Cancer Chemother Pharmacol 72 (2013): 1223-34 | [3] \"Product Information. Rydapt (midostaurin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

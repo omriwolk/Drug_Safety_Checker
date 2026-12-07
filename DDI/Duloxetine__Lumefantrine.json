@@ -1,0 +1,12 @@
+{
+  "name": "Duloxetine<->Lumefantrine",
+  "Drug_A": "Duloxetine",
+  "Drug_B": "Lumefantrine",
+  "Level": "Moderate",
+  "Interaction_ID": "293227",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may increase the plasma concentrations of duloxetine, which is partially metabolized by the isoenzyme.",
+  "Management": "Caution is advised if duloxetine is used in combination with CYP450 2D6 inhibitors, particularly potent ones like paroxetine, fluoxetine, or quinidine. Pharmacologic response to duloxetine should be monitored more closely whenever a CYP450 2D6 inhibitor is added to or withdrawn from therapy, and the dosage adjusted as necessary.",
+  "References": "[1] Skinner MH, Kuan HY, Pan A, et al. \"Duloxetine is both an inhibitor and a substrate of cytochrome P4502D6 in healthy volunteers.\" Clin Pharmacol Ther 73 (2003): 170-7 | [2] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company (2004):"
+}

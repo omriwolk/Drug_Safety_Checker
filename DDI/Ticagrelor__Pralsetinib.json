@@ -1,0 +1,12 @@
+{
+  "name": "Ticagrelor<->Pralsetinib",
+  "Drug_A": "Ticagrelor",
+  "Drug_B": "Pralsetinib",
+  "Level": "Moderate",
+  "Interaction_ID": "156174",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of pralsetinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised when pralsetinib is used with CYP450 3A inhibitors. Monitor closely for adverse effects whenever a CYP450 3A4 inhibitor is added to therapy. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation, Cambridge, MA. | [2] \"Product Information. Gavreto (pralsetinib).\" Blueprint Medicines Corporation, Cambridge, MA."
+}

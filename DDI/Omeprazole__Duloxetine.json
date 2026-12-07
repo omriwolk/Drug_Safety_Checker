@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Duloxetine",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Duloxetine",
+  "Level": "Minor",
+  "Interaction_ID": "93793",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of enteric-coated duloxetine with substances that raise gastrointestinal pH may result in earlier release of duloxetine from the formulation. The enteric coating is intended to resist drug dissolution until reaching a segment of the gastrointestinal tract where the pH exceeds 5.5. However, coadministration with aluminum- and magnesium-containing antacids (51 mEq) or famotidine has been shown to have no significant effect on the rate or extent of duloxetine absorption following administration of a 40 mg oral dose.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN. | [2] \"Product Information. Cymbalta (duloxetine).\" Lilly, Eli and Company, Indianapolis, IN."
+}

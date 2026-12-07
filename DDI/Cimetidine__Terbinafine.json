@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Terbinafine",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Terbinafine",
+  "Level": "Minor",
+  "Interaction_ID": "65785",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine reduces the clearance of terbinafine by 33%. The mechanism probably is inhibition of hepatic enzymes by cimetidine. This interaction is unlikely to be of clinical importance; however, the dosage of terbinafine should be adjusted as necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Lamisil (terbinafine).\" Sandoz Pharmaceuticals Corporation, East Hanover, NJ. | [2] Long CC, Hill SA, Thomas RC, Johnston A, Smith SG, Kendall F, Finlay AY \"Effect of terbinafine on the pharmacokinetics of cyclosporin in humans.\" J Invest Dermatol 102 (1994): 740-3"
+}

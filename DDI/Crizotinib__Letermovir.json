@@ -1,0 +1,12 @@
+{
+  "name": "Crizotinib<->Letermovir",
+  "Drug_A": "Crizotinib",
+  "Drug_B": "Letermovir",
+  "Level": "Moderate",
+  "Interaction_ID": "75876",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of crizotinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if crizotinib is prescribed in combination with moderate CYP450 3A4 inhibitors. Regular monitoring of ECG and serum electrolytes, including potassium, magnesium and calcium, may be appropriate in some patients. Treatment should be interrupted in patients who develop Grade 3 QTc prolongation until recovery to less than or equal to Grade 1, then resumed at 200 mg twice daily. In case of recurrence of Grade 3 QTc prolongation, therapy should be withheld until recovery to less than or equal to Grade 1, then resumed at 250 mg once daily. Permanently discontinue crizotinib therapy if Grade 3 QTc prolongation recurs or at any time during treatment if Grade 4 QTc prolongation develops. Patients should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, irregular heartbeat, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Xalkori (crizotinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Xalkori (crizotinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

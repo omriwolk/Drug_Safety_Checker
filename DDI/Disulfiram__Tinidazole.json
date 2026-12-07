@@ -1,0 +1,12 @@
+{
+  "name": "Disulfiram<->Tinidazole",
+  "Drug_A": "Disulfiram",
+  "Drug_B": "Tinidazole",
+  "Level": "Moderate",
+  "Interaction_ID": "89105",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Use of a nitroimidazole in patients treated with disulfiram may result in psychotic reactions. The exact mechanism of interaction is unknown, but may involve additive effects on aldehyde dehydrogenase (ALDH) inhibition. The interaction has been reported with metronidazole.",
+  "Management": "Nitroimidazole therapy should not be administered to patients who are taking disulfiram, or have taken it within the last two weeks.",
+  "References": "[1] Scher JM \"Psychotic reaction to disulfiram.\" JAMA 201 (1967): 175 | [2] Rothstein E, Clancy DD \"Toxicity of disulfiram combined with metronidazole.\" N Engl J Med 280 (1969): 1006-7 | [3] \"Product Information. Metrogel-Vaginal (metronidazole).\" Curatek Pharmaceuticals Ltd, Elk Grove Village, IL. | [4] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [5] Knee ST, Razani J \"Acute organic brain syndrome: a complication of disulfiram therapy.\" Am J Psychiatry 131 (1974): 1281-2 | [6] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [7] Visapaa JP, Tillonen JS, Kaihovaara PS, Salaspuro MP \"Lack of disulfiram-like reaction with metronidazole and ethanol.\" Ann Pharmacother 36 (2002): 971-4 | [8] Giannini AJ, DeFrance DT \"Metronidazole and alcohol: potential for combinative abuse.\" J Toxicol Clin Toxicol 20 (1983): 509-15 | [9] Edwards DL, Fink PC, Van Dyke PO \"Disulfiram-like reaction associated with intravenous trimethoprim-sulfamethoxazole and metronidazole.\" Clin Pharm 5 (1986): 999-1000 | [10] Williams CS, Woodcock KR \"Do ethanol and metronidazole interact to produce a disulfiram-like reaction?.\" Ann Pharmacother 34 (2000): 255-7 | [11] Alexander I \"Alcohol-antabuse syndrome in patients receiving metronidazole during gynaecological treatment.\" Br J Clin Pract 39 (1985): 292-3 | [12] \"Product Information. Tindamax (tinidazole).\" Presutti Laboratories Inc, Arlington Heights, IL. | [13] Harries DP, Teale KF, Sunderland G \"Metronidazole and alcohol: potential problems.\" Scott Med J 35 (1990): 179-80 | [14] \"Product Information. Flagyl (metronidazole).\" Searle, Skokie, IL. | [15] Krulewitch CJ \"An unexpected adverse drug effect.\" J Midwifery Womens Health 48 (2003): 67-8"
+}

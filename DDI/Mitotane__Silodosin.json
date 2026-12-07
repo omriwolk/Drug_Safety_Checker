@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Silodosin",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Silodosin",
+  "Level": "Moderate",
+  "Interaction_ID": "123386",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 and/or P-glycoprotein (P-gp) may decrease the plasma concentrations of silodosin, which is a substrate of both the isoenzyme and efflux transporter.",
+  "Management": "The potential for diminished pharmacologic effects of silodosin should be considered during coadministration with CYP450 3A4 and/or P-gp inducers. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Rapaflo (silodosin).\" Watson Pharmaceuticals, Corona, CA."
+}

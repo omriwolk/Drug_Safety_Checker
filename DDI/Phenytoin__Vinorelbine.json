@@ -1,0 +1,12 @@
+{
+  "name": "Phenytoin<->Vinorelbine",
+  "Drug_A": "Phenytoin",
+  "Drug_B": "Vinorelbine",
+  "Level": "Moderate",
+  "Interaction_ID": "154039",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 and/or P-glycoprotein such as phenytoin may significantly decrease the plasma concentrations of vinca alkaloids, which are substrates of both the hepatic microsomal isoenzyme and intracellular efflux transporter. Cases have been reported in which patients receiving chemotherapy have experienced markedly reduced plasma phenytoin concentrations and seizures. One study showed that the absorption of phenytoin decreased significantly during chemotherapy. Intravenous phenytoin may be less likely to interact.",
+  "Management": "The use of vinca alkaloids in combination with potent CYP450 3A4 and/or P-glycoprotein inducers such as phenytoin should generally be avoided.",
+  "References": "[1] Jarosinski PF, Moscow JA, Alexander MS, et al \"Altered phenytoin clearance during intensive chemotherapy for acute lymphoblastic leukemia.\" J Pediatr 112 (1988): 996-9 | [2] \"Product Information. Oncovin (vincristine).\" Lilly, Eli and Company, Indianapolis, IN. | [3] Sylvester RK, Lewis FB, Caldwell KC, Lobell M, Perri R, Sawchuk RA \"Impaired phenytoin bioavailability secondary to cisplantin, vinblastine, and bleomycin.\" Ther Drug Monit 6 (1984): 302-5 | [4] Dofferhoff AS, Berendsen HH \"Decreased phenytoin level after carboplatin treatment.\" Am J Med 89 (1990): 247 | [5] \"Product Information. Marqibo (vinCRIStine liposome).\" Talon Therapeutics Inc, South San Francisco,, CA. | [6] Neef C, de Voogd-van der Straaten \"An interaction between cytostatic and anticonvulsant drugs.\" Clin Pharmacol Ther 43 (1988): 372-5 | [7] Bollini P, Riva R, Albani F, Ida et al \"Decreased phenytoin level during antineoplastic therapy: a case report.\" Epilepsia 24 (1983): 75-8 | [8] Grossman SA, Sheidler VR, Gilbert MR \"Decreased phenytoin levels in patients receiving chemotherapy.\" Am J Med 87 (1989): 505-10 | [9] Fincham RW, Schottelius DD \"Decreased phenytoin levels in antineoplastic therapy.\" Ther Drug Monit 1 (1979): 277-83"
+}

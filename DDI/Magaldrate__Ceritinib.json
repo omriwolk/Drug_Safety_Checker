@@ -1,0 +1,12 @@
+{
+  "name": "Magaldrate<->Ceritinib",
+  "Drug_A": "Magaldrate",
+  "Drug_B": "Ceritinib",
+  "Level": "Moderate",
+  "Interaction_ID": "61269",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Drugs that alter the pH of the upper gastrointestinal tract may affect the solubility of ceritinib and reduce its bioavailability. The interaction has not been formally studied; however, the solubility of ceritinib has been found to be pH-dependent in vitro and the drug becomes poorly soluble as pH increases.",
+  "Management": "Until more information is available, caution is advised if ceritinib is used with drugs that can alter the gastric pH such as proton pump inhibitors, H2-receptor antagonists, and antacids. The potential for diminished therapeutic effects of ceritinib should be considered, and pharmacologic response should be closely monitored.",
+  "References": "[1] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Zykadia (ceritinib).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

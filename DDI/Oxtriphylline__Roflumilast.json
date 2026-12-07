@@ -1,0 +1,12 @@
+{
+  "name": "Oxtriphylline<->Roflumilast",
+  "Drug_A": "Oxtriphylline",
+  "Drug_B": "Roflumilast",
+  "Level": "Minor",
+  "Interaction_ID": "162442",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with theophylline may increase the systemic exposure to roflumilast and its pharmacologically active N-oxide metabolite.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Daxas (roflumilast).\" Nycomed Inc, Princeton, NJ. | [2] \"Product Information. Daliresp (roflumilast).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Daxas (roflumilast).\" Nycomed Inc, Princeton, NJ. | [6] \"Product Information. Daliresp (roflumilast).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

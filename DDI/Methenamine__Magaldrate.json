@@ -1,0 +1,12 @@
+{
+  "name": "Methenamine<->Magaldrate",
+  "Drug_A": "Methenamine",
+  "Drug_B": "Magaldrate",
+  "Level": "Moderate",
+  "Interaction_ID": "102263",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Agents that can alkalinize the urine such as thiazide diuretics, carbonic anhydrase inhibitors, and antacids may decrease the antibacterial effectiveness of methenamine by inhibiting its conversion to formaldehyde. Methenamine is most effectively converted in an acidic milieu of pH less than 5.5.",
+  "Management": "Concomitant use of methenamine-containing preparations with thiazide diuretics, carbonic anhydrase inhibitors, or large doses of antacids should be avoided if possible. Otherwise, frequent urine pH testing may be considered. Some methenamine products may be used with antacids if dosing times are separated by at least one hour. Consult the manufacturer's product labeling for specific recommendations.",
+  "References": "[1] Kevorkian C, Merritt J, Ilstrup D \"Methenamine mandelate with acidification: an effective urinary antiseptic in patients with neurogenic bladder.\" Mayo Clin Proc 59 (1984): 523 | [2] Musher D, Griffith D \"Generation of formaldehyde from methenamine: effect of pH and concentration, and antibacterial effect.\" Antimicrob Agents Chemother 6 (1974): 708-11 | [3] \"Product Information. Hiprex (methenamine).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [4] \"Product Information. Hyophen (benzoic acid/hyoscy/methen/mblue/phenylsal).\" BioComp Pharma, San Antonio, TX. | [5] Sand TE, Jacobsen S \"Effect of urine pH and flow on renal clearance of methotrexate.\" Eur J Clin Pharmacol 19 (1981): 453-6"
+}

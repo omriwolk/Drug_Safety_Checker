@@ -1,0 +1,12 @@
+{
+  "name": "Rifapentine<->Rivaroxaban",
+  "Drug_A": "Rifapentine",
+  "Drug_B": "Rivaroxaban",
+  "Level": "Major",
+  "Interaction_ID": "161670",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of rivaroxaban, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of rivaroxaban with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Xarelto (rivaroxaban).\" Bayer Inc, Toronto, IA. | [5] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

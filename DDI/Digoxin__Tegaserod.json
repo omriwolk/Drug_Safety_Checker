@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Tegaserod",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Tegaserod",
+  "Level": "Minor",
+  "Interaction_ID": "86845",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Tegaserod slightly decreased digoxin plasma concentrations and AUC in a clinical study (n=12); however the changes were considered clinically insignificant. The mechanism is unknown. No action is necessary.",
+  "Management": "-",
+  "References": "[1] Zhou H, Horowitz A, Ledford PC, et al. \"The effects of tegaserod (HTF 919) on the pharmacokinetics and pharmacodynamics of digoxin in healthy subjects.\" J Clin Pharmacol 41 (2001): 1131-9 | [2] \"Product Information. Zelnorm (tegaserod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Zelnorm (tegaserod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [5] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Acitretin<->Ethanol",
+  "Drug_A": "Acitretin",
+  "Drug_B": "Ethanol",
+  "Level": "Major",
+  "Interaction_ID": "7052",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Ethanol consumption with acitretin leads to the formation of etretinate, which has a much longer half-life than acitretin. Major human fetal abnormalities have been associated with the administration of acitretin, etretinate, and other retinoids. The longer elimination half-life of etretinate relative to acitretin increases the duration of teratogenic potential for female patients.",
+  "Management": "Female patients should be warned that ethanol is contraindicated during active treatment with acitretin and for two months after cessation of therapy.",
+  "References": "[1] \"Product Information. Soriatane (acitretin).\" Roche Laboratories, Nutley, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Soriatane (acitretin).\" Roche Laboratories, Nutley, NJ. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

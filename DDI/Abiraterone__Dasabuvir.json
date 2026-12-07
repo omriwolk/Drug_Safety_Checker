@@ -1,0 +1,12 @@
+{
+  "name": "Abiraterone<->Dasabuvir",
+  "Drug_A": "Abiraterone",
+  "Drug_B": "Dasabuvir",
+  "Level": "Moderate",
+  "Interaction_ID": "297735",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C8 may increase the plasma concentrations of dasabuvir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if dasabuvir is prescribed in combination with CYP450 2C8 inhibitors. Patients should be monitored for development of hepatotoxicity (i.e., ALT elevations) and QT interval prolongation.",
+  "References": "[1] \"Product Information. Viekira Pak (dasabuvir/ombitasvir/paritaprev/ritonav).\" AbbVie US LLC (2022):"
+}

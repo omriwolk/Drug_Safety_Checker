@@ -1,0 +1,12 @@
+{
+  "name": "Amlodipine<->Idelalisib",
+  "Drug_A": "Amlodipine",
+  "Drug_B": "Idelalisib",
+  "Level": "Moderate",
+  "Interaction_ID": "22970",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with CYP450 3A4 inhibitors may increase the plasma concentrations of amlodipine, which is a substrate of the isoenzyme.",
+  "Management": "Close monitoring of clinical response and tolerance is recommended if amlodipine is prescribed with potent or moderate CYP450 3A4 inhibitors. Dosage reduction may be required for amlodipine. Patients should be advised to seek medical attention if they experience edema or swelling of the lower extremities; sudden, unexplained weight gain; difficulty breathing; chest pain or tightness; or hypotension as indicated by dizziness, fainting, or orthostasis.",
+  "References": "[1] Sasaki M, Maeda A, Fujimura A \"Influence of diltiazem on the pharmacokinetics of amlodipine in elderly hypertensive patients.\" Eur J Clin Pharmacol 57 (2001): 85-6 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Norvasc (amlodipine).\" Pfizer US Pharmaceuticals, New York, NY."
+}

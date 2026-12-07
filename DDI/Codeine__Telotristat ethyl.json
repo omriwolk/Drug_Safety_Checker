@@ -1,0 +1,12 @@
+{
+  "name": "Codeine<->Telotristat ethyl",
+  "Drug_A": "Codeine",
+  "Drug_B": "Telotristat ethyl",
+  "Level": "Moderate",
+  "Interaction_ID": "289219",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of codeine with potent or moderate CYP450 3A4 inducers may result in lower codeine plasma concentrations, higher levels of the inactive metabolite norcodeine, and less metabolism via CYP450 2D6, resulting in lower morphine levels.",
+  "Management": "The potential loss of efficacy of codeine or dihydrocodeine and onset of opioid withdrawal symptoms should be considered when used in combination with a potent or moderate CYP450 3A4 inducer. Alternative agents with no or minimal CYP450 3A4 induction potential are recommended whenever possible. Some manufacturers of products containing codeine advise against the concomitant use of codeine with CYP450 3A4 inducers. If concomitant use is considered necessary, caution and close clinical and laboratory monitoring are recommended. Dosage adjustments may also be required whenever a CYP450 3A4 inducer is added to or withdrawn from therapy. Following discontinuation of a CYP450 3A4 inducer, patients should be monitored for potentially excessive or prolonged CNS and respiratory depression.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Codeine Sulfate (codeine).\" Lannett Company Inc (2015): | [4] \"Product Information. Acetaminophen-Codeine Phosphate (acetaminophen-codeine).\" Qualitest Products Inc (2015): | [5] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [6] \"Product Information. Tuzistra XR (chlorpheniramine-codeine).\" Vernalis Pharmaceuticals Inc (2016): | [7] Caraco Y, Sheller J, Wood AJ \"Pharmacogenetic determinants of codeine induction by rifampin: the impact on codeine's respiratory, psychomotor and miotic effects.\" J Pharmacol Exp Ther 281 (1997): 330-6"
+}

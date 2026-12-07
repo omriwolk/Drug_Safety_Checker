@@ -1,0 +1,12 @@
+{
+  "name": "Darunavir<->Naloxegol",
+  "Drug_A": "Darunavir",
+  "Drug_B": "Naloxegol",
+  "Level": "Major",
+  "Interaction_ID": "79896",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with darunavir, a moderate CYP450 3A4 inhibitor, may significantly increase the plasma concentrations of naloxegol, which is primarily metabolized by the isoenzyme. Increased exposure to naloxegol may precipitate opioid withdrawal symptoms such as hyperhidrosis, lacrimation, rhinorrhea, chills, diarrhea, abdominal pain, anxiety, insomnia, irritability, restlessness, and yawning.",
+  "Management": "Concomitant use of naloxegol with darunavir, including boosted darunavir, is considered contraindicated.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [4] \"Product Information. Movantik (naloxegol).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [5] \"Product Information. Prezista (darunavir).\" Ortho Biotech Inc, Bridgewater, NJ."
+}

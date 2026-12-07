@@ -1,0 +1,12 @@
+{
+  "name": "Miglitol<->Propranolol",
+  "Drug_A": "Miglitol",
+  "Drug_B": "Propranolol",
+  "Level": "Minor",
+  "Interaction_ID": "141051",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Miglitol may reduce the bioavailability of propranolol by 40%. The mechanism of the interaction and clinical significance of this interaction are unknown. If both drugs must be given together, the patient should be monitored for altered clinical response when either drug is started, stopped or changed in dosage.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Glyset (miglitol).\" Bayer, West Haven, CT. | [2] Olanoff LS, Walle T, Cowart TD, et al \"Food effects on propranolol systemic and oral clearance: support for a blood flow hypothesis.\" Clin Pharmacol Ther 40 (1986): 408-14 | [3] Byrne AJ, McNeil JJ, Harrison PM, Louis W, Tonkin AM, McLean AJ \"Stable oral availability of sustained release propranolol when co-administered with hydralazine or food: evidence implicating substrate delivery rate as a determinant of presystemic drug interactions.\" Br J Clin Pharmacol 17 (1984): s45-50 | [4] \"Product Information. Diabinese (chlorpropamide).\" Pfizer US Pharmaceuticals, New York, NY. | [5] Skillman TG, Feldman JM \"The pharmacology of sulfonylureas.\" Am J Med 70 (1981): 361-72 | [6] Jerntorp P, Almer LO \"Chlorpropamide-alcohol flushing in relation to macroangiopathy and peripheral neuropathy in non-insulin dependent diabetes.\" Acta Med Scand 656 (1981): 33-6 | [7] \"Product Information. Glucotrol (glipizide).\" Pfizer US Pharmaceuticals, New York, NY. | [8] \"Position Statement: evidence-based nutrition principles and recommendations for the treatment and prevention of diabetes related complications. American Diabetes Association.\" Diabetes Care 25(Suppl 1) (2002): S50-S60 | [9] Hartling SG, Faber OK, Wegmann ML, Wahlin-Boll E, Melander A \"Interaction of ethanol and glipizide in humans.\" Diabetes Care 10 (1987): 683-6 | [10] Barnett AH, Spiliopoulos AJ, Pyke DA, et al \"Metabolic studies in chlorpropamide-alcohol flush positive and negative type 2 (non-insulin dependent) diabetic patients with and without retinopathy.\" Diabetologia 24 (1983): 213-5 | [11] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [12] \"Product Information. Diabeta (glyburide).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [13] Jerntorp P, Almer LO, Holin H, et al \"Plasma chlorpropamide: a critical factor in chlorpropamide-alcohol flush.\" Eur J Clin Pharmacol 24 (1983): 237-42"
+}

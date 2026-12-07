@@ -1,0 +1,12 @@
+{
+  "name": "Valproic acid<->Magnesium oxide",
+  "Drug_A": "Valproic acid",
+  "Drug_B": "Magnesium oxide",
+  "Level": "Minor",
+  "Interaction_ID": "68542",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data suggest that concurrent administration of antacids may increase the bioavailability of valproic acid. The mechanism of interaction is unknown. Equivalent doses of antacids containing either aluminum hydroxide-magnesium trisilicate or calcium carbonate also increased the AUC of valproic acid, but the differences were not statistically significant.",
+  "Management": "-",
+  "References": "[1] May CA, Garnett WR, Small RE, Pellock JM \"Effects of three antacids on the bioavailability of valproic acid.\" Clin Pharm 1 (1982): 244-7 | [2] \"Product Information. Depakote (divalproex sodium).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Quazepam",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Quazepam",
+  "Level": "Moderate",
+  "Interaction_ID": "29619",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with aprepitant or its prodrug, fosaprepitant, may increase the plasma concentrations of benzodiazepines that are metabolized by CYP450 3A4. The mechanism is decreased clearance due to inhibition of CYP450 3A4 activity by aprepitant.",
+  "Management": "Caution is advised if aprepitant or fosaprepitant is administered with benzodiazepines that are metabolized by CYP450 3A4. The potential for increased pharmacologic effects of the benzodiazepine, including central nervous system and respiratory depression, should be considered. The interaction is not expected to occur with lorazepam, oxazepam or temazepam, which are primarily metabolized via glucuronidation. Chronic, continuous use of aprepitant for prevention of nausea and vomiting is not recommended because it has not been studied and because the drug interaction profile may change during long-term use.",
+  "References": "[1] \"Product Information. Emend (aprepitant).\" Merck & Company Inc, West Point, PA. | [2] Hardman JG, Limbird LE, Gilman AG, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 10th ed.\" New York, NY: McGraw-Hill (2001): | [3] Dresser GK, Spence JD, Bailey DG \"Pharmacokinetic-pharmacodynamic consequences and clinical relevance of cytochrome P450 3A4 inhibition.\" Clin Pharmacokinet 38 (2000): 41-57 | [4] Majumdar AK, McCrea JB, Panebianco DL, et al. \"Effects of aprepitant on cytochrome P450 3A4 activity using midazolam as a probe.\" Clin Pharmacol Ther 74 (2003): 150-6"
+}

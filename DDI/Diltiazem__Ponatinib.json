@@ -1,0 +1,12 @@
+{
+  "name": "Diltiazem<->Ponatinib",
+  "Drug_A": "Diltiazem",
+  "Drug_B": "Ponatinib",
+  "Level": "Moderate",
+  "Interaction_ID": "58030",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ponatinib, which is a substrate of the isoenzyme.",
+  "Management": "Caution is advised if ponatinib is used in combination with moderate CYP450 3A4 inhibitors. Patients should be monitored for potentially increased side effects such as thromboembolism, ischemia, congestive heart failure, hypertension, hepatotoxicity, pancreatitis, myelosuppression, hemorrhage, and fluid retention.",
+  "References": "[1] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Iclusig (ponatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

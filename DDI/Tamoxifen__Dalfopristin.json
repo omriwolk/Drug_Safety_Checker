@@ -1,0 +1,12 @@
+{
+  "name": "Tamoxifen<->Dalfopristin",
+  "Drug_A": "Tamoxifen",
+  "Drug_B": "Dalfopristin",
+  "Level": "Major",
+  "Interaction_ID": "297673",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Based on in vitro inhibition data, coadministration with dalfopristin-quinupristin may increase the plasma concentrations of drugs that are substrates of the CYP450 3A4 isoenzyme, including certain agents that can cause prolongation of the QTc interval (e.g., cisapride, disopyramide, pimozide, quinidine, tacrolimus).",
+  "Management": "Given the potential for serious and life-threatening adverse cardiac events associated with increased plasma levels of agents that may prolong the QTc interval, concomitant use with dalfopristin-quinupristin should be avoided if they are known to be substrates of CYP450 3A4.",
+  "References": "[1] \"Product Information. Synercid (dalfopristin-quinupristin).\" Rhone Poulenc Rorer (2001):"
+}

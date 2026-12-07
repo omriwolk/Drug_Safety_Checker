@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Bromfenac",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Bromfenac",
+  "Level": "Minor",
+  "Interaction_ID": "65514",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may increase the plasma bromfenac concentration and decrease its clearance. Clinical monitoring of patient response and tolerance is recommended.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Duract (bromfenac).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Duract (bromfenac).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

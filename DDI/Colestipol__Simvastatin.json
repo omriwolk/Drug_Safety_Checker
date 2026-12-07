@@ -1,0 +1,12 @@
+{
+  "name": "Colestipol<->Simvastatin",
+  "Drug_A": "Colestipol",
+  "Drug_B": "Simvastatin",
+  "Level": "Moderate",
+  "Interaction_ID": "73653",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: When administered concomitantly, cholestyramine has been reported to decrease the rate and extent of fluvastatin bioavailability. Other bile acid sequestrants may also decrease the bioavailability of other HMG-CoA reductase inhibitors. The mechanism is most likely due to adsorption of the HMG-CoA reductase inhibitor to the bile acid sequestrant. Separating administration times has been shown to decrease the interaction.",
+  "Management": "If therapy with both agents is necessary, the HMG-CoA reductase inhibitor should be administered at least 4 hours after the bile acid sequestrant.",
+  "References": "[1] Smith HT, Jokubaitis LA, Troendle AJ, Hwang DS, Robinson WT \"Pharmacokinetics of fluvastatin and specific drug interactions.\" Am J Hypertens 6 (1993): s375-82 | [2] Richter WO, Jacob BG, Schwandt P \"Interaction between fibre and lovastatin.\" Lancet 338 (1991): 706 | [3] Lilja JJ, Kivisto KT, Neuvonen PJ \"Grapefruit juice-simvastatin interaction: Effect on serum concentrations of simvastatin, simvastatin acid, and HMG-CoA reductase inhibitors.\" Clin Pharmacol Ther 64 (1998): 477-83 | [4] Kantola T, Kivisto KT, Neuvonen PJ \"Grapefruit juice greatly increases serum concentrations of lovastatin and lovastatin acid.\" Clin Pharmacol Ther 63 (1998): 397-402 | [5] \"Product Information. Mevacor (lovastatin).\" Merck & Co, Inc, West Point, PA. | [6] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [7] Neuvonen PJ, Backman JT, Niemi M \"Pharmacokinetic comparison of the potential over-the-counter statins simvastatin, lovastatin, fluvastatin and pravastatin.\" Clin Pharmacokinet 47 (2008): 463-74 | [8] Thompson PD, Clarkson P, Karas RH \"Statin-associated myopathy.\" JAMA 289 (2003): 1681-90 | [9] \"Product Information. Zocor (simvastatin).\" Merck & Co, Inc, West Point, PA."
+}

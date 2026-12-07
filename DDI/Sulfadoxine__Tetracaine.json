@@ -1,0 +1,12 @@
+{
+  "name": "Sulfadoxine<->Tetracaine",
+  "Drug_A": "Sulfadoxine",
+  "Drug_B": "Tetracaine",
+  "Level": "Moderate",
+  "Interaction_ID": "113585",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Ester-type anesthetics are hydrolyzed to paraaminobenzoic acid which may inhibit the action of sulfonamides.",
+  "Management": "The administration ester-type anesthetics to patients who are on sulfonamides should generally be avoided. Amide-type anesthetics are not expected to interact and may be considered as alternatives (e.g., bupivacaine, levobupivacaine, lidocaine, mepivacaine).",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

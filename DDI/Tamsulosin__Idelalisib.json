@@ -1,0 +1,12 @@
+{
+  "name": "Tamsulosin<->Idelalisib",
+  "Drug_A": "Tamsulosin",
+  "Drug_B": "Idelalisib",
+  "Level": "Major",
+  "Interaction_ID": "94239",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 3A4 may significantly increase the plasma concentrations of tamsulosin, which is primarily metabolized by the hepatic microsomal isoenzymes CYP450 3A4 and 2D6. Severe hypotension and priapism may occur.",
+  "Management": "Since CYP450 2D6 poor metabolizers cannot be readily identified, concomitant use of tamsulosin with potent CYP450 3A4 inhibitors should generally be avoided. Some authorities recommend avoiding concomitant use of tamsulosin during and for 2 weeks after treatment with itraconazole. If tamsulosin administration is discontinued for several days or more at either the 0.4 or 0.8 mg dose, therapy should be reinitiated with the 0.4 mg once-daily dose and titrated gradually as needed.",
+  "References": "[1] \"Product Information. Sporanox (itraconazole).\" Janssen Pharmaceutica, Titusville, NJ. | [2] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Franco-Salinas G, de la Rosette JJ, Michel MC \"Pharmacokinetics and pharmacodynamics of tamsulosin in its modified-release and oral controlled absorption system formulations.\" Clin Pharmacokinet 49 (2010): 177-88 | [5] Kamimura H, Oishi S, Matsushima H, et al. \"Identification of cytochrome P450 isozymes involved in metabolism of the alpha1-adrenoceptor blocker tamsulosin in human liver microsomes.\" Xenobiotica 28 (1998): 909-22 | [6] \"Product Information. Duagen (dutasteride).\" GlaxoSmithKline Healthcare, Pittsburgh, PA. | [7] \"Product Information. Flomax (tamsulosin).\" Boehringer-Ingelheim, Ridgefield, CT. | [8] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [9] \"Product Information. VFEND (voriconazole).\" Pfizer U.S. Pharmaceuticals, New York, NY."
+}

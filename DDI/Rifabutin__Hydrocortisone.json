@@ -1,0 +1,12 @@
+{
+  "name": "Rifabutin<->Hydrocortisone",
+  "Drug_A": "Rifabutin",
+  "Drug_B": "Hydrocortisone",
+  "Level": "Moderate",
+  "Interaction_ID": "11393",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Rifampin may induce the hepatic metabolism of corticosteroids, possibly reducing their therapeutic effect. The elimination half-life of corticosteroids has been shown to be reduced by up to 45% when rifampin is coadministered.",
+  "Management": "Patients should be monitored for altered corticosteroid effects. Dosage increases may be necessary. Two- to threefold increases in prednisolone dosage have been recommended.",
+  "References": "[1] Lee KH, Shin JG, Chong WS, Kim S, Lee JS, Jang IJ, Shin SG \"Time course of the changes in prednisolone pharmacokinetics after co-administration or discontinuation of rifampin.\" Eur J Clin Pharmacol 45 (1993): 287-9 | [2] Venkatesan K \"Pharmacokinetic drug interactions with rifampicin.\" Clin Pharmacokinet 22 (1992): 47-65 | [3] Kyriazopoulou V, Parparousi O, Vagenakis AG \"Rifampicin-induced adrenal crisis in Addisonian patients receiving corticosteroid replacement therapy.\" J Clin Endocrinol Metab 59 (1984): 1204-6 | [4] Strayhorn VA, Baciewicz AM, Self TH \"Update on rifampin drug interactions, III.\" Arch Intern Med 157 (1997): 2453-8 | [5] Powell-Jackson PR, Gray BJ, Heaton RW, et al \"Adverse effect of rifampicin administration on steroid-dependent asthma.\" Am Rev Respir Dis 128 (1983): 307-10 | [6] McAllister WA, Thompson PJ, Al-Habet SM, Rogers HJ \"Rifampicin reduces effectiveness and bioavailability of prednisolone.\" Br Med J 286 (1983): 923-5 | [7] Bergrem H, Refvem OK \"Altered prednisolone pharmacokinetics in patients treated with rifampicin.\" Acta Med Scand 213 (1983): 339-43"
+}

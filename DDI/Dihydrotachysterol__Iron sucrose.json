@@ -1,0 +1,12 @@
+{
+  "name": "Dihydrotachysterol<->Iron sucrose",
+  "Drug_A": "Dihydrotachysterol",
+  "Drug_B": "Iron sucrose",
+  "Level": "Moderate",
+  "Interaction_ID": "112758",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with sucroferric oxyhydroxide may reduce the oral bioavailability of vitamin D analogs. The proposed mechanism involves nonspecific adsorption to the ferric ion component of sucroferric oxyhydroxide, resulting in an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Oral formulations of vitamin D analogs should not be prescribed with sucroferric oxyhydroxide.",
+  "References": "[1] \"Product Information. Velphoro (sucroferric oxyhydroxide).\" Fresenius Medical Care North America, Lexington, MA."
+}

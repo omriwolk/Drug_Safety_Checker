@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Procainamide",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Procainamide",
+  "Level": "Minor",
+  "Interaction_ID": "12757",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Ethanol may increase the acetylation of procainamide. Subtherapeutic plasma levels of procainamide may result in some patients. Because the acetylated metabolite of procainamide also possesses antiarrhythmic properties, the clinical effects are unclear.",
+  "Management": "-",
+  "References": "[1] Olsen H, Morland J \"Ethanol-induced increase in procainamide acetylation in man.\" Br J Clin Pharmacol 13 (1982): 203-8"
+}

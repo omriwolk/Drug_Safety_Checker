@@ -1,0 +1,12 @@
+{
+  "name": "Irinotecan (liposomal)<->St. John's Wort",
+  "Drug_A": "Irinotecan (liposomal)",
+  "Drug_B": "St. John's Wort",
+  "Level": "Major",
+  "Interaction_ID": "191931",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "St. John's wort may significantly reduce the antineoplastic effectiveness of irinotecan. The mechanism is induction of CYP450 3A4, the isoenzyme that is partially responsible for the metabolic clearance of irinotecan.",
+  "Management": "The use of St. John's wort should be avoided before and during the entire course of chemotherapy. It is not known how much time should elapse between the discontinuation of St. John's wort and initiation of chemotherapy.",
+  "References": "[1] Mathijssen RH, Verweij J, De Bruijn P, De Jonge MJ, Sparreboom A \"Modulation of irinotecan(CPT-11)metabolism by St. John's wort in cancer patients. Available from: URL: http:aacr02.agora.com/planner/displayabstract.asp?presentationid=2603.\" ([2002 Apr]): | [2] Di YM, Li CG, Xue CC, Zhou SF \"Clinical drugs that interact with St. John's wort and implication in drug development.\" Curr Pharm Des 14 (2008): 1723-42 | [3] Mathijssen RH, Verweij J, De Bruijn P, Loos WJ, Sparreboom A \"Effects of St. John's Wort on Irinotecan Metabolism.\" J Natl Cancer Inst 94 (2002): 1247-9 | [4] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

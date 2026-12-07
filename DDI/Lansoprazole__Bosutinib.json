@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->Bosutinib",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "Bosutinib",
+  "Level": "Moderate",
+  "Interaction_ID": "46633",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with proton pump inhibitors may decrease the oral bioavailability of bosutinib and reduce its concentrations in plasma. The solubility of bosutinib decreases rapidly when the pH is above 5, resulting in reduced absorption.",
+  "Management": "The concomitant use of bosutinib with proton pump inhibitors should generally be avoided. If acid-suppression therapy is required during bosutinib treatment, an H2-receptor antagonist (e.g., cimetidine, famotidine, ranitidine) or antacid may be taken up to 2 hours before or 2 hours after the bosutinib dose.",
+  "References": "[1] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [2] \"Product Information. Bosulif (bosutinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY."
+}

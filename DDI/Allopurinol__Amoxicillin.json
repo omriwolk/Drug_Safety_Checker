@@ -1,0 +1,12 @@
+{
+  "name": "Allopurinol<->Amoxicillin",
+  "Drug_A": "Allopurinol",
+  "Drug_B": "Amoxicillin",
+  "Level": "Minor",
+  "Interaction_ID": "17588",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of allopurinol with ampicillin or amoxicillin may increase the risk of skin rash. The mechanism of interaction is unknown, and it is unclear whether the condition of hyperuricemia or the actual exposure to allopurinol is responsible.",
+  "Management": "-",
+  "References": "[1] Boston Collaborative Drug Surveillance Program \"Excess of ampicillin rashes associated with allopurinol or hyperuricemia.\" N Engl J Med 286 (1972): 505-7 | [2] \"Product Information. Zyloprim capsules (allopurinol).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] Jick H, Porter JB \"Potentiation of ampicillin skin reactions by allopurinol or hyperuricemia.\" J Clin Pharmacol 21 (1981): 456-8 | [4] Singer JZ, Wallace SL \"The allopurinol hypersensitivity syndrome.\" Arthritis Rheum 29 (1986): 82-7"
+}

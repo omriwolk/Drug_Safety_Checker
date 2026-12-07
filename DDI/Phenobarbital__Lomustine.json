@@ -1,0 +1,12 @@
+{
+  "name": "Phenobarbital<->Lomustine",
+  "Drug_A": "Phenobarbital",
+  "Drug_B": "Lomustine",
+  "Level": "Minor",
+  "Interaction_ID": "132481",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Animal studies (rats and mice) have shown that pretreatment with phenobarbital significantly reduces the antitumor activity of lomustine. The mechanism may involve a markedly enhanced rate of drug elimination from the plasma, probably as a result of microsomal-enzyme induction by phenobarbital. This interaction has been documented with carmustine, a related nitrosourea. Until further data are available, no specific precautions are recommended.",
+  "Management": "-",
+  "References": "[1] \"Product Information. CeeNU (lomustine).\" Bristol-Myers Squibb, Princeton, NJ."
+}

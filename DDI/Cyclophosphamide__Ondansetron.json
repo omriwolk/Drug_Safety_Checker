@@ -1,0 +1,12 @@
+{
+  "name": "Cyclophosphamide<->Ondansetron",
+  "Drug_A": "Cyclophosphamide",
+  "Drug_B": "Ondansetron",
+  "Level": "Minor",
+  "Interaction_ID": "76779",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Limited data have shown that ondansetron may significantly decrease the area under the plasma concentration-time curve (AUC) for cyclophosphamide. Theoretically, this interaction could decrease the pharmacologic effect of cyclophosphamide, but, clinically, the significance of this interaction is not known. More data are needed.",
+  "Management": "-",
+  "References": "[1] Gilbert CJ, Petros WP, Cavanaugh C, et al. \"Influence of ondansetron (OND) on the pharmacokinetics (PK) of high dose cyclophosphamide (CPA) (Meeting abstract).\" Proc Annu Meet Am Soc Clin Oncol 14 (1995): a9311995"
+}

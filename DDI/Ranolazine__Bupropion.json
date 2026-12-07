@@ -1,0 +1,12 @@
+{
+  "name": "Ranolazine<->Bupropion",
+  "Drug_A": "Ranolazine",
+  "Drug_B": "Bupropion",
+  "Level": "Minor",
+  "Interaction_ID": "28481",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2D6 may modestly increase the plasma concentrations of ranolazine, which is partially metabolized by the isoenzyme. When ranolazine 1000 mg twice a day was given to healthy volunteers with the potent CYP450 2D6 inhibitor paroxetine at 20 mg once a day, mean steady-state ranolazine plasma concentrations increased by 1.2-fold. This is not considered clinically significant, and no dosage adjustment of ranolazine is required when used with CYP450 2D6 inhibitors.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [2] \"Product Information. Ranexa (ranolazine).\" Calmoseptine Inc, Huntington Beach, CA. | [3] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [4] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

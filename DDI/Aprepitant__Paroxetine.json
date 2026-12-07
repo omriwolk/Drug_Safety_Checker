@@ -1,0 +1,12 @@
+{
+  "name": "Aprepitant<->Paroxetine",
+  "Drug_A": "Aprepitant",
+  "Drug_B": "Paroxetine",
+  "Level": "Minor",
+  "Interaction_ID": "29597",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of paroxetine and aprepitant may result in decreased plasma concentrations of both drugs. The mechanism of interaction has not been established. Pharmacologic response should be monitored more closely whenever one or the other drug is added to or withdrawn from therapy, and the dosage(s) adjusted as necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Emend (aprepitant).\" Merck & Company Inc, West Point, PA. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

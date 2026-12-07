@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Prasugrel",
+  "Drug_A": "Morphine",
+  "Drug_B": "Prasugrel",
+  "Level": "Moderate",
+  "Interaction_ID": "32404",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with opioid agonists may delay and reduce the absorption of orally administered P2Y12 inhibitors (e.g., clopidogrel, prasugrel, ticagrelor). The proposed mechanism may involve opioid-mediated slowed gastric emptying.",
+  "Management": "Although data are limited, caution is recommended when orally administered P2Y12 inhibitors are given concomitantly with opioid agonists. In acute coronary syndrome patients who require an opioid agonist, the use of a parenteral antiplatelet agent, such as cangrelor, should be considered.",
+  "References": "[1] Hobl EL, Reiter B, Schoergenhofer C, et al. \"Morphine Decreases Ticagrelor Concentrations but not its Antiplatelet Effects: A Randomized Trial in Healthy Volunteers.\" Eur J Clin Invest 46 (2015): 7-14 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Kubica J, Adamski P, Ostrowska M, et al. \"Morphine delays and attenuates ticagrelor exposure and action in patients with myocardial infarction: the randomized, double-blind, placebo-controlled IMPRESSION trial.\" Eur Heart J (2015): | [5] Hobl EL, Stimpfl T, Ebner J, et al. \"Morphine Decreases Clopidogrel Concentrations and Effects: A Randomized, Double Blind, Placebo-Controlled Trial.\" J Am Coll Cardiol (2013): | [6] Kubica J, Kubica A, Jilma B, et al. \"Impact of morphine on antiplatelet effects of oral P2Y12 receptor inhibitors.\" Int J Cardiol 215 (2016): 201-208 | [7] \"Product Information. Brilinta (ticagrelor).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [8] \"Product Information. Plavix (clopidogrel).\" Bristol-Myers Squibb, Princeton, NJ. | [9] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [10] Agencia Española de Medicamentos y Productos Sanitarios Healthcare \"Centro de información online de medicamentos de la AEMPS - CIMA. Available from: URL: https://cima.aemps.es/cima/publico/home.html.\" ([2018]): | [11] \"Product Information. Effient (prasugrel).\" Lilly, Eli and Company, Indianapolis, IN. | [12] Hobl EL, Reiter B, Schoergenhofer C, et al. \"Morphine interaction with prasugrel: a double-blind, cross-over trial in healthy volunteers.\" Clin Res Cardiol 105 (2015): 349-55"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lidocaine<->Dopamine",
+  "Drug_A": "Lidocaine",
+  "Drug_B": "Dopamine",
+  "Level": "Minor",
+  "Interaction_ID": "3349",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Limited data suggest that low dose dopamine (2 mcg/kg/min) increases lidocaine dose requirements to maintain epidural anesthesia by as much as 45% without a significant change in plasma lidocaine concentrations. The mechanism may be related to enhanced hepatic lidocaine elimination. Clinical monitoring of anesthetic response is recommended and lidocaine dosage adjustments may be necessary.",
+  "Management": "-",
+  "References": "[1] Sprung J, Bourke DL, Schoenwald PK, Whalley D, Gottlieb A, Mascha EJ, Kapural L \"Small-dose dopamine increases epidural lidocaine requirements during peripheral vascular surgery in elderly patients.\" Anesth Analg 90 (2000): 388-92"
+}

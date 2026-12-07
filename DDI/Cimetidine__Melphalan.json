@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Melphalan",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Melphalan",
+  "Level": "Minor",
+  "Interaction_ID": "65658",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "The oral absorption of melphalan may be reduced by concomitant use of cimetidine. The clinical significance of this interaction is unknown.",
+  "Management": "-",
+  "References": "[1] Sviland L, Robinson A, Proctor SJ, Bateman DN \"Interaction of cimetidine with oral melphalen: a pharmacokinetic study.\" Cancer Chemother Pharmacol 20 (1987): 173-5"
+}

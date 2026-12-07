@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Meloxicam",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Meloxicam",
+  "Level": "Moderate",
+  "Interaction_ID": "136531",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C9 may increase the plasma concentration of meloxicam, which is a substrate of the isoenzyme.",
+  "Management": "The potential for an interaction should be considered during concomitant use. It is recommended to monitor patients for NSAID-related side effects and toxicity. Dose adjustment of meloxicam may be warranted.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

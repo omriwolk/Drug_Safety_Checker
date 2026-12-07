@@ -1,0 +1,12 @@
+{
+  "name": "Praziquantel<->Lumacaftor",
+  "Drug_A": "Praziquantel",
+  "Drug_B": "Lumacaftor",
+  "Level": "Major",
+  "Interaction_ID": "101504",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of praziquantel, which is a substrate of the isoenzyme.",
+  "Management": "Concomitant use of praziquantel with potent CYP450 3A4 inducers is considered contraindicated because therapeutically effective blood levels of praziquantel may not be achieved.",
+  "References": "[1] Ridtitid W, Wongnawa M, Mahatthanatrakul W, Punyo J, Sunbhanich M \"Rifampin markedly decreases plasma concentrations of praziquantel in healthy volunteers.\" Clin Pharmacol Ther 72 (2002): 505-13 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Biltricide (praziquantel).\" Bayer, West Haven, CT. | [4] Bittencourt PR, Gracia CM, Martins R, et al \"Phenytoin and carbamazepine decrease oral bioavailability of praziquantel.\" Neurology 42 (1992): 492-6 | [5] Castro N, Medina R, Sotelo J, Jung H \"Bioavailability of praziquantel increases with concomitant administration of food.\" Antimicrob Agents Chemother 44 (2000): 2903-4 | [6] Castro N, Jung H, Medina R, Gonzalez-Esquivel D, Lopez M, Sotelo J \"Interaction between grapefruit juice and praziquantel in humans.\" Antimicrob Agents Chemother 46 (2002): 1614-6 | [7] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

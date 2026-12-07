@@ -1,0 +1,12 @@
+{
+  "name": "Tacrine<->Mechlorethamine",
+  "Drug_A": "Tacrine",
+  "Drug_B": "Mechlorethamine",
+  "Level": "Minor",
+  "Interaction_ID": "135526",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "One in vitro study has suggested that tacrine may be effective in attenuating the toxicity of nitrogen mustard and other related compounds. The mechanism may be related to inhibition of choline carrier uptake of nitrogen mustards. More information is needed before clinical recommendations can be made.",
+  "Management": "-",
+  "References": "[1] Gray P, Lewis K, Masta A, Phillips D \"Modulation of mustard toxicity by tacrine.\" Biochem Pharmacol 47 (1994): 581-3"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Cefditoren",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Cefditoren",
+  "Level": "Moderate",
+  "Interaction_ID": "34079",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with H2-receptor antagonists or other agents that reduce stomach acid (e.g., proton pump inhibitors) may decrease the oral absorption and plasma concentrations of cefditoren pivoxil.",
+  "Management": "The manufacturer recommends that cefditoren pivoxil not be administered concomitantly with H2-receptor antagonists or other agents that reduce stomach acid.",
+  "References": "[1] \"Product Information. Spectracef (cefditoren).\" TAP Pharmaceuticals Inc, Deerfield, IL. | [2] \"Product Information. Spectracef (cefditoren).\" TAP Pharmaceuticals Inc, Deerfield, IL."
+}

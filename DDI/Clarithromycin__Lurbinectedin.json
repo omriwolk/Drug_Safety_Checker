@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Lurbinectedin",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Lurbinectedin",
+  "Level": "Major",
+  "Interaction_ID": "67908",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with a strong CYP450 3A4 inhibitor is predicted to increase lurbinectedin systemic exposure, which may increase the incidence and severity of adverse reactions to lurbinectedin, such as myelosuppression and hepatotoxicity.",
+  "Management": "Concomitant use of lurbinectedin and strong CYP450 3A4 inhibitors should generally be avoided.",
+  "References": "[1] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA. | [2] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA. | [3] \"Product Information. Zepzelca (lurbinectedin).\" Jazz Pharmaceuticals, Palo Alto, CA."
+}

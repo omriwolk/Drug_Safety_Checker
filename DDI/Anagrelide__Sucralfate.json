@@ -1,0 +1,12 @@
+{
+  "name": "Anagrelide<->Sucralfate",
+  "Drug_A": "Anagrelide",
+  "Drug_B": "Sucralfate",
+  "Level": "Minor",
+  "Interaction_ID": "24946",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "single case report suggests that anagrelide absorption may be decreased when taken concomitantly with sucralfate. The mechanism and clinical significance of this interaction are unknown.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Agrylin (anagrelide).\" Roberts Pharmaceutical Corporation, Eatontown, NJ. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Trimethobenzamide<->Apomorphine",
+  "Drug_A": "Trimethobenzamide",
+  "Drug_B": "Apomorphine",
+  "Level": "Moderate",
+  "Interaction_ID": "28975",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Central nervous system effects may be additively or synergistically increased in patients taking multiple drugs that cause these effects, especially in elderly or debilitated patients. Both trimethobenzamide and apomorphine have sedative properties. Patients may suddenly fall asleep during activities of daily living while on apomorphine therapy.",
+  "Management": "Monitoring for potentially excessive or prolonged CNS depression is recommended. Patients should be made aware of the possibility of additive CNS effects (e.g., drowsiness, dizziness, lightheadedness, confusion) and counseled to avoid activities requiring mental alertness until they know how these agents affect them. If patients experience increased episodes of falling asleep during normal daily activities, they should avoid driving and other potentially hazardous activities until they have contacted their physician.",
+  "References": "[1] \"Product Information. Apokyn (apomorphine).\" Mylan Pharmaceuticals Inc, Morgantown, WV. | [2] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [5] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990):"
+}

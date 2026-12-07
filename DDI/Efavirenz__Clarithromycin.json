@@ -1,0 +1,12 @@
+{
+  "name": "Efavirenz<->Clarithromycin",
+  "Drug_A": "Efavirenz",
+  "Drug_B": "Clarithromycin",
+  "Level": "Moderate",
+  "Interaction_ID": "67765",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Efavirenz has been shown to decrease the area under the plasma concentration-time curve of clarithromycin (500 mg every 12 hours) by 39%. This interaction is attributable to the enhanced metabolism of clarithromycin caused by efavirenz.",
+  "Management": "The manufacturer recommends that alternative therapy such as azithromycin be considered. No dosage adjustments are recommended. If concomitant therapy cannot be avoided, the patient should be monitored for decreased therapeutic effect of clarithromycin.",
+  "References": "[1] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] \"Product Information. Sustiva (efavirenz).\" DuPont Pharmaceuticals, Wilmington, DE. | [5] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

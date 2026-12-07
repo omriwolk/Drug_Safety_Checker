@@ -1,0 +1,12 @@
+{
+  "name": "Butalbital<->Bupropion",
+  "Drug_A": "Butalbital",
+  "Drug_B": "Bupropion",
+  "Level": "Moderate",
+  "Interaction_ID": "28200",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Excessive use or abrupt discontinuation of barbiturates and other sedatives after chronic ingestion may precipitate seizures in patients receiving bupropion. Theoretically, barbiturates may also decrease the plasma concentrations and pharmacologic effects of bupropion due to induction of hepatic CYP450 isoenzymes.",
+  "Management": "Pharmacologic response to bupropion should be monitored more closely whenever a barbiturate is added to or withdrawn from therapy, and the bupropion dosage adjusted as necessary. Although barbiturates and other sedatives may be prescribed to treat agitation, anxiety, and insomnia associated with bupropion use, patients should be alerted to the possibility of an increased risk of seizures during excessive exposure to these drugs. Patients should not attempt to alter the dosages or discontinue the medications on their own without consulting with their physician. The use of bupropion is contraindicated in patients undergoing abrupt discontinuation of sedatives.",
+  "References": "[1] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] James WA, Lippmann S \"Bupropion: overview and prescribing guidelines in depression.\" South Med J 84 (1991): 222-4 | [3] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [4] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [5] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [6] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lactulose<->Castor oil",
+  "Drug_A": "Lactulose",
+  "Drug_B": "Castor oil",
+  "Level": "Moderate",
+  "Interaction_ID": "142123",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "In the treatment of portal-systemic encephalopathy, the loose stools produced by concomitant use of other laxatives may falsely suggest that adequate lactulose dosage has been achieved.",
+  "Management": "The use of other laxatives should generally be avoided when lactulose is prescribed for portal-systemic encephalopathy, especially during the initial phase of therapy.",
+  "References": "[1] \"Product Information. Cephulac (lactulose).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] \"Product Information. Generlac (lactulose).\" Morton Grove Pharmaceuticals Inc, Morton Grove, IL. | [3] \"Product Information. Enulose (lactulose).\" United Research Laboratories/Mutual Pharmaceutical Company, Philadelphia, PA. | [4] \"Product Information. Chronulac (lactulose).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [5] \"Product Information. Metamucil (psyllium).\" Procter and Gamble Pharmaceutic, Cincinnati, OH."
+}

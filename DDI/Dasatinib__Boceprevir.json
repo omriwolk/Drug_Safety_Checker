@@ -1,0 +1,12 @@
+{
+  "name": "Dasatinib<->Boceprevir",
+  "Drug_A": "Dasatinib",
+  "Drug_B": "Boceprevir",
+  "Level": "Major",
+  "Interaction_ID": "80058",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations and pharmacologic effects of dasatinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "The use of dasatinib in combination with potent CYP450 3A4 inhibitors like protease inhibitors, macrolide antibiotics, azole antifungals, and nefazodone should generally be avoided. Close monitoring for toxicity (e.g., myelosuppression, bleeding complications, fluid retention) and a reduction of dasatinib dosage to a range of 20 to 40 mg daily should be considered if there are no alternatives and concomitant use with these agents is necessary.",
+  "References": "[1] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Victrelis (boceprevir).\" Schering-Plough Corporation, Kenilworth, NJ."
+}

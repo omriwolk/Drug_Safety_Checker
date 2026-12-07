@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Dextropropoxyphene",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Dextropropoxyphene",
+  "Level": "Moderate",
+  "Interaction_ID": "65733",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Cimetidine may increase the action of narcotic analgesics. Cases of respiratory depression and apnea have been reported. The mechanism is unknown.",
+  "Management": "Patients' vital signs should be closely monitored while receiving this combination. If clinically significant respiratory depression occurs, the drugs should be withdrawn. The use of a narcotic antagonist, such as naloxone, may be needed.",
+  "References": "[1] Lam AM \"Potentially lethal interaction of cimetidine and morphine.\" Can Med Assoc J 125 (1981): 820 | [2] Fine A, Churchill DN \"Potentially lethal interaction of cimetidine and morphine.\" Can Med Assoc J 124 (1981): 1434, 1436 | [3] Lam AM, Clement JL \"Effect of cimetidine premedication on morphine-induced ventilatory depression.\" Can Anaesth Soc J 31 (1984): 36-43"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Paricalcitol",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Paricalcitol",
+  "Level": "Major",
+  "Interaction_ID": "150764",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "Chronic use of aluminum-containing preparations in patients with advanced renal impairment, particularly during treatment with vitamin D analogs, may result in increased blood levels of aluminum and aluminum toxicity. Patients with renal failure are at risk for toxicity due to impaired clearance of aluminum, and the risk may be further increased by the administration of vitamin D analogs due to increased intestinal absorption of aluminum. Toxicity may manifest as osteodystrophy, osteomalacia, myopathy, anemia, and encephalopathy.",
+  "Management": "Aluminum-containing preparations (e.g., antacids, phosphate binders) should not be administered chronically with vitamin D analogs.",
+  "References": "[1] \"Product Information. Zemplar (paricalcitol).\" Abbott Pharmaceutical, Abbott Park, IL. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

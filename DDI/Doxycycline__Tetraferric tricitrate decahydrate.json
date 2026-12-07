@@ -1,0 +1,12 @@
+{
+  "name": "Doxycycline<->Tetraferric tricitrate decahydrate",
+  "Drug_A": "Doxycycline",
+  "Drug_B": "Tetraferric tricitrate decahydrate",
+  "Level": "Moderate",
+  "Interaction_ID": "7869",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The bioavailability of oral tetracyclines and iron salts may be significantly decreased during concurrent administration. Therapeutic failure may result. The proposed mechanism is chelation of tetracyclines by the iron cation, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract. The interaction has not been studied in vivo with ferric citrate, but has been reported with ferrous sulfate.",
+  "Management": "Doxycycline should be administered at least one hour before ferric citrate according to the manufacturer. Omadacycline administration with ferric citrate should be separated by 4 hours. No recommendations are available for coadministration with other tetracyclines.",
+  "References": "[1] \"Product Information. Auryxia (ferric citrate).\" Keryx Biopharmaceuticals, Inc., New York, NY. | [2] \"Product Information. Nuzyra (omadacycline).\" Paratek Pharmaceuticals, Inc., Boston, MA. | [3] \"Product Information. Seysara (sarecycline).\" Allergan Inc, Irvine, CA. | [4] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [5] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

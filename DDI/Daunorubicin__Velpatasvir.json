@@ -1,0 +1,12 @@
+{
+  "name": "Daunorubicin<->Velpatasvir",
+  "Drug_A": "Daunorubicin",
+  "Drug_B": "Velpatasvir",
+  "Level": "Moderate",
+  "Interaction_ID": "299446",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) may increase the plasma concentrations of daunorubicin and idarubicin, both of which are substrates of the efflux transporter also known as ABCB1 or MDR1.",
+  "Management": "Caution is advised if daunorubicin or idarubicin is prescribed in combination with a P-gp inhibitor. Patients should be closely monitored for increased adverse effects including cardiotoxicity and myelosuppression.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] \"Product Information. Cerubidine (daunorubicin).\" Wyeth-Ayerst Laboratories (2001): | [3] \"Product Information. Idamycin (idarubicin).\" Pharmacia and Upjohn (2001): | [4] \"Product Information. Daunoxome (daunorubicin liposomal).\" Nexstar Pharmaceuticals Inc (2001):"
+}

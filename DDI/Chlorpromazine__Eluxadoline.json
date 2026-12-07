@@ -1,0 +1,12 @@
+{
+  "name": "Chlorpromazine<->Eluxadoline",
+  "Drug_A": "Chlorpromazine",
+  "Drug_B": "Eluxadoline",
+  "Level": "Moderate",
+  "Interaction_ID": "97741",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The risk of constipation and serious constipation-related adverse reactions may be increased when eluxadoline is used with other drugs that are also associated with this adverse effect.",
+  "Management": "Concomitant use of eluxadoline with other drugs that can cause constipation such as alosetron, anticholinergics, and opioids should generally be avoided. Loperamide may be used occasionally for acute management of severe diarrhea, but chronic use is not recommended, and it should be discontinued immediately if constipation occurs. Eluxadoline should also be discontinued if constipation occurs for more than 4 days.",
+  "References": "[1] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Viberzi (eluxadoline).\" Actavis Pharma, Inc., Parsippany, NJ."
+}

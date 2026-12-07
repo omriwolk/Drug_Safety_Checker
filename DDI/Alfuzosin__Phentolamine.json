@@ -1,0 +1,12 @@
+{
+  "name": "Alfuzosin<->Phentolamine",
+  "Drug_A": "Alfuzosin",
+  "Drug_B": "Phentolamine",
+  "Level": "Moderate",
+  "Interaction_ID": "16351",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Additive pharmacodynamic effects may be expected when alfuzosin is coadministered with other alpha-blockers. Clinical data have not been reported, but there may be an increased risk and/or severity of adverse effects related to blockade of alpha-1 adrenergic receptors in the peripheral vasculature such as postural hypotension, dizziness, headache, syncope, priapism, and nasal congestion. These effects have occurred with alfuzosin even when given alone for the treatment of benign prostatic hyperplasia, despite relative selectivity for the 1A subtype of alpha-1 adrenoreceptors located in prostatic and bladder tissues.",
+  "Management": "The use of alfuzosin in combination with other alpha-blockers should be avoided.",
+  "References": "[1] \"Product Information. Uroxatral (alfuzosin).\" sanofi-aventis , Bridgewater, NJ. | [2] \"Product Information. Uroxatral (alfuzosin).\" sanofi-aventis , Bridgewater, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lansoprazole<->Aminophylline",
+  "Drug_A": "Lansoprazole",
+  "Drug_B": "Aminophylline",
+  "Level": "Minor",
+  "Interaction_ID": "127150",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Lansoprazole may cause a minor decrease in the area under the plasma concentration-time curve of theophylline and related drugs. This effect appears to be small (approximately a 13% decrease in one study) and may be related either to a reduction in absorption or to enhanced clearance caused by induction of hepatic enzymes by lansoprazole. Dosage adjustment is not believed to be necessary. However, close observation for evidence of altered methylxanthine effect is recommended.",
+  "Management": "-",
+  "References": "[1] Kokufu T, Ihara N, Sugioka N, Koyama H, Ohta T, Mori S, Nakajima K \"Effects of lansoprazole on pharmacokinetics and metabolism of theophylline.\" Eur J Clin Pharmacol 48 (1995): 391-5 | [2] Granneman GR, Karol MD, Locke CS \"Pharmacokinetic interaction between lansoprazole and theophylline.\" Ther Drug Monit 17 (1995): 460-4 | [3] Ko JW, Jang IJ, Shin JG, Nam SK, Shin SG, Flockhart DA \"Theophylline pharmacokinetics are not altered by lansoprazole in CYP2C19 poor metabolizers.\" Clin Pharmacol Ther 65 (1999): 606-14 | [4] \"Product Information. Prevacid (lansoprazole).\" TAP Pharmaceuticals Inc, Deerfield, IL."
+}

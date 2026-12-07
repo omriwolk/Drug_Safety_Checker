@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Magnesium hydroxide",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Magnesium hydroxide",
+  "Level": "Moderate",
+  "Interaction_ID": "168263",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with aluminum-magnesium hydroxide may increase tacrolimus blood concentrations in vivo. The mechanism of interaction is unknown.",
+  "Management": "Given the narrow therapeutic index and the large interindividual variability in the pharmacokinetics of tacrolimus, caution is advised if the drug is used in combination with aluminum and/or magnesium hydroxide. Pharmacologic response and tacrolimus blood levels should be monitored more closely whenever aluminum/magnesium hydroxide is added to or discontinued from therapy, and the immunosuppressant dosage adjusted as necessary. Patients should be advised to contact their doctor if they experience potential signs and symptoms of tacrolimus toxicity such as fever, infection, diarrhea, tremor, headache, fatigue, lethargy, and changes in motor function, mental status, or sensory function.",
+  "References": "[1] Steeves M, Abdallah HY, Venkataramanan R, et al \"In-vitro activation of a novel immunosuppressant, FK 506, and antacids.\" J Pharm Pharmacol 43 (1991): 574-7 | [2] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [3] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [4] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

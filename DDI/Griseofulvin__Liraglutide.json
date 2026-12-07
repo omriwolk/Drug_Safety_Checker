@@ -1,0 +1,12 @@
+{
+  "name": "Griseofulvin<->Liraglutide",
+  "Drug_A": "Griseofulvin",
+  "Drug_B": "Liraglutide",
+  "Level": "Minor",
+  "Interaction_ID": "131230",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Liraglutide delays gastric emptying, which may impact the absorption of concomitantly administered oral medications.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Victoza (liraglutide).\" Novo Nordisk Pharmaceuticals Inc, Princeton, NJ. | [2] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [3] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [4] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538 | [5] \"Product Information. Ozempic (1 mg dose) (semaglutide).\" Novo Nordisk Pharmaceuticals Inc, Princeton, NJ. | [6] \"Product Information. Victoza (liraglutide).\" Novo Nordisk Pharmaceuticals Inc, Princeton, NJ. | [7] \"Product Information. Trulicity (dulaglutide).\" Eli Lilly and Company, Indianapolis, IN. | [8] \"Product Information. Byetta (exenatide).\" Amylin Pharmaceuticals Inc, San Diego, CA. | [9] \"Product Information. Tanzeum (albiglutide).\" GlaxoSmithKline, Research Triangle Park, NC. | [10] \"Product Information. Adlyxin (lixisenatide).\" sanofi-aventis, Bridgewater, NJ."
+}

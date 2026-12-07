@@ -1,0 +1,12 @@
+{
+  "name": "Siponimod<->Varicella Zoster Vaccine (Recombinant)",
+  "Drug_A": "Siponimod",
+  "Drug_B": "Varicella Zoster Vaccine (Recombinant)",
+  "Level": "Major",
+  "Interaction_ID": "286129",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The administration of inactivated, killed, or otherwise noninfectious vaccines during siponimod therapy is generally safe but may be associated with a diminished or suboptimal immunologic response. Vaccination may be less effective during and for up to one month after discontinuation of siponimod therapy.",
+  "Management": "Immune response to vaccines may be reduced during and for up to one month after discontinuation of siponimod therapy. Treatment with siponimod should be paused 1 week prior to and for 4 weeks after vaccination.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Mayzent (siponimod).\" Novartis Pharmaceuticals (2019):"
+}

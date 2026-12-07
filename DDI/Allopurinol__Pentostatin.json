@@ -1,0 +1,12 @@
+{
+  "name": "Allopurinol<->Pentostatin",
+  "Drug_A": "Allopurinol",
+  "Drug_B": "Pentostatin",
+  "Level": "Minor",
+  "Interaction_ID": "17622",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Pentostatin may increase the risk of a hypersensitivity reaction to allopurinol. The mechanism is unknown.",
+  "Management": "-",
+  "References": "[1] Steinmetz JC, DeConti R, Ginsburg R \"Hypersensitivity vasculitis associated with 2-deoxycoformycin and allopurinol therapy.\" Am J Med 86 (1989): 498-9"
+}

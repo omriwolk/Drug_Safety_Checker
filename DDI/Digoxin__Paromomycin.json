@@ -1,0 +1,12 @@
+{
+  "name": "Digoxin<->Paromomycin",
+  "Drug_A": "Digoxin",
+  "Drug_B": "Paromomycin",
+  "Level": "Minor",
+  "Interaction_ID": "86784",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Oral neomycin has been shown to decrease the absorption of oral digoxin. The effects of oral paromomycin and kanamycin are not known. The proposed mechanism is a neomycin-induced malabsorption syndrome resulting in reduced absorption of drugs. This effect may be offset by a subsequent decrease in digoxin metabolism. During concomitant therapy with any of these antibiotics, digoxin serum concentrations and efficacy should be monitored. Patients should be advised to notify their physician if they experience a worsening of their heart symptoms.",
+  "Management": "-",
+  "References": "[1] Lindenbaum J, Tse-Eng D, Butler VP, Rund DG \"Urinary excretion of reduced metabolites of digoxin.\" Am J Med 71 (1981): 67-74 | [2] Rodin SM, Johnson BF \"Pharmacokinetic interactions with digoxin.\" Clin Pharmacokinet 15 (1988): 227-44 | [3] Lindenbaum J, Maulitz RM, Butler VP \"Inhibition of digoxin absorption by neomycin.\" Gastroenterology 71 (1976): 399-404 | [4] Darcy PF \"Nutrient-drug interactions.\" Adverse Drug React Toxicol Rev 14 (1995): 233-54 | [5] Becquemont L, Verstuyft C, Kerb R, et al. \"Effect of grapefruit juice on digoxin pharmacokinetics in humans.\" Clin Pharmacol Ther 70 (2001): 311-6"
+}

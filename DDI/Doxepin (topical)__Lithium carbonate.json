@@ -1,0 +1,12 @@
+{
+  "name": "Doxepin (topical)<->Lithium carbonate",
+  "Drug_A": "Doxepin (topical)",
+  "Drug_B": "Lithium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "91580",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of lithium and tricyclic antidepressants (TCAs) may potentiate the risk of neurotoxicity and psychotic symptoms, even at therapeutic serum lithium levels. The mechanism is unknown but may be related to synergistic effects on neurotransmission. Mania, myoclonus, tremors, memory difficulties, confusion, serotonin syndrome, and a neuroleptic malignant-like syndrome have been reported in patients treated with TCAs several days after the addition of lithium, in most cases requiring discontinuation of either the TCA or lithium. Elderly patients may be particularly susceptible to this interaction.",
+  "Management": "Close monitoring for symptoms of neurotoxicity is recommended if TCAs are used with lithium. Dosage adjustment or discontinuation of one or both drugs may be necessary if an interaction is suspected.",
+  "References": "[1] Kojima H, Terao T, Yoshimura R \"Serotonin syndrome during clomipramine and lithium treatment.\" Am J Psychiatry 150 (1993): 1897 | [2] Devanand DP, Sackeim HA, Brown RP \"Myoclonus during combined tricyclic antidepressant and lithium treatment.\" J Clin Psychopharmacol 8 (1988): 446-7 | [3] Delisle JD \"Rapid switch in a bipolar patient during lithium-tricyclic therapy.\" Am J Psychiatry 143 (1986): 1326-7 | [4] Austin LS, Arana GW, Melvin JA \"Toxicity resulting from lithium augmentation of antidepressant treatment in elderly patients.\" J Clin Psychiatry 51 (1990): 344-5 | [5] Rosenberg PB, Pearlman CA \"NMS-like syndrome with a lithium-doxepin combination.\" J Clin Psychopharmacol 11 (1991): 75-6 | [6] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [7] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [8] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [9] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

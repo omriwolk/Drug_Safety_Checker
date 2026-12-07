@@ -1,0 +1,12 @@
+{
+  "name": "Erlotinib<->Cabozantinib",
+  "Drug_A": "Erlotinib",
+  "Drug_B": "Cabozantinib",
+  "Level": "Moderate",
+  "Interaction_ID": "53081",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Based on in vitro inhibition data, coadministration with cabozantinib may increase the plasma concentrations of drugs that are substrates of the P-glycoprotein (P-gp) transporter. The proposed mechanism is decreased clearance in the intestine, liver, and/or kidney due to inhibition of P-glycoprotein-mediated drug efflux by cabozantinib.",
+  "Management": "Caution is advised when cabozantinib is used concurrently with drugs that are known P-gp substrates, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever cabozantinib is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [2] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA."
+}

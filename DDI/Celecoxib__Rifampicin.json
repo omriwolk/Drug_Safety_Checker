@@ -1,0 +1,12 @@
+{
+  "name": "Celecoxib<->Rifampicin",
+  "Drug_A": "Celecoxib",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "60593",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with rifampin may decrease the plasma concentrations of celecoxib. The proposed mechanism is rifampin induction of celecoxib metabolism via CYP450 2C9.",
+  "Management": "The potential for diminished pharmacologic effects of celecoxib should be considered during coadministration with rifampin. Dose adjustments or alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] Jayasagar G, Krishna Kumar M, Chandrasekhar K, Madhusudan Rao Y \"Influence of rifampicin pretreatment on the pharmacokinetics of celecoxib in healthy male volunteers.\" Drug Metabol Drug Interact 19 (2003): 287-95"
+}

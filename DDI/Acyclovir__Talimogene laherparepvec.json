@@ -1,0 +1,12 @@
+{
+  "name": "Acyclovir<->Talimogene laherparepvec",
+  "Drug_A": "Acyclovir",
+  "Drug_B": "Talimogene laherparepvec",
+  "Level": "Moderate",
+  "Interaction_ID": "8395",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Antiherpetic antiviral agents may interfere with the therapeutic effects of talimogene laherparepvec, which is a live, attenuated herpes simplex virus.",
+  "Management": "Because talimogene laherparepvec is sensitive to antiviral agents such as acyclovir, the risks and benefits of talimogene laherparepvec should be considered before administering antiviral agents to manage herpetic infection.",
+  "References": "[1] \"Product Information. Imlygic (talimogene laherparepvec).\" Amgen USA, Thousand Oaks, CA."
+}

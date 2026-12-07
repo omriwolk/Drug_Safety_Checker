@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Riluzole",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Riluzole",
+  "Level": "Minor",
+  "Interaction_ID": "97579",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "According to the manufacturer, riluzole serum concentrations may theoretically be increased by concurrent theophylline and aminophylline. The proposed mechanism is metabolic inhibition. The clinical significance of this interaction is not known. The patient should be monitored for altered clinical effect. Dosage adjustments may be necessary if an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Rilutek (riluzole).\" Rhone-Poulenc Rorer, Collegeville, PA."
+}

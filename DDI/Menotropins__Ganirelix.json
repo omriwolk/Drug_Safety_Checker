@@ -1,0 +1,12 @@
+{
+  "name": "Menotropins<->Ganirelix",
+  "Drug_A": "Menotropins",
+  "Drug_B": "Ganirelix",
+  "Level": "Moderate",
+  "Interaction_ID": "102234",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Ganirelix can suppress the secretion of pituitary gonadotropins.",
+  "Management": "A dose adjustment may be necessary when exogenous gonadotropins are used during controlled ovarian hyperstimulation.",
+  "References": "[1] \"Product Information. Antagon (ganirelix)\" Organon, West Orange, NJ. | [2] \"Product Information. Trelstar (triptorelin)\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

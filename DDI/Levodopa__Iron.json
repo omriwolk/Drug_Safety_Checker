@@ -1,0 +1,12 @@
+{
+  "name": "Levodopa<->Iron",
+  "Drug_A": "Levodopa",
+  "Drug_B": "Iron",
+  "Level": "Moderate",
+  "Interaction_ID": "56763",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The oral bioavailability and pharmacologic effects of levodopa and carbidopa may be decreased during concurrent administration with iron-containing products. The proposed mechanism is chelation of levodopa and carbidopa by the iron cation, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "Until more information is available, patients receiving levodopa and/or carbidopa in combination with iron-containing products should be advised to separate the times of administration by as much as possible. Patients should be monitored for reduced efficacy of levodopa, and the dosage adjusted as necessary.",
+  "References": "[1] Campbell NR, Hasinoff B \"Ferrous sulfate reduces levodopa bioavailability: chelation as a possible mechanism.\" Clin Pharmacol Ther 45 (1989): 220-5 | [2] Campbell NR, Hasinoff BB \"Iron supplements: a common cause of drug interactions.\" Br J Clin Pharmacol 31 (1991): 251-5 | [3] Campbell NR, Rankine D, Goodridge AE, Hasinoff BB, Kara M \"Sinemet-ferrous sulphate interaction in patients with Parkinson's disease.\" Br J Clin Pharmacol 30 (1990): 599-605 | [4] Greene RJ, Hall AD, Hider RC \"The interaction of orally administered iron with levodopa and methyldopa therapy.\" J Pharm Pharmacol 42 (1990): 502-4 | [5] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rimantadine<->Cimetidine",
+  "Drug_A": "Rimantadine",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "65750",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "The concomitant administration of cimetidine and rimantadine resulted in a 18% decrease in the total body clearance of rimantadine. No changes were observed in the rate of absorption or renal clearance of rimantadine. The clinical significance of this interaction is unknown, but no alteration in therapy appears to be necessary.",
+  "Management": "-",
+  "References": "[1] Holazo AA, Choma N, Brown SY, Lee LF, Wills RJ \"Effect of cimetidine on the disposition of rimantidine in healthy subjects.\" Antimicrob Agents Chemother 33 (1989): 820-3"
+}

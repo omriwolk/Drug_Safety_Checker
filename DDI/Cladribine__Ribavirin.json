@@ -1,0 +1,12 @@
+{
+  "name": "Cladribine<->Ribavirin",
+  "Drug_A": "Cladribine",
+  "Drug_B": "Ribavirin",
+  "Level": "Moderate",
+  "Interaction_ID": "67602",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "The use of cladribine with medications that undergo intracellular phosphorylation may reduce its efficacy by inhibiting its phosphorylation to its active form. The clinical significance of this interaction is unknown.",
+  "Management": "Concomitant use of cladribine with medications that undergo intracellular phosphorylation should be avoided if possible.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [3] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [4] \"Product Information. Leustatin (cladribine).\" Ortho Biotech Inc, Raritan, NJ. | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Hivid (zalcitabine).\" Roche Laboratories, Nutley, NJ."
+}

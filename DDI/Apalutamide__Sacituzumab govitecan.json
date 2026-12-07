@@ -1,0 +1,12 @@
+{
+  "name": "Apalutamide<->Sacituzumab govitecan",
+  "Drug_A": "Apalutamide",
+  "Drug_B": "Sacituzumab govitecan",
+  "Level": "Major",
+  "Interaction_ID": "27793",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of uridine diphosphate glucuronosyltransferase 1A1 (UGT1A1) may significantly decrease the plasma concentrations of sacituzumab govitecan and its pharmacologically active metabolite, SN-38. The proposed mechanism involves decreased exposure to SN-38, a topoisomerase I inhibitor linked to sacituzumab govitecan, which is metabolized via UGT1A1. Loss of antineoplastic efficacy may occur.",
+  "Management": "Due to the potential loss of antitumour activity, concomitant use of sacituzumab govitecan with UGT1A1 inducers should be avoided.",
+  "References": "[1] \"Product Information. Trodelvy (sacituzumab govitecan).\" Immunomedics, Morris Plains, NJ. | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] \"Product Information. Aptivus (tipranavir).\" Boehringer-Ingelheim, Ridgefield, CT. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

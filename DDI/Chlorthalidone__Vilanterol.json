@@ -1,0 +1,12 @@
+{
+  "name": "Chlorthalidone<->Vilanterol",
+  "Drug_A": "Chlorthalidone",
+  "Drug_B": "Vilanterol",
+  "Level": "Moderate",
+  "Interaction_ID": "292294",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with beta-2 adrenergic agonists may potentiate the hypokalemic effects of potassium-wasting diuretics.",
+  "Management": "Caution is advised when beta-2 agonists are used with potassium-wasting diuretics. Serum potassium level and cardiovascular status should be monitored, especially if the beta-2 agonist is administered systemically or by nebulizer. Patients should be advised to notify their physician if they experience potential signs and symptoms of hypokalemia such as fatigue, weakness, myalgia, muscle cramps, numbness, tingling, abdominal pain, constipation, palpitation, and irregular heartbeat.",
+  "References": "[1] Lipworth BJ, McDevitt DG, Struthers AD \"Prior treatment with diuretic augments the hypokalemic and electrocardiographic effects of inhaled albuterol.\" Am J Med 86 (1989): 653-7 | [2] \"Product Information. Proventil (albuterol).\" Schering Corporation (2002): | [3] \"Product Information. Brethaire (terbutaline).\" Novartis Pharmaceuticals (2001): | [4] \"Product Information. Combivent (albuterol-ipratropium).\" Boehringer-Ingelheim (2001): | [5] \"Product Information. Brovana (arformoterol).\" Sepracor Inc (2006): | [6] \"Product Information. Arcapta Neohaler (indacaterol).\" Novartis Pharmaceuticals (2011): | [7] \"Product Information. Breo Ellipta (fluticasone-vilanterol).\" GlaxoSmithKline (2013): | [8] \"Product Information. Striverdi Respimat (olodaterol).\" Boehringer Ingelheim (2014):"
+}

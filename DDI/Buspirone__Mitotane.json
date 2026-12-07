@@ -1,0 +1,12 @@
+{
+  "name": "Buspirone<->Mitotane",
+  "Drug_A": "Buspirone",
+  "Drug_B": "Mitotane",
+  "Level": "Major",
+  "Interaction_ID": "51654",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations and pharmacologic effects of buspirone, which is primarily metabolized by the isoenzyme. Conversely, discontinuation of an inducer may increase buspirone plasma concentrations and increase the risk of central nervous system depression and other adverse effects.",
+  "Management": "The potential for diminished pharmacologic effects of buspirone should be considered during coadministration with potent CYP450 3A4 inducers. Pharmacologic response to buspirone should be monitored more closely whenever a CYP450 3A4 inducer is added to or withdrawn from therapy, and the buspirone dosage adjusted as necessary.",
+  "References": "[1] \"Product Information. Buspar (buspirone).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Kivisto KT, Lamberg TS, Neuvonen PJ \"Interactions of buspirone with itraconazole and rifampicin: Effects on the pharmacokinetics of the active 1-(2-pyrimidinyl)-piperazine metabolite of buspirone.\" Pharmacol Toxicol 84 (1999): 94-7 | [3] Lamberg TS, Kivisto KT, Neuvonen PJ \"Concentrations and effects of buspirone are considerably reduced by rifampicin.\" Br J Clin Pharmacol 45 (1998): 381-5 | [4] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [5] Lilja JJ, Kivisto KT, Backman JT, Lamberg TS, Neuvonen PJ \"Grapefruit juice substantially increases plasma concentrations of buspirone.\" Clin Pharmacol Ther 64 (1998): 655-60 | [6] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [7] \"Product Information. Buspar (buspirone).\" Bristol-Myers Squibb, Princeton, NJ. | [8] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [9] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [10] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [11] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Macitentan",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Macitentan",
+  "Level": "Major",
+  "Interaction_ID": "134550",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of macitentan, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of macitentan with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] Bruderer S, Aanismaa P, Homery MC, et al. \"Effect of cyclosporine and rifampin on the pharmacokinetics of macitentan, a tissue-targeting dual endothelin receptor antagonist.\" AAPS J 14 (2012): 68-78 | [2] \"Product Information. Opsumit (macitentan).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA. | [3] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

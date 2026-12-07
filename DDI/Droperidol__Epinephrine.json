@@ -1,0 +1,12 @@
+{
+  "name": "Droperidol<->Epinephrine",
+  "Drug_A": "Droperidol",
+  "Drug_B": "Epinephrine",
+  "Level": "Moderate",
+  "Interaction_ID": "9993",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Epinephrine may paradoxically decrease blood pressure in patients who have received droperidol. The mechanism is antagonism of the pharmacological effects of epinephrine by droperidol-induced alpha adrenergic blockade.",
+  "Management": "Epinephrine is not recommended for the treatment of droperidol-induced hypotension. Other vasopressors should be considered.",
+  "References": "[1] \"Product Information. Inapsine (droperidol).\" Janssen Pharmaceutica, Titusville, NJ. | [2] Hardman JG, Gilman AG, Limbird LE eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 9th ed.\" New York, NY: McGraw-Hill (1995):"
+}

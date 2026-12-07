@@ -1,0 +1,12 @@
+{
+  "name": "Salmon calcitonin<->Cimetidine",
+  "Drug_A": "Salmon calcitonin",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "53741",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "In patients who had chronic renal failure and were receiving regular dialysis, administration of 400 mg of cimetidine decreased the elevated calcitonin levels associated with these conditions. The mechanism of this interaction is unclear, and the clinical significance is uncertain.",
+  "Management": "-",
+  "References": "[1] Zazgornik J, Dudczak R, Fuhrmann M, Marosi L, Minar E, Balcke P \"Acute effect of cimetidine and pirenzepine on plasma parathyroid hormone and calcitonin in haemodialyzed patients.\" Eur J Clin Pharmacol 25 (1983): 609-13"
+}

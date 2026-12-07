@@ -1,0 +1,12 @@
+{
+  "name": "Drotrecogin alfa<->Indomethacin",
+  "Drug_A": "Drotrecogin alfa",
+  "Drug_B": "Indomethacin",
+  "Level": "Major",
+  "Interaction_ID": "188462",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of drotrecogin alfa and other drugs that interfere with coagulation or platelet function may potentiate the risk of bleeding complications. Drotrecogin alfa inactivates blood clotting factors Va and VIIIa and may prolong the activated partial thromboplastin time (APTT).",
+  "Management": "The potentially increased risk of bleeding versus the benefits of drotrecogin alfa therapy should be carefully considered in seriously ill septic patients who are currently receiving, or have recently received, agents that could interfere with coagulation such as salicylates, NSAIDs, low molecular weight heparins, thrombolytics, thrombin inhibitors, platelet inhibitors, or agents that commonly cause thrombocytopenia. Close clinical and laboratory monitoring for bleeding complications is recommended if concurrent therapy is required. Drotrecogin alfa should be discontinued immediately if clinically significant bleeding occurs.",
+  "References": "[1] \"Product Information. Xigris (drotrecogin alfa).\" Lilly, Eli and Company, Indianapolis, IN."
+}

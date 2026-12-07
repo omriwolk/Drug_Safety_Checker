@@ -1,0 +1,12 @@
+{
+  "name": "Diethylpropion<->Droxidopa",
+  "Drug_A": "Diethylpropion",
+  "Drug_B": "Droxidopa",
+  "Level": "Moderate",
+  "Interaction_ID": "86398",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Agents that increase blood pressure such as vasopressors, triptans, decongestants, beta-2 agonists, and amphetamines may potentiate the risk of supine hypertension associated with the use of droxidopa in the treatment of neurogenic orthostatic hypotension.",
+  "Management": "Supine blood pressure should be monitored prior to and during droxidopa treatment, and more frequently when increasing dosage. Patients should elevate the head of the bed when resting or sleeping, and have blood pressure also measured in this position. Dosage reduction or discontinuation of droxidopa is recommended if supine hypertension cannot be managed by elevation of the head of the bed. Supine hypertension that is not well managed may increase the risk of cardiovascular events, particularly stroke.",
+  "References": "[1] \"Product Information. Northera (droxidopa).\" Chelsea Therapeutics Inc, Charlotte, NC."
+}

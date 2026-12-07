@@ -1,0 +1,12 @@
+{
+  "name": "Ospemifene<->Empagliflozin",
+  "Drug_A": "Ospemifene",
+  "Drug_B": "Empagliflozin",
+  "Level": "Moderate",
+  "Interaction_ID": "98111",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Ospemifene and its major metabolite, 4-hydroxyospemifene, may increase the plasma concentrations and the risk of adverse effects of drugs that are substrates of organic cation transporter (OCT)1, uridine diphosphate glucuronosyltransferase (UGT) 1A3, and/or UGT1A9. The proposed mechanism, based on in vitro data, is decreased clearance due to ospemifene-mediated inhibition of OCT1, UGT1A3, and/or UGT1A9.",
+  "Management": "Until more information is available, caution is advised when ospemifene is used concomitantly with drugs that are substrates of OCT1, UGT1A3, and/or UGT1A9, particularly those with a narrow therapeutic range. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [3] \"Product Information. Osphena (ospemifene).\" Shionogi USA Inc, Florham Park, NJ."
+}

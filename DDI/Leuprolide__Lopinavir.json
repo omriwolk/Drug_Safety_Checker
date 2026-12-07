@@ -1,0 +1,12 @@
+{
+  "name": "Leuprolide<->Lopinavir",
+  "Drug_A": "Leuprolide",
+  "Drug_B": "Lopinavir",
+  "Level": "Moderate",
+  "Interaction_ID": "288386",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Long-term androgen deprivation therapy can prolong the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death.",
+  "Management": "The benefits of androgen deprivation therapy should be carefully assessed against the potential risk in patients receiving other drugs known to prolong the QT interval. Electrolyte abnormalities should be corrected prior to initiating therapy, and periodic monitoring of electrocardiograms and electrolytes should be considered.",
+  "References": "[1] \"Product Information. Lupron (leuprolide).\" TAP Pharmaceuticals Inc (2002): | [2] \"Product Information. Zoladex (goserelin).\" Astra-Zeneca Pharmaceuticals (2001): | [3] \"Product Information. Trelstar (triptorelin).\" Pharmacia and Upjohn (2001): | [4] \"Product Information. Eligard (leuprolide).\" Sanofi Winthrop Pharmaceuticals (2002): | [5] \"Product Information. Plenaxis (abarelix).\" Praecis Pharmaceuticals Inc (2003): | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] \"Product Information. Vantas (histrelin).\" Endo Pharmaceuticals (formally Indevus Pharmaceuticals Inc) (2010): | [8] \"Product Information. Firmagon (degarelix).\" Ferring Pharmaceuticals Inc (2013):"
+}

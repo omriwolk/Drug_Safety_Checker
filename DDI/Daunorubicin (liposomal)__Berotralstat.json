@@ -1,0 +1,12 @@
+{
+  "name": "Daunorubicin (liposomal)<->Berotralstat",
+  "Drug_A": "Daunorubicin (liposomal)",
+  "Drug_B": "Berotralstat",
+  "Level": "Moderate",
+  "Interaction_ID": "80829",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with berotralstat may increase the plasma concentrations and effects of drugs that are substrates of the efflux transporter P-glycoprotein (P-gp). The mechanism is decreased clearance due to inhibition of P-gp activity by berotralstat.",
+  "Management": "Caution is advised when berotralstat is coadministered with drugs that are substrates of P-gp, particularly those with a narrow therapeutic index. Clinical and laboratory monitoring should be considered following the initiation or discontinuation of berotralstat, and the individual dosage of the concomitant agents adjusted as needed.",
+  "References": "[1] \"Product Information. Orladeyo (berotralstat).\" BioCryst Pharmaceuticals Inc, Durham, NC."
+}

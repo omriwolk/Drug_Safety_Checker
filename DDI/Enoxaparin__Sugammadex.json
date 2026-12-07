@@ -1,0 +1,12 @@
+{
+  "name": "Enoxaparin<->Sugammadex",
+  "Drug_A": "Enoxaparin",
+  "Drug_B": "Sugammadex",
+  "Level": "Moderate",
+  "Interaction_ID": "167597",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Sugammadex may potentiate the effects of anticoagulants. The mechanism of interaction has not been described.",
+  "Management": "Hemostasis and coagulation parameters should be closely monitored when sugammadex is administered to patients receiving therapeutic anticoagulation for a preexisting or comorbid condition; patients who have received thromboprophylaxis drugs other than heparin and LMWH; or patients who have received thromboprophylaxis with heparin or LMWH and subsequently administered 16 mg/kg of sugammadex.",
+  "References": "[1] \"Product Information. Bridion (sugammadex).\" Merck & Company Inc, Whitehouse Station, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

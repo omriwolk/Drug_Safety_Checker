@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Netupitant",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Netupitant",
+  "Level": "Moderate",
+  "Interaction_ID": "290786",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with drugs that are inhibitors of CYP450 3A4 may increase the blood concentrations of the macrolide immunosuppressants sirolimus and tacrolimus, both of which are metabolized by the isoenzyme.",
+  "Management": "The possibility of prolonged and/or increased pharmacologic effects of macrolide immunosuppressant therapy should be considered, including adverse effects such as fever, infection, diarrhea, hypokalemia, anemia, thrombocytopenia, leukopenia, and hyperlipidemia. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Prograf (tacrolimus).\" Fujisawa (2001): | [2] \"Product Information. Parlodel (bromocriptine).\" Sandoz Pharmaceuticals Corporation (2001): | [3] Christians U, Schmidt G, Bader A, et al. \"Identification of drugs inhibiting the in vitro metabolism of tacrolimus by human liver microsomes.\" Br J Clin Pharmacol 41 (1996): 187-90 | [4] \"Product Information. Rapamune (sirolimus).\" Wyeth-Ayerst Laboratories (2001): | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] \"Product Information. Qelbree (viloxazine).\" Supernus Pharmaceuticals Inc (2021):"
+}

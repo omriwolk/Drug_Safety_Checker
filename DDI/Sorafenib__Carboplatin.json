@@ -1,0 +1,12 @@
+{
+  "name": "Sorafenib<->Carboplatin",
+  "Drug_A": "Sorafenib",
+  "Drug_B": "Carboplatin",
+  "Level": "Major",
+  "Interaction_ID": "57611",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of sorafenib in combination with carboplatin and paclitaxel has been associated with an increased risk of death in patients with squamous cell lung cancer. The exact cause has not been identified, and no significant pharmacokinetic changes in any of the three drugs were observed in two phase I clinical studies.",
+  "Management": "The concomitant use of sorafenib with carboplatin and paclitaxel is contraindicated in patients with squamous cell lung cancer. Caution may be advisable when this combination is used in other malignancies.",
+  "References": "[1] Flaherty KT, Schiller J, Schuchter, et al \"A phrase I trial of the oral, multikinase inhibitor sorafenib in combination with carboplatin and paclitaxel.\" Clin Cancer Res 14 (2008): 4836-42 | [2] Scagliotti G, Novello S, von Pawel J, et al. \"Phase III study of carboplatin and paclitaxel alone or with sorafenib in advanced non-small-cell lung cancer.\" J Clin Oncol 28 (2010): 1835-42 | [3] Polcher M, Eckhardt M, Coch C, et al. \"Sorafenib in combination with carboplatin and paclitaxel as neoadjuvant chemotherapy in patients with advanced ovarian cancer.\" Cancer Chemother Pharmacol 66 (2010): 203-7 | [4] Okamoto I, Miyazaki M, Morinaga R, et al \"Phase I clinical and pharmacokinetic study of sorafenib in combination with carboplatin and paclitaxel in patients with advanced non-small cell lung cancer.\" Invest New Drugs 28 (2010): 844-53 | [5] Hauschild A, Agarwala SS, Trefzer U, et al. \"Results of a phase III, randomized, placebo-controlled study of sorafenib in combination with carboplatin and paclitaxel as second-line treatment in patients with unresectable stage III or stage IV melanoma.\" J Clin Oncol 27 (2009): 2823-30 | [6] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT. | [7] \"Product Information. Nexavar (sorafenib).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

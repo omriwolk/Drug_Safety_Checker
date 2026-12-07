@@ -1,0 +1,12 @@
+{
+  "name": "Filgrastim<->Topotecan",
+  "Drug_A": "Filgrastim",
+  "Drug_B": "Topotecan",
+  "Level": "Moderate",
+  "Interaction_ID": "182372",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with colony-stimulating factors may potentiate the risk of interstitial lung disease (ILD) associated with the use of topotecan. Concomitant administration of colony-stimulating factors with topotecan can prolong the duration of neutropenia. The mechanism of interaction has not been established.",
+  "Management": "Colony-stimulating factors should not be initiated until 24 hours after completion of a course or cycle of topotecan treatment. Patients should be monitored for pulmonary symptoms indicative of ILD such as cough, fever, dyspnea and/or hypoxia. Topotecan should be discontinued if a new diagnosis of ILD is confirmed.",
+  "References": "[1] \"Product Information. Hycamtin (topotecan).\" SmithKline Beecham, Philadelphia, PA."
+}

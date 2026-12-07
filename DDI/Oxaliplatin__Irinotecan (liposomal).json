@@ -1,0 +1,12 @@
+{
+  "name": "Oxaliplatin<->Irinotecan (liposomal)",
+  "Drug_A": "Oxaliplatin",
+  "Drug_B": "Irinotecan (liposomal)",
+  "Level": "Moderate",
+  "Interaction_ID": "148892",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Several case reports have suggested that coadministration of oxaliplatin may increase the incidence and/or severity of irinotecan-induced cholinergic syndrome. The mechanism is unknown.",
+  "Management": "Patients should be monitored for cholinergic symptoms (e.g., rhinitis, miosis, lacrimation, hypersalivation, diaphoresis, flushing, abdominal cramps, and diarrhea). Subcutaneous atropine has been used to prevent and treat symptoms.",
+  "References": "[1] Cvitkovic E, Marty M, Wasserman E, Cuvier C, Goldwasser F, Misset JL \"Re: Irinotecan-related cholinergic syndrome induced by coadministration of oxaliplatin.\" J Natl Cancer Inst 90 (1998): 1016-7 | [2] Dodds HM, Bishop JF, Rivory LP \"More about: irinotecan-related cholinergic syndrome induced by coadministration of oxaliplatin.\" J Natl Cancer Inst 91 (1999): 91-2 | [3] Valencak J, Raderer M, Kornek GV, Henja MH, Scheithauer W \"Irinotecan-related cholinergic syndrome induced by coadministration of oxaliplatin.\" J Natl Cancer Inst 90 (1998): 160"
+}

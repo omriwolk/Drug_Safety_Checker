@@ -1,0 +1,12 @@
+{
+  "name": "Mifepristone<->Selexipag",
+  "Drug_A": "Mifepristone",
+  "Drug_B": "Selexipag",
+  "Level": "Moderate",
+  "Interaction_ID": "140868",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 2C8 may increase the plasma concentrations of selexipag and its active metabolite. The interaction has not been studied; however, both selexipag and the metabolite undergo oxidative metabolism by CYP450 2C8 and 3A4.",
+  "Management": "Caution is advised when selexipag is prescribed with CYP450 2C8 inhibitors. Dosage adjustments as well as clinical and laboratory monitoring of selexipag should be considered whenever a CYP450 2C8 inhibitor is added to or withdrawn from therapy. Patients should be monitored for potentially increased side effects such as diarrhea, nausea, vomiting, flushing, anemia, and decreased appetite.",
+  "References": "[1] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA. | [2] \"Product Information. Viibryd (vilazodone).\" Trovis Pharmaceuticals LLC, New Haven, CT. | [3] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA."
+}

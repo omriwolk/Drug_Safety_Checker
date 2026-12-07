@@ -1,0 +1,12 @@
+{
+  "name": "Ramipril<->Dalteparin",
+  "Drug_A": "Ramipril",
+  "Drug_B": "Dalteparin",
+  "Level": "Moderate",
+  "Interaction_ID": "78307",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant use of angiotensin converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs) and heparin or low molecular weight heparins may increase the risk of hyperkalemia. ACE inhibitors, ARBs, and some heparins individually have been associated with increased potassium levels or hyperkalemia.",
+  "Management": "Caution is advised if ACE inhibitors or ARBs are used with heparin or low molecular weight heparin. Serum potassium and renal function should be checked regularly.",
+  "References": "[1] \"Product Information. Micardis (telmisartan).\" Boehringer-Ingelheim, Ridgefield, CT. | [2] \"Product Information. Diovan (valsartan).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Avapro (irbesartan).\" Bristol-Myers Squibb, Princeton, NJ. | [4] \"Product Information. Atacand (candesartan).\" Astra Pharmaceuticals, Wayne, PA. | [5] \"Product Information. Teveten (eprosartan).\" SmithKline Beecham, Philadelphia, PA. | [6] \"Product Information. Benicar (olmesartan).\" Sankyo Parke Davis, Parsippany, NJ. | [7] Perazella MA \"Drug-induced hyperkalemia: old culprits and new offenders.\" Am J Med 109 (2000): 307-14 | [8] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [9] \"Product Information. Cozaar (losartan).\" Merck & Co, Inc, West Point, PA. | [10] \"Product Information. Edarbi (azilsartan).\" Takeda Pharmaceuticals America, Lincolnshire, IL. | [11] Ray K, Dorman S, Watson R \"Severe hyperkalaemia due to the concomitant use of salt substitutes and ACE inhibitors in hypertension: a potentially life threatening interaction.\" J Hum Hypertens 13 (1999): 717-20 | [12] \"Product Information. Vasotec (enalapril).\" Merck & Co, Inc, West Point, PA. | [13] Good CB, McDermott L \"Diet and serum potassium in patients on ACE inhibitors.\" JAMA 274 (1995): 538"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Atazanavir<->Sodium zirconium cyclosilicate",
+  "Drug_A": "Atazanavir",
+  "Drug_B": "Sodium zirconium cyclosilicate",
+  "Level": "Moderate",
+  "Interaction_ID": "34727",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Because sodium zirconium cyclosilicate can transiently increase gastric pH, it may affect the absorption of coadministered medications that exhibit pH-dependent solubility. Altered efficacy or safety of these medications may occur when they are administered too close to the dosing of sodium zirconium cyclosilicate.",
+  "Management": "In general, concomitant oral medications should be administered at least 2 hours before or 2 hours after sodium zirconium cyclosilicate. Separation of dosing times is not needed if it has been determined that the concomitant medication does not exhibit pH-dependent solubility.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Lokelma (sodium zirconium cyclosilicate).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] \"Product Information. Lokelma (sodium zirconium cyclosilicate).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE."
+}

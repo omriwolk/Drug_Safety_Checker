@@ -1,0 +1,12 @@
+{
+  "name": "Diflunisal<->Flucytosine",
+  "Drug_A": "Diflunisal",
+  "Drug_B": "Flucytosine",
+  "Level": "Moderate",
+  "Interaction_ID": "183081",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Drugs that impair glomerular filtration may prolong the half-life of flucytosine and lead to accumulation.",
+  "Management": "Caution is advised if flucytosine is used in patients who have recently received or are receiving treatment with potentially nephrotoxic drugs (e.g., aminoglycosides; polypeptide, glycopeptide, and polymyxin antibiotics; amphotericin B; adefovir; cidofovir; tenofovir; foscarnet; cisplatin; deferasirox; gallium nitrate; lithium; mesalamine; certain immunosuppressants; intravenous bisphosphonates; intravenous pentamidine; high intravenous dosages of methotrexate; high dosages and/or chronic use of nonsteroidal anti-inflammatory agents).",
+  "References": "[1] \"Product Information. Ancobon (flucytosine).\" Roche Laboratories, Nutley, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fingolimod<->Smallpox (Vaccinia) Vaccine, Live",
+  "Drug_A": "Fingolimod",
+  "Drug_B": "Smallpox (Vaccinia) Vaccine, Live",
+  "Level": "Major",
+  "Interaction_ID": "182496",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live smallpox virus vaccine during fingolimod therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus in the presence of diminished immune competence. Fingolimod causes reversible sequestration of lymphocytes in lymphoid tissues.",
+  "Management": "Routine, nonemergency smallpox vaccination is contraindicated in patients receiving immunosuppressive therapy including fingolimod. Vaccination should be avoided during and for two months after treatment with fingolimod. In patients who have recently been vaccinated, fingolimod therapy should be postponed for one month to allow the full effect of vaccination to occur. Household contacts of immunosuppressed patients should also not be vaccinated. However, there are no absolute contraindications to vaccination if a high-risk exposure has occurred. In an outbreak emergency, smallpox vaccine is recommended for all persons, regardless of medical conditions. The risk for experiencing serious complications from the vaccine should be weighed against the risk of acquiring a potentially fatal smallpox infection.",
+  "References": "[1] \"Product Information. Gilenya (fingolimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] CDC. Centers for Disease Control and Prevention \"Smallpox vaccination clinic guide. Logistical considerations and guidance for state and local planning for emergency, large-scale, voluntary administration of smallpox vaccine in response to a smallpox outbreak. Available from: URL: http://www.bt.cdc.gov\" ([2002 Oct 16]): | [3] CDC. Centers for Disease Control and Prevention/ \"Recommendations of the advisory committtee on immunization practices (ACIP): use of vaccines and immune globulins in persons with altered immunocompetence.\" MMWR Morb Mortal Wkly Rep 42(RR-04) (1993): 1-18 | [4] \"Product Information. Dryvax (smallpox vaccine).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

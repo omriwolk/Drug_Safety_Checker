@@ -1,0 +1,12 @@
+{
+  "name": "Hepatitis A Vaccine<->Siponimod",
+  "Drug_A": "Hepatitis A Vaccine",
+  "Drug_B": "Siponimod",
+  "Level": "Moderate",
+  "Interaction_ID": "166262",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "INTERVAL: The administration of inactivated, killed, or otherwise noninfectious vaccines during siponimod therapy is generally safe but may be associated with a diminished or suboptimal immunologic response. Vaccination may be less effective during and for up to one month after discontinuation of siponimod therapy.",
+  "Management": "Immune response to vaccines may be reduced during and for up to one month after discontinuation of siponimod therapy. Treatment with siponimod should be paused 1 week prior to and for 4 weeks after vaccination.",
+  "References": "[1] \"Product Information. Mayzent (siponimod).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

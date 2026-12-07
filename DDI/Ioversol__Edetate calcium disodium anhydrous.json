@@ -1,0 +1,12 @@
+{
+  "name": "Ioversol<->Edetate calcium disodium anhydrous",
+  "Drug_A": "Ioversol",
+  "Drug_B": "Edetate calcium disodium anhydrous",
+  "Level": "Major",
+  "Interaction_ID": "95299",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of intravascular radiocontrast media with other nephrotoxic agents may potentiate the risk of contrast-induced nephropathy and renal impairment. While the condition is usually transient and asymptomatic, it can be associated with increased risk of renal failure, dialysis, prolonged hospitalization, significant long-term morbidity, and mortality.",
+  "Management": "Alternative imaging techniques that do not require contrast should be considered in patients who are at increased risk for contrast-induced nephropathy. Any repeat procedures with contrast media, if necessary, should not occur until at least 48 to 72 hours after the previous contrast exposure and renal function has fully recovered.",
+  "References": "[1] Dubrovskaya Y, Prasad N, Lee Y, Esaian D, Figueroa DA, Tam VH \"Risk factors for nephrotoxicity onset associated with polymyxin B therapy.\" J Antimicrob Chemother 70 (2015): 1903-7 | [2] Bentley ML, Corwin HL, Dasta J \"Drug-induced acute kidney injury in the critically ill adult: recognition and prevention strategies.\" Crit Care Med 38(6 Suppl) (2010): S169-74 | [3] Kellum JA, Leblanc M, Venkataraman R \"Acute renal failure.\" BMJ Clin Evid 9 (2008): 2001 | [4] van den Berk G, Tonino S, de Fijter C, Smit W, Schultz MJ \"Bench-to-bedside review: Preventative measures for contrast-induced nephropathy in critically ill patients.\" Crit Care 9 (2005): 361-70 | [5] Marcos LA, Camins BC, Ritchie DJ, Casabar E, Warren DK \"Acute renal insufficiency during telavancin therapy in clinical practice.\" J Antimicrob Chemother 67 (2012): 723-6 | [6] Bansal R, Kaplan AA, Aflieco F \"Contrast-Induced Nephropathy. Available from: URL: http://emedicine.medscape.com/article/246751-overview.\" ([2016, Jan 18]): | [7] Bennett WM, Porter GA \"Nephrotoxicity of common drugs used by urologists.\" Urol Clin North Am 17 (1990): 145-56"
+}

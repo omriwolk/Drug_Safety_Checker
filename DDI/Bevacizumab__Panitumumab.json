@@ -1,0 +1,12 @@
+{
+  "name": "Bevacizumab<->Panitumumab",
+  "Drug_A": "Bevacizumab",
+  "Drug_B": "Panitumumab",
+  "Level": "Major",
+  "Interaction_ID": "42988",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of panitumumab in combination with bevacizumab plus chemotherapy appears to reduce survival time and increase adverse reactions and deaths compared to bevacizumab plus chemotherapy alone. The mechanism has not been described.",
+  "Management": "The use of panitumumab in combination with bevacizumab and chemotherapy should generally be avoided.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] \"Product Information. Vectibix (panitumumab).\" Amgen USA, Thousand Oaks, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

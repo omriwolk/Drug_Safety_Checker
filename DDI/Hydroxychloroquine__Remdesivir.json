@@ -1,0 +1,12 @@
+{
+  "name": "Hydroxychloroquine<->Remdesivir",
+  "Drug_A": "Hydroxychloroquine",
+  "Drug_B": "Remdesivir",
+  "Level": "Major",
+  "Interaction_ID": "160438",
+  "DDInter_Level": "Major",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Coadministration with chloroquine or hydroxychloroquine may reduce the therapeutic effects of remdesivir. Drug-drug interaction studies with remdesivir have not been conducted in humans. However, in vitro data have demonstrated a dose-dependent antagonistic effect of chloroquine phosphate on the intracellular metabolic activation and antiviral activity of remdesivir.",
+  "Management": "Due to antagonism observed in vitro, concomitant use of remdesivir with chloroquine phosphate or hydroxychloroquine sulfate is not recommended.",
+  "References": "[1] US Food and Drug Administration \"Fact sheet for health care providers emergency use authorization (EUA) of remdesivir (GS-5734TM) Available from: URL: https://www.fda.gov/media/137566/download.\" ([2020, May 1]]): | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

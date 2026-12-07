@@ -1,0 +1,12 @@
+{
+  "name": "Abiraterone<->Ozanimod",
+  "Drug_A": "Abiraterone",
+  "Drug_B": "Ozanimod",
+  "Level": "Major",
+  "Interaction_ID": "1527",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong CYP450 2C8 inhibitors may increase the exposure of the active metabolites of ozanimod and the risk of adverse effects.",
+  "Management": "According to the manufacturer, coadministration of ozanimod with strong CYP450 2C8 inhibitors is not recommended.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [3] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ."
+}

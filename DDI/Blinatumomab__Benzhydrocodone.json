@@ -1,0 +1,12 @@
+{
+  "name": "Blinatumomab<->Benzhydrocodone",
+  "Drug_A": "Blinatumomab",
+  "Drug_B": "Benzhydrocodone",
+  "Level": "Moderate",
+  "Interaction_ID": "288699",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with blinatumomab may increase the plasma concentrations of drugs that are substrates of CYP450 isoenzymes. Initiation of blinatumomab treatment causes transient release of cytokines that may suppress CYP450 enzymes, although the potential for interaction has not been studied.",
+  "Management": "Caution is advised when blinatumomab is prescribed to patients receiving drugs that are metabolized by CYP450 isoenzymes, particularly those with a narrow therapeutic index such as carbamazepine, colchicine, cyclosporine, disopyramide, phenytoin, quinidine, theophylline, warfarin, macrolide immunosuppressants, vinca alkaloids, and some narcotic analgesics. Clinical and laboratory monitoring are recommended following the initiation of blinatumomab, and the individual dosage of the concomitant agents adjusted as needed.",
+  "References": "[1] \"Product Information. Blincyto (blinatumomab).\" Amgen USA (2014):"
+}

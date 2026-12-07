@@ -1,0 +1,12 @@
+{
+  "name": "Niacin<->Ethanol",
+  "Drug_A": "Niacin",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12704",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Ethanol can exacerbate the cutaneous flushing that is a common side effect of niacin. At least one case of delirium and lactic acidosis has been reported with coadministration of these drugs, although data are limited.",
+  "Management": "Coadministration should probably be discouraged, particularly since chronic consumption of large amounts of alcohol is associated with hyperlipidemia.",
+  "References": "[1] Schwab RA, Bachhuber BH \"Delirium and lactic acidosis caused by ethanol and niacin coingestion.\" Am J Emerg Med 9 (1991): 363-5"
+}

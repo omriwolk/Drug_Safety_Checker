@@ -1,0 +1,12 @@
+{
+  "name": "Everolimus<->Lemborexant",
+  "Drug_A": "Everolimus",
+  "Drug_B": "Lemborexant",
+  "Level": "Moderate",
+  "Interaction_ID": "128770",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or P-glycoprotein may increase the blood concentrations of everolimus following oral administration. Everolimus is a substrate of both the CYP450 3A4 isoenzyme and P-glycoprotein drug efflux transporter, thus their inhibition in the intestine can enhance the absorption of everolimus.",
+  "Management": "The possibility of prolonged and/or increased pharmacologic effects of everolimus therapy should be considered during coadministration with CYP450 3A4 and/or P-glycoprotein inhibitors, including adverse effects such as pneumonitis, stomatitis, infection, dyspnea, diarrhea, anemia, leucopenia, thrombocytopenia, hyperglycemia, and hyperlipidemia. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Afinitor (everolimus).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Mavyret (glecaprevir-pibrentasvir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

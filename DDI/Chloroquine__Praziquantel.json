@@ -1,0 +1,12 @@
+{
+  "name": "Chloroquine<->Praziquantel",
+  "Drug_A": "Chloroquine",
+  "Drug_B": "Praziquantel",
+  "Level": "Moderate",
+  "Interaction_ID": "63178",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The concomitant administration of chloroquine may decrease bioavailability and serum concentrations of praziquantel. The mechanism for this interaction has not been delineated. Because hydroxychloroquine and chloroquine have similar structures and pharmacokinetic parameters, a similar interaction may be observed with hydroxychloroquine.",
+  "Management": "Caution and monitoring is recommended whenever hydroxychloroquine or chloroquine is used concomitantly with praziquantel. Clinical and laboratory monitoring should be considered for praziquantel whenever hydroxychloroquine or chloroquine is added to or withdrawn from therapy with praziquantel, and the dosage adjusted as necessary.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Masimirembwa CM, Naik YS, Hasler JA \"The effect of chloroquine on the pharmacokinetics and metabolism of praziquantel in rats and in humans.\" Biopharm Drug Dispos 15 (1994): 33-43 | [3] \"Product Information. Plaquenil (R). (hydroxychloroquine).\" Sanofi Winthrop Pharmaceuticals, New York, NY. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [6] Castro N, Medina R, Sotelo J, Jung H \"Bioavailability of praziquantel increases with concomitant administration of food.\" Antimicrob Agents Chemother 44 (2000): 2903-4 | [7] Castro N, Jung H, Medina R, Gonzalez-Esquivel D, Lopez M, Sotelo J \"Interaction between grapefruit juice and praziquantel in humans.\" Antimicrob Agents Chemother 46 (2002): 1614-6 | [8] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Midazolam<->Dexamethasone",
+  "Drug_A": "Midazolam",
+  "Drug_B": "Dexamethasone",
+  "Level": "Minor",
+  "Interaction_ID": "39309",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Certain corticosteroids may decrease the plasma concentration of some benzodiazepines. The mechanism is related to induction of hepatic cytochrome P450 enzymes responsible for benzodiazepine metabolism. The clinical significance may depend on the dosage and duration of corticosteroid therapy and be of greater importance with oral administration of benzodiazepines.",
+  "Management": "-",
+  "References": "[1] Villikka K, Kivisto KT, Neuvonen PJ \"The effect of dexamethasone on the pharmacokinetics of triazolam.\" Pharmacol Toxicol 83 (1998): 135-8 | [2] Nakajima M, Suzuki T, Sasaki T, Yokoi T, Hosoyamada A, Yamamoto T, Kuroiwa Y \"Effects of chronic administration of glucocorticoid on midazolam pharmacokinetics in humans.\" Ther Drug Monit 21 (1999): 507-13 | [3] Hukkinen SK, Varhe A, Olkkola KT, Neuvonen PJ \"Plasma concentrations of triazolam are increased by concomitant ingestion of grapefruit juice.\" Clin Pharmacol Ther 58 (1995): 127-31 | [4] Kupferschmidt HHT, Ha HR, Ziegler WH, Meier PJ, Krahenbuhl S \"Interaction between grapefruit juice and midazolam in humans.\" Clin Pharmacol Ther 58 (1995): 20-8 | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77 | [6] \"Product Information. Valium (diazepam).\" Roche Laboratories, Nutley, NJ. | [7] \"Product Information. Xanax (alprazolam).\" Pharmacia and Upjohn, Kalamazoo, MI. | [8] \"Grapefruit juice interactions with drugs.\" Med Lett Drugs Ther 37 (1995): 73-4 | [9] \"Product Information. Halcion (triazolam).\" Pharmacia and Upjohn, Kalamazoo, MI."
+}

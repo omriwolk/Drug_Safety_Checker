@@ -1,0 +1,12 @@
+{
+  "name": "Capreomycin<->Amphotericin B (lipid complex)",
+  "Drug_A": "Capreomycin",
+  "Drug_B": "Amphotericin B (lipid complex)",
+  "Level": "Moderate",
+  "Interaction_ID": "24505",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Increased adverse effects are possible when glycopeptide antibiotics are administered concomitantly with other potentially nephrotoxic and neurotoxic drugs.",
+  "Management": "If these drugs must be used together, renal function, auditory and vestibular function, and serum drug concentrations should be monitored.",
+  "References": "[1] Dubrovskaya Y, Prasad N, Lee Y, Esaian D, Figueroa DA, Tam VH \"Risk factors for nephrotoxicity onset associated with polymyxin B therapy.\" J Antimicrob Chemother 70 (2015): 1903-7 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Vancocin (vancomycin).\" Lilly, Eli and Company, Indianapolis, IN."
+}

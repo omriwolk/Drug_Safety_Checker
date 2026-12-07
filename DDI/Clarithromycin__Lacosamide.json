@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Lacosamide",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Lacosamide",
+  "Level": "Moderate",
+  "Interaction_ID": "126846",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of strong inhibitors of CYP450 3A4 and/or CYP450 2C9 in patients with renal or hepatic impairment may significantly increase lacosamide plasma concentrations and increase the risk of lacosamide toxicity. The presumed mechanism is additive reduction in lacosamide clearance.",
+  "Management": "For patients with renal and/or hepatic impairment concomitantly receiving a strong CYP450 3A4 and/or CYP450 2C9 inhibitor, lacosamide dose reductions in addition to those recommended for renal and/or hepatic impairment may be necessary. Manufacturer labeling should be consulted for dose recommendations in renal and/or hepatic impairment. Patients should be advised to notify their physician if they experience dizziness, lightheadedness, fainting, or irregular heartbeat. Lacosamide dose adjustments may be necessary whenever a strong CYP450 3A4 and/or 2C9 inhibitor is added to or withdrawn from therapy in patients with renal and/or hepatic impairment.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Vimpat (lacosamide).\" UCB Pharma Inc, Smyrna, GA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Zokinvy (lonafarnib).\" Eiger BioPharmaceuticals, Palo Alto, CA."
+}

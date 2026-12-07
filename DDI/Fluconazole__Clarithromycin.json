@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Clarithromycin",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Clarithromycin",
+  "Level": "Minor",
+  "Interaction_ID": "67808",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Fluconazole may increase plasma concentrations of clarithromycin when coadministered. The mechanism of the interaction is unknown. Observation for clarithromycin adverse effects is recommended if these drugs are given together.",
+  "Management": "-",
+  "References": "[1] Gustavson LE, Shi H, Palmer RN, Siepman NC, Craft JC \"Drug interactions between claarithromycin and fluconazole in healthy subjects.\" Clin Pharmacol Ther 59 (1996): 185 | [2] Cheng KL, Nafziger AN, Peloquin CA, Amsden GW \"Effect of grapefruit juice on clarithromycin pharmacokinetics.\" Antimicrob Agents Chemother 42 (1998): 927-9"
+}

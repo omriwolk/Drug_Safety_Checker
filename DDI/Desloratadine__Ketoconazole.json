@@ -1,0 +1,12 @@
+{
+  "name": "Desloratadine<->Ketoconazole",
+  "Drug_A": "Desloratadine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Minor",
+  "Interaction_ID": "83871",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Erythromycin and ketoconazole may increase the plasma concentrations of desloratadine and its metabolite. The probable mechanism is inhibition of CYP450 hepatic metabolism, although the isoenzymes responsible for desloratadine metabolism have not been identified. There were no clinically significant adverse effects associated with this interaction. Clinical monitoring of patient response and tolerance is recommended when erythromycin or ketoconazole are administered with desloratadine.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Clarinex (desloratadine).\" Schering Corporation, Kenilworth, NJ."
+}

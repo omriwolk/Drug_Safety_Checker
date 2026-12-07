@@ -1,0 +1,12 @@
+{
+  "name": "Cimetidine<->Ferrous gluconate",
+  "Drug_A": "Cimetidine",
+  "Drug_B": "Ferrous gluconate",
+  "Level": "Minor",
+  "Interaction_ID": "65594",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data have suggested that concurrent administration of cimetidine may reduce the bioavailability of orally administered iron. Some investigators have suggested that cimetidine-induced increases in gastric pH may reduce the solubility of iron salts, which leads to decreased absorption. Based on existing evidence, no intervention (e.g., separating times of administration) appears to be necessary during concomitant use of cimetidine and iron products unless an interaction is suspected.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Tagamet (cimetidine).\" SmithKline Beecham, Philadelphia, PA. | [2] Partlow ES, Campbell NRC, Chan SC, Pap KM, Granberg K, Hasinoff BB \"Ferrous sulfate does not reduce serum levels of famotidine or cimetidine after concurrent ingestion.\" Clin Pharmacol Ther 59 (1996): 389-93 | [3] Bianchi FM, Cavassini GB, Leo P \"Iron protein succynilate in the treatment of iron deficiency: potential interaction with H2-receptor antagonists.\" Int J Clin Pharmacol Ther Toxicol 31 (1993): 209-17 | [4] Rosner F \"Cimetidine and iron absorption.\" Lancet 1 (1978): 95"
+}

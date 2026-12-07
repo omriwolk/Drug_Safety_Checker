@@ -1,0 +1,12 @@
+{
+  "name": "Milrinone<->Anagrelide",
+  "Drug_A": "Milrinone",
+  "Drug_B": "Anagrelide",
+  "Level": "Moderate",
+  "Interaction_ID": "24844",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Anagrelide is an inhibitor of cyclic AMP phosphodiesterase (PDE) III and may potentiate the pharmacologic effects of drugs with similar properties such as inotropes milrinone, enoximone, inamrinone, olprinone, and cilostazol. Anagrelide alone has been associated with cardiovascular side effects such as vasodilation, palpitations, tachycardia, congestive heart failure, myocardial infarction, cardiomyopathy, cardiomegaly, complete heart block, and atrial fibrillation.",
+  "Management": "Caution is advised if anagrelide is coadministered with other inotropes or inhibitors. The risk of potentially additive cardiovascular adverse effects should be considered.",
+  "References": "[1] \"Product Information. Agrylin (anagrelide).\" Roberts Pharmaceutical Corporation, Eatontown, NJ."
+}

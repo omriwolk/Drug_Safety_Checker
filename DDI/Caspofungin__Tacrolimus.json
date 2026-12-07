@@ -1,0 +1,12 @@
+{
+  "name": "Caspofungin<->Tacrolimus",
+  "Drug_A": "Caspofungin",
+  "Drug_B": "Tacrolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "168137",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Caspofungin may reduce the plasma concentrations of tacrolimus. The mechanism of this potential interaction is unknown. In vitro studies indicate that caspofungin is not an inhibitor of any enzyme in the CYP450 system.",
+  "Management": "During concomitant therapy, tacrolimus blood levels should be monitored as usual and the dosage adjusted accordingly, particularly following initiation or discontinuation of caspofungin therapy in patients who are stabilized on tacrolimus.",
+  "References": "[1] \"Product Information. Cancidas (caspofungin)\" Merck & Co, Inc, West Point, PA. | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL."
+}

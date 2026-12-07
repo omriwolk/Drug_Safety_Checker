@@ -1,0 +1,12 @@
+{
+  "name": "Norgestimate<->Miltefosine",
+  "Drug_A": "Norgestimate",
+  "Drug_B": "Miltefosine",
+  "Level": "Moderate",
+  "Interaction_ID": "292802",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The vomiting and/or diarrhea that commonly occur during miltefosine therapy may affect the absorption of oral contraceptives, potentially compromising their efficacy.",
+  "Management": "Female patients receiving oral contraceptives should be advised to use additional non-hormonal or alternative method(s) of effective contraception if vomiting or diarrhea occurs during miltefosine therapy. This is particularly important because miltefosine may cause fetal harm. Teratogenicity and fetal death were observed in animals administered miltefosine at dosages lower than the recommended human dosage. Females of reproductive potential should use effective contraception during miltefosine therapy and for 5 months after completion of therapy.",
+  "References": "[1] \"Product Information. Impavido (miltefosine).\" Paladin Therapeutics Inc (2014):"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Avanafil<->Fedratinib",
+  "Drug_A": "Avanafil",
+  "Drug_B": "Fedratinib",
+  "Level": "Major",
+  "Interaction_ID": "36347",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 3A4 may increase the plasma concentrations of avanafil, which is primarily metabolized by the isoenzyme.",
+  "Management": "The dosage of avanafil should not exceed 50 mg once every 24 hours when used in combination with moderate CYP450 3A4 inhibitors.",
+  "References": "[1] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [2] \"Product Information. Stendra (avanafil).\" Vivus Inc, Mountain View, CA. | [3] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [4] \"Product Information. Viagra (sildenafil).\" Pfizer US Pharmaceuticals, New York, NY. | [5] \"Product Information. Levitra (vardenafil).\" Bayer, West Haven, CT. | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

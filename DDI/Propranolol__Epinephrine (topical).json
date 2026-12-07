@@ -1,0 +1,12 @@
+{
+  "name": "Propranolol<->Epinephrine (topical)",
+  "Drug_A": "Propranolol",
+  "Drug_B": "Epinephrine (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "158002",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of non-cardioselective beta-blockers, such as propranolol, with topical solutions containing epinephrine may enhance the hypertensive effect of epinephrine, which may increase the risk of cardiac arrest and hypertensive stroke. The mechanism of this interaction involves beta-blocker antagonism of epinephrine's beta-agonist effects which results in unopposed alpha-stimulated vasoconstriction and reflexive decreases in heart rate.",
+  "Management": "Caution and close monitoring of cardiovascular status (i.e., blood pressure, heart rate) are recommended when topical solutions containing epinephrine are administered to patients treated with non-cardioselective beta-blockers. Some authorities recommend avoiding treatment with topical solutions containing epinephrine (AU; Laceraine Topical Wound Anaesthetic(R)) in patients receiving a non-cardioselective beta-blocker.",
+  "References": "[1] Houben H, Thien TH, De Boo TH, et al \"Influence of selective and non-selective beta-adrenoceptor blockade on the haemodynamic effect of adrenaline during combined antihypertensive drug therapy.\" Clin Sci 57 (1979): s397-9 | [2] Gandy W \"Severe epinephrine-propanolol interaction.\" Ann Emerg Med 18 (1989): 98-9 | [3] Houben H, Thien T, De Boo T, Lemmens W, Van Herwaarden CL, Fennis JF, Van 't Laar A \"Influence of selective and non-selective beta-adrenoreceptor blockade on the haemodynamic effect of adrenaline during combined antihypertensive drug therapy.\" Clin Sci 57 (1979): s397-9 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Foster CA, Aston SJ \"Propranolol-epinephrine interaction: a potential disaster.\" Plast Reconstr Surg 72 (1983): 74-8 | [6] van Herwaarden CL, Binkhorst RA, Fennis JF, van 't Laar A \"Effects of adrenaline during treatment with propranolol and metoprolol.\" Br Med J 2 (1977): 1029 | [7] Ichinohe T, Igarashi O, Kaneko Y \"The influence of propranolol on the cardiovascular effects and plasma clearance of epinephrine.\" Anesth Prog 38 (1991): 217-20"
+}

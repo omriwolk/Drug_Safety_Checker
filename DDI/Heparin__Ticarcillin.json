@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Ticarcillin",
+  "Drug_A": "Heparin",
+  "Drug_B": "Ticarcillin",
+  "Level": "Minor",
+  "Interaction_ID": "113655",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Case reports have suggested that intravenous penicillins may intensify the effect of heparin by inhibition of platelet aggregation; however, causality has not been clearly determined. Patients should be monitored for bleeding problems. Protamine sulfate may be useful for clinically important bleeding.",
+  "Management": "-",
+  "References": "[1] Wisloff F, Larsen JP, Dahle A, Lie M, Godal HC \"Effect of prophylactic high-dose treatment with ampicillin and cloxacillin on bleeding time and bleeding in patients undergoing elective vascular surgery.\" Scand J Haematol 31 (1983): 97-101 | [2] Brown CH, Natelson EA, Bradshaw W, Williams TW, Alfrey CP \"The hemostatic defect produced by carbenicillin.\" N Engl J Med 291 (1974): 265-70 | [3] Tabernero JM, Corbacho RL, Sanchez S, et al \"Effects of carbenicillin on blood coagulation: a study in patients with chronic renal failure.\" Clin Nephrol 11 (1979): 31-4"
+}

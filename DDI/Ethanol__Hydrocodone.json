@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Hydrocodone",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Hydrocodone",
+  "Level": "Major",
+  "Interaction_ID": "12597",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Alcohol may potentiate the central nervous system (CNS) depressant effects of opioid analgesics including hydrocodone. Concomitant use may result in additive CNS depression and impairment of judgment, thinking, and psychomotor skills. In more severe cases, hypotension, respiratory depression, profound sedation, coma, or even death may occur. Consumption of alcohol while taking some sustained-release formulations of hydrocodone may cause rapid release of the drug, resulting in high systemic levels of hydrocodone that may be potentially lethal. Alcohol apparently can disrupt the release mechanism of some sustained-release formulations.",
+  "Management": "Patients taking sustained-release formulations of hydrocodone should not consume alcohol or use medications that contain alcohol. In general, potent narcotics such as hydrocodone should not be combined with alcohol.",
+  "References": "[1] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA. | [2] \"Product Information. Zohydro ER (HYDROcodone).\" Zogenix, Inc, San Diego, CA."
+}

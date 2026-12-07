@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Artesunate",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Artesunate",
+  "Level": "Moderate",
+  "Interaction_ID": "100725",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with ritonavir may decrease the peak plasma concentration (Cmax) and systemic exposure (AUC) of dihydroartemisinin (DHA), an active metabolite of artesunate. The mechanism is unknown. According to the manufacturer, this reduction in pharmacokinetic parameters is also likely to occur with IV artesunate. Reduced efficacy of artesunate may occur.",
+  "Management": "The potential for diminished pharmacologic effects of artesunate should be considered during coadministration with ritonavir. Alternative treatments may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Artesunate (artesunate).\" Amivas, Frederick, MD. | [2] \"Product Information. Kaletra (lopinavir-ritonavir)\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Norvir (ritonavir).\" Abbott Pharmaceutical, Abbott Park, IL."
+}

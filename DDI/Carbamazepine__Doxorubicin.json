@@ -1,0 +1,12 @@
+{
+  "name": "Carbamazepine<->Doxorubicin",
+  "Drug_A": "Carbamazepine",
+  "Drug_B": "Doxorubicin",
+  "Level": "Moderate",
+  "Interaction_ID": "56307",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Limited data suggest that coadministration with cisplatin and/or doxorubicin may decrease the plasma concentrations and pharmacologic effects of carbamazepine. The exact mechanism of interaction is unknown.",
+  "Management": "Serum carbamazepine levels should be monitored more closely during therapy with cisplatin and/or doxorubicin. Dosage adjustments may be required.",
+  "References": "[1] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [2] Neef C, de Voogd-van der Straaten \"An interaction between cytostatic and anticonvulsant drugs.\" Clin Pharmacol Ther 43 (1988): 372-5 | [3] Garg SK, Kumar N, Bhargava VK, Prabhakar SK \"Effect of grapefruit juice on carbamazepine bioavailability in patients with epilepsy.\" Clin Pharmacol Ther 64 (1998): 286-8 | [4] \"Product Information. Tegretol (carbamazepine).\" Novartis Pharmaceuticals, East Hanover, NJ. | [5] Bailey DG, Dresser GR, Kreeft JH, Munoz C, Freeman DJ, Bend JR \"Grapefruit-felodipine interaction: Effect of unprocessed fruit and probable active ingredients.\" Clin Pharmacol Ther 68 (2000): 468-77"
+}

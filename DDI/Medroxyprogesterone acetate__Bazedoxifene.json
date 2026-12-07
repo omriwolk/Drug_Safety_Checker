@@ -1,0 +1,12 @@
+{
+  "name": "Medroxyprogesterone acetate<->Bazedoxifene",
+  "Drug_A": "Medroxyprogesterone acetate",
+  "Drug_B": "Bazedoxifene",
+  "Level": "Moderate",
+  "Interaction_ID": "295251",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The use of bazedoxifene-conjugated estrogens in combination with progestins has not been evaluated. Safety and efficacy of this combination are unknown.",
+  "Management": "Women treated with bazedoxifene-conjugated estrogens should not receive progestins, which have often been used to mitigate the risk of endometrial cancer associated with estrogen therapy in patients with an intact uterus. Since the bazedoxifene component is intended to reduce the risk of endometrial hyperplasia, a possible precursor to endometrial cancer, there should be no need for progestin therapy under such circumstances.",
+  "References": "[1] \"Product Information. Duavee (bazedoxifene-conjugated estrogens).\" Pfizer U.S. Pharmaceuticals Group (2013):"
+}

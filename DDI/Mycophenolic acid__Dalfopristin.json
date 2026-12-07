@@ -1,0 +1,12 @@
+{
+  "name": "Mycophenolic acid<->Dalfopristin",
+  "Drug_A": "Mycophenolic acid",
+  "Drug_B": "Dalfopristin",
+  "Level": "Moderate",
+  "Interaction_ID": "297593",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Theoretically, drugs that alter the gastrointestinal flora (e.g., antibiotics) may reduce the oral bioavailability of mycophenolic acid products.",
+  "Management": "Close clinical and laboratory monitoring for evidence of diminished immunosuppressive effect of mycophenolic acid is recommended during concomitant therapy with anti-infective agents.",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories (2001): | [2] \"Product Information. Myfortic (mycophenolic acid).\" Novartis Pharmaceuticals (2004):"
+}

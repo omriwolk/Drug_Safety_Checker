@@ -1,0 +1,12 @@
+{
+  "name": "Gemfibrozil<->Enzalutamide",
+  "Drug_A": "Gemfibrozil",
+  "Drug_B": "Enzalutamide",
+  "Level": "Moderate",
+  "Interaction_ID": "178120",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inhibitors of CYP450 2C8 may significantly increase the plasma concentrations of enzalutamide, which is primarily metabolized by the isoenzyme.",
+  "Management": "The use of enzalutamide in combination with potent CYP450 2C8 inhibitors such as gemfibrozil should generally be avoided. If concomitant use is required, a reduction of the enzalutamide dosage to 80 mg once daily is recommended. Following discontinuation of the potent CYP450 2C8 inhibitor, the enzalutamide dosage should be returned to that used prior to initiation of the inhibitor.",
+  "References": "[1] \"Product Information. Xtandi (enzalutamide).\" Astellas Pharma US, Inc, Deerfield, IL."
+}

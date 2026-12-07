@@ -1,0 +1,12 @@
+{
+  "name": "Didanosine<->Ketoconazole",
+  "Drug_A": "Didanosine",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "86298",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The buffer system of didanosine may reduce absorption of ketoconazole by increasing gastric pH.",
+  "Management": "Separation of doses by two hours is recommended. It may be preferable to give the ketoconazole dose first. Fluconazole does not appear to interact with didanosine. Patients should be monitored for altered antifungal effects.",
+  "References": "[1] Moreno F, Hardin TC, Rimaldi MG, Graybill JR \"Itraconazole-didanosine excipient interaction.\" JAMA 269 (1993): 1508 | [2] May DB, Drew RH, Yedinak KC, Bartlett JA \"Effect of simultaneous didanosine administration on itraconazole absorption in healthy volunteers.\" Pharmacotherapy 14 (1994): 509-13 | [3] \"Product Information. Videx (didanosine).\" Bristol-Myers Squibb, Princeton, NJ."
+}

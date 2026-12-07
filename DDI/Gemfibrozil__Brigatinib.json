@@ -1,0 +1,12 @@
+{
+  "name": "Gemfibrozil<->Brigatinib",
+  "Drug_A": "Gemfibrozil",
+  "Drug_B": "Brigatinib",
+  "Level": "Minor",
+  "Interaction_ID": "15870",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Gemfibrozil, a potent CYP450 2C8 inhibitor, has been reported to decrease (rather than increase) the plasma concentrations of brigatinib, which is a substrate of the isoenzyme in vitro.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA. | [2] \"Product Information. Alunbrig (brigatinib).\" Ariad Pharmaceuticals Inc, Cambridge, MA."
+}

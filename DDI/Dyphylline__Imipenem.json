@@ -1,0 +1,12 @@
+{
+  "name": "Dyphylline<->Imipenem",
+  "Drug_A": "Dyphylline",
+  "Drug_B": "Imipenem",
+  "Level": "Moderate",
+  "Interaction_ID": "188056",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Some case reports suggest an increased risk of seizures when theophylline and imipenem are coadministered. The mechanism is unknown. Patients receiving large doses of either drug and/or with renal dysfunction may be at a higher risk.",
+  "Management": "Dosing should be individualized and patients should be closely monitored for signs of neurotoxicity (e.g., confusion, seizures, myoclonic activity).",
+  "References": "[1] Semel JD, Allen N \"Seizures in patients simultaneously receiving theophylline and imipenem or ciprofloxacin or metronidazole.\" South Med J 84 (1991): 465-8 | [2] Jonkman JH, Sollie FA, Sauter R, Steinijans VW \"The influence of caffeine on the steady-state pharmacokinetics of theophylline.\" Clin Pharmacol Ther 49 (1991): 248-55 | [3] Sato J, Nakata H, Owada E, Kikuta T, Umetsu M, Ito K \"Influence of usual intake of dietary caffeine on single-dose kinetics of theophylline in healthy human subjects.\" Eur J Clin Pharmacol 44 (1993): 295-8 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67"
+}

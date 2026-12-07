@@ -1,0 +1,12 @@
+{
+  "name": "Cyclosporine<->Stiripentol",
+  "Drug_A": "Cyclosporine",
+  "Drug_B": "Stiripentol",
+  "Level": "Moderate",
+  "Interaction_ID": "77243",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "The concomitant administration of stiripentol may increase plasma concentrations and toxic effects of certain hepatically metabolized drugs including ergot alkaloids, quinidine, immunosuppressants, and statins. The mechanism is inhibition of CYP450 3A4 metabolism by stiripentol.",
+  "Management": "The manufacturer recommends that concomitant use should be avoided, unless strictly necessary.",
+  "References": "[1] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [2] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [3] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [6] \"Product Information. Diacomit (stiripentol).\" Biocodex Inc, Creswell, OR."
+}

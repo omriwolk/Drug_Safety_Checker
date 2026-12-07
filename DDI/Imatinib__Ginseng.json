@@ -1,0 +1,12 @@
+{
+  "name": "Imatinib<->Ginseng",
+  "Drug_A": "Imatinib",
+  "Drug_B": "Ginseng",
+  "Level": "Major",
+  "Interaction_ID": "187983",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of ginseng with imatinib may increase the plasma concentrations and risk of adverse effects associated with imatinib. The proposed mechanism involves inhibition by ginseng of the CYP450 3A4- and/or P-glycoprotein (P-gp)-mediated metabolism of imatinib.",
+  "Management": "Monitor patients closely for signs and symptoms of imatinib-induced toxicity (e.g., hepatotoxicity) during coadministration with ginseng.",
+  "References": "[1] Bilgi N, Bell K, Ananthakrishnan AN, Atallah E \"Imatinib and Panax ginseng: a potential interaction resulting in liver toxicity.\" Ann Pharmacother 44 (2010): 926-8 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Gleevec (imatinib mesylate).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

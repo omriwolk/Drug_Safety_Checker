@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Cefoxitin",
+  "Drug_A": "Heparin",
+  "Drug_B": "Cefoxitin",
+  "Level": "Minor",
+  "Interaction_ID": "60267",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Cefoxitin has been associated with an increase in prothrombin time and episodes of bleeding. These effects may potentiate the effects of heparin. Usually, no special management is necessary, but the patient should be monitored for bleeding if cefoxitin and heparin must be given together. Vitamin K has been successfully used to treat cephalosporin-induced coagulopathies.",
+  "Management": "-",
+  "References": "[1] Reddy J, Bailey RR \"Vitamin K deficiency developing in patients with renal failure treated with cephalosporin antibiotics.\" N Z Med J 92 (1980): 378-80 | [2] Angaran DM, Dias VC, Arom KV, et al \"The comparative influence of prophylactic antibiotics on the prothrombin response to warfarin in the postoperative prosthetic cardiac valve patient.\" Ann Surg 206 (1987): 155-61"
+}

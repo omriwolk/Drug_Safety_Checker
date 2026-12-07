@@ -1,0 +1,12 @@
+{
+  "name": "Diazoxide<->Hydralazine",
+  "Drug_A": "Diazoxide",
+  "Drug_B": "Hydralazine",
+  "Level": "Moderate",
+  "Interaction_ID": "85576",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The hypotensive effects of diazoxide and other vasodilator or catecholamine-depleting agents may be additive. Cases of fatal hypotension have been reported with the use of parenteral diazoxide and hydralazine. Although oral diazoxide does not significantly affect blood pressure, its drug product labeling cautions that it may enhance the antihypertensive effects of other medications..",
+  "Management": "Blood pressure monitoring may be advisable during coadministration.",
+  "References": "[1] Henrich WL, Cronin R, Miller PD, Anderson RJ \"Hypotensive sequelae of diazoxide and hydralazine therapy.\" JAMA 237 (1977): 264-5 | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Davey M, Moodley J, Soutter P \"Adverse effects of a combination of diazoxide and hydrallazine therapy.\" S Afr Med J 59 (1981): 496-7 | [4] \"Product Information. Proglycem (diazoxide).\" Teva Pharmaceuticals USA, North Wales, PA. | [5] Mizroch S, Yurasek M \"Hypotension and bradycardia following diazoxide and hydralazine therapy.\" JAMA 237 (1977): 2471-2"
+}

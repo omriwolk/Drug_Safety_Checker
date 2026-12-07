@@ -1,0 +1,12 @@
+{
+  "name": "Secobarbital<->Apremilast",
+  "Drug_A": "Secobarbital",
+  "Drug_B": "Apremilast",
+  "Level": "Moderate",
+  "Interaction_ID": "29355",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of apremilast, which is primarily metabolized by the isoenzyme in vitro.",
+  "Management": "The possibility of a diminished therapeutic response to apremilast should be considered during coadministration with CYP450 3A4 inducers. Pharmacologic effects of apremilast should be monitored more closely following the initiation or withdrawal of a CYP450 3A4 inducer.",
+  "References": "[1] \"Product Information. Otezla (apremilast).\" Celgene Corporation, Summit, NJ."
+}

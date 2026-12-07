@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Amprenavir",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Amprenavir",
+  "Level": "Minor",
+  "Interaction_ID": "182974",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "The coadministration with drugs that are inhibitors of the CYP450 3A4 enzymatic pathway may increase the plasma concentrations of amprenavir, which is metabolized by CYP450 3A4. The possibility of prolonged and/or increased pharmacologic effects of amprenavir should be considered. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate whenever a CYP450 3A4 inhibitor is added to or withdrawn from therapy. Patients should be advised to notify their physician if they experience nausea, vomiting, diarrhea, or a rash.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [3] Demarles D, Gillotin C, Bonaventure-Paci S, Vincent I, Fosse S, Taburet AM \"Single-dose pharmacokinetics of amprenavir coadministered with grapefruit juice.\" Antimicrob Agents Chemother 46 (2002): 1589-1590"
+}

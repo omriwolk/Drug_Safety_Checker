@@ -1,0 +1,12 @@
+{
+  "name": "Cidofovir<->Cabozantinib",
+  "Drug_A": "Cidofovir",
+  "Drug_B": "Cabozantinib",
+  "Level": "Moderate",
+  "Interaction_ID": "53014",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration of cabozantinib with multidrug resistance-associated proteins (MRP2) inhibitors may increase exposure and toxicity of cabozantinib. In vitro studies have shown MRP2 inhibitors may increase the plasma concentrations of cabozantinib, a MRP2 substrate.",
+  "Management": "Caution is advised if cabozantinib is used concomitantly with a MRP2 inhibitor. Monitor for cabozantinib toxicity, such as gastrointestinal perforations and fistulas, hemorrhage, thrombotic events, hypertension, diarrhea, and palmar-plantar erythrodysesthesia. Dose reductions, interruption or discontinuation of cabozantinib may be necessary if toxicity occurs.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Cabometyx (cabozantinib).\" Exelixis Inc, S San Francisco, CA. | [5] \"Product Information. Cometriq (cabozantinib).\" Exelixis Inc, S San Francisco, CA."
+}

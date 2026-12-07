@@ -1,0 +1,12 @@
+{
+  "name": "Artemether<->Tazemetostat",
+  "Drug_A": "Artemether",
+  "Drug_B": "Tazemetostat",
+  "Level": "Moderate",
+  "Interaction_ID": "293498",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with tazemetostat may decrease the plasma concentrations of drugs that are primarily metabolized by the CYP450 3A4 isoenzyme. The proposed mechanism is increased clearance due to induction of CYP450 3A4 by tazemetostat.",
+  "Management": "Caution is advised when tazemetostat is used concomitantly with drugs that undergo metabolism by CYP450 3A4. Dose adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever tazemetostat is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Tazverik (tazemetostat).\" Epizyme, Inc (2020):"
+}

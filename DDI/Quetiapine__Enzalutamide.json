@@ -1,0 +1,12 @@
+{
+  "name": "Quetiapine<->Enzalutamide",
+  "Drug_A": "Quetiapine",
+  "Drug_B": "Enzalutamide",
+  "Level": "Major",
+  "Interaction_ID": "158709",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of quetiapine, which is primarily metabolized by the isoenzyme. The interaction has also been reported with phenytoin, another potent CYP450 3A4 inducer.",
+  "Management": "Increased dosages of quetiapine may be required during chronic treatment (greater than 7 to 14 days) with potent CYP450 3A4 inducers. The manufacturer recommends an increase of up to 5-fold the original dosage of quetiapine. Further adjustments should be made based on clinical response and tolerance. Continued treatment at higher dosages should only be considered following careful consideration of risks and benefits. When the CYP450 3A4 inducer is discontinued, the dosage of quetiapine should be reduced to the original level within 7 to 14 days.",
+  "References": "[1] \"Quetiapine for schizophrenia.\" Med Lett Drugs Ther 39 (1997): 117-8 | [2] \"Product Information. Seroquel (quetiapine).\" Zeneca Pharmaceuticals, Wilmington, DE. | [3] Wong YWJ, Yeh C, Thyrum PT \"The effects of concomitant phenytoin administration on the steady-state pharmacokinetics of quetiapine.\" J Clin Psychopharmacol 21 (2001): 89-93 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Grimm SW, Richtand NM, Winter HR, Stams KR, Reele SB \"Effects of cytochrome P450 3A modulators ketoconazole and carbamazepine on quetiapine pharmacokinetics.\" Br J Clin Pharmacol 61 (2006): 58-69 | [6] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

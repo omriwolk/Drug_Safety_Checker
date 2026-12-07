@@ -1,0 +1,12 @@
+{
+  "name": "Carmustine<->Cimetidine",
+  "Drug_A": "Carmustine",
+  "Drug_B": "Cimetidine",
+  "Level": "Major",
+  "Interaction_ID": "59068",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with cimetidine may potentiate the myelosuppressive effects of systemic carmustine. The exact mechanism of interaction is unknown, but may involve additive myelosuppression or inhibition by cimetidine of the hepatic clearance of carmustine.",
+  "Management": "Caution is advised if systemic carmustine is used in combination with cimetidine. Patients should be closely monitored for the development of delayed myelosuppression that may occur 4 to 6 weeks after carmustine administration. Blood counts are recommended weekly for at least 6 weeks after a dose. Alternatively, other H2-receptor antagonists such as ranitidine and famotidine may be considered in patients who require treatment with carmustine, since they have not been reported to cause the interaction and generally have minimal effects on hepatic metabolism.",
+  "References": "[1] Selker RG, Moore P, LoDolce D \"Bone-marrow depression with cimetidine plus carmustine.\" N Engl J Med 299 (1978): 834 | [2] \"Product Information. BiCNU (carmustine).\" Bristol-Myers Squibb, Princeton, NJ. | [3] Volkin RL, Shadduck RK, Winkelstein A, Zeigler ZR, Selker RG \"Potentiation of carmustine-cranial irradiation-induced myelosuppression by cimetidine.\" Arch Intern Med 142 (1982): 243-5 | [4] \"Product Information. Gliadel Wafer (carmustine).\" Rhone-Poulenc Rorer, Collegeville, PA. | [5] Feagin OT \"Alternative mechanisms for severe neutropenia.\" Arch Intern Med 142 (1982): 1971"
+}

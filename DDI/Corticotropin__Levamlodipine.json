@@ -1,0 +1,12 @@
+{
+  "name": "Corticotropin<->Levamlodipine",
+  "Drug_A": "Corticotropin",
+  "Drug_B": "Levamlodipine",
+  "Level": "Moderate",
+  "Interaction_ID": "74736",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Antagonistic effect",
+  "Interaction": "Corticosteroids may antagonize the effects of antihypertensive medications by inducing sodium and fluid retention. These effects may be more common with the natural corticosteroids (cortisone, hydrocortisone) because they have greater mineralocorticoid activity. Conversely, some calcium channel blockers such as diltiazem and verapamil may increase corticosteroid plasma levels and effects by inhibiting their clearance via CYP450 3A4 metabolism.",
+  "Management": "Patients on prolonged (i.e., longer than about a week) or high-dose corticosteroid therapy should have blood pressure, electrolyte levels, and body weight monitored regularly, and be observed for the development of edema and congestive heart failure. The dosages of antihypertensive medications may require adjustment.",
+  "References": "[1] \"Multum Information Services, Inc. Expert Review Panel\" | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

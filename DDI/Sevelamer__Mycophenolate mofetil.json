@@ -1,0 +1,12 @@
+{
+  "name": "Sevelamer<->Mycophenolate mofetil",
+  "Drug_A": "Sevelamer",
+  "Drug_B": "Mycophenolate mofetil",
+  "Level": "Moderate",
+  "Interaction_ID": "109722",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with sevelamer may reduce blood levels of oral cyclosporine, mycophenolate mofetil, and tacrolimus. The mechanism is reduction of absorption by sevelamer.",
+  "Management": "The immunosuppressant may be given at least 1 to 2 hours before or 2 to 3 hours after sevelamer administration to minimize the impact on absorption. It is recommended to closely monitor blood concentrations of the immunosuppressant during concomitant use and after discontinuation of sevelamer.",
+  "References": "[1] \"Product Information. CellCept (mycophenolate mofetil).\" Roche Laboratories, Nutley, NJ. | [2] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Prograf (tacrolimus).\" Fujisawa, Deerfield, IL. | [6] Hooks MA \"Tacrolimus, a new immunosuppressant--a review of the literature.\" Ann Pharmacother 28 (1994): 501-11 | [7] \"Product Information. Xatral (alfuzosin).\" Sanofi-Synthelabo Canada Inc, Markham, ON. | [8] \"Product Information. Renagel (sevelamer).\" Genzyme Corporation, Cambridge, MA."
+}

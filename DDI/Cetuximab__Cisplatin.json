@@ -1,0 +1,12 @@
+{
+  "name": "Cetuximab<->Cisplatin",
+  "Drug_A": "Cetuximab",
+  "Drug_B": "Cisplatin",
+  "Level": "Moderate",
+  "Interaction_ID": "61816",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The safety of cetuximab in combination with cisplatin and radiation therapy has not been established. Death and serious cardiotoxicity were observed in a single-arm trial with cetuximab, cisplatin (100 mg/m2), and delayed, accelerated (concomitant boost) fractionation radiation therapy conducted in patients with locally advanced squamous cell carcinoma of the head and neck (SCCHN).",
+  "Management": "Until more data are available, caution is advised if cetuximab is used in combination with cisplatin and/or radiation, particularly in patients with a history of coronary artery disease, congestive heart failure, or arrhythmias. Patients should be monitored closely for cardiotoxicity, and therapy discontinued if necessary.",
+  "References": "[1] \"Product Information. Erbitux (cetuximab).\" Bristol-Myers Squibb, Princeton, NJ."
+}

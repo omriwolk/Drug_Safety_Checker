@@ -1,0 +1,12 @@
+{
+  "name": "Vitamin A<->Tretinoin",
+  "Drug_A": "Vitamin A",
+  "Drug_B": "Tretinoin",
+  "Level": "Major",
+  "Interaction_ID": "115039",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of a retinoid with vitamin A or other retinoids may result in hypervitaminosis A and additive toxicities. Patients may be at increased risk for potentially serious adverse effects such as vision impairment, pseudotumor cerebri (benign intracranial hypertension), mucositis, esophagitis, hepatitis, hypertriglyceridemia, pancreatitis, ileitis, and colitis.",
+  "Management": "Patients receiving retinoid therapy should avoid concurrent use of other retinoids or vitamin A supplements in excess of the recommended daily allowance. Patients should be made aware of vitamin A sources in vitamin supplements, fortified foods and over-the-counter medications, and be advised to contact their physician if they experience signs of hypervitaminosis A such as inflammation or bleeding of the gums or lips; dry, scaly skin; alopecia; pruritus; erythema; headache; vertigo; and nausea. Patients should discontinue the medication and seek immediate medical attention if they develop signs and symptoms of pseudotumour cerebri or hepatotoxicity.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Accutane (isotretinoin).\" Roche Laboratories, Nutley, NJ. | [4] \"Product Information. Soriatane (acitretin).\" Roche Laboratories, Nutley, NJ. | [5] \"Product Information. Vesanoid (tretinoin).\" Roche Laboratories, Nutley, NJ."
+}

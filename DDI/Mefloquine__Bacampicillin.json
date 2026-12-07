@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Bacampicillin",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Bacampicillin",
+  "Level": "Minor",
+  "Interaction_ID": "136227",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Plasma concentrations of mefloquine are significantly higher in the presence of ampicillin, after single oral doses. The mechanism of this interaction may be due to a reduction in enterohepatic recycling or a decrease in the volume of distribution of mefloquine. The clinical significance is unknown.",
+  "Management": "-",
+  "References": "[1] Karbwang J, Bangchang KN, Back DJ, Bunnag D \"Effect of ampicillin on mefloquine pharmacokinetics in Thai males.\" Eur J Clin Pharmacol 40 (1991): 631-3 | [2] \"Product Information. Lariam (mefloquine).\" Roche Laboratories, Nutley, NJ. | [3] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502"
+}

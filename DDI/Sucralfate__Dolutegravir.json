@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Dolutegravir",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Dolutegravir",
+  "Level": "Major",
+  "Interaction_ID": "182",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Coadministration with medications containing polyvalent cations such as aluminum, calcium, iron, or magnesium may decrease the oral bioavailability of dolutegravir. The mechanism of interaction has not been established.",
+  "Management": "Dolutegravir should be administered 2 hours before or 6 hours after medications containing polyvalent cations such as antacids, laxatives, or mineral supplements.",
+  "References": "[1] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Tivicay (dolutegravir).\" ViiV Healthcare, Research Triangle Park, NC."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (liposomal)<->Flucytosine",
+  "Drug_A": "Amphotericin B (liposomal)",
+  "Drug_B": "Flucytosine",
+  "Level": "Moderate",
+  "Interaction_ID": "183078",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Concomitant use of amphotericin B may potentiate the toxicity of flucytosine. The exact mechanism of interaction is unknown but may involve increased cellular uptake of flucytosine or impairment of its renal excretion. The risk of gastrointestinal, hepatic, and hematologic toxicity may be increased.",
+  "Management": "Caution is advised if flucytosine must be used in patients who are receiving treatment with amphotericin. Blood levels should be monitored and the dose or dosing interval should be adjusted to maintain flucytosine concentrations below 100 mcg/mL.",
+  "References": "[1] Kauffman CA, Frame PT \"Bone marrow toxicity associated with 5-fluorocytosine therapy.\" Antimicrob Agents Chemother 11 (1977): 244-7 | [2] \"Product Information. Fungizone (amphotericin B).\" Apothecon Inc, Plainsboro, NJ. | [3] Bryan CS, McFarland JA \"Cryptococcal meningitis: fatal marrow aplasia from combined therapy.\" JAMA 239 (1978): 1068-9 | [4] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ. | [5] \"Product Information. Ancobon (flucytosine).\" Roche Laboratories, Nutley, NJ."
+}

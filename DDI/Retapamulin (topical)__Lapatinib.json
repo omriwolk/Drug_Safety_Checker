@@ -1,0 +1,12 @@
+{
+  "name": "Retapamulin (topical)<->Lapatinib",
+  "Drug_A": "Retapamulin (topical)",
+  "Drug_B": "Lapatinib",
+  "Level": "Minor",
+  "Interaction_ID": "127505",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of retapamulin, which is primarily metabolized by the isoenzyme. However, dosage adjustments are not necessary due to the low systemic exposure to retapamulin following topical application.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Altabax (retapamulin topical).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

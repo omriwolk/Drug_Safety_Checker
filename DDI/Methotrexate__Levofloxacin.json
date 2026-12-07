@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Levofloxacin",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Levofloxacin",
+  "Level": "Moderate",
+  "Interaction_ID": "106158",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with ciprofloxacin or other quinolones may increase the plasma concentrations of methotrexate. The exact mechanism of interaction is unknown but may involve competitive inhibition of the renal tubular secretion of methotrexate.",
+  "Management": "Caution is advised if quinolones must be used with methotrexate. The authors of the case report recommend that ciprofloxacin and related antibiotics not be coadministered with high-dose methotrexate. During concomitant use, patients should be monitored for altered pharmacologic effects of both drugs and the dosage(s) adjusted accordingly if necessary.",
+  "References": "[1] Dalle JH, Auvrignon A, Vassal G, Leverger G \"Interaction Between Methotrexate and Ciprofloxacin.\" J Pediatr Hematol Oncol 24 (2002): 321-322 | [2] Johnson EJ, MacGowan AP, Potter MN, et al \"Reduced absorption of oral ciprofloxacin after chemotherapy for haematological malignancy.\" J Antimicrob Chemother 25 (1990): 837-42 | [3] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

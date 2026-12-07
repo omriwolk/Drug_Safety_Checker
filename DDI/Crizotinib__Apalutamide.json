@@ -1,0 +1,12 @@
+{
+  "name": "Crizotinib<->Apalutamide",
+  "Drug_A": "Crizotinib",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "27488",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with strong CYP450 3A4 inducers may decrease plasma concentrations and pharmacologic effects of crizotinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of crizotinib with strong CYP450 3A4 inducers such as rifampin, carbamazepine, phenobarbital, and phenytoin should generally be avoided. Some authorities also advise against concomitant use with moderate CYP450 3A4 inducers.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Xalkori (crizotinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [5] \"Product Information. Xalkori (crizotinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [6] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

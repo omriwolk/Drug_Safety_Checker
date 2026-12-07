@@ -1,0 +1,12 @@
+{
+  "name": "Sunitinib<->Temsirolimus",
+  "Drug_A": "Sunitinib",
+  "Drug_B": "Temsirolimus",
+  "Level": "Moderate",
+  "Interaction_ID": "167927",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of temsirolimus and sunitinib may increase the risk of toxicity. Dose-limiting toxicities were reported in two out of three patients in a phase I study, including grade 3/4 erythematous maculopapular rash and gout/cellulitis requiring hospitalization.",
+  "Management": "Patients should be monitored for signs of toxicity and any reactions should be managed appropriately.",
+  "References": "[1] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] EMEA. European Medicines Agency \"EPARs. European Union Public Assessment Reports. Available from: URL: http://www.ema.europa.eu/ema/index.jsp?curl=pages/includes/medicines/medicines_landingpage.jsp&mid.\" | [5] \"Product Information. Sutent (sunitinib).\" Pfizer U.S. Pharmaceuticals Group, New York, NY. | [6] \"Product Information. Torisel (temsirolimus).\" Wyeth-Ayerst Laboratories, Philadelphia, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Etoposide<->Atovaquone",
+  "Drug_A": "Etoposide",
+  "Drug_B": "Atovaquone",
+  "Level": "Moderate",
+  "Interaction_ID": "35954",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The coadministration with atovaquone may modestly increase the plasma concentrations of etoposide and its catechol metabolite. The mechanism of interaction is unknown.",
+  "Management": "Given the risk of etoposide-related secondary acute myeloid leukemia associated with minor changes in schedule and concurrent therapy, caution is advised during the simultaneous administration of atovaquone and etoposide. Patients should be monitored for etoposide toxicity such as myelosuppression.",
+  "References": "[1] van de Poll ME, Relling MV, Schuetz EG, Harrison PL, Hughes W, Flynn PM \"The effect of atovaquone on etoposide pharmacokinetics in children with acute lymphoblastic leukemia.\" Cancer Chemother Pharmacol 47 (2001): 467-72 | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

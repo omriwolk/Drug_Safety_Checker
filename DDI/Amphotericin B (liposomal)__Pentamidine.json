@@ -1,0 +1,12 @@
+{
+  "name": "Amphotericin B (liposomal)<->Pentamidine",
+  "Drug_A": "Amphotericin B (liposomal)",
+  "Drug_B": "Pentamidine",
+  "Level": "Moderate",
+  "Interaction_ID": "106929",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The possible nephrotoxic side effects of pentamidine and amphotericin may be additive.",
+  "Management": "Serum creatinine and BUN should be monitored closely during therapy with these two agents.",
+  "References": "[1] \"Product Information. Abelcet (amphotericin B).\" Liposome Company Inc, The, Princeton, NJ. | [2] Antoniskis D, Larsen RA \"Acute, rapidly progressive renal failure with simultaneous use of amphotericin B and pentamidine.\" Antimicrob Agents Chemother 34 (1990): 470-2"
+}

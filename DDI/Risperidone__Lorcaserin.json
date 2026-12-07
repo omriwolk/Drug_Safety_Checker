@@ -1,0 +1,12 @@
+{
+  "name": "Risperidone<->Lorcaserin",
+  "Drug_A": "Risperidone",
+  "Drug_B": "Lorcaserin",
+  "Level": "Moderate",
+  "Interaction_ID": "40409",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Lorcaserin is a serotonergic drug. Potentially life-threatening neuroleptic malignant syndrome (NMS)-like reactions have been reported during use of serotonergic drugs and antipsychotics or other dopamine antagonists. Coadministration with lorcaserin may increase the plasma concentrations of drugs that are primarily metabolized by CYP450 2D6, including many neuroleptic agents and phenothiazines. The mechanism is decreased clearance due to inhibition of CYP450 2D6 activity by lorcaserin. Lorcaserin can cause elevations in prolactin, which may be additive to the hyperprolactinemic effects of dopamine antagonists.",
+  "Management": "Caution is advised when lorcaserin is prescribed in combination with antipsychotics or other antidopaminergic agents (e.g., droperidol, domperidone, metoclopramide, phenothiazines, tetrabenazine). Clinicians, caregivers, and family members should be apprised of the risk of neuroleptic malignant syndrome and be alert to potential signs and symptoms such as mental status changes (e.g., mutism, catatonia, stupor, coma, agitation, confusion, hallucinations, delusions), autonomic instability, restlessness, rigidity, ataxia, myoclonus, hyperreflexia, tremors, diaphoresis, elevated creatine phosphokinase levels, and hyperpyrexia. If NMS is suspected, treatment with these agents should be discontinued immediately and emergency medical attention sought. Prolactin levels should be measured when there are signs and symptoms of prolactin excess such as galactorrhea or gynecomastia. Consideration should be given to discontinuation of prolactin-stimulating drugs including lorcaserin.",
+  "References": "[1] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ. | [2] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [3] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [4] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [5] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [6] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ."
+}

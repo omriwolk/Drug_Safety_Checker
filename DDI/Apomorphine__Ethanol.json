@@ -1,0 +1,12 @@
+{
+  "name": "Apomorphine<->Ethanol",
+  "Drug_A": "Apomorphine",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12428",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Alcohol and apomorphine may have additive hypotensive and sedative effects.",
+  "Management": "Patients should be advised to avoid consumption of alcohol during apomorphine treatment.",
+  "References": "[1] \"Product Information. Apokyn (apomorphine).\" Mylan Pharmaceuticals Inc, Morgantown, WV."
+}

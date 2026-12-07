@@ -1,0 +1,12 @@
+{
+  "name": "Theophylline<->Obeticholic acid",
+  "Drug_A": "Theophylline",
+  "Drug_B": "Obeticholic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "97545",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with obeticholic acid may increase the plasma concentrations of drugs that are substrates of the CYP450 1A2 isoenzyme. The mechanism is decreased clearance due to inhibition of CYP450 1A2 activity by obeticholic acid and its glycine and taurine conjugates.",
+  "Management": "Caution is advised when obeticholic acid is prescribed with drugs that undergo metabolism by CYP450 1A2, particularly those with a narrow therapeutic range such as theophylline or tizanidine. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever obeticholic acid is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Ocaliva (obeticholic acid).\" Intercept Pharmaceuticals, Inc., New York, NY."
+}

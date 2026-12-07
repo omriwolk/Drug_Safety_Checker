@@ -1,0 +1,12 @@
+{
+  "name": "Ergocalciferol<->Cimetidine",
+  "Drug_A": "Ergocalciferol",
+  "Drug_B": "Cimetidine",
+  "Level": "Minor",
+  "Interaction_ID": "65574",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Cimetidine may interfere with the metabolism of vitamin D in the liver to its biologically active form. The proposed mechanism is inhibition of hepatic vitamin D 25-hydroxylase by cimetidine. However, since the formation of active vitamin D metabolites in the kidneys is not affected, the interaction is likely to be of limited clinical importance in the general population.",
+  "Management": "-",
+  "References": "[1] Odes HS, Fraser GM, Krugliak P, et al \"Effect of cimetidine on hepatic vitamin D metabolism in humans.\" Digestion 46 (1990): 61-4 | [2] \"Product Information. Fosamax Plus D (alendronate-cholecalciferol).\" Merck & Company Inc, West Point, PA."
+}

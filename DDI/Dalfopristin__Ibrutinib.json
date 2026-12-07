@@ -1,0 +1,12 @@
+{
+  "name": "Dalfopristin<->Ibrutinib",
+  "Drug_A": "Dalfopristin",
+  "Drug_B": "Ibrutinib",
+  "Level": "Moderate",
+  "Interaction_ID": "297535",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of ibrutinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Caution is advised if ibrutinib is prescribed in combination with CYP450 3A4 inhibitors. Patients should be closely monitored for signs of ibrutinib toxicity such as myelosuppression, bleeding, infection, and renal impairment. Dosage reduction in accordance with ibrutinib product labeling may be necessary if an interaction is suspected.",
+  "References": "[1] \"Product Information. Imbruvica (ibrutinib).\" Pharmacyclics Inc (2013): | [2] \"Product Information. Qelbree (viloxazine).\" Supernus Pharmaceuticals Inc (2021):"
+}

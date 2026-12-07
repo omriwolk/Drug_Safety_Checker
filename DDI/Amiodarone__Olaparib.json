@@ -1,0 +1,12 @@
+{
+  "name": "Amiodarone<->Olaparib",
+  "Drug_A": "Amiodarone",
+  "Drug_B": "Olaparib",
+  "Level": "Moderate",
+  "Interaction_ID": "21689",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of olaparib, which is primarily metabolized by the isoenzyme. Increased exposure to olaparib may increase the risk of adverse effects such as hematologic toxicity, nausea, vomiting, diarrhea, anorexia, dyspepsia, and abdominal pain or discomfort.",
+  "Management": "Caution is advised during concomitant use of olaparib with CYP450 3A4 inhibitors. A dosage reduction may be required if an interaction is suspected.",
+  "References": "[1] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [2] \"Product Information. Lynparza (olaparib).\" Astra-Zeneca Pharmaceuticals, Wilmington, DE. | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

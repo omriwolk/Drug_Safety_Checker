@@ -1,0 +1,12 @@
+{
+  "name": "Deferasirox<->Phenyl salicylate",
+  "Drug_A": "Deferasirox",
+  "Drug_B": "Phenyl salicylate",
+  "Level": "Major",
+  "Interaction_ID": "293910",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with nonsteroidal anti-inflammatory drugs (NSAIDs) may increase the risk of gastrointestinal bleeding associated with the use of deferasirox.",
+  "Management": "Caution is advised if deferasirox is used in combination with NSAIDs. Patients should be advised to contact their physician if they develop potential signs and symptoms of gastrointestinal injury such as abdominal pain, bloating, dizziness, lightheadedness, vomiting blood, anorexia, or black, tarry stools. Serum creatinine and/or creatinine clearance should be closely monitored (e.g., prior to initiation of deferasirox therapy, then weekly during the first month after initiation or modification of therapy and monthly thereafter), especially in the elderly and patients with preexisting renal impairment, comorbid conditions, dehydration, or severe infections. Dosage reduction, interruption, or discontinuation should be considered in the presence of creatinine elevations. A progressive increase in serum creatinine beyond the age-appropriate upper limit of normal may warrant an interruption of therapy. Once the creatinine has returned to within the normal range, therapy may be reinitiated at a lower dose followed by a gradual dose escalation according to the product labeling, provided the clinical benefit is expected to outweigh potential risks. In clinical studies, the daily dosage of deferasirox was reduced by 10 mg/kg for increases of serum creatinine on two consecutive measures (i.e., >33% in patients older than 15 years of age, or >33% and greater than the age-appropriate upper limit of normal in patients younger than 15 years of age). Care should be taken to maintain adequate hydration in patients who develop diarrhea or vomiting.",
+  "References": "[1] \"Product Information. Exjade (deferasirox).\" Novartis Pharmaceuticals (2005): | [2] Rafat C, Fakhouri F, Ribeil JA, Delarue R, Le Quintrec M \"Fanconi Syndrome Due to Deferasirox.\" Am J Kidney Dis (2009):"
+}

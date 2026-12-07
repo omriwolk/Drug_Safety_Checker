@@ -1,0 +1,12 @@
+{
+  "name": "Ifosfamide<->Acetylcysteine",
+  "Drug_A": "Ifosfamide",
+  "Drug_B": "Acetylcysteine",
+  "Level": "Minor",
+  "Interaction_ID": "6512",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "When n-acetylcysteine is administered with ifosfamide, it does not interfere with the antineoplastic effects of ifosfamide. However, n-acetylcysteine does appear to interact with some metabolites of ifosfamide and to reduce toxicity to the kidney, ureters, bladder, and urethra.",
+  "Management": "-",
+  "References": "[1] Holdiness MR \"Clinical pharmacokinetics of N-acetylcysteine.\" Clin Pharmacokinet 20 (1991): 123-34 | [2] Morgan LR, Holdiness MR, Gillen LE \"N-acetylcysteine: its bioavailability and interaction with ifosfamide metabolites.\" Semin Oncol 10 (1 Suppl) (1983): 56-61"
+}

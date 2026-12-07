@@ -1,0 +1,12 @@
+{
+  "name": "Leflunomide<->Teriflunomide",
+  "Drug_A": "Leflunomide",
+  "Drug_B": "Teriflunomide",
+  "Level": "Major",
+  "Interaction_ID": "128674",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Teriflunomide is the active metabolite of leflunomide and has a similar toxicity profile as the parent drug.",
+  "Management": "Concomitant use of leflunomide and teriflunomide is considered contraindicated due to the potential for increased toxicities such as peripheral neuropathy, serious liver injury, and bone marrow suppression.",
+  "References": "[1] \"Product Information. Aubagio (teriflunomide).\" Genzyme Corporation, Cambridge, MA. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aminocaproic acid<->Tretinoin",
+  "Drug_A": "Aminocaproic acid",
+  "Drug_B": "Tretinoin",
+  "Level": "Major",
+  "Interaction_ID": "21174",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of tretinoin (all-trans retinoic acid) with antifibrinolytic agents may increase the risk of thrombosis. Tretinoin is associated with a risk of both venous and arterial thrombosis during the first month of treatment that may involve any organ system. Cases of fatal thrombotic complications have been reported rarely in patients concomitantly treated with tretinoin and antifibrinolytic agents.",
+  "Management": "Caution is advised when tretinoin is prescribed in combination with antifibrinolytic agents such as aminocaproic acid, aprotinin, or tranexamic acid. Patients should be advised to seek medical attention immediately if they experience potential signs and symptoms of blood clots such as chest pain, shortness of breath, hemoptysis, hematuria, sudden loss of vision, and pain, redness or swelling in an extremity.",
+  "References": "[1] \"Product Information. LYSTEDA (tranexamic acid).\" Xanodyne Pharmaceuticals Inc, Newport, KY. | [2] Hashimoto S, Koike T, Tatewaki W, et al. \"Fatal thromboembolism in acute promyelocytic leukemia during all-trans retinoic acid therapy combined with antifibrinolytic therapy for prophylaxis of hemorrhage.\" Leukemia 8 (1994): 1113-5 | [3] \"Product Information. Vesanoid (tretinoin).\" Roche Laboratories, Nutley, NJ."
+}

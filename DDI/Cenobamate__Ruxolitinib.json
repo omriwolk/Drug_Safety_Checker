@@ -1,0 +1,12 @@
+{
+  "name": "Cenobamate<->Ruxolitinib",
+  "Drug_A": "Cenobamate",
+  "Drug_B": "Ruxolitinib",
+  "Level": "Moderate",
+  "Interaction_ID": "60920",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of ruxolitinib, which is primarily metabolized by the isoenzyme.",
+  "Management": "No dosage adjustment is recommended when ruxolitinib is coadministered with a CYP450 3A4 inducer. However, patients should be closely monitored and the dose titrated based on safety and efficacy.",
+  "References": "[1] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE. | [2] \"Product Information. Jakafi (ruxolitinib).\" Incyte Corporation, Wilmington, DE."
+}

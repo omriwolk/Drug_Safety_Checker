@@ -1,0 +1,12 @@
+{
+  "name": "Ticagrelor<->Bictegravir",
+  "Drug_A": "Ticagrelor",
+  "Drug_B": "Bictegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "295592",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein (P-gp) and/or breast cancer resistance protein (BCRP) may increase the plasma concentrations of bictegravir. According to the product labeling, bictegravir is a substrate of both P-gp and BCRP; however, the extent to which each enzymatic pathway contributes to the metabolic clearance of bictegravir has not been reported.",
+  "Management": "The use of bictegravir with P-gp and/or BCRP inhibitors should generally be avoided. If concomitant use is required, caution and close clinical and laboratory monitoring, including renal function, are recommended. Dosage adjustments may be required whenever a P-gp and/or BCRP inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

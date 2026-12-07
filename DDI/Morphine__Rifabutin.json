@@ -1,0 +1,12 @@
+{
+  "name": "Morphine<->Rifabutin",
+  "Drug_A": "Morphine",
+  "Drug_B": "Rifabutin",
+  "Level": "Moderate",
+  "Interaction_ID": "32427",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of rifampin and morphine has been reported to decrease the analgesic effect of morphine, and the concentration of morphine and two of its metabolites. The mechanism may be related to induction of morphine metabolism or elimination. A similar interaction between morphine and rifabutin may also occur.",
+  "Management": "The dosage of morphine may need to be readjusted depending on changes in the patient's clinical response to pain and/or narcotic side effects, if rifampin or rifabutin is added to or removed from a patient's therapy.",
+  "References": "[1] Fromm MF, Eckhardt K, Li SX, Schanzle G, Hofmann U, Mikus G, Eichelbaum M \"Loss of analgesic effect of morphine due to coadministration of rifampin.\" Pain 72 (1997): 261-7 | [2] \"Product Information. Avinza (morphine).\" Ligand Pharmaceuticals, San Diego, CA. | [3] Ghalie R \"Dear Health Care Professional. Available from: URL: http://www.fda.gov/medwatch/safety/2005/AVINZA_DHCP_Letter_Oct2005.pdf.\" ([2005 Oct]):"
+}

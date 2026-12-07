@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Flibanserin",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Flibanserin",
+  "Level": "Major",
+  "Interaction_ID": "12575",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "INTERVAL: Coadministration of flibanserin with alcohol may potentiate the risk of severe hypotension, syncope, and central nervous system depression.",
+  "Management": "Use of flibanserin and alcohol together close in time increases the risk of severe hypotension and syncope. Patients should wait at least 2 hours after consuming 1 or 2 standard alcoholic drinks before taking their bedtime dose of flibanserin. Flibanserin should be taken at bedtime to minimize the risk of hypotension, syncope, accidental injury, and central nervous system depression. Patients who drink 3 or more standard alcoholic drinks should skip their flibanserin dose that evening. Alcohol should not be consumed until at least the morning after taking flibanserin at bedtime. A standard alcoholic drink contains 14 g of pure alcohol and is equivalent to one 12-ounce regular beer (5% alcohol), 5-ounces wine (12% alcohol), or 1.5 ounces of distilled spirits/shot (40% alcohol).",
+  "References": "[1] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC. | [2] \"Product Information. Addyi (flibanserin).\" Sprout Pharmaceuticals, Raleigh, NC."
+}

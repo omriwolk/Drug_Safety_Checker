@@ -1,0 +1,12 @@
+{
+  "name": "Thiethylperazine<->Trazodone",
+  "Drug_A": "Thiethylperazine",
+  "Drug_B": "Trazodone",
+  "Level": "Moderate",
+  "Interaction_ID": "105301",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "The coadministration of phenothiazines with trazodone may produce additive hypotensive effects due to alpha-1 adrenergic blockade. The hypotension resolved with the discontinuation of trazodone. Besides additive effects, it is also possible that competitive inhibition of CYP450 2D6 metabolism may occur, since many phenothiazines as well as antidepressants have been found to be substrates of this isoenzyme. Theoretically, this could produce increased plasma concentrations of phenothiazine and/or trazodone, resulting in increased pharmacologic effects of one or both drugs.",
+  "Management": "Caution is advised if trazodone is administered concomitantly with a phenothiazine. Lower initial dosages and/or more gradual titration are recommended. Patients should be monitored for adverse effects such as hypotension and tachycardia during coadministration, and for altered therapeutic response to the remaining agent following withdrawal of the other agent.",
+  "References": "[1] Asayesh K \"Combination of trazodone and phenothiazines: a possible additive hypotensive effect.\" Can J Psychiatry 31 (1986): 857-8 | [2] Yasui N, Otani K, Kaneko S, Ohkubo T, Osanai T, Ishida M, Mihara K, Kondo T, Sugawara K, Fukushima Y \"Inhibition of trazodone metabolism by thioridazine in humans.\" Ther Drug Monit 17 (1995): 333-5 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

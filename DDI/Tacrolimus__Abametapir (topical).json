@@ -1,0 +1,12 @@
+{
+  "name": "Tacrolimus<->Abametapir (topical)",
+  "Drug_A": "Tacrolimus",
+  "Drug_B": "Abametapir (topical)",
+  "Level": "Moderate",
+  "Interaction_ID": "821",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Based on in vitro inhibition data, a single topical application of abametapir lotion may increase plasma concentrations of drugs that are substrates of CYP450 3A4, CYP450 2B6, and CYP450 1A2 isoenzymes and increase their systemic concentrations. The proposed mechanism is high and prolonged systemic exposure to the metabolite abametapir carboxyl, which has been shown to be an in vitro inhibitor of CYP450 3A4, CYP450 2B6, and CYP450 1A2.",
+  "Management": "Use of CYP450 3A4, CYP450 2B6, and CYP450 1A2 substrates should generally be avoided within 2 weeks after topical application of abametapir lotion. If abametapir is used, monitor for increased toxicity of the CYP450 3A4, CYP450 2B6, and/or CYP450 1A2 substrate.",
+  "References": "[1] \"Product Information. Xeglyze (abametapir topical).\" Dr. Reddy's Laboratories Inc, Upper Saddle River, NJ."
+}

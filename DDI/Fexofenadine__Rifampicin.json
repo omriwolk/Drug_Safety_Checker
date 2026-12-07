@@ -1,0 +1,12 @@
+{
+  "name": "Fexofenadine<->Rifampicin",
+  "Drug_A": "Fexofenadine",
+  "Drug_B": "Rifampicin",
+  "Level": "Moderate",
+  "Interaction_ID": "161448",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "The coadministration with rifampin may decrease the oral bioavailability of fexofenadine. The mechanism is rifampin induction of intestinal P-glycoprotein, resulting in increased secretion and decreased absorption of fexofenadine. The effect of rifampin on fexofenadine pharmacokinetics was independent of age and sex.",
+  "Management": "Patients treated with rifampin should be monitored for potentially diminished or inadequate therapeutic response to fexofenadine.",
+  "References": "[1] Hamman MA, Bruce MA, HaehnerDaniels BD, Hall SD \"The effect of rifampin administration on the disposition of fexofenadine.\" Clin Pharmacol Ther 69 (2001): 114-21 | [2] Bailey DG, Dresser GK, Munoz C, Freemar DJ, Kim RB \"Reduction of fexofenadine bioavailability by fruit juices.\" Clin Pharmacol Ther 69 (2001): PI-82 | [3] Dresser GK, Bailey DG, Leake BF, et al. \"Fruit juices inhibit organic anion transporting polypeptide-mediated drug uptake to decrease the oral availability of fexofenadine.\" Clin Pharmacol Ther 71 (2002): 11-20"
+}

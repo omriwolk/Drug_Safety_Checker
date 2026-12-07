@@ -1,0 +1,12 @@
+{
+  "name": "Etanercept<->Vedolizumab",
+  "Drug_A": "Etanercept",
+  "Drug_B": "Vedolizumab",
+  "Level": "Major",
+  "Interaction_ID": "114959",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The use of tumor necrosis factor (TNF) blockers with other immunosuppressive or myelosuppressive agents may increase the risk of infections.",
+  "Management": "The safety and efficacy of vedolizumab in combination with TNF blockers have not been established. Concomitant use should be avoided.",
+  "References": "[1] \"Product Information. Enbrel (etanercept).\" Wyeth-Ayerst Laboratories, Philadelphia, PA. | [2] \"Product Information. Humira (adalimumab).\" Abbott Pharmaceutical, Abbott Park, IL. | [3] \"Product Information. Simponi (golimumab).\" Centocor Inc, Malvern, PA. | [4] \"Product Information. Remicade (infliximab).\" Centocor Inc, Malvern, PA. | [5] \"Product Information. Cimzia (certolizumab).\" UCB Pharma Inc, Smyrna, GA. | [6] FDA. U.S. Food and Drug Administration \"FDA Drug Safety Communication: Drug labels for the Tumor Necrosis Factor-alpha (TNFa) blockers now include warnings about infection with Legionella and Listeria bacteria. Available from: URL: http://www.fda.gov/Drugs/DrugSafety/ucm270849.htm.\" ([2011 Sept 7]): | [7] \"Product Information. Entyvio (vedolizumab).\" Takeda Pharmaceuticals America, Lincolnshire, IL."
+}

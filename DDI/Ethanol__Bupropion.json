@@ -1,0 +1,12 @@
+{
+  "name": "Ethanol<->Bupropion",
+  "Drug_A": "Ethanol",
+  "Drug_B": "Bupropion",
+  "Level": "Moderate",
+  "Interaction_ID": "12465",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Excessive use or abrupt discontinuation of alcohol after chronic ingestion may precipitate seizures in patients receiving bupropion. Additionally, there have been rare post-marketing reports of adverse neuropsychiatric events or reduced alcohol tolerance in patients who drank alcohol during treatment with bupropion.",
+  "Management": "The manufacturer recommends that alcohol consumption be minimized or avoided during bupropion treatment. The use of bupropion is contraindicated in patients undergoing abrupt discontinuation of alcohol.",
+  "References": "[1] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [2] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6 | [3] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [4] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [5] \"Product Information. Wellbutrin (bupropion).\" Glaxo Wellcome, Research Triangle Park, NC. | [6] Posner J, Bye A, Jeal S, Peck AW, Whiteman P \"Alcohol and bupropion pharmacokinetics in healthy male volunteers.\" Eur J Clin Pharmacol 26 (1984): 627-30 | [7] Hamilton MJ, Bush MS, Peck AW \"The effect of bupropion, a new antidepressant drug, and alcohol and their interaction in man.\" Eur J Clin Pharmacol 27 (1984): 75-80 | [8] Ramcharitar V, Levine BS, Goldberger BA, Caplan YH \"Bupropion and alcohol fatal intoxication: case report.\" Forensic Sci Int 56 (1992): 151-6"
+}

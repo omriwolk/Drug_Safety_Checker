@@ -1,0 +1,12 @@
+{
+  "name": "Sulfamethoxazole<->Atovaquone",
+  "Drug_A": "Sulfamethoxazole",
+  "Drug_B": "Atovaquone",
+  "Level": "Minor",
+  "Interaction_ID": "35977",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with atovaquone has been shown to slightly decrease the plasma concentrations of trimethoprim (TMP) and sulfamethoxazole (SMX). The mechanism of interaction is unknown. TMP-SMX had no effect on the pharmacokinetics of atovaquone.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC. | [2] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [3] \"Product Information. Malarone (atovaquone-proguanil)\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] \"Product Information. Mepron (atovaquone).\" Glaxo Wellcome, Research Triangle Park, NC."
+}

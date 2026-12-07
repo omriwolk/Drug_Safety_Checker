@@ -1,0 +1,12 @@
+{
+  "name": "Tirofiban<->Cilostazol",
+  "Drug_A": "Tirofiban",
+  "Drug_B": "Cilostazol",
+  "Level": "Moderate",
+  "Interaction_ID": "65471",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of cilostazol with other antiplatelet agents may produce additive pharmacodynamic effects resulting in increased inhibition of platelet function.",
+  "Management": "Because of theoretical concerns regarding increased inhibition of platelet aggregation, cilostazol should be used cautiously with other antiplatelet agents.",
+  "References": "[1] \"Product Information. Pletal (cilostazol).\" Otsuka American Pharmaceuticals, Rockville, MD. | [2] Mallikaarjun S, Forbes WP, Bramer SL \"Interaction potential and tolerability of the coadministration of cilostazol and aspirin.\" Clin Pharmacokinet 37 (1999): 87-93 | [3] Wilhite DB, Comerota AJ, Schmieder FA, Throm RC, Gaughan JP, Rao AK \"Managing PAD with multiple platelet inhibitors: the effect of combination therapy on bleeding time.\" J Vasc Surg 38 (2003): 710-3 | [4] \"Product Information. Pletal (cilostazol).\" Otsuka American Pharmaceuticals, Rockville, MD."
+}

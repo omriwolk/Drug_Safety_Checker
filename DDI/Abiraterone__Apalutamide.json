@@ -1,0 +1,12 @@
+{
+  "name": "Abiraterone<->Apalutamide",
+  "Drug_A": "Abiraterone",
+  "Drug_B": "Apalutamide",
+  "Level": "Major",
+  "Interaction_ID": "1302",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of abiraterone, which is partially metabolized by the isoenzyme.",
+  "Management": "Concomitant use of abiraterone acetate with potent CYP450 3A4 inducers should generally be avoided. Otherwise, an increase in dosing frequency for abiraterone acetate to twice daily during the coadministration period (e.g., from 1000 mg once daily to 1000 mg twice daily) may be considered, although this dosage adjustment has not been studied clinically. The dosage should be adjusted back to the previous level when the CYP450 3A4 inducer is discontinued.",
+  "References": "[1] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA. | [2] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [3] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [4] \"Product Information. Zytiga (abiraterone).\" Centocor Inc, Malvern, PA. | [5] \"Product Information. Trikafta (elexacaftor/ivacaftor/tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [6] \"Product Information. Kalydeco (ivacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [7] \"Product Information. Orkambi (ivacaftor-lumacaftor).\" Vertex Pharmaceuticals, Cambridge, MA. | [8] \"Product Information. Symdeko 4-Week (ivacaftor-tezacaftor).\" Vertex Pharmaceuticals, Cambridge, MA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Butorphanol<->Ethanol",
+  "Drug_A": "Butorphanol",
+  "Drug_B": "Ethanol",
+  "Level": "Moderate",
+  "Interaction_ID": "12468",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Ethanol may potentiate the central nervous system (CNS) depressant effects of opioid analgesics. Concomitant use may result in additive CNS depression and impairment of judgment, thinking, and psychomotor skills. In more severe cases, hypotension, respiratory depression, profound sedation, coma, or even death may occur.",
+  "Management": "Concomitant use of opioid analgesics with ethanol should be avoided.",
+  "References": "[1] Sturner WQ, Garriott JC \"Deaths involving propoxyphene: a study of 41 cases over a two-year period.\" JAMA 223 (1973): 1125-30 | [2] Edwards C, Gard PR, Handley SL, Hunter M, Whittington RM \"Distalgesic and ethanol-impaired function.\" Lancet 2 (1982): 384 | [3] Rosser WW \"The interaction of propoxyphene with other drugs.\" Can Med Assoc J 122 (1980): 149-50 | [4] Levine B, Saady J, Fierro M, Valentour J \"A hydromorphone and ethanol fatality.\" J Forensic Sci 29 (1984): 655-9 | [5] Sellers EM, Hamilton CA, Kaplan HL, Degani NC, Foltz RL \"Pharmacokinetic interaction of propoxyphene with ethanol.\" Br J Clin Pharmacol 19 (1985): 398-401 | [6] Linnoila M, Hakkinen S \"Effects of diazepam and codeine, alone and in combination with alcohol, on simulated driving.\" Clin Pharmacol Ther 15 (1974): 368-73 | [7] Girre C, Hirschhorn M, Bertaux L, et al \"Enhancement of propoxyphene bioavailability by ethanol: relation to psychomotor and cognitive function in healthy volunteers.\" Eur J Clin Pharmacol 41 (1991): 147-52 | [8] Kiplinger GF, Sokol G, Rodda BE \"Effect of combined alcohol and propoxyphene on human performance.\" Arch Int Pharmacodyn Ther 212 (1974): 175-80 | [9] Carson DJ \"Fatal dextropropoxyphene poisoning in Northern Ireland. Review of 30 cases.\" Lancet 1 (1977): 894-7"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ipilimumab<->Vemurafenib",
+  "Drug_A": "Ipilimumab",
+  "Drug_B": "Vemurafenib",
+  "Level": "Moderate",
+  "Interaction_ID": "119017",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of vemurafenib with ipilimumab may potentiate the risk of hepatotoxicity.",
+  "Management": "The safety and effectiveness of vemurafenib in combination with ipilimumab have not been established. Liver transaminases, alkaline phosphatase, and bilirubin should be monitored prior to initiation of vemurafenib treatment and monthly during treatment, or as clinically indicated. Laboratory abnormalities should be managed with dosage reduction, treatment interruption, or treatment discontinuation in accordance with the product labeling.",
+  "References": "[1] \"Product Information. Yervoy (ipilimumab).\" Bristol-Myers Squibb, Princeton, NJ. | [2] \"Product Information. Zelboraf (vemurafenib).\" Genentech, South San Francisco, CA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mefloquine<->Typhoid vaccine (live)",
+  "Drug_A": "Mefloquine",
+  "Drug_B": "Typhoid vaccine (live)",
+  "Level": "Minor",
+  "Interaction_ID": "244361",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "According to the prescribing information for live, attenuated oral typhoid vaccine, chemoprophylactic doses of the antimalarials chloroquine, mefloquine, and pyrimethamine-sulfadoxine may be given concomitantly with the vaccine.",
+  "Management": "It is recommended that vaccination be completed at least 3 days before the first dose of antimalarials, or that vaccination be delayed until at least 3 days after completion of antimalarial prophylaxis.",
+  "References": "[1] \"Product Information. Lariam (mefloquine).\" Roche Laboratories (2002): | [2] \"Product Information. Vivotif Berna (typhoid vaccine, live).\" Crucell Vaccine Inc (2001): | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Kollaritsch H, Que JU, Kunz C, Wiedermann G, Herzog C, Cryz SJ Jr \"Safety and immunogenicity of live oral cholera and typhoid vaccines administered alone or in combination with antimalarial drugs, oral polio vaccine, or yellow fever vaccine.\" J Infect Dis 175 (1997): 871-5"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Triethylenetetramine<->Zinc gluconate",
+  "Drug_A": "Triethylenetetramine",
+  "Drug_B": "Zinc gluconate",
+  "Level": "Minor",
+  "Interaction_ID": "114102",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption; Excretion",
+  "Interaction": "When used concomitantly with copper-chelating agents for the treatment of Wilson's disease, zinc salts can compete with copper for chelation and renal excretion. The clinical significance is unknown, although reduced efficacy of one or both agents may theoretically occur. Zinc alone can reduce copper levels by blocking its absorption in the intestine and promoting fecal copper excretion.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Galzin (zinc acetate).\" Teva Pharmaceuticals USA, North Wales, PA. | [2] Brewer GJ, Yuzbasiyan-Gurkan V, Johnson V, Dick RD, Wang Y \"Treatment of Wilson's disease with zinc: XI. Interaction with other anticopper agents.\" J Am Coll Nutr 12 (1993): 26-30 | [3] Brewer GJ \"Practical recommendations and new therapies for Wilson's disease.\" Drugs 50 (1995): 240-9 | [4] Farinati F, Cardin R, Mestriner C, Sturniolo GC, Naccarato R \"Mechanisms of pennicillamine and zinc in the treatment of Wilson's disease.\" Am J Gastroenterol 90 (1995): 2264-5 | [5] Anderson LA. Hakojarvi SL, Boudreaux SK \"Zinc acetate treatment in Wilson's disease.\" Ann Pharmacother 32 (1998): 78-87 | [6] \"Product Information. Syprine (trientine).\" Aton Pharma, Lawrenceville, NJ."
+}

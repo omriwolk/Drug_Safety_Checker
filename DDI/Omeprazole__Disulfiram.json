@@ -1,0 +1,12 @@
+{
+  "name": "Omeprazole<->Disulfiram",
+  "Drug_A": "Omeprazole",
+  "Drug_B": "Disulfiram",
+  "Level": "Minor",
+  "Interaction_ID": "89064",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Others",
+  "Interaction": "Anecdotal reports have suggested that the combination of disulfiram and omeprazole may cause confusion or disorientation in some patients.",
+  "Management": "-",
+  "References": "[1] Hajela R, Cunningham GM, Kapur BM, et al \"Catatonic reaction to omeprazole and disulfiram in a patient with alcohol dependence.\" Can Med Assoc J 143 (1990): 1207-8"
+}

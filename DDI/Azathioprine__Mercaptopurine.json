@@ -1,0 +1,12 @@
+{
+  "name": "Azathioprine<->Mercaptopurine",
+  "Drug_A": "Azathioprine",
+  "Drug_B": "Mercaptopurine",
+  "Level": "Major",
+  "Interaction_ID": "37314",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Azathioprine may potentiate the toxicities of 6-mercaptopurine. Azathioprine is metabolized to 6-mercaptopurine in vivo, thus concomitant administration may result in additive adverse effects, including myelosuppression, immunosuppression, and hepatotoxicity.",
+  "Management": "Concurrent use of azathioprine and 6-mercaptopurine should be avoided.",
+  "References": "[1] \"Product Information. Purinethol (mercaptopurine).\" Glaxo Wellcome, Research Triangle Pk, NC. | [2] \"Product Information. Imuran (azathioprine).\" Glaxo Wellcome, Research Triangle Park, NC. | [3] \"Duplication with azathioprine and mercaptopurine.\" ISMP Medication Safety Alert! 11 (2006): 2,3 | [4] Schmidt LE, Dalhoff K \"Food-drug interactions.\" Drugs 62 (2002): 1481-502"
+}

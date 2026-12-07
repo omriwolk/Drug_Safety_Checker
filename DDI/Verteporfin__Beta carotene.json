@@ -1,0 +1,12 @@
+{
+  "name": "Verteporfin<->Beta carotene",
+  "Drug_A": "Verteporfin",
+  "Drug_B": "Beta carotene",
+  "Level": "Moderate",
+  "Interaction_ID": "175907",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs that quench active oxygen species or scavenge radicals are expected to decrease the therapeutic effect of verteporfin.",
+  "Management": "The clinician should carefully assess the patient for desired benefits and risks before beginning verteporfin therapy.",
+  "References": "[1] \"Product Information. Visudyne (verteporfin)\" Valeant Pharmaceuticals, Costa Mesa, CA."
+}

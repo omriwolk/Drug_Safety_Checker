@@ -1,0 +1,12 @@
+{
+  "name": "Celecoxib<->Clopidogrel",
+  "Drug_A": "Celecoxib",
+  "Drug_B": "Clopidogrel",
+  "Level": "Moderate",
+  "Interaction_ID": "23481",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Anticoagulants, antiplatelet agents, and thrombolytics may potentiate the risk of gastrointestinal bleeding complications associated with the use of nonsteroidal anti-inflammatory drugs (NSAIDs) including COX-2 inhibitors.",
+  "Management": "Although COX-2 inhibitors are often preferred over traditional, nonselective NSAIDs in patients who have increased risk for gastrointestinal toxicity, caution is advised during coadministration with anticoagulants or antiplatelet agents. Gastroprotective agents such as H2-receptor antagonists or proton pump inhibitors may be appropriate in high risk patients.",
+  "References": "[1] Fisher AA, Le Couteur DG \"Intracerebral hemorrhage following possible interaction between celecoxib and clopidogrel.\" Ann Pharmacother 35 (2001): 1567-9 | [2] \"Product Information. Celebrex (celecoxib).\" Searle, Chicago, IL. | [3] Kane GC, Lipsky JJ \"Drug-grapefruit juice interactions.\" Mayo Clin Proc 75 (2000): 933-42 | [4] Josefsson M, Zackrisson AL, Ahlner J \"Effect of grapefruit juice on the pharmacokinetics of amlodipine in healthy volunteers.\" Eur J Clin Pharmacol 51 (1996): 189-93 | [5] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [6] Vincent J, Harris SI, Foulds G, Dogolo LC, Willavize S, Friedman HL \"Lack of effect of grapefruit juice on the pharmacokinetics and pharmacodynamics of amlodipine.\" Br J Clin Pharmacol 50 (2000): 455-63 | [7] Bailey DG, Arnold JMO, Spence JD \"Grapefruit juice and drugs - how significant is the interaction.\" Clin Pharmacokinet 26 (1994): 91-8 | [8] Josefsson M, Ahlner J \"Amlodipine and grapefruit juice.\" Br J Clin Pharmacol 53 (2002): 405; discussion 406"
+}

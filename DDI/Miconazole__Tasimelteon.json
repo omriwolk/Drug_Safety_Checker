@@ -1,0 +1,12 @@
+{
+  "name": "Miconazole<->Tasimelteon",
+  "Drug_A": "Miconazole",
+  "Drug_B": "Tasimelteon",
+  "Level": "Moderate",
+  "Interaction_ID": "140011",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 1A2 and/or 3A4 may increase the plasma concentrations of tasimelteon, which is primarily metabolized by these isoenzymes.",
+  "Management": "Caution is advised if tasimelteon is prescribed in combination with inhibitors of CYP450 1A2 and/or 3A4. Patients should be monitored for excessive sedation and other side effects.",
+  "References": "[1] \"Product Information. Hetlioz (tasimelteon).\" Vanda Pharmaceuticals Inc, Rockville, MD. | [2] \"Product Information. Hetlioz (tasimelteon).\" Vanda Pharmaceuticals Inc, Rockville, MD."
+}

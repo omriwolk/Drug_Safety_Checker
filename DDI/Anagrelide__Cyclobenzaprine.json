@@ -1,0 +1,12 @@
+{
+  "name": "Anagrelide<->Cyclobenzaprine",
+  "Drug_A": "Anagrelide",
+  "Drug_B": "Cyclobenzaprine",
+  "Level": "Moderate",
+  "Interaction_ID": "24717",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Theoretically, coadministration with anagrelide may increase the plasma concentrations and the risk of toxicity of drugs that are substrates of CYP450 1A2. The proposed mechanism, based on in vitro data, is decreased clearance due to anagrelide-mediated inhibition of CYP450 1A2 metabolism.",
+  "Management": "Until more information is available, caution is advised if anagrelide is used concomitantly with drugs that are substrates of CYP450 1A2, particularly those with a narrow therapeutic range. Dosage adjustments as well as clinical and laboratory monitoring may be appropriate for some drugs whenever anagrelide is added to or withdrawn from therapy. Patients should be monitored for the development of adverse effects.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] \"Product Information. Agrylin (anagrelide).\" Roberts Pharmaceutical Corporation, Eatontown, NJ. | [4] \"Product Information. Ambien (zolpidem).\" sanofi-aventis, Bridgewater, NJ. | [5] Yamreudeewong W, Henann NE, Fazio A, Lower DL, Cassidy TG \"Drug-food interactions in clinical practice.\" J Fam Pract 40 (1995): 376-84"
+}

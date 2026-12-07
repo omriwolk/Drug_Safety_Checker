@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Tetracycline",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Tetracycline",
+  "Level": "Moderate",
+  "Interaction_ID": "44826",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Simultaneous administration of sucralfate may interfere with the absorption of tetracyclines and reduce their oral bioavailability. Sucralfate is an aluminum salt of a sulfated disaccharide. The aluminum moiety can dissociate at gastric pH and chelate with tetracyclines to form an insoluble complex that is poorly absorbed from the gastrointestinal tract. Reduced antibiotic efficacy may occur.",
+  "Management": "To minimize the potential for interaction, tetracyclines should be administered at least 2 hours before sucralfate.",
+  "References": "[1] \"Product Information. Carafate (sucralfate).\" Hoechst Marion-Roussel Inc, Kansas City, MO. | [2] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015): | [3] McCarthy DM \"Sucralfate.\" N Engl J Med 325 (1991): 1017-25 | [4] Wohlt PD, Zheng L, Gunderson S, Balzar SA, Johnson BD, Fish JT \"Recommendations for the use of medications with continuous enteral nutrition.\" Am J Health Syst Pharm 66 (2009): 1438-67 | [5] \"Product Information. Achromycin (tetracycline).\" Lederle Laboratories, Wayne, NJ. | [6] \"Product Information. Declomycin (demeclocycline).\" Lederle Laboratories, Wayne, NJ."
+}

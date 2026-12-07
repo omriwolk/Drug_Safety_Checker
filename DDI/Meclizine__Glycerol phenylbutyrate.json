@@ -1,0 +1,12 @@
+{
+  "name": "Meclizine<->Glycerol phenylbutyrate",
+  "Drug_A": "Meclizine",
+  "Drug_B": "Glycerol phenylbutyrate",
+  "Level": "Moderate",
+  "Interaction_ID": "135577",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of glycerol phenylbutyrate may lead to increased concentrations of CYP450 2D6 substrates. The proposed mechanism is inhibition of CYP450 2D6 by phenylbutyrate, the active moiety of glycerol phenylbutyrate, which has been shown to be an in vitro inhibitor of this isoenzyme.",
+  "Management": "Caution is recommended if glycerol phenylbutyrate is administered with medicines that are substrates of CYP450 2D6, such as codeine, dextromethorphan, and some beta blockers (including metoprolol, carvedilol, labetalol, propranolol, and nebivolol). Dosage adjustments as well as clinical and laboratory monitoring may be appropriate.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Ravicti (glycerol phenylbutyrate).\" Hyperion Therapeutics Inc, South San Francisco, CA."
+}

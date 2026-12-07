@@ -1,0 +1,12 @@
+{
+  "name": "Clarithromycin<->Fosamprenavir",
+  "Drug_A": "Clarithromycin",
+  "Drug_B": "Fosamprenavir",
+  "Level": "Minor",
+  "Interaction_ID": "14812",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Drugs that act as both substrate and inhibitor of the CYP450 3A4 isoenzyme may alter the plasma concentration of amprenavir. Amprenavir may increase blood levels of the CYP450 3A4 inhibitor. The extent of the alterations in serum drug levels is unknown and the clinical significance is uncertain. When concomitant therapy is required, the patient should be monitored for adverse effects of both drugs and dose adjustments made when indicated.",
+  "Management": "-",
+  "References": "[1] Falloon J, Piscitelli S, Vogel S, Sadler B, Mitsuya H, Kavlick MF, Yoshimura K, Rogers M, LaFon S, Manion DJ, Lane HC, Masur \"Combination therapy with amprenavir, abacavir, and efavirenz in human immunodeficiency virus (HIV)-infected patients failing a protease-inhibitor regimen: Pharmacokinetic drug interactions and antiviral activity.\" Clin Infect Dis 30 (2000): 313-8 | [2] Polk RE, Crouch MA, Israel DS, et al. \"Pharmacokinetic interaction between ketoconazole and amprenavir after single doses in healthy men.\" Pharmacotherapy 19 (1999): 1378-84 | [3] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [4] \"Product Information. Agenerase (amprenavir).\" Glaxo Wellcome, Research Triangle Pk, NC. | [5] Demarles D, Gillotin C, Bonaventure-Paci S, Vincent I, Fosse S, Taburet AM \"Single-dose pharmacokinetics of amprenavir coadministered with grapefruit juice.\" Antimicrob Agents Chemother 46 (2002): 1589-1590"
+}

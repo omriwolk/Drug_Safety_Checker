@@ -1,0 +1,12 @@
+{
+  "name": "Sucralfate<->Isoniazid",
+  "Drug_A": "Sucralfate",
+  "Drug_B": "Isoniazid",
+  "Level": "Minor",
+  "Interaction_ID": "167564",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Aluminum salts may slightly decrease the absorption of isoniazid. The mechanism is not known. To prevent this interaction, isoniazid should be administered one to two hours before administration of an aluminum-containing product.",
+  "Management": "-",
+  "References": "[1] Hurwitz A, Schlozman DL \"Effects of antacids on gastrointestional absorption of isoniazid in rat and man.\" Am Rev Respir Dis 109 (1974): 41-7 | [2] Hava M, Hurwitz A \"The relaxing effect of aluminum and lanthanum on rat and human gastric smooth muscle in vitro.\" Eur J Pharmacol 156 (1973): 156-61 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] Self TH, Chrisman CR, Baciewicz AM, Bronze MS \"Isoniazid drug and food interactions.\" Am J Med Sci 317 (1999): 304-11 | [5] Uragoda CG, Kottegoda SR \"Adverse reactions to isoniazid on ingestion of fish with a high histamine content.\" Tubercle 58 (1977): 83-9 | [6] \"Product Information. INH (isoniazid).\" Ciba Pharmaceuticals, Summit, NJ. | [7] Smith CK, Durack DT \"Isoniazid and reaction to cheese.\" Ann Intern Med 88 (1978): 520-1 | [8] Dimartini A \"Isoniazid, tricyclics and the ''cheese reaction''.\" Int Clin Psychopharmacol 10 (1995): 197-8"
+}

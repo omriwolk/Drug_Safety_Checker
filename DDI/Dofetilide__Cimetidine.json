@@ -1,0 +1,12 @@
+{
+  "name": "Dofetilide<->Cimetidine",
+  "Drug_A": "Dofetilide",
+  "Drug_B": "Cimetidine",
+  "Level": "Major",
+  "Interaction_ID": "65557",
+  "DDInter_Level": "Major",
+  "Mechanism": "Excretion",
+  "Interaction": "Coadministration with inhibitors of organic cation transporter 2 (OCT-2) may increase the plasma concentrations of dofetilide, which is primarily eliminated by glomerular filtration and active tubular secretion via OCT-2, with minor contribution from CYP450 3A4-mediated metabolism.",
+  "Management": "Given the risk of concentration-dependent QT prolongation, concomitant use of dofetilide with OCT-2 inhibitors is considered contraindicated.",
+  "References": "[1] Abel S, Nichols DJ, Brearley CJ, Eve MD \"Effect of cimetidine and ranitidine on pharmacokinetics and pharmacodynamics of a single dose of dofetilide.\" Br J Clin Pharmacol 49 (2000): 64-71 | [2] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA. | [3] Johnson BF, Cheng SL, Venitz J \"Transient kinetic and dynamic interactions between verapamil and dofetilide, a class III antiarrhythmic.\" J Clin Pharmacol 41 (2001): 1248-56 | [4] \"Product Information. Tikosyn (dofetilide)\" Pfizer US Pharmaceuticals, Atlanta, GA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Griseofulvin<->Ketoconazole",
+  "Drug_A": "Griseofulvin",
+  "Drug_B": "Ketoconazole",
+  "Level": "Moderate",
+  "Interaction_ID": "123094",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The concomitant or sequential use of griseofulvin and ketoconazole may increase the risk of hepatitis. An apparent association has been reported between recent treatment with griseofulvin and hepatotoxicity associated with ketoconazole.",
+  "Management": "It is recommended that treatment with ketoconazole should not be initiated until at least one month after discontinuation of griseofulvin.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [2] \"Product Information. Grifulvin V (griseofulvan).\" Ortho Pharmaceuticals, Raritan, NJ. (1992): | [3] \"Product Information. Fulvicin P/G (griseofulvin).\" Schering Laboratories, Kenilworth, NJ. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

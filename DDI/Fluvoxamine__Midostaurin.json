@@ -1,0 +1,12 @@
+{
+  "name": "Fluvoxamine<->Midostaurin",
+  "Drug_A": "Fluvoxamine",
+  "Drug_B": "Midostaurin",
+  "Level": "Moderate",
+  "Interaction_ID": "140422",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may increase the plasma concentrations of midostaurin and its active metabolites, which are all substrates of the isoenzyme.",
+  "Management": "Caution is advised when midostaurin is used with CYP450 3A4 inhibitors. Patients should be closely monitored for increased adverse reactions (e.g., nausea, vomiting, diarrhea, edema, hyperglycemia, hyperuricemia, QT prolongation, neutropenia, lymphopenia, thrombocytopenia, anemia), especially during the first week of consecutive midostaurin administration in patients with advanced systemic mastocytosis and during the first week of midostaurin administration in each cycle of chemotherapy in patients with acute myeloid leukemia.",
+  "References": "[1] Dutreix C, Munarini F, Lorenzo S, Roesel J, Wang Y \"Investigation into CYP3A4-mediated drug-drug interactions on midostaurin in healthy volunteers.\" Cancer Chemother Pharmacol 72 (2013): 1223-34 | [2] \"Product Information. Rydapt (midostaurin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [3] \"Product Information. Rydapt (midostaurin).\" Novartis Pharmaceuticals, East Hanover, NJ. | [4] \"Product Information. Accolate (zafirlukast).\" Zeneca Pharmaceuticals, Wilmington, DE."
+}

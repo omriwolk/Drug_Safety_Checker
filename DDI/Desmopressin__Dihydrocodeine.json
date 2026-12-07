@@ -1,0 +1,12 @@
+{
+  "name": "Desmopressin<->Dihydrocodeine",
+  "Drug_A": "Desmopressin",
+  "Drug_B": "Dihydrocodeine",
+  "Level": "Moderate",
+  "Interaction_ID": "289686",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with opiates may increase the plasma concentrations and pharmacologic effects of oral desmopressin. The risk of water intoxication and/or hyponatremia may be increased.",
+  "Management": "Caution is recommended if desmopressin is used in combination with opiates. Serum electrolytes, especially sodium, as well as BUN and creatinine should be monitored regularly. Patients should be advised to seek immediate medical attention if they develop early signs and symptoms of water intoxication or hyponatremia such as anorexia, nausea, vomiting, drowsiness, lethargy, weakness, listlessness, headache, confusion, difficulty concentrating, memory impairment, anuria, and weight gain. Early treatment may help prevent progression to seizure, coma, respiratory arrest, and death.",
+  "References": "[1] Appel WC \"Possible roles of normeperidine and hyponatremia in a postoperative death.\" Can Med Assoc J 137 (1987): 912-3 | [2] \"Product Information. MS Contin (morphine).\" Purdue Frederick Company (2002): | [3] \"Product Information. DDAVP (desmopressin).\" Rhone Poulenc Rorer (2001): | [4] \"Product Information. Stimate (desmopressin).\" Forest Pharmaceuticals (2001): | [5] \"Product Information. OxyContin (oxycodone).\" Purdue Frederick Company (2001): | [6] Callreus T, Lundahl J, Hoglund P, Bengtsson P \"Changes in gastrointestinal motility influence the absorption of desmopressin.\" Eur J Clin Pharmacol 55 (1999): 305-9 | [7] Kokko H, Hall PD, Afrin LB \"Fentanyl-associated syndrome of inappropriate antidiuretic hormone secretion.\" Pharmacotherapy 22 (2002): 1188-92 | [8] Canadian Pharmacists Association \"e-CPS. http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink\" (2006): | [9] Sarret D, Le Berre JP, Zemraoui N \"Tramadol-induced hyponatremia.\" Am J Kidney Dis 52 (2008): 1026; author reply 1027"
+}

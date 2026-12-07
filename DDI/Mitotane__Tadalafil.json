@@ -1,0 +1,12 @@
+{
+  "name": "Mitotane<->Tadalafil",
+  "Drug_A": "Mitotane",
+  "Drug_B": "Tadalafil",
+  "Level": "Moderate",
+  "Interaction_ID": "123397",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 3A4 may decrease the plasma concentrations of tadalafil, which is primarily metabolized by the isoenzyme.",
+  "Management": "For the treatment of benign prostatic hyperplasia and erectile dysfunction, no dosage adjustment of tadalafil is warranted during coadministration with CYP450 3A4 inducers. However, the possibility of diminished pharmacologic effects of tadalafil should be considered. For the treatment of pulmonary arterial hypertension, use of tadalafil should be avoided in patients chronically taking potent inducers of CYP450 3A4.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [3] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD. | [4] \"Product Information. Cialis (tadalafil).\" Lilly, Eli and Company, Indianapolis, IN. | [5] \"Product Information. Adcirca (tadalafil).\" United Therapeutics Corporation, Silver Spring, MD."
+}

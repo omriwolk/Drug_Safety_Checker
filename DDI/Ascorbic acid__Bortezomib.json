@@ -1,0 +1,12 @@
+{
+  "name": "Ascorbic acid<->Bortezomib",
+  "Drug_A": "Ascorbic acid",
+  "Drug_B": "Bortezomib",
+  "Level": "Moderate",
+  "Interaction_ID": "32584",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Antagonistic effect",
+  "Interaction": "Preliminary data suggest that ascorbic acid may diminish the antitumor effects of bortezomib when taken simultaneously. In vitro, ascorbic acid has been shown to inhibit several biologic activities of bortezomib, including induction of apoptosis and G2-M cell cycle arrest and inhibition of proteasome activity, presumably by forming a complex with bortezomib that is both inactive and has poor membrane permeability into cells.",
+  "Management": "Until more data are available, it may be advisable to avoid taking supplements containing ascorbic acid during bortezomib therapy, or at least on bortezomib treatment days.",
+  "References": "[1] Catley L, Anderson KC \"Velcade and vitamin C: too much of a good thing?\" Clin Cancer Res 12 (2006): 3-4 | [2] Bannerman B, Xi L, Jones M, et al \"Preclinical evaluation of the antitumor activity of bortezomib in combination with vitamin C or with epigallocatechin gallate, a component of green tea.\" Cancer Chemother Pharmacol 68 (2011): 1145-54 | [3] Zou W, Yue P, Lin N, et al. \"Vitamin C inactivates the proteasome inhibitor PS-341 in human cancer cells.\" Clin Cancer Res 12 (2006): 273-80"
+}

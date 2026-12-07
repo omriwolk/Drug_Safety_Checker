@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Bictegravir",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Bictegravir",
+  "Level": "Moderate",
+  "Interaction_ID": "295450",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 and/or uridine diphosphate glucuronosyltransferase (UGT) 1A1 may increase the plasma concentrations of bictegravir. According to the product labeling, bictegravir is a substrate of both CYP450 3A4 and UGT1A1; however, the extent to which each enzymatic pathway contributes to the metabolic clearance of bictegravir has not been reported.",
+  "Management": "Caution is advised when bictegravir is used with CYP450 3A4 and UGT1A1 inhibitors. Patients should be monitored for increased adverse effects such as diarrhea, nausea, and vomiting.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Biktarvy (bictegravir/emtricitabine/tenofovir).\" Gilead Sciences (2018):"
+}

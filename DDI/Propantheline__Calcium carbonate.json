@@ -1,0 +1,12 @@
+{
+  "name": "Propantheline<->Calcium carbonate",
+  "Drug_A": "Propantheline",
+  "Drug_B": "Calcium carbonate",
+  "Level": "Moderate",
+  "Interaction_ID": "157896",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Antacids and absorbent antidiarrheals may decrease the absorption and therapeutic effect of propantheline.",
+  "Management": "Antacids and absorbent antidiarrheals should be taken at least 2 to 3 hours apart from propantheline doses.",
+  "References": "[1] Cerner Multum, Inc. \"Australian Product Information.\" O 0"
+}

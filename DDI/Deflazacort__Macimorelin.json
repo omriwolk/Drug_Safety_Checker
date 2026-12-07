@@ -1,0 +1,12 @@
+{
+  "name": "Deflazacort<->Macimorelin",
+  "Drug_A": "Deflazacort",
+  "Drug_B": "Macimorelin",
+  "Level": "Moderate",
+  "Interaction_ID": "82222",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Drugs that directly affect the pituitary secretion of growth hormone (e.g., somatostatin, insulin, glucocorticoids, cyclooxygenase inhibitors such as aspirin and nonsteroidal anti-inflammatory drugs) and drugs that may transiently elevate growth hormone levels (e.g., clonidine, levodopa, insulin) may impact the accuracy of the macimorelin diagnostic test.",
+  "Management": "Concomitant use of macimorelin with drugs affecting growth hormone levels should generally be avoided. A sufficient washout period following discontinuation of these drugs is recommended prior to macimorelin administration.",
+  "References": "[1] \"Product Information. Macrilen (macimorelin).\" Aeterna Zentaris, Charleston, SC. | [2] \"Product Information. Macrilen (macimorelin).\" Aeterna Zentaris, Charleston, SC."
+}

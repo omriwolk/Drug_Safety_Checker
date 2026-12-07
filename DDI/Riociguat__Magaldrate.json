@@ -1,0 +1,12 @@
+{
+  "name": "Riociguat<->Magaldrate",
+  "Drug_A": "Riociguat",
+  "Drug_B": "Magaldrate",
+  "Level": "Moderate",
+  "Interaction_ID": "188744",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: Concurrent administration of riociguat with antacids may reduce its gastrointestinal absorption. Riociguat exhibits pH-dependent solubility, with increased solubility at lower pH.",
+  "Management": "Antacids should not be taken within 1 hour of riociguat administration.",
+  "References": "[1] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

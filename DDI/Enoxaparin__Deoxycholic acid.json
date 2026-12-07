@@ -1,0 +1,12 @@
+{
+  "name": "Enoxaparin<->Deoxycholic acid",
+  "Drug_A": "Enoxaparin",
+  "Drug_B": "Deoxycholic acid",
+  "Level": "Moderate",
+  "Interaction_ID": "83262",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration with agents that alter hemostasis such as anticoagulants, platelet inhibitors, thrombin inhibitors, thrombolytics, or agents that commonly cause thrombocytopenia may increase the risk of submental hematoma or bruising in association with deoxycholic acid administration.",
+  "Management": "Deoxycholic acid should be used with caution in patients receiving drugs that may interfere with hemostasis.",
+  "References": "[1] \"Product Information. Kybella (deoxycholic acid).\" Kythera Biopharmaceuticals, Inc., Westlake Village, CA. | [2] \"Product Information. Brukinsa (zanubrutinib).\" BeiGene USA, Inc, San Mateo, CA."
+}

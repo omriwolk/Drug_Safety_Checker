@@ -1,0 +1,12 @@
+{
+  "name": "Ritonavir<->Vismodegib",
+  "Drug_A": "Ritonavir",
+  "Drug_B": "Vismodegib",
+  "Level": "Moderate",
+  "Interaction_ID": "101214",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Coadministration with inhibitors of P-glycoprotein may increase the plasma concentrations of vismodegib, which has been shown in vitro to be a substrate of the efflux transporter. The potential for increased pharmacologic effects of vismodegib, including adverse effects such as muscle spasm, alopecia, dysgeusia/ageusia, weight loss, fatigue, nausea, vomiting, diarrhea, decreased appetite, constipation and arthralgia, should be considered.",
+  "Management": "Caution is advised if vismodegib is used in combination with P-glycoprotein inhibitors.",
+  "References": "[1] \"Product Information. Erivedge (vismodegib).\" Genentech, South San Francisco, CA. | [2] Cerner Multum, Inc. \"Canadian Product Information.\" O 0 (2015):"
+}

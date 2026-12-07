@@ -1,0 +1,12 @@
+{
+  "name": "Interferon alfa-2b<->Eltrombopag",
+  "Drug_A": "Interferon alfa-2b",
+  "Drug_B": "Eltrombopag",
+  "Level": "Major",
+  "Interaction_ID": "97663",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "In chronic hepatitis C patients with advanced liver disease, coadministration of eltrombopag with interferon-based therapy may increase the risk of adverse reactions including potentially fatal hepatic decompensation and thromboembolic events.",
+  "Management": "In chronic hepatitis C patients with poor liver function (albumin levels <=3.5 g/L or MELD score >=10) at baseline, eltrombopag should only be administered with interferon-based therapy after careful consideration of the potential benefits versus associated risks, and patients should be monitored closely for signs and symptoms of hepatic decompensation. Eltrombopag should be discontinued if antiviral therapy is withdrawn for hepatic decompensation.",
+  "References": "[1] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [5] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [6] \"Product Information. Promacta (eltrombopag).\" GlaxoSmithKline, Research Triangle Park, NC."
+}

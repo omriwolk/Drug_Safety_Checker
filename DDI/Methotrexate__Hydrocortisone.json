@@ -1,0 +1,12 @@
+{
+  "name": "Methotrexate<->Hydrocortisone",
+  "Drug_A": "Methotrexate",
+  "Drug_B": "Hydrocortisone",
+  "Level": "Moderate",
+  "Interaction_ID": "11314",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Although they are often used together in clinical practice, limited data suggest that corticosteroids may increase the risk of methotrexate toxicity. Individual cases of severe and fatal bone marrow suppression and fatal systemic moniliasis have been reported.",
+  "Management": "Close monitoring for signs and symptoms of bone marrow suppression and nephrotoxicity is advisable during concomitant administration. Patients should be advised to report possible symptoms of toxicity including nausea, vomiting, diarrhea, stomatitis, sore throat, chills, fever, rash, unusual bruising or bleeding, jaundice, dark urine, swelling of the extremities, or shortness of breath to their physician.",
+  "References": "[1] Wolff JE, Hauch H, Kuhl J, Egeler RM, Jurgens H \"Dexamethasone increases hepatotoxicity of MTX in children with brain tumors.\" Anticancer Res 18 (1998): 2895-900 | [2] Roenigk HH, Fowler-Bergfeld W, Curtis GH \"Methotrexate for psoriasis in weekly oral doses.\" Arch Dermatol 99 (1969): 86-93 | [3] Lafforgue P, Monjanel-Mouterde S, Durand A, Catalin J, Acquaviva PC \"Is there an interaction between low doses of corticosteroids and methotrexate in patients with rheumatoid arthritis? A pharmacokinetic study in 33 patients.\" J Rheumatol 20 (1993): 263-7 | [4] Nesher G, Mates M, Zevin S \"Effect of caffeine consumption on efficacy of methotrexate in rheumatoid arthritis.\" Arthritis Rheum 48 (2003): 571-572"
+}

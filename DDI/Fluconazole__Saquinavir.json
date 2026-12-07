@@ -1,0 +1,12 @@
+{
+  "name": "Fluconazole<->Saquinavir",
+  "Drug_A": "Fluconazole",
+  "Drug_B": "Saquinavir",
+  "Level": "Major",
+  "Interaction_ID": "118338",
+  "DDInter_Level": "Major",
+  "Mechanism": "Absorption; Synergistic effect",
+  "Interaction": "Saquinavir in combination with ritonavir may cause dose-related prolongation of the QT interval. Theoretically, coadministration with other agents that can prolong the QT interval may result in elevated risk of ventricular arrhythmias, including ventricular tachycardia and torsade de pointes, because of additive arrhythmogenic potential related to their effects on cardiac conduction.",
+  "Management": "Ritonavir-boosted saquinavir should not be used with other drugs that may prolong the QT interval. Patients treated with any medication that can cause QT prolongation should be advised to seek medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, palpitations, or syncope.",
+  "References": "[1] FDA. U.S. Food and Drug Administration \"FDA drug safety communication: Ongoing safety review of Invirase (saquinavir) and possible association with abnormal heart rhythms. Available from: URL: http://www.fda.gov/Drugs/DrugSafety/PostmarketDrugSafetyInformationforPatientsandProviders/ucm201221.h\" ([2010 Feb 23]): | [2] Koks CH, Crommentuyn KM, Hoetelmans RM, et al. \"The effect of fluconazole on ritonavir and saquinavir pharmacokinetics in HIV-1-infected individuals.\" Br J Clin Pharmacol 51 (2001): 631-5 | [3] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ. | [4] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [5] Bailey DG, Malcolm J, Arnold O, Spence JD \"Grapefruit juice-drug interactions.\" Br J Clin Pharmacol 46 (1998): 101-10 | [6] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [7] Kupferschmidt HHT, Fattinger KE, Ha HR, Follath F, Krahenbuhl S \"Grapefruit juice enhances the bioavailability of the HIV protease inhibitor saquinavir in man.\" Br J Clin Pharmacol 45 (1998): 355-9 | [8] Eagling VA, Profit L, Back DJ \"Inhibition of the CYP3A4-mediated metabolism and P-glycoprotein-mediated transport of the HIV-I protease inhibitor saquinavir by grapefruit juice components.\" Br J Clin Pharmacol 48 (1999): 543-52 | [9] \"Product Information. Invirase (saquinavir).\" Roche Laboratories, Nutley, NJ."
+}

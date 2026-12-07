@@ -1,0 +1,12 @@
+{
+  "name": "Pentoxifylline<->Azilsartan medoxomil",
+  "Drug_A": "Pentoxifylline",
+  "Drug_B": "Azilsartan medoxomil",
+  "Level": "Moderate",
+  "Interaction_ID": "294273",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Pentoxifylline may potentiate the action of hypotensive agents.",
+  "Management": "Caution is advised if pentoxifylline is used in combination with hypotensive agents. Periodic systemic blood pressure monitoring is recommended.",
+  "References": "[1] \"Product Information. Trental (pentoxifylline).\" Hoechst Marion Roussel (2001):"
+}

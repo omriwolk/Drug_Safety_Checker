@@ -1,0 +1,12 @@
+{
+  "name": "Mannitol<->Riociguat",
+  "Drug_A": "Mannitol",
+  "Drug_B": "Riociguat",
+  "Level": "Moderate",
+  "Interaction_ID": "134698",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Riociguat may potentiate the action of antihypertensive agents and other vasodilators. Symptomatic hypotension may occur. Riociguat stimulates soluble guanylate cyclase (sGC), an enzyme in the cardiopulmonary system that binds with nitric oxide (NO) to catalyze the synthesis of cyclic guanosine monophosphate (cGMP). The resultant accumulation of cGMP in vascular smooth muscle cells leads to peripheral vasodilation and blood pressure decreases.",
+  "Management": "Caution is advised if riociguat is prescribed in combination with antihypertensive agents or other vasodilators.",
+  "References": "[1] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT. | [2] \"Product Information. Adempas (riociguat).\" Bayer Pharmaceutical Inc, West Haven, CT."
+}

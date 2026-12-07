@@ -1,0 +1,12 @@
+{
+  "name": "Ketoconazole<->Erdafitinib",
+  "Drug_A": "Ketoconazole",
+  "Drug_B": "Erdafitinib",
+  "Level": "Major",
+  "Interaction_ID": "123043",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of erdafitinib with potent inhibitors of CYP450 2C9 or 3A4 may increase the plasma concentrations and risk of toxicity of erdafitinib, which is a substrate of these isoenzymes.",
+  "Management": "Coadministration of erdafitinib with potent inhibitors of CYP450 2C9 or 3A4 should generally be avoided. If concomitant use is unavoidable, patients should be closely monitored for the development of adverse effects. Dosage adjustments as well as clinical and laboratory monitoring of erdafitinib should be considered whenever a CYP450 2C9 or 3A4 inhibitor is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Balversa (erdafitinib).\" Janssen Products, LP, Horsham, PA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cyanocobalamin<->Aminosalicylic acid",
+  "Drug_A": "Cyanocobalamin",
+  "Drug_B": "Aminosalicylic acid",
+  "Level": "Minor",
+  "Interaction_ID": "21288",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Absorption",
+  "Interaction": "Limited data suggest that aminosalicylic acid may decrease the gastrointestinal absorption of vitamin B12. This interaction is not proven, but is theoretically possible due to a mild malabsorption syndrome that can occur in some patients treated with aminosalicylic acid. However, it should rarely lead to clinically significant deficiency because the body (primarily the liver) usually has a copious supply of vitamin B12 that can sustain a person for several years in the absence of adequate intake. As for the treatment of B12 deficiency-related anemia, non-oral routes of administration (e.g., parenteral, intranasal, sublingual) are generally preferred, which would bypass the potential interaction.",
+  "Management": "-",
+  "References": "[1] Palva IP, Rytkonen U, Slatulkkila M, Palva M \"Drug-induced malabsorption of vitamin B12.\" Scand J Haematol 9 (1972): 5-7 | [2] Heinivaara O \"Malabsorption of vitamin B112 during treatment with para-aminosalicylic acid: a preliminary report.\" Acta Med Scand 175 (1964): 469-71 | [3] Halsted CH, McIntyre PA \"Intestinal malabsorption caused by aminosalicylic acid therapy.\" Arch Intern Med 130 (1972): 935-9 | [4] Levine RA, \"Steatorrhea induced by para-aminosalicylic acid.\" Ann Intern Med 68 (1968): 1265"
+}

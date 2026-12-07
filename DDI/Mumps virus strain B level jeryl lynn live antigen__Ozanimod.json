@@ -1,0 +1,12 @@
+{
+  "name": "Mumps virus strain B level jeryl lynn live antigen<->Ozanimod",
+  "Drug_A": "Mumps virus strain B level jeryl lynn live antigen",
+  "Drug_B": "Ozanimod",
+  "Level": "Major",
+  "Interaction_ID": "149923",
+  "DDInter_Level": "Major",
+  "Mechanism": "Others",
+  "Interaction": "The administration of live, attenuated viral or bacterial vaccines during ozanimod therapy may be associated with a risk of disseminated infection due to enhanced replication of vaccine virus or bacteria in the presence of diminished immune competence.",
+  "Management": "The use of live attenuated vaccines should be avoided during and for up to 3 months after discontinuing ozanimod treatment. If live attenuated vaccine immunizations are required, administration should occur at least 1 month prior to initiation of ozanimod. Patients without a healthcare professional confirmed history of varicella or without documentation of a full course of vaccination against varicella-zoster virus (VZV) should be tested for antibodies to VZV before initiating treatment with ozanimod. For antibody-negative patients, a full course of vaccination with varicella vaccine is recommended prior to treatment with ozanimod. In patients who have recently been vaccinated, ozanimod therapy should be postponed for 4 weeks to allow the full effect of vaccination to occur.",
+  "References": "[1] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ. | [2] \"Product Information. Zeposia (ozanimod).\" Celgene Corporation, Summit, NJ."
+}

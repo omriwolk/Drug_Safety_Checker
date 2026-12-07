@@ -1,0 +1,12 @@
+{
+  "name": "Colestipol<->Venetoclax",
+  "Drug_A": "Colestipol",
+  "Drug_B": "Venetoclax",
+  "Level": "Moderate",
+  "Interaction_ID": "73661",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "Coadministration of bile acid sequestrants may reduce the absorption of venetoclax, possibly reducing its pharmacologic effect. Bile acid sequestrants can bind certain drugs in the intestine to form an insoluble complex that is excreted in the feces.",
+  "Management": "If concomitant use is required, venetoclax should be administered at least 4 to 6 hours after the bile acid sequestrant. Close clinical and laboratory monitoring may be considered during coadministration, since adjusting the dosing interval may not completely prevent the interaction.",
+  "References": "[1] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [2] \"Product Information. Venclexta (venetoclax).\" AbbVie US LLC, North Chicago, IL."
+}

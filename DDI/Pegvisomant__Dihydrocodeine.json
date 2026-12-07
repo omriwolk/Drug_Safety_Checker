@@ -1,0 +1,12 @@
+{
+  "name": "Pegvisomant<->Dihydrocodeine",
+  "Drug_A": "Pegvisomant",
+  "Drug_B": "Dihydrocodeine",
+  "Level": "Moderate",
+  "Interaction_ID": "289909",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "In clinical trials, patients on opioids often required higher serum pegvisomant concentrations to achieve appropriate IGF-I (insulin-like growth factor-I) suppression compared with patients not receiving opioids. The mechanism of interaction is unknown.",
+  "Management": "Clinicians should be aware of this potential interaction and adjust the dosage of pegvisomant appropriately in patients treated with opioids.",
+  "References": "[1] \"Product Information. Somavert (pegvisomant).\" Pharmacia and Upjohn (2003):"
+}

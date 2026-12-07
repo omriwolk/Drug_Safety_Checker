@@ -1,0 +1,12 @@
+{
+  "name": "Foscarnet<->Pentamidine",
+  "Drug_A": "Foscarnet",
+  "Drug_B": "Pentamidine",
+  "Level": "Major",
+  "Interaction_ID": "106957",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of foscarnet and parenteral pentamidine may cause severe hypocalcemia. Renal impairment and symptomatic hypocalcemia (Trousseau's and Chvostek's signs) have been observed during concomitant therapy, and fatalities have been reported rarely in postmarketing surveillance. An interaction is suspected based on presumed additive effects on serum calcium. In addition, both drugs may have additive nephrotoxic effects.",
+  "Management": "Close monitoring is recommended during concomitant use of foscarnet and parenteral pentamidine. Serum creatinine and electrolyte levels should be assessed prior to initiating therapy and frequently during therapy. Patients should be advised to promptly notify their physician if they experience potential symptoms of hypocalcemia such as perioral tingling, numbness in extremities, and paresthesias.",
+  "References": "[1] Youle M, Clarbour J, Gazzard B, Chanas A \"Severe hypocalcemia in AIDS patients treated with foscarnet and pentamidine.\" Lancet 1 (1988): 1455-6 | [2] \"Product Information. Foscavir (foscarnet).\" Astra USA, Westborough, MA. | [3] \"Foscarnet: a review.\" Drugs 41 (1991): 106-29"
+}

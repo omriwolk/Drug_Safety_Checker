@@ -1,0 +1,12 @@
+{
+  "name": "Pretomanid<->Enzalutamide",
+  "Drug_A": "Pretomanid",
+  "Drug_B": "Enzalutamide",
+  "Level": "Major",
+  "Interaction_ID": "178171",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration of pretomanid with strong or moderate CYP450 3A4 inducers may decrease the plasma concentrations and antimicrobial effects of pretomanid, which has been shown to be a substrate of the isoenzyme.",
+  "Management": "The use of pretomanid with strong or moderate CYP450 3A4 inducers should be avoided. Dosage adjustments as well as clinical and laboratory monitoring of pretomanid should be considered whenever a strong or moderate CYP450 3A4 inducer is added to or withdrawn from therapy.",
+  "References": "[1] \"Product Information. Pretomanid (pretomanid).\" The Global Alliance for TB Drug Development, New York, NY. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8 | [3] \"Product Information. Pretomanid (pretomanid).\" The Global Alliance for TB Drug Development, New York, NY."
+}

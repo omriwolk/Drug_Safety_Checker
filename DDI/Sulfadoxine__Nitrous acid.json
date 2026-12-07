@@ -1,0 +1,12 @@
+{
+  "name": "Sulfadoxine<->Nitrous acid",
+  "Drug_A": "Sulfadoxine",
+  "Drug_B": "Nitrous acid",
+  "Level": "Major",
+  "Interaction_ID": "111482",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Sodium nitrite can cause methemoglobin formation, which diminishes oxygen-carrying capacity of the blood. Coadministration with other agents that are also associated with methemoglobinemia including local anesthetics (e.g., benzocaine, lidocaine, prilocaine), antimalarials (e.g., chloroquine, primaquine, quinine, tafenoquine), nitrates and nitrites, sulfonamides, acetaminophen, aminosalicylic acid, dapsone, dimethyl sulfoxide, flutamide, metoclopramide (primarily in infants), nitrofurantoin (primarily in infants), phenazopyridine, phenobarbital, phenytoin, and rasburicase may increase the risk.",
+  "Management": "Sodium nitrite should be used with caution in the presence of other methemoglobin-inducing drugs. Patients should be closely monitored to ensure adequate perfusion and oxygenation during treatment with sodium nitrite. Methemoglobin levels should be monitored and oxygen administered whenever possible.",
+  "References": "[1] \"Product Information. Sodium Nitrite (sodium nitrite).\" Hope Pharmaceuticals, Scottsdale, AZ. | [2] Rehman HU \"Methemoglobinemia.\" West J Med 175 (2001): 193-6 | [3] Coleman MD, Coleman NA \"Drug-induced methaemoglobinaemia: treatment issues.\" Drug Saf 14 (1996): 394-405"
+}

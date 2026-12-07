@@ -1,0 +1,12 @@
+{
+  "name": "Enzalutamide<->Duvelisib",
+  "Drug_A": "Enzalutamide",
+  "Drug_B": "Duvelisib",
+  "Level": "Major",
+  "Interaction_ID": "94398",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with potent inducers of CYP450 3A4 may significantly decrease the plasma concentrations of duvelisib, which is primarily metabolized by the isoenzyme.",
+  "Management": "Concomitant use of duvelisib with potent CYP450 3A4 inducers should generally be avoided.",
+  "References": "[1] \"Product Information. Copiktra (duvelisib).\" Verastem, Inc., Needham, MA. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Phenylephrine<->Metipranolol (ophthalmic)",
+  "Drug_A": "Phenylephrine",
+  "Drug_B": "Metipranolol (ophthalmic)",
+  "Level": "Moderate",
+  "Interaction_ID": "3774",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "A case report suggests that beta-blockers may enhance the pressor response to phenylephrine. The proposed mechanism involves blockade of beta-2 adrenergic receptors in the peripheral vasculature, resulting in unopposed alpha-adrenergic effect of phenylephrine that is responsible for vasoconstriction. Additionally, beta-blockers may desensitize baroreceptors that normally modulate heart rate in response to blood pressure elevations by increasing vagal activity on the sinoauricular node.",
+  "Management": "Until more information is available, caution should be exercised when phenylephrine is used in combination with beta-blockers including ophthalmic formulations, which may be systemically absorbed and can produce clinically significant systemic effects even at low or undetectable plasma levels. Monitoring of blood pressure should be considered, particularly when phenylephrine is administered intravenously or intraocularly.",
+  "References": "[1] Myers MG, Iazzetta JJ \"Intranasally administered phenylephrine and blood pressure.\" Can Med Assoc J 127 (1982): 365-6 | [2] Cass E, Kadar D, Stein HA \"Hazards of phenylephrine topical medication in persons taking propranolol.\" Can Med Assoc J 120 (1979): 1261-2"
+}

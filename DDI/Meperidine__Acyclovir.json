@@ -1,0 +1,12 @@
+{
+  "name": "Meperidine<->Acyclovir",
+  "Drug_A": "Meperidine",
+  "Drug_B": "Acyclovir",
+  "Level": "Moderate",
+  "Interaction_ID": "8379",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Acyclovir may increase the plasma concentrations of meperidine and normeperidine, the metabolite that has been associated with adverse effects such as lethargy, agitation, and seizures. The mechanism of interaction is unknown. Increased pharmacologic and adverse effects of meperidine may occur.",
+  "Management": "Caution is recommended if meperidine is used with acyclovir or its prodrug, valacyclovir. Patients should be monitored for tremor, seizures, CNS and respiratory depression, and cardiac arrhythmias.",
+  "References": "[1] Johnson R, Douglas J, Corey L, Krasney H \"Adverse effects with acyclovir and meperidine.\" Ann Intern Med 103 (1985): 962-3 | [2] \"Product Information. Demerol (meperidine).\" Sanofi Winthrop Pharmaceuticals, New York, NY."
+}

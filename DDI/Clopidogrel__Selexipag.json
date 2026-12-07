@@ -1,0 +1,12 @@
+{
+  "name": "Clopidogrel<->Selexipag",
+  "Drug_A": "Clopidogrel",
+  "Drug_B": "Selexipag",
+  "Level": "Moderate",
+  "Interaction_ID": "71737",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inhibitors of CYP450 2C8 may increase exposure to the active metabolite of selexipag. Selexipag and its active metabolite are both metabolized mainly via CYP450 2C8.",
+  "Management": "The dosing frequency of selexipag should be reduced to once daily if coadministered with a moderate CYP450 2C8 inhibitor. If the moderate CYP450 2C8 inhibitor is withdrawn from therapy, the selexipag dosing frequency should return to twice daily. Clinical and laboratory monitoring of selexipag should be considered whenever a moderate CYP450 2C8 inhibitor is added to or withdrawn from therapy. Patients should be monitored for potentially increased side effects such as diarrhea, nausea, vomiting, flushing, anemia, and decreased appetite.",
+  "References": "[1] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [4] \"Product Information. Plavix (clopidogrel).\" Bristol-Myers Squibb, Princeton, NJ. | [5] \"Product Information. Uptravi (selexipag).\" Actelion Pharmaceuticals US Inc, South San Francisco, CA."
+}

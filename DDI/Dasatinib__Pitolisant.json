@@ -1,0 +1,12 @@
+{
+  "name": "Dasatinib<->Pitolisant",
+  "Drug_A": "Dasatinib",
+  "Drug_B": "Pitolisant",
+  "Level": "Moderate",
+  "Interaction_ID": "80354",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism; Synergistic effect",
+  "Interaction": "Dasatinib has the potential to prolong the QT interval. Theoretically, concurrent use of two or more drugs that can cause QT interval prolongation may result in additive effects and increased risk of ventricular arrhythmias including torsade de pointes and sudden death. The risk of an individual agent or a combination of these agents causing ventricular arrhythmia in association with QT prolongation is largely unpredictable but may be increased by certain underlying risk factors such as congenital long QT syndrome, cardiac disease, and electrolyte disturbances (e.g., hypokalemia, hypomagnesemia). The extent of drug-induced QT prolongation is dependent on the particular drug(s) involved and dosage(s) of the drugs. Furthermore, coadministration with pitolisant may reduce plasma concentrations and therapeutic effects of CYP450 3A4 substrates such as dasatinib. The proposed mechanism is induction of this isoenzyme by pitolisant and its main metabolite, and is based on in vitro data. However, clinical data are not available.",
+  "Management": "Concomitant use of multiple agents associated with QT interval prolongation should generally be avoided. In addition, the manufacturer advises that the concomitant use of pitolisant with narrow therapeutic index drugs (e.g., kinase inhibitors) that are CYP450 3A4 substrates should also be avoided, if possible. Clinical and laboratory parameters should be monitored if these drugs are coadministered, and patients should be advised to seek prompt medical attention if they experience symptoms that could indicate the occurrence of torsade de pointes such as dizziness, lightheadedness, fainting, palpitation, irregular heart rhythm, shortness of breath, or syncope.",
+  "References": "[1] \"Product Information. Wakix (pitolisant).\" Harmony Biosciences, LLC, Plymouth Meeting, PA. | [2] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [3] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [4] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0 | [5] \"Product Information. Sprycel (dasatinib).\" Bristol-Myers Squibb, Princeton, NJ. | [6] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [7] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

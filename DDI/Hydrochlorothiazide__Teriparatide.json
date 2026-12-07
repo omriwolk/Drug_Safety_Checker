@@ -1,0 +1,12 @@
+{
+  "name": "Hydrochlorothiazide<->Teriparatide",
+  "Drug_A": "Hydrochlorothiazide",
+  "Drug_B": "Teriparatide",
+  "Level": "Minor",
+  "Interaction_ID": "17289",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Excretion",
+  "Interaction": "The concomitant administration of hydrochlorothiazide 25 mg and teriparatide did not significantly affect serum calcium response. Urinary excretion of calcium decreased by 15% (clinically insignificant). The effect of higher doses of hydrochlorothiazide is unknown. No action is necessary.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Forteo (teriparatide).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Tapaninen T, Neuvonen PJ, Niemi M \"Grapefruit juice greatly reduces the plasma concentrations of the OATP2B1 and CYP3A4 substrate aliskiren.\" Clin Pharmacol Ther 88 (2010): 339-42 | [3] Vaidyanathan S, Jarugula V, Dieterich HA, Howard D, Dole WP \"Clinical pharmacokinetics and pharmacodynamics of aliskiren.\" Clin Pharmacokinet 47 (2008): 515-31 | [4] Tapaninen T, Neuvonen PJ, Niemi M \"Orange and apple juices greatly reduce the plasma concentrations of the OATP2B1 substrate aliskiren.\" Br J Clin Pharmacol 71 (2010): 718-26 | [5] \"Product Information. Tekturna (aliskiren).\" Novartis Pharmaceuticals, East Hanover, NJ."
+}

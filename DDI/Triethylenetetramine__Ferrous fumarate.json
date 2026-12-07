@@ -1,0 +1,12 @@
+{
+  "name": "Triethylenetetramine<->Ferrous fumarate",
+  "Drug_A": "Triethylenetetramine",
+  "Drug_B": "Ferrous fumarate",
+  "Level": "Moderate",
+  "Interaction_ID": "114090",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Absorption",
+  "Interaction": "INTERVAL: The oral bioavailability of trientine and iron or other minerals may be decreased during concurrent administration. The proposed mechanism is chelation of trientine by polyvalent cations, forming an insoluble complex that is poorly absorbed from the gastrointestinal tract.",
+  "Management": "In general, mineral supplements and other products containing minerals should not be used in patients treated with trientine. However, iron deficiency may develop, particularly in children and menstruating or pregnant women. If necessary, iron may be given in short courses, provided that administration times are separated by at least two hours.",
+  "References": "[1] \"Product Information. Syprine (trientine).\" Aton Pharma, Lawrenceville, NJ. | [2] \"Product Information. Syprine (trientine).\" Aton Pharma, Lawrenceville, NJ."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Iobenguane (I-123)<->Isometheptene",
+  "Drug_A": "Iobenguane (I-123)",
+  "Drug_B": "Isometheptene",
+  "Level": "Moderate",
+  "Interaction_ID": "300756",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Distribution",
+  "Interaction": "Coadministration with drugs that block norepinephrine uptake or deplete norepinephrine stores may decrease iobenguane I-123 uptake in neuroendocrine tumors and lead to false-negative imaging results.",
+  "Management": "When medically feasible, any drug that blocks norepinephrine uptake or deplete norepinephrine stores should be discontinued for at least five biological half-lives before iobenguane I-123 administration. Patients should be monitored for the occurrence of clinically significant withdrawal symptoms, especially patients with elevated levels of circulating catecholamines and their metabolites.",
+  "References": "[1] \"Product Information. AdreView (iobenguane I-123).\" GE Healthcare (2022):"
+}

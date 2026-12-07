@@ -1,0 +1,12 @@
+{
+  "name": "Butalbital<->Dexamethasone",
+  "Drug_A": "Butalbital",
+  "Drug_B": "Dexamethasone",
+  "Level": "Moderate",
+  "Interaction_ID": "39037",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Metabolism",
+  "Interaction": "Barbiturates may decrease the plasma concentrations and systemic effects of both endogenous and exogenous corticosteroids. The mechanism is accelerated corticosteroid metabolism due to induction of the CYP450 3A4 enzymatic pathway by barbiturates.",
+  "Management": "Patients treated concomitantly with a barbiturate may require higher dosages of corticosteroids or adrenocorticotropic agents. Pharmacologic response to these agents should be monitored more closely whenever a barbiturate is added to or withdrawn from therapy in patients stabilized on their existing corticosteroid or adrenocorticotropic regimen, and the dosage(s) adjusted as necessary.",
+  "References": "[1] Stjernholm MR, Katz FH \"Effects of diphenylhydantoin, phenobarbital, and diazepam on the metabolism of methylprednisolone and its sodium succinate.\" J Clin Endocrinol Metab 41 (1975): 887-93 | [2] Sehgal VN, Srivastava G \"Corticosteroid-unresponsive pemphigus vulgaris following antiepileptic therapy.\" Int J Dermatol 27 (1988): 258 | [3] Brooks SM, Werk EE, Ackerman SJ, Sullivan I, Thrasher K \"Adverse effects of phenobarbital on corticosteroid metabolism in patients with bronchial asthma.\" N Engl J Med 286 (1972): 1125-8 | [4] Hancock KW, Levell MJ \"Primidone/dexamethasone interaction.\" Lancet 2 (1978): 97-8 | [5] Bartoszek M, Brenner AM, Szefler SJ \"Prednisolone and methylprednisolone kinetics in children receiving anticonvulsant therapy.\" Clin Pharmacol Ther 42 (1987): 424-32 | [6] Gambertoglio JG, Holford NH, Kapusnik JE, et al \"Disposition of total and unbound prednisolone in renal transplant patients receiving anticonvulsants.\" Kidney Int 25 (1984): 119-23 | [7] \"Product Information. Phenobarbital (phenobarbital).\" Lilly, Eli and Company, Indianapolis, IN. | [8] Young MC, Hughes IA \"Loss of therapeutic control in congenital adrenal hyperplasia due to interaction between dexamethasone and primidone.\" Acta Paediatr Scand 80 (1991): 120-4 | [9] Brooks PM, Buchanan WW, Grove M, Downie WW \"Effects of enzyme induction on metabolism of prednisolone.\" Ann Rheum Dis 35 (1976): 339-43 | [10] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

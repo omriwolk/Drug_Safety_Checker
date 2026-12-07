@@ -1,0 +1,12 @@
+{
+  "name": "Altretamine<->Nortriptyline",
+  "Drug_A": "Altretamine",
+  "Drug_B": "Nortriptyline",
+  "Level": "Moderate",
+  "Interaction_ID": "19804",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "The coadministration of altretamine with a monoamine oxidase inhibitor (MAOI) or tricyclic antidepressant may result in severe orthostatic hypotension.",
+  "Management": "Caution is advised if altretamine must be used with a MAOI or tricyclic antidepressant, particularly in elderly patients. All patients receiving the combination should be advised to avoid rising abruptly from a sitting or lying position and to contact their physician if they experience symptoms of hypotension such as dizziness, lightheadedness, or fainting.",
+  "References": "[1] \"Product Information. Hexalen Capsules (altretamine).\" US Bioscience, West Conshohoken, PA. | [2] Bruckner HW, Schleifer SJ \"Orthostatic hypotension as a complication of hexamethylmelamine antidepressant interaction.\" Cancer Treat Rep 67 (1983): 516"
+}

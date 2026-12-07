@@ -1,0 +1,12 @@
+{
+  "name": "Diatrizoate<->Amrinone",
+  "Drug_A": "Diatrizoate",
+  "Drug_B": "Amrinone",
+  "Level": "Moderate",
+  "Interaction_ID": "77371",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "Addition of an inotropic agent to ionic radiocontrast media may produce a paradoxical depressant response that can be deleterious to the ischemic myocardium. The exact mechanism of interaction is unknown, although ionic radiocontrast agents are known to have a direct depressant effect on cardiac muscles.",
+  "Management": "Clinicians should be aware of this potential interaction when an inotropic agent is used in combination with ionic radiocontrast media. Patients should be monitored closely for adverse cardiac effects.",
+  "References": "[1] \"Product Information. Hypaque (diatrizoate).\" Amersham Health, Princeton, NJ."
+}

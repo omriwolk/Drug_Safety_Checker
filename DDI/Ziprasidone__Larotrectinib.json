@@ -1,0 +1,12 @@
+{
+  "name": "Ziprasidone<->Larotrectinib",
+  "Drug_A": "Ziprasidone",
+  "Drug_B": "Larotrectinib",
+  "Level": "Minor",
+  "Interaction_ID": "127864",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inhibitors of CYP450 3A4 may only modestly increase the plasma concentrations of ziprasidone, as less than 1/3 of ziprasidone metabolic clearance occurs via oxidation mediated by CYP450 3A4.",
+  "Management": "-",
+  "References": "[1] Miceli JJ, Smith M, Robarge L, Morse T, Laurent A \"The effects of ketoconazole on ziprasidone pharmacokinetics--a placebo-controlled crossover study in healthy volunteers.\" Br J Clin Pharmacol 49(suppl 1) (2000): s71-6 | [2] Prakash C, Kamel A, Cui D, Whalen RD, Miceli JJ, Tweedie D \"Identification of the major human liver cytochrome P450 isoform(s) responsible for the formation of the primary metabolites of ziprasidone and prediction of possible drug interactions.\" Br J Clin Pharmacol 49(Suppl 1) (2000): 35S-42S | [3] Wilner KD, Hansen RA, Folger CJ, Geoffroy P \"The pharmacokinetics of ziprasidone in healthy volunteers treated with cimetidine or antacid.\" Br J Clin Pharmacol 49(Suppl 1) (2000): 57S-60S | [4] \"Product Information. Geodon (ziprasidone).\" Pfizer US Pharmaceuticals, New York, NY. | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [7] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [8] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD."
+}

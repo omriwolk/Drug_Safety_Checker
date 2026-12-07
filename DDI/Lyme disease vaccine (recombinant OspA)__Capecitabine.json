@@ -1,0 +1,12 @@
+{
+  "name": "Lyme disease vaccine (recombinant OspA)<->Capecitabine",
+  "Drug_A": "Lyme disease vaccine (recombinant OspA)",
+  "Drug_B": "Capecitabine",
+  "Level": "Moderate",
+  "Interaction_ID": "55346",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Others",
+  "Interaction": "The administration of Lyme disease vaccine to immunosuppressed patients may be associated with a diminished or suboptimal immunologic response due to antibody inhibition. Such patients may include those who have recently received or are receiving immunosuppressive agents, antilymphocyte globulins, alkylating agents, antimetabolites, radiation, some antirheumatic agents, high dosages of corticosteroids or adrenocorticotropic agents, or long-term topical or inhaled corticosteroids.",
+  "Management": "The manufacturer suggests considering deferral of vaccination against Lyme disease until 3 months after discontinuation of immunosuppressive therapy. Vaccines may generally be administered to patients receiving corticosteroids as replacement therapy (e.g., for Addison's disease).",
+  "References": "[1] \"Product Information. Lymerix (Lyme disease vaccine).\" SmithKline Beecham, Philadelphia, PA."
+}

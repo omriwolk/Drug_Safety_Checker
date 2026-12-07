@@ -1,0 +1,12 @@
+{
+  "name": "Heparin<->Prasugrel",
+  "Drug_A": "Heparin",
+  "Drug_B": "Prasugrel",
+  "Level": "Moderate",
+  "Interaction_ID": "156434",
+  "DDInter_Level": "Moderate",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Concomitant use of prasugrel with other agents that affect hemostasis including heparin may increase the risk of bleeding.",
+  "Management": "Although prasugrel may be used in combination with heparin, caution is advised during coadministration. Close clinical and laboratory observation for hemorrhagic complications is recommended. Patients should be advised to promptly report any signs of bleeding to their doctor, including pain, swelling, headache, dizziness, weakness, prolonged bleeding from cuts, increased menstrual flow, vaginal bleeding, nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or brown urine, or red or black stools.",
+  "References": "[1] \"Product Information. Effient (prasugrel).\" Lilly, Eli and Company, Indianapolis, IN. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

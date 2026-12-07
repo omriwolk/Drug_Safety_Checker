@@ -1,0 +1,12 @@
+{
+  "name": "Daclatasvir<->Lorlatinib",
+  "Drug_A": "Daclatasvir",
+  "Drug_B": "Lorlatinib",
+  "Level": "Major",
+  "Interaction_ID": "77953",
+  "DDInter_Level": "Major",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with moderate inducers of CYP450 3A4 may significantly decrease the plasma concentrations of daclatasvir, which is primarily metabolized by the isoenzyme.",
+  "Management": "Given the risk of reduced viral susceptibility and resistance development associated with subtherapeutic antiviral drug levels, an increase in the dosage of daclatasvir to 90 mg once daily is recommended when used with moderate CYP450 3A4 inducers.",
+  "References": "[1] \"Product Information. Daklinza (daclatasvir).\" Bristol-Myers Squibb, Princeton, NJ. | [2] Cerner Multum, Inc. \"UK Summary of Product Characteristics.\" O 0"
+}

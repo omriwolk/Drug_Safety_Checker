@@ -1,0 +1,12 @@
+{
+  "name": "Griseofulvin<->Levobupivacaine",
+  "Drug_A": "Griseofulvin",
+  "Drug_B": "Levobupivacaine",
+  "Level": "Minor",
+  "Interaction_ID": "186364",
+  "DDInter_Level": "Minor",
+  "Mechanism": "Metabolism",
+  "Interaction": "Coadministration with inducers of CYP450 1A2 and/or 3A4 may decrease the plasma concentrations of levobupivacaine, which is primarily metabolized by these isoenzymes.",
+  "Management": "-",
+  "References": "[1] \"Product Information. Chirocaine (levobupivacaine)\" Organon, West Orange, NJ. | [2] Patel S, Robinson R, Burk M \"Hypertensive crisis associated with St. John's Wort.\" Am J Med 112 (2002): 507-8"
+}

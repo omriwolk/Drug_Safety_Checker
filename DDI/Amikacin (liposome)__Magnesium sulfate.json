@@ -1,0 +1,12 @@
+{
+  "name": "Amikacin (liposome)<->Magnesium sulfate",
+  "Drug_A": "Amikacin (liposome)",
+  "Drug_B": "Magnesium sulfate",
+  "Level": "Major",
+  "Interaction_ID": "111574",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Aminoglycosides possess neuromuscular blocking activity, which may be additive with that of parenteral magnesium, potentially resulting in severe and/or prolonged respiratory depression during concomitant use. In addition, aminoglycosides may reduce serum magnesium levels.",
+  "Management": "Close monitoring for increased or prolonged neuromuscular blockade and respiratory depression is recommended during concomitant use, especially in patients with renal impairment and/or with elevated magnesium levels. It may be advisable to avoid administration of aminoglycosides in infants with hypermagnesemia",
+  "References": "[1] Brunton LL, Lazo JS, Parker KL, eds. \"Goodman & Gilman's the Pharmacological Basis of Therapeutics. 11th ed.\" New York, NY: McGraw-Hill (2006): | [2] Canadian Pharmacists Association \"e-CPS. Available from: URL: http://www.pharmacists.ca/function/Subscriptions/ecps.cfm?link=eCPS_quikLink.\" | [3] Cerner Multum, Inc. \"Australian Product Information.\" O 0 | [4] Watson A, Coffey L, Keogh B, McCann SR \"Severe hypomagnesaemia and hypocalcaemia following gentamicin therapy.\" Isr J Med Sci 76 (1983): 381-3 | [5] L'Hommedieu CS, Nicholas D, Armes DA, et al \"Potentiation of magnesium sulfate-induced neuromuscular weakness by gentamicin, tobramycin, and amikacin.\" J Pediatr 102 (1983): 629-31 | [6] \"Product Information. Prepopik (citric acid/Mg oxide/Na picosulfate).\" Ferring Pharmaceuticals Inc, Tarrytown, NY. | [7] \"Product Information. Golytely (polyethylene glycol electrolyte solution).\" Braintree, Braintree, MA."
+}

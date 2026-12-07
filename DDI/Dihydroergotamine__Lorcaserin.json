@@ -1,0 +1,12 @@
+{
+  "name": "Dihydroergotamine<->Lorcaserin",
+  "Drug_A": "Dihydroergotamine",
+  "Drug_B": "Lorcaserin",
+  "Level": "Major",
+  "Interaction_ID": "40305",
+  "DDInter_Level": "Major",
+  "Mechanism": "Synergistic effect",
+  "Interaction": "Coadministration of lorcaserin with drugs that enhance 5-HT2B activity may increase the risk of valvular heart disease. Regurgitant cardiac valvular disease, primarily affecting the mitral and/or aortic valves, has been reported in patients who took serotonergic drugs with 5-HT2B receptor agonist activity. The etiology is thought to involve activation of 5-HT2B receptors on cardiac interstitial cells.",
+  "Management": "Lorcaserin should not be used in combination with serotonergic and dopaminergic drugs that are potent 5-HT2B receptor agonists and are known to increase the risk of cardiac valvulopathy (e.g., cabergoline, pergolide, ergot alkaloids). Patients who develop signs and symptoms of valvular heart disease such as dizziness, fatigue, weakness, dyspnea, edema, or arrhythmia during treatment with lorcaserin should seek prompt medical attention. Discontinuation of lorcaserin should be considered.",
+  "References": "[1] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ. | [2] Rothman RB, Baumann MH, Savage JE, Rauser L, McBride A, Hufeisen SJ, Roth BL \"Evidence for possible involvement of 5-HT2B receptors in the cardiac valvulopathy associated with fenfluramine and other serotonergic medications.\" Circulation 102 (2000): 2836-41 | [3] \"Product Information. Fycompa (perampanel).\" Eisai Inc, Teaneck, NJ. | [4] Gilman AG, Rall TW, Nies AS, Taylor P, eds. \"Goodman and Gilman's the Pharmacological Basis of Therapeutics. 8th ed.\" New York, NY: Pergamon Press Inc. (1990): | [5] Warrington SJ, Ankier SI, Turner P \"Evaluation of possible interactions between ethanol and trazodone or amitriptyline.\" Neuropsychobiology 15 (1986): 31-7 | [6] \"Product Information. Rexulti (brexpiprazole).\" Otsuka American Pharmaceuticals Inc, Rockville, MD. | [7] \"Product Information. Belviq (lorcaserin).\" Eisai Inc, Teaneck, NJ."
+}
