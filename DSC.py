@@ -10,32 +10,46 @@ information using an existing JSON drug database.
 WORKFLOW
 --------
 
-1. Select a saved patient or enter a new patient.
-2. Search for a drug by description or drug ID.
-3. Select a drug from the search results.
-4. Retrieve the corresponding drug record (from GitHub).
-5. Display the product description.
-6. Review general safety sections in sequence:
+1. Select a saved patient (by list number or ID; list sorted by ID)
+   or add a new patient.
+2. For a saved patient, list the drug products prescribed in
+   earlier prescriptions and let the user choose which to include.
+   Every chosen product still goes through the safety review.
+3. Search for a drug by product ID (exact) or active ingredient
+   (full/partial name) with an optional strength and an
+   "only active ingredient" filter.
+4. Select a drug from the search results.
+5. Retrieve the corresponding drug record (from GitHub).
+6. Display the product description.
+7. Review general safety sections in sequence:
        - Boxed warning
        - Contraindications
        - Warnings and precautions
        - Drug interactions
-7. Review special-population sections when relevant:
+8. Review special-population sections when relevant:
        - Pregnancy
        - Lactation
        - Pediatric use
        - Geriatric use
        - Renal impairment
        - Hepatic impairment
-8. For each populated section, choose:
+9. For each populated section, choose:
        - Continue (optional comment; the section keeps
          being shown in future reviews, with its comments)
        - Return to drug search
        - Ignore for this patient
        - Ignore for all patients
-9. Record ignore reasons, comments and review history.
-10. Add drugs that passed the review to a prescription
-    (review_data/prescriptions.json).
+10. Record ignore reasons, comments and review history.
+11. Add drugs that passed the review to a prescription
+    (review_data/prescriptions.json), with their active ingredients.
+12. When drug selection is finished and the prescription has 2 or more
+    products, offer the drug-drug interaction (DDI) check (see ddi.py):
+    report interactions per active ingredient and let the user exclude
+    ingredients (and every product that contains them). Afterwards the
+    user can return to the drug search to add products, or finish the
+    drug selection.
+13. Collect administration instructions for every product:
+    units per dose, times per day and free-text comments.
 
 
 GENERATED FILES (review_data/)
@@ -46,7 +60,18 @@ ignored_warnings.json    Ignore decisions (per patient / global).
 section_comments.json    Comments written with 'Continue'.
 review_history.json      Chronological log of every decision.
 prescriptions.json       One prescription per session: patient ID,
-                         date, IDs and descriptions of passed drugs.
+                         date, and for each drug: ID, description,
+                         active ingredients and administration.
+ddi_reports/             DDI report of every DDI check.
+
+
+OTHER MODULES
+-------------
+
+data_structures.py       From-scratch data structures and algorithms.
+ingredient_index.py      Search by active ingredient + strength.
+ddi.py                   Drug-drug interaction check.
+build_ddi_index.py       Builds ddi_index.json (run once).
 """
 
 
@@ -54,19 +79,25 @@ prescriptions.json       One prescription per session: patient ID,
 # 1. IMPORTS
 # ============================================================
 
-import json
+import json                                         # read/write JSON files
 
-from dataclasses import dataclass, asdict
+from dataclasses import dataclass, asdict           # Patient record + conversion to dict
 
-from datetime import datetime, timezone, date
+from datetime import datetime, timezone, date       # timestamps, dates, ages
 
-from pathlib import Path
+from pathlib import Path                            # file paths
 
-from typing import Any, Optional
+from typing import Any, Optional                    # type hints
 
-from urllib.request import urlopen
+from urllib.request import urlopen                  # download drug records
 
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError, URLError        # network errors
+
+from data_structures import HashSet, HashTable, insertion_sort   # from-scratch DS
+
+from ddi import DDIChecker, DDIDatabase, extract_active_ingredients   # DDI check
+
+from ingredient_index import IngredientIndex, StrengthQuery   # ingredient search
 
 
 # ============================================================
@@ -78,9 +109,9 @@ from urllib.error import HTTPError, URLError
 BASE_DIR = Path(__file__).resolve().parent
 
 # Existing drug database files.
-DRUG_INDEX_FILE = BASE_DIR / "drug_index.json"
+DRUG_INDEX_FILE = BASE_DIR / "drug_index.json"      # description -> [IDs]
 
-ID_REGISTRY_FILE = BASE_DIR / "id_registry.json"
+ID_REGISTRY_FILE = BASE_DIR / "id_registry.json"    # [{id, product_description}]
 
 # Drug records are fetched individually from the public GitHub repository.
 # The large drug_records/ folder does not need to be stored locally.
@@ -105,16 +136,41 @@ PRESCRIPTIONS_FILE = DATA_DIR / "prescriptions.json"
 COMMENTS_FILE = DATA_DIR / "section_comments.json"
 
 # Age thresholds.
-PEDIATRIC_AGE_LIMIT = 18
+PEDIATRIC_AGE_LIMIT = 18                            # under 18: pediatric section
 
-GERIATRIC_AGE_LIMIT = 65
+GERIATRIC_AGE_LIMIT = 65                            # 65 and over: geriatric section
 
-REPRODUCTIVE_MIN_AGE = 12
+REPRODUCTIVE_MIN_AGE = 12                           # pregnancy/lactation asked 12-60
 
 REPRODUCTIVE_MAX_AGE = 60
 
 # Maximum number of search results displayed at once.
 MAX_RESULTS_SHOWN = 50
+
+# Words that finish the drug selection at the search menu.
+FINISH_WORDS = ("done", "exit", "quit", "finish")
+
+# Drug-drug interaction (DDI) check.
+# Index of the DDI folder, built by build_ddi_index.py.
+DDI_INDEX_FILE = BASE_DIR / "ddi_index.json"
+
+# Interaction files are fetched individually from GitHub.
+GITHUB_DDI_URL = (
+    "https://raw.githubusercontent.com/"
+    "omriwolk/Drug_Safety_Checker/"
+    "main/DDI"
+)
+
+DDI_REPORTS_DIR = DATA_DIR / "ddi_reports"
+
+# The DDI check is offered when the prescription has at least
+# this number of drug products.
+DDI_MIN_PRODUCTS = 2
+
+# Administration limits (input validation).
+MAX_UNITS_PER_DOSE = 100
+
+MAX_TIMES_PER_DAY = 24
 
 
 # ============================================================
@@ -149,11 +205,11 @@ class JSONStorage:
             Python dictionary, list, or another JSON-compatible object.
         """
 
-        if not path.exists():
+        if not path.exists():                       # first run: no file yet
             return default
 
         with path.open("r", encoding="utf-8") as file:
-            return json.load(file)
+            return json.load(file)                  # parse the file
 
     @staticmethod
     def save(path: Path, data: Any) -> None:
@@ -164,15 +220,15 @@ class JSONStorage:
         of leaving an incomplete JSON file if saving is interrupted.
         """
 
-        path.parent.mkdir(parents=True, exist_ok=True)
+        path.parent.mkdir(parents=True, exist_ok=True)   # make sure the folder exists
 
-        temporary_path = path.with_suffix(path.suffix + ".tmp")
+        temporary_path = path.with_suffix(path.suffix + ".tmp")   # e.g. patients.json.tmp
 
         with temporary_path.open("w", encoding="utf-8") as file:
-            json.dump(data, file, indent=4, ensure_ascii=False)
+            json.dump(data, file, indent=4, ensure_ascii=False)   # readable JSON
 
         # Replace the previous file with the completed temporary file.
-        temporary_path.replace(path)
+        temporary_path.replace(path)                # atomic rename
 
 
 # ============================================================
@@ -200,7 +256,7 @@ class Patient:
 
     @property
     def birth_date(self) -> date:
-        return date.fromisoformat(self.date_of_birth)
+        return date.fromisoformat(self.date_of_birth)   # "2000-12-03" -> date
 
     @property
     def age(self) -> int:
@@ -208,8 +264,8 @@ class Patient:
         today = date.today()
         born = self.birth_date
         return (
-            today.year - born.year
-            - ((today.month, today.day) < (born.month, born.day))
+            today.year - born.year                  # year difference...
+            - ((today.month, today.day) < (born.month, born.day))   # ...minus 1 before birthday
         )
 
     # ---------------- reproductive rules ----------------
@@ -236,7 +292,7 @@ class Patient:
 
         Returns True if any value was changed.
         """
-        if self.can_edit_reproductive:
+        if self.can_edit_reproductive:              # rules don't apply
             return False
 
         changed = (
@@ -244,7 +300,7 @@ class Patient:
         )
         self.pregnancy = False
         self.lactation = False
-        return changed
+        return changed                              # caller saves if True
 
     # ---------------- display ----------------
 
@@ -286,35 +342,67 @@ class Patient:
 # ============================================================
 
 class PatientStore:
-    """Loads and saves patients in review_data/patients.json."""
+    """
+    Loads and saves patients in review_data/patients.json.
+    Patients are held in a HashTable: patient ID -> Patient.
+    """
 
     def __init__(self, storage_file: Path) -> None:
         self.storage_file = storage_file
-        raw = JSONStorage.load(storage_file, {})
-        self.patients: dict[str, Patient] = {}
+        raw = JSONStorage.load(storage_file, {})    # {id: {...fields...}}
+        self.patients = HashTable()                 # patient ID -> Patient
 
         for patient_id, data in raw.items():
             try:
-                self.patients[patient_id] = Patient(**data)
-            except (TypeError, ValueError):
+                self.patients.put(patient_id, Patient(**data))   # rebuild Patient objects
+            except (TypeError, ValueError):         # missing/invalid fields
                 print(f"Skipping unreadable patient record: {patient_id}")
 
     def exists(self, patient_id: str) -> bool:
-        return patient_id in self.patients
+        return self.patients.contains(patient_id)   # O(1) average
+
+    def find(self, patient_id: str) -> Optional[Patient]:
+        """Exact patient ID lookup. O(1) average."""
+        return self.patients.get(patient_id.strip())
 
     def save(self, patient: Patient) -> None:
         """Add or update one patient and write the file."""
-        self.patients[patient.patient_id] = patient
+        self.patients.put(patient.patient_id, patient)   # insert or replace
         JSONStorage.save(
             self.storage_file,
-            {pid: asdict(p) for pid, p in self.patients.items()}
+            {pid: asdict(p) for pid, p in self.patients.items()}   # to plain JSON
         )
 
+    @staticmethod
+    def _id_before(a: Patient, b: Patient) -> bool:
+        """
+        Comparator: numeric IDs in numeric order (2233568 before
+        123456789), then non-numeric IDs alphabetically.
+        """
+        a_id = a.patient_id.strip()
+        b_id = b.patient_id.strip()
+        a_numeric = a_id.isdigit()                  # all digits?
+        b_numeric = b_id.isdigit()
+
+        if a_numeric and b_numeric:                 # both numeric
+            if int(a_id) != int(b_id):
+                return int(a_id) < int(b_id)        # compare as numbers
+            return a_id < b_id                      # e.g. "007" vs "7"
+
+        if a_numeric != b_numeric:                  # one numeric, one not
+            return a_numeric                        # numeric IDs first
+
+        return a_id.lower() < b_id.lower()          # both text: alphabetical
+
     def sorted_list(self) -> list[Patient]:
-        return sorted(
-            self.patients.values(),
-            key=lambda p: p.patient_id.lower()
-        )
+        """
+        Patients sorted by ID. Insertion sort: the patient list is small,
+        and after the first session it is nearly sorted already, where
+        insertion sort runs in O(n).
+        """
+        patients = list(self.patients.values())     # array of patients
+        insertion_sort(patients, self._id_before)   # sort in place
+        return patients
 
 
 # ============================================================
@@ -343,11 +431,11 @@ class PatientManager:
         if has_current:
             suffix += f" [Enter = keep {Patient._fmt(current)}]"
 
-        while True:
+        while True:                                 # repeat until valid
             answer = input(question + suffix + ": ").strip().lower()
 
             if answer == "" and has_current:
-                return current
+                return current                      # keep existing value
             if answer in ("yes", "y"):
                 return True
             if answer in ("no", "n"):
@@ -364,7 +452,7 @@ class PatientManager:
             text = input("Date of birth (YYYY-MM-DD): ").strip()
 
             try:
-                born = datetime.strptime(text, "%Y-%m-%d").date()
+                born = datetime.strptime(text, "%Y-%m-%d").date()   # validates format
             except ValueError:
                 print("Invalid format. Example: 1985-03-27")
                 continue
@@ -377,18 +465,64 @@ class PatientManager:
                 print("Please check the year; age would exceed 120.")
                 continue
 
-            return born.isoformat()
+            return born.isoformat()                 # store as "YYYY-MM-DD"
 
     # ---------------- selecting ----------------
 
     @staticmethod
+    def _resolve_choice(
+        store: PatientStore,
+        patients: list[Patient],
+        choice: str
+    ) -> Optional[Patient]:
+        """
+        Interpret the user's input as a list number or a patient ID.
+        If it matches both (different patients), ask which was meant.
+        If it matches nothing, offer to add a new patient with that ID.
+        """
+        by_id = store.find(choice)                  # O(1) ID lookup
+
+        by_number = None
+        if choice.isdigit() and 1 <= int(choice) <= len(patients):
+            by_number = patients[int(choice) - 1]   # O(1) list-number lookup
+
+        if by_id is not None and by_number is not None and by_id is not by_number:
+            print(                                  # ambiguous input
+                f"\n'{choice}' matches list number {choice} "
+                f"(ID {by_number.patient_id}) and also patient ID {choice}."
+            )
+            while True:
+                answer = input(
+                    "Type 'L' for the list number or 'I' for the patient ID: "
+                ).strip().lower()
+                if answer == "l":
+                    return by_number
+                if answer == "i":
+                    return by_id
+                print("Invalid answer. Please type L or I.")
+
+        if by_id is not None:                       # matched an ID
+            return by_id
+
+        if by_number is not None:                   # matched a list number
+            return by_number
+
+        print(f"\nNo patient with list number or ID '{choice}'.")
+
+        if PatientManager.ask_yes_no(f"Add a new patient with ID {choice}?"):
+            return PatientManager.create_new(store, patient_id=choice)
+
+        return None                                 # back to the list
+
+    @staticmethod
     def select_patient(store: PatientStore) -> Patient:
         """
-        Main entry: list saved patients, select one (or add a new one),
-        show details, offer editing. Returns the chosen Patient.
+        Main entry: list saved patients (sorted by ID), select one by
+        list number or ID (or add a new one), show details, offer
+        editing. Returns the chosen Patient.
         """
         while True:
-            patients = store.sorted_list()
+            patients = store.sorted_list()          # sorted by ID
 
             print("\n" + "=" * 60)
             print("SAVED PATIENTS")
@@ -400,25 +534,26 @@ class PatientManager:
                         f"{number}. ID: {p.patient_id} | "
                         f"Sex: {p.sex} | Age: {p.age}"
                     )
+                prompt = (
+                    "\nSelect a patient by list number or ID, "
+                    "or type 'N' to add a new patient: "
+                )
             else:
                 print("(no saved patients)")
+                prompt = "\nType 'N' to add a new patient: "
 
-            print("0. Add a new patient")
+            choice = input(prompt).strip()
 
-            choice = input("\nSelect a patient number: ").strip()
+            if not choice:                          # empty input
+                print("Please make a selection.")
+                continue
 
-            if choice == "0":
+            if choice.lower() in ("n", "new"):      # add a new patient
                 patient = PatientManager.create_new(store)
             else:
-                try:
-                    index = int(choice)
-                    if not 1 <= index <= len(patients):
-                        raise ValueError
-                except ValueError:
-                    print("Please enter a valid number.")
+                patient = PatientManager._resolve_choice(store, patients, choice)
+                if patient is None:                 # nothing chosen
                     continue
-
-                patient = patients[index - 1]
 
             # Age may have crossed a threshold since the last session.
             if patient.apply_age_rules():
@@ -441,24 +576,37 @@ class PatientManager:
     # ---------------- creating ----------------
 
     @staticmethod
-    def create_new(store: PatientStore) -> Patient:
-        """Collect a new patient's data and save it."""
+    def create_new(
+        store: PatientStore,
+        patient_id: Optional[str] = None
+    ) -> Patient:
+        """
+        Collect a new patient's data and save it.
+        If patient_id is given (and not already used), it is not asked again.
+        """
         print("\n" + "=" * 60)
         print("NEW PATIENT")
         print("=" * 60)
 
-        while True:
-            patient_id = input("Patient ID: ").strip()
+        if patient_id is not None:                  # ID passed from the selection prompt
+            patient_id = patient_id.strip()
+            if not patient_id or store.exists(patient_id):
+                patient_id = None                   # unusable: ask instead
+            else:
+                print(f"Patient ID: {patient_id}")
 
-            if not patient_id:
+        while patient_id is None:                   # ask until a free ID is given
+            entered = input("Patient ID: ").strip()
+
+            if not entered:
                 print("Patient ID is required.")
-            elif store.exists(patient_id):
+            elif store.exists(entered):
                 print("That ID already exists. Choose a different ID.")
             else:
-                break
+                patient_id = entered
 
         sex = ""
-        while not sex:
+        while not sex:                              # sex is required
             sex = input("Sex: ").strip()
 
         patient = Patient(
@@ -484,7 +632,7 @@ class PatientManager:
                 allow_unknown=True
             )
         else:
-            patient.apply_age_rules()
+            patient.apply_age_rules()               # set both to No
 
         store.save(patient)
         print("\nPatient saved.")
@@ -546,9 +694,9 @@ class DrugRepository:
         drug_records/<drug_id>.json from GitHub
 
     Responsibilities:
-        - Load the drug indexes.
-        - Build an ID-to-description lookup.
-        - Search by description or drug ID.
+        - Load the drug indexes into a HashTable: drug ID -> description.
+        - Search by product ID (O(1)) or active ingredient + strength
+          (IngredientIndex).
         - Retrieve the complete drug record.
     """
 
@@ -567,83 +715,58 @@ class DrugRepository:
         # ID registry (list of dicts or dict keyed by ID).
         self.id_registry = JSONStorage.load(registry_file, [])
 
-        # ID -> description lookup.
-        self.registry_by_id = self._build_registry()
+        # HashTable: drug ID -> description (both files merged).
+        self.products = self._build_products()
 
-    def _build_registry(self) -> dict[str, str]:
+        # Active-ingredient index, built on first use.
+        self.ingredient_index = IngredientIndex()
+
+    def _build_products(self) -> HashTable:
         """
-        Build a dictionary mapping drug IDs to descriptions.
+        Build a HashTable mapping drug IDs to descriptions.
+
+        Registry descriptions are preferred; IDs that appear only in
+        drug_index.json are added with their index description.
 
         Supports two possible registry formats:
             1. [{"id": "218001", "product_description": "..."}]
             2. {"218001": {...} or "description"}
         """
 
-        result = {}
+        products = HashTable()
 
-        if isinstance(self.id_registry, list):
+        if isinstance(self.id_registry, list):      # format 1
             for item in self.id_registry:
                 if isinstance(item, dict) and item.get("id"):
-                    result[str(item["id"])] = item.get(
-                        "product_description", ""
+                    products.put(
+                        str(item["id"]), item.get("product_description", "")
                     )
 
-        elif isinstance(self.id_registry, dict):
+        elif isinstance(self.id_registry, dict):    # format 2
             for drug_id, item in self.id_registry.items():
                 if isinstance(item, dict):
                     description = item.get("product_description", "")
                 else:
                     description = str(item)
-                result[str(drug_id)] = description
+                products.put(str(drug_id), description)
 
-        return result
+        for description, drug_ids in self.drug_index.items():   # add index-only IDs
+            if isinstance(drug_ids, str):           # single ID -> list
+                drug_ids = [drug_ids]
+            for drug_id in drug_ids:
+                drug_id = str(drug_id)
+                if not products.contains(drug_id):  # registry wins
+                    products.put(drug_id, description)
 
-    def search(self, query: str) -> list[dict[str, str]]:
-        """
-        Search for drugs by description or drug ID
-        (exact/partial ID match, partial description match).
+        return products
 
-        Searches both the ID registry and the drug index.
-        Duplicate drug IDs are removed automatically.
-
-        Returns:
-            Sorted list of {"id": ..., "description": ...}.
-        """
-
-        query = query.strip().lower()
-
-        if not query:
-            return []
-
-        results = {}
-
-        # ---------------- search ID registry ----------------
-
-        for drug_id, description in self.registry_by_id.items():
-            if query in drug_id.lower() or query in description.lower():
-                results[drug_id] = description
-
-        # ---------------- search drug index ----------------
-
-        for description, drug_ids in self.drug_index.items():
-            if query in description.lower():
-
-                # Normalize a single ID into a list.
-                if isinstance(drug_ids, str):
-                    drug_ids = [drug_ids]
-
-                for drug_id in drug_ids:
-                    drug_id = str(drug_id)
-
-                    # Prefer the registry description when available.
-                    results[drug_id] = self.registry_by_id.get(
-                        drug_id, description
-                    )
-
-        return [
-            {"id": drug_id, "description": description}
-            for drug_id, description in sorted(results.items())
-        ]
+    def find_by_id(self, drug_id: str) -> Optional[dict[str, str]]:
+        """Exact product ID lookup. O(1) average."""
+        drug_id = drug_id.strip()
+        description = self.products.get(drug_id)
+        if description is None:                     # unknown ID
+            return None
+        return {"id": drug_id, "description": description}
 
     def get_drug(self, drug_id: str) -> dict[str, Any]:
         """
@@ -665,7 +788,7 @@ class DrugRepository:
                 record_text = response.read().decode("utf-8")
 
         except HTTPError as error:
-            if error.code == 404:
+            if error.code == 404:                   # no such record
                 raise FileNotFoundError(
                     f"Drug record {drug_id}.json was not found on GitHub."
                 ) from error
@@ -673,7 +796,7 @@ class DrugRepository:
                 f"GitHub returned HTTP status {error.code}."
             ) from error
 
-        except URLError as error:
+        except URLError as error:                   # no connection
             raise ConnectionError(
                 f"Could not connect to GitHub: {error.reason}"
             ) from error
@@ -723,7 +846,7 @@ class IgnoreManager:
 
         self.data = JSONStorage.load(
             storage_file,
-            {"global": {}, "patients": {}}
+            {"global": {}, "patients": {}}          # default when no file exists
         )
 
         # Ensure both dictionaries exist.
@@ -749,11 +872,11 @@ class IgnoreManager:
         # e.g. "218001:pregnancy".
         key = f"{drug_id}:{section}"
 
-        global_entry = self.data["global"].get(key)
+        global_entry = self.data["global"].get(key)   # ignored for everyone?
         if global_entry:
             return {"scope": "all patients", **global_entry}
 
-        patient_entry = self.data["patients"].get(patient_id, {}).get(key)
+        patient_entry = self.data["patients"].get(patient_id, {}).get(key)   # this patient?
         if patient_entry:
             return {"scope": f"patient {patient_id}", **patient_entry}
 
@@ -795,7 +918,7 @@ class IgnoreManager:
         else:
             raise ValueError("Invalid ignore scope.")
 
-        JSONStorage.save(self.storage_file, self.data)
+        JSONStorage.save(self.storage_file, self.data)   # persist immediately
 
 
 # ============================================================
@@ -872,7 +995,7 @@ class ReviewHistory:
 
     def __init__(self, storage_file: Path) -> None:
         self.storage_file = storage_file
-        self.history = JSONStorage.load(storage_file, [])
+        self.history = JSONStorage.load(storage_file, [])   # chronological list
 
     def record(
         self,
@@ -889,7 +1012,7 @@ class ReviewHistory:
         the information available at the time of review.
         """
 
-        self.history.append({
+        self.history.append({                       # O(1) amortized append
             "timestamp": datetime.now(timezone.utc).isoformat(),
             "patient_id": patient.patient_id,
             "patient": asdict(patient),
@@ -911,9 +1034,10 @@ class PrescriptionManager:
     Builds one prescription per application session.
 
     Only drugs whose safety review was completed (not abandoned
-    via 'Return to drug search') are added.
+    via 'Return to drug search') are added. Drugs can later be
+    removed by the drug-drug interaction check.
 
-    The file is saved after every added drug, so an interrupted
+    The file is saved after every change, so an interrupted
     session keeps what was already added. If no drug passes,
     nothing is written.
 
@@ -925,7 +1049,16 @@ class PrescriptionManager:
             "date": "2026-12-06",
             "created_at": "2026-12-06T10:15:00+00:00",
             "drugs": [
-                {"id": "218001", "description": "gabapentin ..."}
+                {
+                    "id": "218001",
+                    "description": "gabapentin ...",
+                    "active_ingredients": ["GABAPENTIN"],
+                    "administration": {
+                        "units_per_dose": 1,
+                        "times_per_day": 3,
+                        "comments": "after meals"
+                    }
+                }
             ]
         }
     ]
@@ -939,9 +1072,9 @@ class PrescriptionManager:
 
         now = datetime.now(timezone.utc)
 
-        self.current = {
+        self.current = {                            # this session's prescription
             "prescription_id": (
-                f"RX-{now:%Y%m%dT%H%M%S%fZ}-{patient.patient_id}"
+                f"RX-{now:%Y%m%dT%H%M%S%fZ}-{patient.patient_id}"   # unique ID
             ),
             "patient_id": patient.patient_id,
             "date": date.today().isoformat(),
@@ -952,7 +1085,51 @@ class PrescriptionManager:
         # The prescription is added to the file only with its first drug.
         self._in_file = False
 
-    def add_drug(self, drug_id: str, description: str) -> bool:
+    @property
+    def prescription_id(self) -> str:
+        return self.current["prescription_id"]
+
+    @property
+    def drugs(self) -> list[dict]:
+        """The drugs on this session's prescription."""
+        return self.current["drugs"]
+
+    def past_drugs(self, patient_id: str) -> list[dict]:
+        """
+        Unique drug products from this patient's earlier prescriptions,
+        most recently prescribed first.
+
+        The file is in chronological order, so scanning it backwards
+        and skipping IDs already seen (HashSet, O(1) average) gives
+        each product once, at its most recent prescription date.
+        O(total drugs in the file).
+        """
+        seen = HashSet()                            # product IDs already listed
+        result = []
+
+        for prescription in reversed(self.prescriptions):   # newest first
+            if prescription is self.current:        # skip this session's prescription
+                continue
+            if str(prescription.get("patient_id", "")) != patient_id:
+                continue                            # another patient
+
+            for drug in prescription.get("drugs", []):
+                drug_id = str(drug.get("id", ""))
+                if drug_id and seen.add(drug_id):   # first (most recent) occurrence
+                    result.append({
+                        "id": drug_id,
+                        "description": drug.get("description", ""),
+                        "last_prescribed": prescription.get("date", "")
+                    })
+
+        return result
+
+    def add_drug(
+        self,
+        drug_id: str,
+        description: str,
+        active_ingredients: list[str]
+    ) -> bool:
         """
         Add a drug that passed review and save immediately.
 
@@ -960,12 +1137,13 @@ class PrescriptionManager:
         """
         drug_id = str(drug_id)
 
-        if any(d["id"] == drug_id for d in self.current["drugs"]):
+        if any(d["id"] == drug_id for d in self.current["drugs"]):   # duplicate?
             return False
 
         self.current["drugs"].append({
             "id": drug_id,
-            "description": description
+            "description": description,
+            "active_ingredients": list(active_ingredients)
         })
 
         if not self._in_file:
@@ -976,6 +1154,44 @@ class PrescriptionManager:
         JSONStorage.save(self.storage_file, self.prescriptions)
         return True
 
+    def remove_drugs(self, drug_ids: HashSet) -> list[dict]:
+        """
+        Remove the drugs whose IDs are in drug_ids and save.
+        If the prescription becomes empty it is removed from the file.
+
+        Returns the removed drug entries.
+        """
+        kept, removed = [], []
+
+        for drug in self.current["drugs"]:
+            (removed if drug_ids.contains(drug["id"]) else kept).append(drug)   # O(1) check
+
+        if not removed:
+            return []
+
+        self.current["drugs"] = kept
+
+        if not kept and self._in_file:              # prescription now empty
+            self.prescriptions = [
+                p for p in self.prescriptions if p is not self.current
+            ]
+            self._in_file = False
+
+        JSONStorage.save(self.storage_file, self.prescriptions)
+        return removed
+
+    def set_administration(self, drug_id: str, administration: dict) -> None:
+        """Store administration instructions for one drug and save."""
+        for drug in self.current["drugs"]:
+            if drug["id"] == str(drug_id):
+                drug["administration"] = administration
+                break
+        else:                                       # loop ended without break
+            raise ValueError(f"Drug {drug_id} is not on the prescription.")
+
+        if self._in_file:
+            JSONStorage.save(self.storage_file, self.prescriptions)
+
     def display_summary(self) -> None:
         """Print the current session's prescription."""
         print("\n" + "=" * 70)
@@ -983,7 +1199,7 @@ class PrescriptionManager:
         print("=" * 70)
 
         if not self.current["drugs"]:
-            print("No drugs passed the review. No prescription saved.")
+            print("No drugs on the prescription. No prescription saved.")
             print("=" * 70)
             return
 
@@ -995,8 +1211,86 @@ class PrescriptionManager:
         for number, drug in enumerate(self.current["drugs"], start=1):
             print(f"{number}. ID: {drug['id']}\n   {drug['description']}")
 
+            ingredients = drug.get("active_ingredients")
+            if ingredients:
+                print(f"   Active ingredients: {', '.join(ingredients)}")
+
+            administration = drug.get("administration")
+            if administration:
+                print(f"   Administration    : "
+                      f"{DrugInstructions.format(administration)}")
+                if administration.get("comments"):
+                    print(f"   Comments          : "
+                          f"{administration['comments']}")
+
         print(f"\nSaved to: {self.storage_file}")
         print("=" * 70)
+
+
+# ============================================================
+# 8c. DRUG INSTRUCTIONS (administration data)
+# ============================================================
+
+class DrugInstructions:
+    """
+    Collects administration instructions for one drug product
+    (design document stage 23): units per dose, times per day
+    and free-text comments.
+    """
+
+    @staticmethod
+    def ask_units_per_dose() -> float:
+        """Positive number (decimals allowed, e.g. 0.5 tablet)."""
+        while True:
+            text = input("Number of units per dose (e.g. 1, 2, 0.5): ").strip()
+
+            try:
+                units = float(text)                 # accepts decimals
+            except ValueError:
+                print("Please enter a number.")
+                continue
+
+            if not 0 < units <= MAX_UNITS_PER_DOSE:
+                print(f"Please enter a value above 0 and up to "
+                      f"{MAX_UNITS_PER_DOSE}.")
+                continue
+
+            # Store whole numbers as int (1 instead of 1.0).
+            return int(units) if units.is_integer() else units
+
+    @staticmethod
+    def ask_times_per_day() -> int:
+        """Whole number between 1 and MAX_TIMES_PER_DAY."""
+        while True:
+            text = input("How many times a day: ").strip()
+
+            if not text.isdigit() or not 1 <= int(text) <= MAX_TIMES_PER_DAY:
+                print(f"Please enter a whole number from 1 to "
+                      f"{MAX_TIMES_PER_DAY}.")
+                continue
+
+            return int(text)
+
+    @staticmethod
+    def collect(drug: dict) -> dict:
+        """Ask for all administration data of one drug."""
+        print(f"\nID: {drug['id']}\n   {drug['description']}")
+
+        return {
+            "units_per_dose": DrugInstructions.ask_units_per_dose(),
+            "times_per_day": DrugInstructions.ask_times_per_day(),
+            "comments": input(
+                "Comments (optional, press Enter to skip): "
+            ).strip()
+        }
+
+    @staticmethod
+    def format(administration: dict) -> str:
+        """e.g. '1 unit(s) per dose, 3 time(s) a day'."""
+        return (
+            f"{administration.get('units_per_dose', '?')} unit(s) per dose, "
+            f"{administration.get('times_per_day', '?')} time(s) a day"
+        )
 
 
 # ============================================================
@@ -1124,7 +1418,7 @@ class DrugSafetyReviewer:
         if comments:
             print("\nPREVIOUS COMMENTS:")
             for entry in comments:
-                print(f" - [{entry['created_at'][:10]}] {entry['comment']}")
+                print(f" - [{entry['created_at'][:10]}] {entry['comment']}")   # date only
 
         # ----------------------------------------------------
         # STEP 4: COLLECT USER DECISION
@@ -1242,12 +1536,12 @@ class DrugSafetyReviewer:
         # STEP 2: DETERMINE RELEVANT SECTIONS
         # ----------------------------------------------------
 
-        sections = list(self.GENERAL_SECTIONS)
+        sections = list(self.GENERAL_SECTIONS)      # always reviewed
 
         relevance = self.patient.relevant_sections()
 
         for field, title in self.SPECIAL_SECTIONS:
-            if relevance.get(field, False):
+            if relevance.get(field, False):         # only if relevant to the patient
                 sections.append((field, title))
 
         print("\nSections scheduled for review:\n")
@@ -1292,7 +1586,8 @@ class DrugSafetyChecker:
 
     Coordinates all other components and delegates file
     operations, patient handling, searching, ignore/comment
-    storage, section review and prescriptions to their classes.
+    storage, section review, prescriptions, the drug-drug
+    interaction check and administration data to their classes.
     """
 
     def __init__(self) -> None:
@@ -1329,12 +1624,97 @@ class DrugSafetyChecker:
             PRESCRIPTIONS_FILE, self.patient
         )
 
+        # Drug-drug interaction check (index loaded only when used).
+        self.ddi_checker = DDIChecker(
+            DDIDatabase(DDI_INDEX_FILE, GITHUB_DDI_URL),
+            DDI_REPORTS_DIR
+        )
+
+    # ---------------- input helpers ----------------
+
+    @staticmethod
+    def _ask_selection(count: int, empty_means_all: bool = False) -> list[int]:
+        """
+        Ask for item numbers (comma-separated) or 'all'. Enter means
+        none (default) or all (empty_means_all=True).
+        Returns 0-based indices in the order entered, without duplicates.
+        """
+        empty_text = "all" if empty_means_all else "none"
+
+        while True:
+            text = input(
+                "\nEnter the numbers to include, separated by commas, "
+                f"'all' for all, or press Enter for {empty_text}: "
+            ).strip().lower()
+
+            if not text:                            # Enter
+                return list(range(count)) if empty_means_all else []
+
+            if text == "all":
+                return list(range(count))
+
+            chosen = []
+            seen = HashSet()                        # ignore repeated numbers
+            valid = True
+
+            for part in text.split(","):
+                part = part.strip()
+                if not part:
+                    continue
+                if not part.isdigit() or not 1 <= int(part) <= count:
+                    print(f"Invalid number: {part}")
+                    valid = False
+                    break
+                index = int(part) - 1               # 1-based -> 0-based
+                if seen.add(index):
+                    chosen.append(index)
+
+            if valid:
+                return chosen
+
+    @staticmethod
+    def _ask_add_more_or_finish() -> bool:
+        """Returns True to return to the drug search, False to finish."""
+        while True:
+            print("\nWhat would you like to do next?")
+            print("1. Add more drug products (return to drug search)")
+            print("2. Finish drug selection")
+
+            choice = input("Your choice: ").strip()
+
+            if choice == "1":
+                return True
+            if choice == "2":
+                return False
+
+            print("Invalid choice. Please select 1 or 2.")
+
+    @staticmethod
+    def _ask_strength() -> Optional[StrengthQuery]:
+        """Strength filter, or None for any strength."""
+        while True:
+            text = input(
+                "Strength (e.g. 500, 500 mg, 12.5 mg; "
+                "press Enter for any strength): "
+            ).strip()
+
+            if not text:                            # any strength
+                return None
+
+            try:
+                return StrengthQuery.parse(text)
+            except ValueError:
+                print("Invalid strength. Examples: 500, 500 mg, 0.25 g")
+
+    # ---------------- adding drugs ----------------
+
     def _add_to_prescription(self, drug_id: str, record: dict, fallback: str) -> None:
-        """Add a drug that passed review to the prescription."""
+        """Add a drug that passed review, with its active ingredients."""
 
         description = record.get("product_description") or fallback
+        ingredients = extract_active_ingredients(record)   # stage 1 of the DDI flow
 
-        if self.prescription.add_drug(drug_id, description):
+        if self.prescription.add_drug(drug_id, description, ingredients):
             self.history.record(
                 self.patient, drug_id, "all", "added_to_prescription"
             )
@@ -1342,109 +1722,318 @@ class DrugSafetyChecker:
         else:
             print("\nThis drug is already on the prescription.")
 
+    def _review_and_add(self, drug_id: str, fallback_description: str) -> bool:
+        """
+        Retrieve a drug record, run the safety review, and add the
+        drug to the prescription if it passed.
+
+        Returns True if the drug passed the review.
+        """
+        try:
+            record = self.repository.get_drug(drug_id)   # download from GitHub
+
+        except (
+            FileNotFoundError,
+            ConnectionError,
+            RuntimeError,
+            ValueError
+        ) as error:
+            print(f"Could not load drug record: {error}")
+            return False
+
+        if not self.reviewer.review_drug(record):   # user returned to search
+            print("\nThe drug was NOT added to the prescription.")
+            return False
+
+        self._add_to_prescription(drug_id, record, fallback_description)
+        return True
+
+    # ---------------- search modes ----------------
+
+    def _search_by_id(self) -> None:
+        """Exact product ID lookup; a found product goes straight to review."""
+        drug_id = input("\nProduct ID: ").strip()
+
+        if not drug_id:
+            return
+
+        product = self.repository.find_by_id(drug_id)   # O(1)
+
+        if product is None:
+            print(f"\nNo product with ID {drug_id}.")
+            return
+
+        print(f"\nFound: ID {product['id']}\n   {product['description']}")
+        self._review_and_add(product["id"], product["description"])
+
+    def _search_by_ingredient(self) -> list[dict[str, str]]:
+        """Search by active ingredient, single/any, and strength."""
+        index = self.repository.ingredient_index
+
+        if not index.built:                         # first ingredient search
+            print("\nBuilding the active-ingredient index (first use only)...")
+            seconds = index.build(self.repository.products.items())
+            print(f"Indexed {index.name_count} ingredients in "
+                  f"{index.product_count} products ({seconds:.2f} s).")
+
+        query = input("\nActive ingredient (full or partial name): ").strip()
+
+        if not query:
+            return []
+
+        names = index.find_names(query)             # binary-search prefix match
+
+        if not names:
+            print(f"\nNo active ingredient matches '{query}'.")
+            return []
+
+        if len(names) > 1:                          # several ingredient names match
+            if len(names) > MAX_RESULTS_SHOWN:
+                print(f"\n{len(names)} ingredient names match '{query}'. "
+                      "Please type more of the name.")
+                return []
+
+            print(f"\nIngredient names matching '{query}':")
+            for number, name in enumerate(names, start=1):
+                print(f"{number}. {name.upper()}")
+
+            selection = self._ask_selection(len(names), empty_means_all=True)
+            names = [names[i] for i in selection]
+
+            if not names:
+                return []
+
+        single_only = PatientManager.ask_yes_no(
+            "Only products where this is the ONLY active ingredient?"
+        )
+
+        strength = self._ask_strength()             # None = any
+
+        print(
+            f"\nSearching: {', '.join(n.upper() for n in names)} | "
+            f"{'single-ingredient only' if single_only else 'single or combination'} | "
+            f"strength: {strength.text if strength else 'any'}"
+        )
+
+        return index.search(names, strength, single_only)
+
+    def _choose_and_review(self, results: list[dict[str, str]]) -> None:
+        """Show search results; review (and add) the chosen product."""
+
+        if not results:
+            print("\nNo matching drugs found.")
+            return
+
+        shown = results[:MAX_RESULTS_SHOWN]         # limit the list
+
+        print(f"\nFound {len(results)} matching record(s):\n")
+
+        for index, drug in enumerate(shown, start=1):
+            print(f"{index}. ID: {drug['id']}\n   {drug['description']}\n")
+
+        if len(results) > MAX_RESULTS_SHOWN:
+            print(
+                f"Showing first {MAX_RESULTS_SHOWN} results. "
+                "Refine your search."
+            )
+
+        print("0. Return to search")
+
+        while True:
+
+            choice = input("\nSelect a drug to review: ").strip()
+
+            if choice == "0":
+                return
+
+            try:
+                selected = int(choice)
+                if not 1 <= selected <= len(shown):
+                    raise ValueError
+            except ValueError:
+                print("Please select a valid result number.")
+                continue
+
+            self._review_and_add(
+                shown[selected - 1]["id"],
+                shown[selected - 1]["description"]
+            )
+            return
+
+    # ---------------- workflow steps ----------------
+
+    def offer_past_drugs(self) -> None:
+        """
+        List the drug products from the patient's earlier prescriptions
+        and let the user include any or all of them. Every chosen
+        product goes through the full safety review.
+        """
+        past = self.prescription.past_drugs(self.patient.patient_id)
+
+        if not past:                                # new patient / no history
+            return
+
+        print("\n" + "=" * 70)
+        print("PREVIOUSLY PRESCRIBED DRUG PRODUCTS")
+        print("=" * 70)
+
+        for number, drug in enumerate(past, start=1):
+            print(f"{number}. ID: {drug['id']} "
+                  f"(last prescribed {drug['last_prescribed'] or 'unknown'})")
+            print(f"   {drug['description']}")
+
+        selection = self._ask_selection(len(past))
+
+        if not selection:
+            print("\nNo previously prescribed products selected.")
+            return
+
+        for position, index in enumerate(selection, start=1):
+            drug = past[index]
+
+            print("\n" + "-" * 70)
+            print(f"PREVIOUSLY PRESCRIBED PRODUCT {position} of "
+                  f"{len(selection)}: ID {drug['id']}")
+            print("-" * 70)
+
+            self.history.record(
+                self.patient, drug["id"], "all", "past_drug_selected"
+            )
+
+            self._review_and_add(drug["id"], drug["description"])   # full safety review
+
     def search_drugs(self) -> None:
         """
-        Main drug search loop.
-
-        Multiple drugs can be searched and reviewed for the same
-        patient without entering the patient again.
+        Drug search loop. Returns when the user finishes the drug
+        selection (option 0 or 'done').
         """
 
         while True:
 
             print("\n" + "=" * 70)
-            print("DRUG SAFETY CHECKER")
+            print("DRUG SAFETY CHECKER - DRUG SEARCH")
             print("=" * 70)
 
-            query = input(
-                "\nEnter drug description or drug ID "
-                "(or 'exit' to finish): "
-            ).strip()
+            if self.prescription.drugs:
+                print(f"Drug products on the prescription: "
+                      f"{len(self.prescription.drugs)}")
 
-            if query.lower() in ("exit", "quit"):
+            print("\nSearch by:")
+            print("1. Product ID")
+            print("2. Active ingredient and strength")
+            print("0. Done - finish drug selection")
+
+            choice = input("Your choice: ").strip().lower()
+
+            if choice == "0" or choice in FINISH_WORDS:
                 break
 
-            # ------------------------------------------------
-            # SEARCH DRUG DATABASE
-            # ------------------------------------------------
+            if choice == "1":
+                self._search_by_id()
+            elif choice == "2":
+                self._choose_and_review(self._search_by_ingredient())
+            else:
+                print("Invalid choice. Please select 0, 1 or 2.")
 
-            results = self.repository.search(query)
+    def run_ddi_check(self) -> bool:
+        """
+        Offer the drug-drug interaction check when the prescription has
+        at least DDI_MIN_PRODUCTS drug products, and remove the products
+        whose active ingredients the user excludes.
 
-            if not results:
-                print("\nNo matching drugs found.")
+        Returns True if the check was run.
+        """
+
+        drugs = self.prescription.drugs
+
+        if len(drugs) < DDI_MIN_PRODUCTS:           # not enough products
+            return False
+
+        if not PatientManager.ask_yes_no(
+            f"\nThe prescription has {len(drugs)} drug products. "
+            "Run the drug-drug interaction (DDI) check?"
+        ):
+            self.history.record(self.patient, "all", "ddi", "ddi_check_skipped")
+            return False
+
+        removed_ids, excluded = self.ddi_checker.run(
+            drugs, self.patient.patient_id, self.prescription.prescription_id
+        )
+
+        self.history.record(self.patient, "all", "ddi", "ddi_check_completed")
+
+        if not removed_ids:
+            print("\nNo drug products were excluded.")
+            return True
+
+        removed = self.prescription.remove_drugs(HashSet(removed_ids))
+        reason = "Excluded active ingredient(s): " + ", ".join(excluded)
+
+        for drug in removed:
+            self.history.record(
+                self.patient, drug["id"], "ddi", "excluded_by_ddi", reason
+            )
+            print(f"Removed: {drug['id']} - {drug['description']}")
+
+        return True
+
+    def select_drugs(self) -> None:
+        """
+        Drug selection loop: search and review drugs; when the user
+        finishes, offer the DDI check. After a DDI check the user may
+        return to the search (e.g. to replace excluded products) or
+        finish the selection.
+        """
+        while True:
+            self.search_drugs()
+
+            if not self.run_ddi_check():            # check not run: finish
+                break
+
+            if self._ask_add_more_or_finish():      # back to search
+                self.history.record(
+                    self.patient, "all", "selection", "returned_to_search"
+                )
                 continue
 
-            # ------------------------------------------------
-            # DISPLAY SEARCH RESULTS
-            # ------------------------------------------------
+            break                                   # finish
 
-            shown = results[:MAX_RESULTS_SHOWN]
+        self.history.record(self.patient, "all", "selection", "selection_finished")
 
-            print(f"\nFound {len(results)} matching record(s):\n")
+    def collect_administration(self) -> None:
+        """Ask for administration data for every drug on the prescription."""
+        drugs = self.prescription.drugs
 
-            for index, drug in enumerate(shown, start=1):
-                print(f"{index}. ID: {drug['id']}\n   {drug['description']}\n")
+        if not drugs:
+            return
 
-            if len(results) > MAX_RESULTS_SHOWN:
-                print(
-                    f"Showing first {MAX_RESULTS_SHOWN} results. "
-                    "Refine your search."
-                )
+        print("\n" + "=" * 70)
+        print("ADMINISTRATION INSTRUCTIONS")
+        print("=" * 70)
 
-            print("0. Return to search")
+        for drug in drugs:
+            administration = DrugInstructions.collect(drug)
+            self.prescription.set_administration(drug["id"], administration)
 
-            # ------------------------------------------------
-            # SELECT DRUG
-            # ------------------------------------------------
+            details = DrugInstructions.format(administration)
+            if administration["comments"]:
+                details += f"; {administration['comments']}"
 
-            while True:
-
-                choice = input("\nSelect a drug to review: ").strip()
-
-                if choice == "0":
-                    break
-
-                # Validate the selection separately, so that a
-                # ValueError from loading a record is not mistaken
-                # for an invalid number.
-                try:
-                    selected = int(choice)
-                    if not 1 <= selected <= len(shown):
-                        raise ValueError
-                except ValueError:
-                    print("Please select a valid result number.")
-                    continue
-
-                drug_id = shown[selected - 1]["id"]
-
-                try:
-                    # Retrieve the complete drug record.
-                    record = self.repository.get_drug(drug_id)
-
-                except (
-                    FileNotFoundError,
-                    ConnectionError,
-                    RuntimeError,
-                    ValueError
-                ) as error:
-                    print(f"Could not load drug record: {error}")
-                    break
-
-                # Run the safety review; add to prescription if passed.
-                if self.reviewer.review_drug(record):
-                    self._add_to_prescription(
-                        drug_id, record, shown[selected - 1]["description"]
-                    )
-
-                # Return to the search prompt after each review.
-                break
+            self.history.record(
+                self.patient, drug["id"], "administration",
+                "administration_set", details
+            )
 
     def run(self) -> None:
         """Application entry point."""
 
         print("\nWELCOME TO THE DRUG SAFETY CHECKER")
 
-        self.search_drugs()
+        self.offer_past_drugs()                     # step 2
+
+        self.select_drugs()                         # steps 3-12
+
+        self.collect_administration()               # step 13
 
         self.prescription.display_summary()
 
@@ -1462,8 +2051,8 @@ class DrugSafetyChecker:
 if __name__ == "__main__":
 
     try:
-        application = DrugSafetyChecker()
-        application.run()
+        application = DrugSafetyChecker()           # selects the patient
+        application.run()                           # runs the session
 
     except FileNotFoundError as error:
         print(f"\nRequired file or directory missing: {error}")
@@ -1471,5 +2060,5 @@ if __name__ == "__main__":
     except json.JSONDecodeError as error:
         print(f"\nInvalid JSON file: {error}")
 
-    except KeyboardInterrupt:
+    except KeyboardInterrupt:                       # Ctrl+C
         print("\n\nApplication interrupted by user.")
